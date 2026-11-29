@@ -13,5 +13,6 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
 | [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |
 | [D10 備份可用性、災難復原、旅行延遲與費用驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md) | 雲端、VPS 與本地的 99.99%、逐版 5 秒、異構備份、跨區效能與費用 |
+| [D11 發布與供應鏈安全驗證計畫](./d11-release-supply-chain-validation.md) | 擴充套件、IaC 與更新的來源及簽章，Kaname 停運後的獨立運作與恢復 |
 
 Project Context v0.2 保留原始提案。關於 Master Password 的四種用途、Vault 項目類型、IaC 內建備份、備份服務至少 99.99% 的目標及 Kaname 的支援範圍，以後續 MVP 需求為準。F20／F21 的目標是讓 Owner 在原密文及受保護的 Vault Key 仍可取得時，憑原 Master Password 與預先登記的手機簡訊及 Email，在新設備取回原有密碼，無須另存 Recovery Kit。D01／D09 的協議與安全取捨仍待驗證。
