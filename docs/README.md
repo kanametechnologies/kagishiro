@@ -15,6 +15,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D03 設備配對與撤銷驗證計畫](./d03-device-pairing-revocation-validation.md) | 新設備主密碼與雙通道驗證、舊設備核對公鑰、撤銷生效點及離線副本的處置 |
 | [D04 使用者身分與設備持有證明驗證計畫](./d04-identity-device-proof-validation.md) | DPoP 與獨立設備證明、OIDC／MFA 的驗證責任，以及權杖複製、重放、續期與撤銷 |
 | [D06 記錄完整性與可信歷史驗證計畫](./d06-record-integrity-trusted-history-validation.md) | 設備版本狀態與獨立檢查點、並行衝突、舊資料重放及全設備遺失後可驗證的歷史 |
+| [D07 搜尋與表單策略驗證計畫](./d07-search-form-strategy-validation.md) | 無持久快取的搜尋比較、來源與頁框核對、填寫意圖及儲存與更新的版本條件 |
 | [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |
 | [D10 備份可用性、災難復原、旅行延遲與費用驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md) | 雲端、VPS 與本地的 99.99%、逐版 5 秒、異構備份、跨區效能與費用 |
 | [D11 發布與供應鏈安全驗證計畫](./d11-release-supply-chain-validation.md) | 擴充套件、IaC 與更新的來源及簽章，Kaname 停運後的獨立運作與恢復 |
