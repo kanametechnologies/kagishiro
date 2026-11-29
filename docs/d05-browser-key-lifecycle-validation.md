@@ -2,6 +2,8 @@
 
 **驗證計畫草案 v0.1｜D05 待決｜四款瀏覽器均未實測**
 
+執行第一階段時，依各瀏覽器的清單跑 K01–K03、L01–L04 與 X01–X02，並按候選及 OS 分開填表。[四瀏覽器測試清單](./d05-stage1-browser-test-checklist.md) · [E03／E08 證據紀錄表](./d05-stage1-evidence-record.md)
+
 本計畫要回答兩個可以分別判定的問題。一是已登錄實例的設備金鑰能否在原環境持續使用，同時防止新設定檔或同步接收端直接繼承其身分。二是瀏覽器在不同生命週期事件後，能否正確阻止已失效的明文操作。設備仍能證明身分與 Vault 已解鎖，必須各自取證。
 
 範圍依據為 Project Context v0.2 §9、§21、§24–26。主要需求為 F09、F15、F18、F19、F22–F24，強制條件為 S01、S03、S04。E03 驗證關卡的獨立性，E08 驗證瀏覽器行為與明文出口。登入、撤銷與加密格式只取支援 D05 判定所需的交界案例。[決策登錄表](./architecture-decision-register.md) · [需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構](./mvp-system-architecture.md)

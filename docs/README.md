@@ -11,6 +11,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
 | [MVP 驗證總計畫](./mvp-validation-master-plan.md) | 六階段執行順序、P0／安全要求與信任邊界對照、E01–E10 交付物及各決策的定案缺口 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
+| [D05 第一階段測試清單](./d05-stage1-browser-test-checklist.md) · [證據紀錄表](./d05-stage1-evidence-record.md) | 四款瀏覽器各九項操作、通過條件、E03／E08 取證及候選 A／B 比較 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
 | [D02 部署信任與首台設備註冊驗證計畫](./d02-deployment-trust-first-device-validation.md) | Owner 核對部署、首台單次授權、過期與重放、並行及中斷後的唯一結果 |
 | [D03 設備配對與撤銷驗證計畫](./d03-device-pairing-revocation-validation.md) | 新設備主密碼與雙通道驗證、舊設備核對公鑰、撤銷生效點及離線副本的處置 |
