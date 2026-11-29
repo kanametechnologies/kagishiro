@@ -11,5 +11,6 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
+| [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |
 
 Project Context v0.2 保留原始提案。關於 Kaname 的支援範圍與遺失所有設備後的恢復，以後續 MVP 需求為準。F20／F21 的目標是讓 Owner 在原密文及受保護的 Vault Key 仍可取得時，憑原 Master Password 與預先登記的手機簡訊及 Email，在新設備取回原有密碼，無須另存 Recovery Kit。D01／D09 的協議與安全取捨仍待驗證。
