@@ -4,6 +4,8 @@
 
 主需求為 **F05 使用者自有註冊入口、F06 首台設備初始化、F21 加密備份與獨立恢復**。直接驗證的安全要求為 S01 四道關卡、S02 零知識、S06 管理權限分離及 S07 跨部署安全語義。主要證據為 **E04 首台初始化**與 **E07 跨部署恢復**。首版在 Owner 自有 AWS 帳戶演練，另列 VPS／本地主機的信任起點與證據缺口。[需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構與信任邊界](./mvp-system-architecture.md) · [決策登錄表](./architecture-decision-register.md)
 
+第三階段依 D02-01 至 D02-09 分輪操作。兩個候選各填一份，保留權威提交與授權消耗的觀測。[首台註冊測試清單](./d02-stage3-first-device-test-checklist.md) · [證據紀錄表](./d02-stage3-evidence-record.md)
+
 ## 一、Owner 如何確認自己的部署
 
 | 信任邊界 | Owner 的操作與驗收條件 |
