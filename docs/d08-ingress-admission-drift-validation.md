@@ -6,6 +6,8 @@
 
 ## 一、在同一工作量下比較入口
 
+第二階段按部署配置、區域及 IP 家族，為 D08-01 至 D08-09 的正反例各自填表。[入口、准入與漂移測試清單](./d08-stage2-ingress-admission-test-checklist.md) · [證據紀錄表](./d08-stage2-evidence-record.md)
+
 | 受測配置 | 預期路徑與可用控制 | 決定能否採用的證據 |
 | --- | --- | --- |
 | D08-A 區域 REST API + AWS WAF | 擴充套件 → 受區域 Web ACL 保護的 API stage → 授權驗證 → 後端。逐一列出提供 Vault 或註冊操作的 stage、網域映射及 WAF 關聯。REST API 支援直接整合 WAF。 | 核對 ACL 模式與實際阻擋計數、每條路由授權及未納入保護的 stage。量測區域入口延遲、WAF 規則與請求費、Gateway 及授權器用量。Portal 若另行交付，也要驗其服務範圍。[AWS REST API 與 WAF](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-control-access-aws-waf.html) |
