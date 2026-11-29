@@ -1,0 +1,15 @@
+# Kagishiro 規格與驗證計畫
+
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。專案目前處於規格與架構規劃階段。
+
+| 文件 | 閱讀重點 |
+| --- | --- |
+| [Project Context v0.2](./project-context-v0.2.md) | 原始專案背景、安全原則與部署範圍 |
+| [MVP Requirement Specification](./mvp-requirements.md) | P0 功能、強制安全要求與驗收條件 |
+| [MVP Security Architecture Specification](./mvp-security-architecture.md) | 信任邊界、四道存取關卡與設備生命週期 |
+| [MVP System Architecture Specification](./mvp-system-architecture.md) | 模組職責、資料流與首版 AWS 部署 |
+| [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
+| [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
+| [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
+
+Project Context v0.2 保留原始提案。關於 Kaname 的支援範圍與遺失所有設備後的恢復，以後續 MVP 需求為準。F20／F21 的目標是讓 Owner 在原密文及受保護的 Vault Key 仍可取得時，憑原 Master Password 與預先登記的手機簡訊及 Email，在新設備取回原有密碼，無須另存 Recovery Kit。D01／D09 的協議與安全取捨仍待驗證。
