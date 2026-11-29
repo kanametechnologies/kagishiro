@@ -11,6 +11,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
+| [D02 部署信任與首台設備註冊驗證計畫](./d02-deployment-trust-first-device-validation.md) | Owner 核對部署、首台單次授權、過期與重放、並行及中斷後的唯一結果 |
 | [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |
 | [D10 備份可用性、災難復原、旅行延遲與費用驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md) | 雲端、VPS 與本地的 99.99%、逐版 5 秒、異構備份、跨區效能與費用 |
 | [D11 發布與供應鏈安全驗證計畫](./d11-release-supply-chain-validation.md) | 擴充套件、IaC 與更新的來源及簽章，Kaname 停運後的獨立運作與恢復 |
