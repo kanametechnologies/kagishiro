@@ -2,6 +2,8 @@
 
 **驗證計畫草案 v0.1｜D01 待決｜D05 尚無實測結果**
 
+第二階段沿用 V01–V07，按兩個候選逐項登錄金鑰版本、實際接收方、D05 平台能力與 D09 免 Kit 恢復證據。下文涉及獨立恢復秘密或 Kit 的段落保留作舊設計對照。兩個日常解鎖候選都須以免 Kit 路徑完成產品恢復驗收。[金鑰生命週期測試清單](./d01-stage2-key-lifecycle-test-checklist.md) · [證據紀錄表](./d01-stage2-evidence-record.md)
+
 本計畫比較兩種本地解鎖方式。D01-A 讓已授權設備取得同一份 Owner 高熵秘密。D01-B 讓每台設備持有獨立高熵保護材料，以及僅供該設備使用的受保護 Vault Key 副本。兩者都保留 Master Password 本地解鎖與逐台設備授權。每套部署只有一位 Owner。設備遺失時可在原部署以預先登記的手機簡訊與 Email 驗證完成設備重置，無須舊設備批准。評估重點是哪些材料組合足以解密、不同輪替事件會波及哪些設備，以及失去原部署後 Owner 如何獨立恢復。 新產品目標要求換機後以主密碼與雙通道驗證直接讀回原密碼，無須另存 Kit。下列 A／B 保留供雙秘密比較，並另列免 Kit 恢復候選。
 
 依據為 Project Context v0.2 §9、§19–26、§35、§37、§41。主要需求為 **F04、F06、F07、F10、F11、F21**，強制安全條件為 **S02、S03、S04**。B2 是可信客戶端與本地金鑰邊界，B5 是後端與資料服務邊界，B7 是獨立備份與恢復邊界。主要證據沿用 E01、E05、E07。[決策登錄表](./architecture-decision-register.md) · [D05 驗證計畫](./d05-browser-key-lifecycle-validation.md) · [需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構](./mvp-system-architecture.md)
