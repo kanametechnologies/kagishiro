@@ -2,6 +2,8 @@
 
 **狀態：驗證計畫草案 v0.1。D09 待決，以下演練均未執行。**
 
+第一階段按情境 A、B 分別準備測資，使用相同的 S0、S1 與最後提交基線，並為每案填一份 E07。[兩種遺失情境的測試清單](./d09-stage1-recovery-test-checklist.md) · [恢復演練證據紀錄表](./d09-stage1-evidence-record.md)
+
 目標是讓單一 Owner 在全新設備上讀回原有密碼。兩條產品流程都要求先在可信客戶端輸入並驗證 **Master Password**，再對**原先登記的手機簡訊與 Email 分別驗證**。Owner 無須保管 Recovery Kit、恢復碼、金鑰份額或舊設備私鑰。每套部署由 Owner 自管，簡訊與郵件由 Owner 配置。Kaname 不代管、不提供支援或人工恢復。
 
 | 演練 | 資料從哪裡來 | 如何認定 Owner | 恢復成功的界線 |

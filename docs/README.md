@@ -20,6 +20,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D07 搜尋與表單策略驗證計畫](./d07-search-form-strategy-validation.md) | 無持久快取的搜尋比較、來源與頁框核對、填寫意圖及儲存與更新的版本條件 |
 | [D08 入口、部署准入與配置漂移驗證計畫](./d08-ingress-admission-drift-validation.md) | AWS Gateway／WAF／Edge 比較、原始後端隔離、啟用關口及 Owner 封鎖與恢復 |
 | [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |
+| [D09 第一階段恢復測試清單](./d09-stage1-recovery-test-checklist.md) · [證據紀錄表](./d09-stage1-evidence-record.md) | 原部署換機與跨帳戶還原的資料準備、雙通道驗證、原密碼逐筆比對及兩份 E07 紀錄 |
 | [D10 備份可用性、災難復原、旅行延遲與費用驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md) | 雲端、VPS 與本地的 99.99%、逐版 5 秒、異構備份、跨區效能與費用 |
 | [D11 發布與供應鏈安全驗證計畫](./d11-release-supply-chain-validation.md) | 擴充套件、IaC 與更新的來源及簽章，Kaname 停運後的獨立運作與恢復 |
 
