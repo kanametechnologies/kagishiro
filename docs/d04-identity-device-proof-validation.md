@@ -4,6 +4,8 @@
 
 主需求為 **F08、F09、F19、F20、F22–F24**，安全要求為 **S01、S03、S04**。核心信任邊界為 B2 本地金鑰與平台、B3 設備與部署入口、B4 入口與後端授權。B5 用來核對設備登錄、撤銷與資料版本。結案證據沿用 **E03 四道關卡、E06 撤銷、E08 瀏覽器與明文出口**。[需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構](./mvp-system-architecture.md) · [決策登錄表](./architecture-decision-register.md)
 
+第三階段依 D04-01 至 D04-10 分輪驗兩個候選。從同一次操作連結 IdP 簽發、Gateway 放行、後端授權、密文與明文交付，並記錄撤銷生效前後的結果。[身分與設備證明測試清單](./d04-stage3-identity-device-proof-test-checklist.md) · [E03／E06／E08 證據紀錄表](./d04-stage3-evidence-record.md)
+
 ## 一、比較兩種設備證明
 
 | 比較項目 | D04-A　DPoP 傳送者約束權杖 | D04-B　OIDC 加獨立設備證明 |

@@ -18,6 +18,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D02 第三階段首台註冊測試清單](./d02-stage3-first-device-test-checklist.md) · [證據紀錄表](./d02-stage3-evidence-record.md) | 比較管理端發起與設備提出兩案，追查部署身分、首台公鑰、授權期限、並行提交與回覆遺失後的唯一結果 |
 | [D03 設備配對與撤銷驗證計畫](./d03-device-pairing-revocation-validation.md) | 新設備主密碼與雙通道驗證、舊設備核對公鑰、撤銷生效點及離線副本的處置 |
 | [D04 使用者身分與設備持有證明驗證計畫](./d04-identity-device-proof-validation.md) | DPoP 與獨立設備證明、OIDC／MFA 的驗證責任，以及權杖複製、重放、續期與撤銷 |
+| [D04 第三階段身分與設備證明測試清單](./d04-stage3-identity-device-proof-test-checklist.md) · [證據紀錄表](./d04-stage3-evidence-record.md) | 以同一 Owner 的兩台設備比較 DPoP 與每實例 mTLS，逐層核對 MFA、會話與公鑰綁定、跨入口重放、續期及撤銷 |
 | [D06 記錄完整性與可信歷史驗證計畫](./d06-record-integrity-trusted-history-validation.md) | 設備版本狀態與獨立檢查點、並行衝突、舊資料重放及全設備遺失後可驗證的歷史 |
 | [D07 搜尋與表單策略驗證計畫](./d07-search-form-strategy-validation.md) | 無持久快取的搜尋比較、來源與頁框核對、填寫意圖及儲存與更新的版本條件 |
 | [D08 入口、部署准入與配置漂移驗證計畫](./d08-ingress-admission-drift-validation.md) | AWS Gateway／WAF／Edge 比較、原始後端隔離、啟用關口及 Owner 封鎖與恢復 |
