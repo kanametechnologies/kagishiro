@@ -9,6 +9,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [MVP Security Architecture Specification](./mvp-security-architecture.md) | 信任邊界、四道存取關卡與設備生命週期 |
 | [MVP System Architecture Specification](./mvp-system-architecture.md) | 模組職責、資料流與首版 AWS 部署 |
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
+| [MVP 驗證總計畫](./mvp-validation-master-plan.md) | 六階段執行順序、P0／安全要求與信任邊界對照、E01–E10 交付物及各決策的定案缺口 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
 | [D02 部署信任與首台設備註冊驗證計畫](./d02-deployment-trust-first-device-validation.md) | Owner 核對部署、首台單次授權、過期與重放、並行及中斷後的唯一結果 |
