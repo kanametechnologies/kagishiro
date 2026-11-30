@@ -26,7 +26,7 @@ Project Context §31 的十四個模組是邏輯分工。首版的執行單位�
 
 ## 實體目錄與邏輯模組對照
 
-根目錄的 `core/` 收納將部署到 Owner 主機或帳戶的元件。邏輯名稱 `kagishiro-core` 指客戶端密碼核心，歸在 `clients/shared/`。下列目錄目前只含佔位檔，交付狀態指規劃範圍。
+根目錄的 `core/` 收納將部署到 Owner 主機或帳戶的元件。邏輯名稱 `kagishiro-core` 指客戶端密碼核心，歸在 `clients/shared/`。下表描述模組規劃。已交付的 SP01-01A 實驗套件位於 `clients/shared/device-proof/`，Firefox 安裝適配位於 `clients/firefox-client/`。[實驗套件](../clients/shared/device-proof/README.md)
 
 | 儲存庫位置 | 承接的邏輯模組 | 交付範圍與依賴界線 |
 | --- | --- | --- |

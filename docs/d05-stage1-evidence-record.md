@@ -1,6 +1,6 @@
 # D05 第一階段｜證據紀錄表
 
-**空白範本 v0.1 · 尚無實測結果。** 執行者依[四瀏覽器測試清單](./d05-stage1-browser-test-checklist.md)逐項操作。表一是四款瀏覽器的總索引，表二至六每個「瀏覽器版本 × OS 組建 × 候選」複製一份。表七彙整可交給後續決策的結果。[D05 判據](./d05-browser-key-lifecycle-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**D05 證據範本 v0.1。** 執行者依[四瀏覽器測試清單](./d05-stage1-browser-test-checklist.md)逐項操作。表一是四款瀏覽器的總索引，表二至六每個「瀏覽器版本 × OS 組建 × 候選」複製一份。表七彙整可交給後續決策的結果。[D05 判據](./d05-browser-key-lifecycle-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
 
 ## 一、覆蓋索引
 
@@ -8,15 +8,17 @@
 
 | 案例 | Chrome · F22 | Firefox · F23 | Edge · F24 | Brave · F24 |
 | --- | --- | --- | --- | --- |
-| K01 金鑰用途與原地保存 | 未執行 | 未執行 | 未執行 | 未執行 |
-| K02 設定檔複製 | 未執行 | 未執行 | 未執行 | 未執行 |
-| K03 同步 | 未執行 | 未執行 | 未執行 | 未執行 |
-| L01 背景終止 | 未執行 | 未執行 | 未執行 | 未執行 |
-| L02 重啟與更新 | 未執行 | 未執行 | 未執行 | 未執行 |
-| L03 手動與閒置鎖定 | 未執行 | 未執行 | 未執行 | 未執行 |
+| K01 金鑰用途與原地保存 | [用途](./reports/sp01-01a/chrome.json) · [原地重開](./reports/sp01-01b/observations/chrome-source-reopen.json) | [用途](./reports/sp01-01a/firefox.json) · [原地重開](./reports/sp01-01b/observations/firefox-source-reopen.json) | [用途](./reports/sp01-01a/edge.json) · [原地重開](./reports/sp01-01b/observations/edge-source-reopen.json) | [用途](./reports/sp01-01a/brave.json) · [原地重開](./reports/sp01-01b/observations/brave-source-reopen.json) |
+| K02 設定檔複製 | [獨立對照、偏好搬移](./reports/sp01-01b/README.md) | [獨立對照、偏好搬移](./reports/sp01-01b/README.md) | [獨立對照、偏好搬移](./reports/sp01-01b/README.md) | [獨立對照、偏好搬移](./reports/sp01-01b/README.md) |
+| K03 同步 | [未登入輪](./reports/sp01-01c/chrome-03.json) | [未登入輪](./reports/sp01-01c/firefox-03.json) | [強制關閉](./reports/sp01-01c/edge-04.json) · [初始狀態異常](./reports/sp01-01c/edge-03.json) | [開關、重連及雙端核驗](./reports/sp01-01c/brave-08.json) |
+| L01 背景終止 | [自然卸載](./reports/sp01-01d/chrome.json) | [事件頁卸載](./reports/sp01-01d/firefox.json) | [自然卸載](./reports/sp01-01d/edge.json) | [自然卸載](./reports/sp01-01d/brave.json) |
+| L02 重啟與更新 | [實驗套件重啟](./reports/sp01-01d/chrome.json) | [實驗套件重啟](./reports/sp01-01d/firefox.json) | [實驗套件重啟](./reports/sp01-01d/edge.json) | [實驗套件重啟](./reports/sp01-01d/brave.json) |
+| L03 手動與閒置鎖定 | [手動鎖](./reports/sp01-01d/chrome.json) | [手動鎖](./reports/sp01-01d/firefox.json) | [手動鎖](./reports/sp01-01d/edge.json) | [手動鎖](./reports/sp01-01d/brave.json) |
 | L04 OS 鎖屏與睡眠 | 未執行 | 未執行 | 未執行 | 未執行 |
 | X01 填寫與剪貼簿 | 未執行 | 未執行 | 未執行 | 未執行 |
 | X02 登出與撤銷 | 未執行 | 未執行 | 未執行 | 未執行 |
+
+SP01 的觀測使用 Windows 及本地實驗驗證器。K02 的原地重開與獨立設備對照已有紀錄，三種隔離副本的原設備權限仍待驗。L01–L03 已觀測合成欄位在手動鎖定、背景自然卸載、程序完整退出後的首次交付。未測子項包括閒置鎖定、異常終止、更新與商店版安裝。E03 的 Gateway 與後端實際授權仍待整合。[副本報告](./reports/sp01-01b/README.md) · [同步報告](./reports/sp01-01c/README.md) · [鎖定與重啟報告](./reports/sp01-01d/README.md)
 
 ## 二、輪次環境與事前設定
 

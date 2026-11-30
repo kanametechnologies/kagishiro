@@ -1,0 +1,72 @@
+{
+  "story": "SP01-04",
+  "toolVersion": "1",
+  "recordedAt": "2026-11-30T15:09:42.830Z",
+  "environment": {
+    "node": "v22.6.0",
+    "os": "win32",
+    "release": "10.0.26100",
+    "arch": "x64"
+  },
+  "project": "kagishiro",
+  "purpose": "sprint-test-artifacts",
+  "version": "sp01-04.test.1",
+  "approvedSigner": "cb6f856f0cbd9a66f7760442dd84025ee4c9089a7dd1dbc419952b875b54d211",
+  "foreignSigner": "6c9665ce6cc6bea47baf0a50b58d97634dcb2624bef2830a993edf592a1f217a",
+  "foreignSignatureValidUnderOwnKey": true,
+  "results": {
+    "AC01": "PASS",
+    "AC02": "PASS"
+  },
+  "cases": [
+    {
+      "name": "original",
+      "expectedCode": "ACCEPT",
+      "expectedStarts": 1,
+      "actualStarts": 1,
+      "verdict": {
+        "exit": 0,
+        "accepted": true,
+        "format": "kagishiro-offline-manifest/1",
+        "project": "kagishiro",
+        "purpose": "sprint-test-artifacts",
+        "version": "sp01-04.test.1",
+        "signer": "cb6f856f0cbd9a66f7760442dd84025ee4c9089a7dd1dbc419952b875b54d211",
+        "files": [
+          {
+            "path": "config.json",
+            "sha256": "71539c2ec8553be5424290b28e58f893521490103203a4008713b757fcfbbfc7"
+          },
+          {
+            "path": "probe.mjs",
+            "sha256": "907b1d06965cbaeb77268f7fee268b538886f167f72242e510d8b3ddf1c6060d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "changed-content",
+      "expectedCode": "DIGEST_MISMATCH",
+      "expectedStarts": 0,
+      "actualStarts": 0,
+      "verdict": {
+        "exit": 1,
+        "accepted": false,
+        "code": "DIGEST_MISMATCH",
+        "detail": "Digest differs: config.json"
+      }
+    },
+    {
+      "name": "unapproved-signer",
+      "expectedCode": "UNAPPROVED_SIGNER",
+      "expectedStarts": 0,
+      "actualStarts": 0,
+      "verdict": {
+        "exit": 1,
+        "accepted": false,
+        "code": "UNAPPROVED_SIGNER",
+        "detail": "Manifest names an unapproved signer"
+      }
+    }
+  ]
+}

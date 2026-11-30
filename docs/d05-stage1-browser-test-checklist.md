@@ -1,6 +1,6 @@
 # D05 第一階段｜四款瀏覽器測試清單
 
-**執行版 v0.1 · 全部未執行 · D05 候選 A／B 待決**
+**執行版 v0.1 · D05 候選 A／B 待決。** SP01-01A 建立四款瀏覽器的金鑰用途及收件基線。01B 補驗原設定檔重開，四款均以原公鑰通過新挑戰並開啟同一份合成密文。01C、01D 對應同步及生命週期，每格的實測範圍與待驗子項見證據索引。[01A 基線](./reports/sp01-01a/README.md) · [K02 原地重開對照](./reports/sp01-01b/README.md) · [覆蓋索引](./d05-stage1-evidence-record.md)
 
 每一輪選一款瀏覽器、一個 OS 組建與一個候選。先建立下列環境，照該瀏覽器的九項清單操作，再依同編號的共同判據驗收全部子情境。一輪填一份[證據紀錄表](./d05-stage1-evidence-record.md)。第一階段先交付能重現的平台能力。依賴設備授權或整合制品的判定，取得實際結果後再補簽。[MVP 驗證總計畫・第一階段](./mvp-validation-master-plan.md) · [D05 原驗證計畫](./d05-browser-key-lifecycle-validation.md) · [需求規格](./mvp-requirements.md)
 

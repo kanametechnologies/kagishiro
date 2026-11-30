@@ -1,0 +1,63 @@
+{
+  "configuration": "sp01-03-aws-rescue-v1",
+  "unavailableDomains": [
+    "aws-source",
+    "kaname"
+  ],
+  "dependencies": {
+    "backup-files": [
+      "backup-files",
+      "independent-dns",
+      "rescue-disk",
+      "rescue-https",
+      "tls-trust",
+      "travel-network"
+    ],
+    "read-identity": [
+      "current-grants",
+      "device-key",
+      "independent-dns",
+      "read-identity",
+      "rescue-disk",
+      "rescue-https",
+      "tls-trust",
+      "travel-network",
+      "trusted-client"
+    ],
+    "local-unlock": [
+      "local-unlock",
+      "master-password",
+      "rescue-disk",
+      "trusted-client",
+      "wrapped-vault-key"
+    ],
+    "verify-manifest": [
+      "backup-files",
+      "independent-dns",
+      "pinned-vault-trust",
+      "rescue-disk",
+      "rescue-https",
+      "tls-trust",
+      "travel-network",
+      "trusted-client",
+      "verify-manifest"
+    ]
+  },
+  "locators": {
+    "S0": [
+      "rescue/S0/vault.json",
+      "rescue/S0/attachment.bin",
+      "rescue/S0/p3.json"
+    ],
+    "S1": [
+      "rescue/S1/vault.json",
+      "rescue/S1/attachment.bin",
+      "rescue/S1/p3.json"
+    ],
+    "L": [
+      "rescue/L/vault.json",
+      "rescue/L/attachment.bin",
+      "rescue/L/p3.json"
+    ]
+  }
+}

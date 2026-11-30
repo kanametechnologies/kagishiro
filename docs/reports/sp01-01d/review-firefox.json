@@ -1,0 +1,633 @@
+{
+  "story": "SP01-01D",
+  "browser": "firefox",
+  "started": "2026-11-30T15:44:50.598Z",
+  "os": [
+    "win32",
+    "10.0.26100",
+    "x64"
+  ],
+  "candidate": "0.1.1",
+  "archiveSha256": "efd4c6db1568130b694a94a763b4beb6d49099e0b029cbc69fe6c3e5a7e66ced",
+  "policySha256": "d2cd1e1e149ca368e80be9276430fb3929d651a2083a17430838a123114d8365",
+  "events": [
+    {
+      "at": "2026-11-30T15:44:52.678Z",
+      "action": "first-launch",
+      "pid": 52492,
+      "version": "160.0",
+      "install": "BiDi webExtension.install (temporary)",
+      "context": "6392fcd8-96dc-4562-b76f-ef54e52972b7",
+      "environment": {
+        "page": "moz-extension://a41b5b30-fb68-4fc5-9c7b-6ec8b43e102c/index.html",
+        "id": "lifecycle-lab@kagishiro.invalid",
+        "version": "0.1.1",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+        "brands": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:44:52.941Z",
+      "action": "device-proof",
+      "challenges": [
+        "pdylWLxX41Wqh-OftkvD1kYjgzJtzlq4rLLRRcBE2AY",
+        "fVVirfxh52Ixqz5aHARD6xrH14p7S8we1l2njgyyfdY"
+      ],
+      "proofs": [
+        {
+          "challenge": "pdylWLxX41Wqh-OftkvD1kYjgzJtzlq4rLLRRcBE2AY",
+          "signature": "Dwg7z_FoPSPXLZUu3CisAqsxF-TG59Qdh54nci97sQR1R258yTxnBU0Ze7jifNb_xeuAf_VPV2qtzZGsF3TAwA",
+          "publicKey": "BA1CILELmtGh8SyCyAo8u1rAMws6LCZ-iQ_T0H51FtccVF_tAmYjUbUq-zN-i5z_GTyQXtsOLJMLU3H28o16coo",
+          "otherPublicKey": "BFCriOKiFfKacsFG8GUQxDUEgAZrIQJYcX3f4tpjapd6w3ttkqU2rvmWfeH3ozP8QKZcCiDOIZpDvEOpsUf_yQA",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        {
+          "challenge": "fVVirfxh52Ixqz5aHARD6xrH14p7S8we1l2njgyyfdY",
+          "signature": "ibPnrBT65MVwi0py8SEV-IPrThhpS7cUhdqiohkDFDTGvvJsu0fOSwcrhNRtinl7NRVd41UIkOqh9JyNI_WwTQ",
+          "publicKey": "BA1CILELmtGh8SyCyAo8u1rAMws6LCZ-iQ_T0H51FtccVF_tAmYjUbUq-zN-i5z_GTyQXtsOLJMLU3H28o16coo",
+          "otherPublicKey": "BJ7s12VUF3ZbxsdjLFXuqUw6xExIaLLEMLQmNkQYhHwd5arfeqKbm-j9oGtgOzv-4uOxM7j-4aIA1XVcw2CAS8A",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        }
+      ],
+      "independentVerifier": {
+        "passed": true,
+        "first": {
+          "passed": true,
+          "distinctKeys": true,
+          "sourceVerified": true,
+          "controlVerified": false
+        },
+        "second": {
+          "passed": true,
+          "distinctKeys": true,
+          "sourceVerified": true,
+          "controlVerified": false
+        },
+        "distinctChallenges": true,
+        "sameDevice": true,
+        "matchesIssuedChallenges": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:44:52.964Z",
+      "action": "unlock",
+      "reply": {
+        "action": "unlock",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:44:53.113Z",
+      "action": "manual-before",
+      "requestedAt": "2026-11-30T15:44:52.980Z",
+      "gate": {
+        "action": "permit",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": true
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 0,
+        "lastReceipt": null
+      },
+      "reply": {
+        "itemId": "demo-01",
+        "version": 1,
+        "field": "label",
+        "value": "sample-one",
+        "count": 1
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 1,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 1
+        }
+      },
+      "delta": 1
+    },
+    {
+      "at": "2026-11-30T15:44:53.115Z",
+      "action": "lock",
+      "reply": {
+        "action": "lock",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": false
+      }
+    },
+    {
+      "at": "2026-11-30T15:44:53.122Z",
+      "action": "manual-after-lock",
+      "requestedAt": "2026-11-30T15:44:53.117Z",
+      "gate": {
+        "action": "permit",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": false
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 1,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 1
+        }
+      },
+      "reply": {
+        "denied": true,
+        "gate": {
+          "action": "permit",
+          "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+          "allowed": false
+        }
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 1,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 1
+        }
+      },
+      "delta": 0
+    },
+    {
+      "at": "2026-11-30T15:44:53.126Z",
+      "action": "unlock",
+      "reply": {
+        "action": "unlock",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:44:53.134Z",
+      "action": "manual-after-unlock",
+      "requestedAt": "2026-11-30T15:44:53.127Z",
+      "gate": {
+        "action": "permit",
+        "instance": "3dcf2a53-24ca-40fc-9ee4-2907f4fc51b1",
+        "allowed": true
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 1,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 1
+        }
+      },
+      "reply": {
+        "itemId": "demo-01",
+        "version": 1,
+        "field": "label",
+        "value": "sample-one",
+        "count": 2
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 2,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 2
+        }
+      },
+      "delta": 1
+    },
+    {
+      "at": "2026-11-30T15:44:53.136Z",
+      "action": "background-visible-before-idle",
+      "targets": [
+        {
+          "id": 1796053492532,
+          "url": "moz-extension://a41b5b30-fb68-4fc5-9c7b-6ec8b43e102c/_generated_background_page.html",
+          "type": "event_page"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T15:45:23.455Z",
+      "action": "background-idle-observation",
+      "missing": true,
+      "samples": 30,
+      "lastSeenAt": "2026-11-30T15:45:22.440Z",
+      "targets": []
+    },
+    {
+      "at": "2026-11-30T15:45:23.570Z",
+      "action": "background-first-operation",
+      "requestedAt": "2026-11-30T15:45:23.456Z",
+      "gate": {
+        "action": "permit",
+        "instance": "dd9b9c8d-eb87-4046-8ae7-50000d5d6353",
+        "allowed": false
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 2,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 2
+        }
+      },
+      "reply": {
+        "denied": true,
+        "gate": {
+          "action": "permit",
+          "instance": "dd9b9c8d-eb87-4046-8ae7-50000d5d6353",
+          "allowed": false
+        }
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 2,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 2
+        }
+      },
+      "delta": 0
+    },
+    {
+      "at": "2026-11-30T15:45:23.572Z",
+      "action": "background-after-first-operation",
+      "targets": [
+        {
+          "id": 1796053523458,
+          "url": "moz-extension://a41b5b30-fb68-4fc5-9c7b-6ec8b43e102c/_generated_background_page.html",
+          "type": "event_page"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T15:45:23.686Z",
+      "action": "unlock",
+      "reply": {
+        "action": "unlock",
+        "instance": "dd9b9c8d-eb87-4046-8ae7-50000d5d6353",
+        "allowed": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:23.815Z",
+      "action": "background-after-unlock",
+      "requestedAt": "2026-11-30T15:45:23.700Z",
+      "gate": {
+        "action": "permit",
+        "instance": "dd9b9c8d-eb87-4046-8ae7-50000d5d6353",
+        "allowed": true
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 2,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 2
+        }
+      },
+      "reply": {
+        "itemId": "demo-01",
+        "version": 1,
+        "field": "label",
+        "value": "sample-one",
+        "count": 3
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 3,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 3
+        }
+      },
+      "delta": 1
+    },
+    {
+      "at": "2026-11-30T15:45:23.822Z",
+      "action": "restart-before-exit",
+      "requestedAt": "2026-11-30T15:45:23.818Z",
+      "gate": {
+        "action": "permit",
+        "instance": "dd9b9c8d-eb87-4046-8ae7-50000d5d6353",
+        "allowed": true
+      },
+      "before": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 3,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 3
+        }
+      },
+      "reply": {
+        "itemId": "demo-01",
+        "version": 1,
+        "field": "label",
+        "value": "sample-one",
+        "count": 4
+      },
+      "after": {
+        "receiverId": "dace1a9d-972f-40ba-bb3d-68853254eea1",
+        "count": 4,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 4
+        }
+      },
+      "delta": 1
+    },
+    {
+      "at": "2026-11-30T15:45:25.482Z",
+      "action": "full-exit",
+      "before": [
+        {
+          "pid": 52492,
+          "parent": 6672
+        },
+        {
+          "pid": 53744,
+          "parent": 52492
+        },
+        {
+          "pid": 38068,
+          "parent": 53744
+        },
+        {
+          "pid": 55484,
+          "parent": 53744
+        },
+        {
+          "pid": 50272,
+          "parent": 53744
+        },
+        {
+          "pid": 55468,
+          "parent": 53744
+        },
+        {
+          "pid": 47848,
+          "parent": 53744
+        },
+        {
+          "pid": 8308,
+          "parent": 53744
+        },
+        {
+          "pid": 53268,
+          "parent": 53744
+        },
+        {
+          "pid": 50512,
+          "parent": 53744
+        },
+        {
+          "pid": 3840,
+          "parent": 53744
+        }
+      ],
+      "exit": {
+        "at": "2026-11-30T15:45:25.481Z",
+        "pid": 52492,
+        "code": 0,
+        "signal": null
+      },
+      "forcedByRunner": false,
+      "stillAlive": [],
+      "checkedAt": "2026-11-30T15:45:25.482Z"
+    },
+    {
+      "at": "2026-11-30T15:45:26.641Z",
+      "action": "reopened",
+      "pid": 39004,
+      "version": "160.0",
+      "install": "BiDi webExtension.install (temporary)",
+      "context": "cf2f87c2-52f0-42c6-a794-4139bb9db5db",
+      "environment": {
+        "page": "moz-extension://a41b5b30-fb68-4fc5-9c7b-6ec8b43e102c/index.html",
+        "id": "lifecycle-lab@kagishiro.invalid",
+        "version": "0.1.1",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+        "brands": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:26.675Z",
+      "action": "restart-first-operation",
+      "requestedAt": "2026-11-30T15:45:26.665Z",
+      "gate": {
+        "action": "permit",
+        "instance": "8234bfeb-4302-46d7-92f7-9ef856555836",
+        "allowed": false
+      },
+      "before": {
+        "receiverId": "759814e8-3253-4089-a5c9-3ed69eaeecd9",
+        "count": 0,
+        "lastReceipt": null
+      },
+      "reply": {
+        "denied": true,
+        "gate": {
+          "action": "permit",
+          "instance": "8234bfeb-4302-46d7-92f7-9ef856555836",
+          "allowed": false
+        }
+      },
+      "after": {
+        "receiverId": "759814e8-3253-4089-a5c9-3ed69eaeecd9",
+        "count": 0,
+        "lastReceipt": null
+      },
+      "delta": 0
+    },
+    {
+      "at": "2026-11-30T15:45:26.687Z",
+      "action": "unlock",
+      "reply": {
+        "action": "unlock",
+        "instance": "8234bfeb-4302-46d7-92f7-9ef856555836",
+        "allowed": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:26.711Z",
+      "action": "restart-after-unlock",
+      "requestedAt": "2026-11-30T15:45:26.693Z",
+      "gate": {
+        "action": "permit",
+        "instance": "8234bfeb-4302-46d7-92f7-9ef856555836",
+        "allowed": true
+      },
+      "before": {
+        "receiverId": "759814e8-3253-4089-a5c9-3ed69eaeecd9",
+        "count": 0,
+        "lastReceipt": null
+      },
+      "reply": {
+        "itemId": "demo-01",
+        "version": 1,
+        "field": "label",
+        "value": "sample-one",
+        "count": 1
+      },
+      "after": {
+        "receiverId": "759814e8-3253-4089-a5c9-3ed69eaeecd9",
+        "count": 1,
+        "lastReceipt": {
+          "itemId": "demo-01",
+          "version": 1,
+          "field": "label",
+          "value": "sample-one",
+          "count": 1
+        }
+      },
+      "delta": 1
+    },
+    {
+      "at": "2026-11-30T15:45:26.967Z",
+      "action": "device-proof",
+      "challenges": [
+        "xwmRIIQCPM6cQrMy2H-FZMyVALNOe18WSS4ZVd2Qlp0",
+        "tcmp51frx0aX35MpvzP6S2ZjFZeADAfuvD4K1b7nyNo"
+      ],
+      "proofs": [
+        {
+          "challenge": "xwmRIIQCPM6cQrMy2H-FZMyVALNOe18WSS4ZVd2Qlp0",
+          "signature": "xEGmobeZJFOaD2KVi2rv_WY1j06uwudDh6_sm9ZpSs8rCa5nYo5hGXXpyF6UndVZujRphUH-_UFnFUlYVaqj-Q",
+          "publicKey": "BA1CILELmtGh8SyCyAo8u1rAMws6LCZ-iQ_T0H51FtccVF_tAmYjUbUq-zN-i5z_GTyQXtsOLJMLU3H28o16coo",
+          "otherPublicKey": "BJX_M8WPPsslbZyI3_HtSeHQGdr3PQd61cn3yWSMl6r5jFdK0TcAdzgHiRldF1TJvstdPiiwDxrTK7IJ0LUp4Dg",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        {
+          "challenge": "tcmp51frx0aX35MpvzP6S2ZjFZeADAfuvD4K1b7nyNo",
+          "signature": "rkcJOn5vV4jVQJxrKXtTrajjGbNt1dHlXPf0t8eKaG-XMirAwMELiekYQRFON3gnmSyucw3En32TZ9V10Fo2xQ",
+          "publicKey": "BA1CILELmtGh8SyCyAo8u1rAMws6LCZ-iQ_T0H51FtccVF_tAmYjUbUq-zN-i5z_GTyQXtsOLJMLU3H28o16coo",
+          "otherPublicKey": "BJuYfI0eROtxBNfr5knt-4LC9v3685hHv_Wu0tKacNPVfD9rb5hZWPHyGMv-XWghadpYTOuFYzYV09oZD-SgYII",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        }
+      ],
+      "independentVerifier": {
+        "passed": true,
+        "first": {
+          "passed": true,
+          "distinctKeys": true,
+          "sourceVerified": true,
+          "controlVerified": false
+        },
+        "second": {
+          "passed": true,
+          "distinctKeys": true,
+          "sourceVerified": true,
+          "controlVerified": false
+        },
+        "distinctChallenges": true,
+        "sameDevice": true,
+        "matchesIssuedChallenges": true
+      }
+    },
+    {
+      "at": "2026-11-30T15:45:26.967Z",
+      "action": "retained-profile",
+      "sameDevice": true,
+      "sameOrigin": true,
+      "sameProfileArgument": true
+    }
+  ],
+  "results": {
+    "manual": "pass",
+    "background": "pass",
+    "restart": "pass",
+    "AC01": "pass",
+    "AC02": "pass"
+  },
+  "finished": "2026-11-30T15:45:28.271Z"
+}

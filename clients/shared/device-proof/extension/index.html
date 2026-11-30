@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kagishiro 設備證明實驗</title>
+  <link rel="stylesheet" href="page.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>設備證明實驗</h1>
+    <section aria-labelledby="proof-heading">
+      <h2 id="proof-heading">設備公鑰</h2>
+      <p>貼入驗證器本次產生的 32 位元組挑戰，再用來源公鑰和另一把測試公鑰分別核驗。留白時由本頁產生測試挑戰。</p>
+      <label for="challenge">驗證器挑戰（無填充的 base64url）</label>
+      <input type="text" id="challenge" size="46" autocomplete="off" spellcheck="false">
+      <button type="button" id="prove">產生並核驗設備證明</button>
+      <pre id="proof" aria-live="polite"></pre>
+    </section>
+    <section aria-labelledby="delivery-heading">
+      <h2 id="delivery-heading">合成欄位交付</h2>
+      <p>可使用內建測資，或選取本機的合成 JSON。收件者在本頁開啟期間逐次計數。</p>
+      <label for="fixture">本機合成測試檔</label>
+      <input type="file" id="fixture" accept=".json,application/json">
+      <label for="field">交付欄位</label>
+      <select id="field"><option value="label">label</option></select>
+      <button type="button" id="deliver">交付所選欄位</button>
+      <p>收件次數 <output id="count">0</output></p>
+      <pre id="receipt" aria-live="polite"></pre>
+    </section>
+  </main>
+</body>
+</html>

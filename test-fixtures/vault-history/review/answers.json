@@ -1,0 +1,38 @@
+{
+  "fixed": {
+    "format": "kagishiro-history-fixture/1",
+    "vaultId": "vault-fixture",
+    "ownerId": "owner-fixture",
+    "requests": {"pending-01": "pending"},
+    "contactAtSnapshot": {"version": 1, "sms": "TEST-SMS-A", "email": "owner@example.invalid"},
+    "attachments": {"att-01": {"path": "attachment.bin", "length": 12, "ownerItem": "F1"}}
+  },
+  "fixedItems": {
+    "W1": {"version": 1, "type": "password", "title": "獨立密碼", "fields": {"password": "demo-standalone"}},
+    "I1": {"version": 1, "type": "identity", "title": "合成證件", "fields": {"number": "TEST-ID-123", "holder": "測試者"}},
+    "C1": {"version": 1, "type": "contact", "title": "聯絡人", "fields": {"name": "測試聯絡人", "email": "contact@example.invalid"}},
+    "A1": {"version": 1, "type": "address", "title": "多行地址", "fields": {"address": "合成街 1 號\n第二層"}},
+    "N1": {"version": 1, "type": "secure-note", "title": "筆記", "fields": {"text": "合成內容\n第二行"}},
+    "F1": {"version": 1, "type": "file", "title": "測試附件", "fields": {"attachmentId": "att-01"}}
+  },
+  "logins": {
+    "P1": {"title": "同名入口", "username": "甲", "url": "https://a.example.invalid"},
+    "P2": {"title": "同名入口", "username": "乙", "url": "https://b.example.invalid"},
+    "P3": {"title": "旅途入口", "username": "丙", "url": "https://c.example.invalid"}
+  },
+  "stages": {
+    "S0": {"live": {"P1": [1, "demo-p1-old"], "P2": [1, "demo-p2-old"], "P3": [1, "demo-p3-old"]}, "tombstones": {}, "devices": {"device-A": "authorized", "device-C": "authorized"}},
+    "S1": {"live": {"P1": [2, "demo-p1-new"], "P3": [1, "demo-p3-old"]}, "tombstones": {"P2": 2}, "devices": {"device-A": "authorized", "device-C": "revoked"}},
+    "L": {"live": {"P1": [2, "demo-p1-new"], "P3": [2, "demo-p3-new"]}, "tombstones": {"P2": 2}, "devices": {"device-A": "authorized", "device-C": "revoked"}}
+  },
+  "attachmentHex": "00ff0d0a1a807ffe0100f00f",
+  "authority": {
+    "vaultId": "vault-fixture",
+    "ownerId": "owner-fixture",
+    "currentVersion": 2,
+    "bindings": [
+      {"version": 1, "sms": "TEST-SMS-A", "email": "owner@example.invalid"},
+      {"version": 2, "sms": "TEST-SMS-B", "email": "owner@example.invalid"}
+    ]
+  }
+}

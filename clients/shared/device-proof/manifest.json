@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Kagishiro Device Proof Lab",
+  "version": "0.1.0",
+  "description": "SP01-01A synthetic device proof and local field delivery experiment",
+  "options_ui": {
+    "page": "index.html",
+    "open_in_tab": true
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; worker-src 'self'"
+  }
+}

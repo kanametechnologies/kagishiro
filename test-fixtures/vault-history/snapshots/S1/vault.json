@@ -1,0 +1,99 @@
+{
+  "format": "kagishiro-history-fixture/1",
+  "vaultId": "vault-fixture",
+  "ownerId": "owner-fixture",
+  "items": {
+    "P1": {
+      "type": "login",
+      "title": "同名入口",
+      "version": 2,
+      "fields": {
+        "username": "甲",
+        "password": "demo-p1-new",
+        "url": "https://a.example.invalid"
+      }
+    },
+    "P3": {
+      "type": "login",
+      "title": "旅途入口",
+      "version": 1,
+      "fields": {
+        "username": "丙",
+        "password": "demo-p3-old",
+        "url": "https://c.example.invalid"
+      }
+    },
+    "W1": {
+      "type": "password",
+      "title": "獨立密碼",
+      "version": 1,
+      "fields": {
+        "password": "demo-standalone"
+      }
+    },
+    "I1": {
+      "type": "identity",
+      "title": "合成證件",
+      "version": 1,
+      "fields": {
+        "number": "TEST-ID-123",
+        "holder": "測試者"
+      }
+    },
+    "C1": {
+      "type": "contact",
+      "title": "聯絡人",
+      "version": 1,
+      "fields": {
+        "name": "測試聯絡人",
+        "email": "contact@example.invalid"
+      }
+    },
+    "A1": {
+      "type": "address",
+      "title": "多行地址",
+      "version": 1,
+      "fields": {
+        "address": "合成街 1 號\n第二層"
+      }
+    },
+    "N1": {
+      "type": "secure-note",
+      "title": "筆記",
+      "version": 1,
+      "fields": {
+        "text": "合成內容\n第二行"
+      }
+    },
+    "F1": {
+      "type": "file",
+      "title": "測試附件",
+      "version": 1,
+      "fields": {
+        "attachmentId": "att-01"
+      }
+    }
+  },
+  "tombstones": {
+    "P2": 2
+  },
+  "devices": {
+    "device-A": "authorized",
+    "device-C": "revoked"
+  },
+  "requests": {
+    "pending-01": "pending"
+  },
+  "contactAtSnapshot": {
+    "version": 1,
+    "sms": "TEST-SMS-A",
+    "email": "owner@example.invalid"
+  },
+  "attachments": {
+    "att-01": {
+      "path": "attachment.bin",
+      "length": 12,
+      "ownerItem": "F1"
+    }
+  }
+}

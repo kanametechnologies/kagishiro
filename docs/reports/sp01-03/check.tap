@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: all three fixture snapshots resolve to the external destination
+ok 1 - all three fixture snapshots resolve to the external destination
+  ---
+  duration_ms: 4.3314
+  ...
+# Subtest: a reader can locate distinct versions in an isolated rescue tree without an origin
+ok 2 - a reader can locate distinct versions in an isolated rescue tree without an origin
+  ---
+  duration_ms: 10.7379
+  ...
+# Subtest: a rescue key that implicitly depends on the source KMS fails
+ok 3 - a rescue key that implicitly depends on the source KMS fails
+  ---
+  duration_ms: 0.7348
+  ...
+# Subtest: an offsite reader that still authenticates with the original IdP fails
+ok 4 - an offsite reader that still authenticates with the original IdP fails
+  ---
+  duration_ms: 0.5163
+  ...
+# Subtest: an unknown read dependency cannot be certified
+ok 5 - an unknown read dependency cannot be certified
+  ---
+  duration_ms: 0.5646
+  ...
+# Subtest: a mistaken latest alias cannot substitute L for the selected S1
+ok 6 - a mistaken latest alias cannot substitute L for the selected S1
+  ---
+  duration_ms: 0.678
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 100.6536

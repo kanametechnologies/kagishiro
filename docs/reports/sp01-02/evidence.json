@@ -1,0 +1,412 @@
+{
+  "story": "SP01-02",
+  "fixtureVersion": 1,
+  "executedAtUTC": "2026-11-30T15:09:55.755411+00:00",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "checkedBy": "Codex SP01-02 review runner",
+  "generatorSHA256": "32a6fc66d2a16af19d906a66087e26522c8958d1923c6e2c81360f639ec55639",
+  "expectedAnswersSHA256": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4",
+  "rounds": [
+    {
+      "startedEmpty": true,
+      "inputsProvidedToTool": [
+        "fixture.py"
+      ],
+      "hashes": {
+        "contact-authority.json": "b7c07dd616efdc352766eb322bcd8a27fcbc1b66107df3e1991745db5625a68a",
+        "L/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "L/p3.json": "b3676d95cd3b1ae88d0af32c0985d49f7aa64c87e5eae2034ec1759c45f93a9d",
+        "L/vault.json": "43135835e7346bbce185f2097d6459e720b46d398b3fee314107b1ab614e4cbb",
+        "S0/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "S0/p3.json": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75",
+        "S0/vault.json": "177bac44467fac3b2ef12870f9e84190eee59c2c709a3d3649fc9a98d18fbf4a",
+        "S1/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "S1/p3.json": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75",
+        "S1/vault.json": "29f2fca0a58b2282db6db949de8d466d774b50f603ebc373eb2c62104885c8d4"
+      },
+      "snapshotChecks": [
+        {
+          "snapshot": "S0",
+          "expectedStage": "S0",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 1,
+            "P2": 1,
+            "P3": 1,
+            "W1": 1
+          },
+          "tombstones": {},
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "authorized"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        },
+        {
+          "snapshot": "S1",
+          "expectedStage": "S1",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 2,
+            "P3": 1,
+            "W1": 1
+          },
+          "tombstones": {
+            "P2": 2
+          },
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "revoked"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        },
+        {
+          "snapshot": "L",
+          "expectedStage": "L",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 2,
+            "P3": 2,
+            "W1": 1
+          },
+          "tombstones": {
+            "P2": 2
+          },
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "revoked"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        }
+      ],
+      "readsWithoutAnswerKey": {
+        "S0": {
+          "itemId": "P3",
+          "version": 1,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        },
+        "S1": {
+          "itemId": "P3",
+          "version": 1,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        },
+        "L": {
+          "itemId": "P3",
+          "version": 2,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        }
+      },
+      "deletedItemRead": {
+        "exit": 1,
+        "valuePrinted": false
+      },
+      "S1ComparedWithL": {
+        "passedComparison": false,
+        "mismatches": [
+          "items.P3.fields.password",
+          "items.P3.version",
+          "view.P3.fields.label",
+          "view.P3.version"
+        ]
+      },
+      "AC01": true,
+      "AC02": true
+    },
+    {
+      "startedEmpty": true,
+      "inputsProvidedToTool": [
+        "fixture.py"
+      ],
+      "hashes": {
+        "contact-authority.json": "b7c07dd616efdc352766eb322bcd8a27fcbc1b66107df3e1991745db5625a68a",
+        "L/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "L/p3.json": "b3676d95cd3b1ae88d0af32c0985d49f7aa64c87e5eae2034ec1759c45f93a9d",
+        "L/vault.json": "43135835e7346bbce185f2097d6459e720b46d398b3fee314107b1ab614e4cbb",
+        "S0/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "S0/p3.json": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75",
+        "S0/vault.json": "177bac44467fac3b2ef12870f9e84190eee59c2c709a3d3649fc9a98d18fbf4a",
+        "S1/attachment.bin": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "S1/p3.json": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75",
+        "S1/vault.json": "29f2fca0a58b2282db6db949de8d466d774b50f603ebc373eb2c62104885c8d4"
+      },
+      "snapshotChecks": [
+        {
+          "snapshot": "S0",
+          "expectedStage": "S0",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 1,
+            "P2": 1,
+            "P3": 1,
+            "W1": 1
+          },
+          "tombstones": {},
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "authorized"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        },
+        {
+          "snapshot": "S1",
+          "expectedStage": "S1",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 2,
+            "P3": 1,
+            "W1": 1
+          },
+          "tombstones": {
+            "P2": 2
+          },
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "revoked"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        },
+        {
+          "snapshot": "L",
+          "expectedStage": "L",
+          "passed": true,
+          "mismatches": [],
+          "liveItemVersions": {
+            "A1": 1,
+            "C1": 1,
+            "F1": 1,
+            "I1": 1,
+            "N1": 1,
+            "P1": 2,
+            "P3": 2,
+            "W1": 1
+          },
+          "tombstones": {
+            "P2": 2
+          },
+          "devices": {
+            "device-A": "authorized",
+            "device-C": "revoked"
+          },
+          "pending": {
+            "pending-01": "pending"
+          },
+          "snapshotContact": {
+            "version": 1,
+            "sms": "TEST-SMS-A",
+            "email": "owner@example.invalid"
+          },
+          "authorityBindings": [
+            {
+              "version": 1,
+              "sms": "TEST-SMS-A",
+              "email": "owner@example.invalid"
+            },
+            {
+              "version": 2,
+              "sms": "TEST-SMS-B",
+              "email": "owner@example.invalid"
+            }
+          ],
+          "authorityCurrentVersion": 2,
+          "attachment": {
+            "length": 12,
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          }
+        }
+      ],
+      "readsWithoutAnswerKey": {
+        "S0": {
+          "itemId": "P3",
+          "version": 1,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        },
+        "S1": {
+          "itemId": "P3",
+          "version": 1,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        },
+        "L": {
+          "itemId": "P3",
+          "version": 2,
+          "fieldMatches": true,
+          "matchesBrowserFile": true
+        }
+      },
+      "deletedItemRead": {
+        "exit": 1,
+        "valuePrinted": false
+      },
+      "S1ComparedWithL": {
+        "passedComparison": false,
+        "mismatches": [
+          "items.P3.fields.password",
+          "items.P3.version",
+          "view.P3.fields.label",
+          "view.P3.version"
+        ]
+      },
+      "AC01": true,
+      "AC02": true
+    }
+  ],
+  "publishedBytesMatchBothRuns": true,
+  "AC01": true,
+  "AC02": true,
+  "technicalPass": true
+}

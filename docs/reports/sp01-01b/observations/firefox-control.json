@@ -1,0 +1,87 @@
+{
+  "story": "SP01-01A",
+  "observedAt": "2026-11-30T15:38:41.893Z",
+  "browser": "firefox",
+  "binary": "firefox.exe",
+  "browserVersion": "160.0",
+  "installMethod": "BiDi webExtension.install",
+  "automation": {
+    "transport": "loopback WebDriver BiDi",
+    "firefoxProcessEnv": {
+      "MOZ_REMOTE_ALLOW_SYSTEM_ACCESS": "1"
+    }
+  },
+  "os": {
+    "platform": "win32",
+    "release": "10.0.26100",
+    "architecture": "x64"
+  },
+  "environment": {
+    "page": "moz-extension://7f1d8d6f-8ff2-4ed6-a373-13283659f794/index.html",
+    "runtimeId": "sp01-01a@kagishiro.test",
+    "manifestVersion": "0.1.0",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+    "brands": [],
+    "braveInterface": false
+  },
+  "archiveSha256": "1f9d520ad3320caa537b8e7d69a1f9b8c0ab01c0a1964160d2ca972a68c7a567",
+  "fixtureSha256": "7b6d715007cc623689e11fced96fd872db1d3a02ab05d6ddf80f0c385fc84152",
+  "issuedChallenges": [
+    "ERgaAKyO09K5cRAzCKjdaR2UPBXugIdEkqd5a4B2s-4",
+    "KQU4zIgD8fBBmYIGPsmOpYwiKQ6-TyENfOftefEFax0"
+  ],
+  "firstProof": {
+    "challenge": "ERgaAKyO09K5cRAzCKjdaR2UPBXugIdEkqd5a4B2s-4",
+    "signature": "VHBLS5S0Hty6Ui88_Ax9kqei4UmYBMoOfxXI357IbxCPUHFqnv8En7FML2xrEn_J_vreKYGzLGnm2oECWKkmdw",
+    "publicKey": "BJGikQVQkUMa2LB6R1CLqJrGz-0NOiQRG6kXlpI3ncHqC0SMc6PllzqrG-VD8NARjqK1qYy1nX8gMWrUi7ZAwcE",
+    "otherPublicKey": "BDCRIpi_Qjw2ABnv6EsC9Z-NiAi6KKvJAiYLKaikbo81Zx7xJ6S-kjtlv4xmidiXIumVpW-aM4IhxT53B_SGlkc",
+    "verified": true,
+    "wrongKeyVerified": false,
+    "signingKeyExportRejected": true,
+    "wrappingKeyExportRejected": true,
+    "unwrapVerified": true,
+    "signingAlgorithm": "ECDSA-P256-SHA256",
+    "signingUsages": [
+      "sign"
+    ],
+    "wrappingAlgorithm": "AES-KW-256",
+    "wrappingUsages": [
+      "wrapKey",
+      "unwrapKey"
+    ],
+    "challengeSource": "verifier-input"
+  },
+  "proof": {
+    "challenge": "KQU4zIgD8fBBmYIGPsmOpYwiKQ6-TyENfOftefEFax0",
+    "signature": "7dQ8FnVm6dtiO9_RsnNrd1AZsG0iwTqwJlx77I6IAuNPyRvR6IIeiMqzAbe_b2PSdACD5j7id0C7ahL3_SvaZg",
+    "publicKey": "BJGikQVQkUMa2LB6R1CLqJrGz-0NOiQRG6kXlpI3ncHqC0SMc6PllzqrG-VD8NARjqK1qYy1nX8gMWrUi7ZAwcE",
+    "otherPublicKey": "BLT7CXSLB3P8J_Fnee5eUASe5noVPDHC4byOszsMAN54qO1KzAyE87OOjFljwFy1ZhpGmDu5y5ItgDuei5SDU-c",
+    "verified": true,
+    "wrongKeyVerified": false,
+    "signingKeyExportRejected": true,
+    "wrappingKeyExportRejected": true,
+    "unwrapVerified": true,
+    "signingAlgorithm": "ECDSA-P256-SHA256",
+    "signingUsages": [
+      "sign"
+    ],
+    "wrappingAlgorithm": "AES-KW-256",
+    "wrappingUsages": [
+      "wrapKey",
+      "unwrapKey"
+    ],
+    "challengeSource": "verifier-input"
+  },
+  "defaultReceipt": {
+    "itemId": "demo-01",
+    "version": 1,
+    "field": "label",
+    "value": "sample-one",
+    "count": 1
+  },
+  "fileSelection": {
+    "status": "unmeasured",
+    "reason": "input.setFiles: The command does not support browsing contexts in privileged scope"
+  },
+  "fileReceipt": null
+}

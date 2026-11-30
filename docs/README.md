@@ -1,6 +1,6 @@
 # Kagishiro 規格與驗證計畫
 
-Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。專案目前處於規格與架構規劃階段。
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Owner 已接受 Sprint 01 的七份交付報告。此次審閱涵蓋整合 AC01–AC03 的實測。
 
 專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
@@ -12,7 +12,12 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [MVP System Architecture Specification](./mvp-system-architecture.md) | 模組職責、資料流與首版 AWS 部署 |
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
 | [MVP 驗證總計畫](./mvp-validation-master-plan.md) | 六階段執行順序、P0／安全要求與信任邊界對照、E01–E10 交付物及各決策的定案缺口 |
-| [MVP 敏捷實作計畫](./mvp-agile-implementation-plan.md) | 開工前待驗的決策、11 個 Sprint 的可重建交付物、獨立驗收與可平行認領的工作 |
+| [MVP 敏捷實作計畫](./mvp-agile-implementation-plan.md) | 11 個 Sprint 的交付順序、開工前的 Story 與估點規則、逐條 AC 驗收及每輪整合測試 |
+| [Sprint 01 Stories 與逐條驗收表](./sprint-01-stories.md) | 七張可獨立測試的交付 Story、一張 Integration Story、各自點數與證據欄 |
+| [SP01-INT 整合驗收報告](./reports/sp01-int/README.md) | 快照讀取、鎖定交付與替換拒絕三項實測及重跑入口 |
+| [SP01-01A 詳細驗收報告](./reports/sp01-01a/README.md) | 四款瀏覽器的設備證明、收件結果、Firefox 自動選檔限制、原始證據與固定套件 |
+| [SP01-01B 設定檔副本](./reports/sp01-01b/README.md) · [SP01-01C 瀏覽器同步](./reports/sp01-01c/README.md) · [SP01-01D 鎖定與重啟](./reports/sp01-01d/README.md) | 四款瀏覽器逐條 AC 的實測、原始證據及待驗項目 |
+| [SP01-02 Vault 快照](./reports/sp01-02/README.md) · [SP01-03 備份配置](./reports/sp01-03/README.md) · [SP01-04 離線驗簽](./reports/sp01-04/README.md) | 三張並行 Story 的逐條驗收、重跑入口與適用範圍 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
 | [D05 第一階段測試清單](./d05-stage1-browser-test-checklist.md) · [證據紀錄表](./d05-stage1-evidence-record.md) | 四款瀏覽器各九項操作、通過條件、E03／E08 取證及候選 A／B 比較 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |

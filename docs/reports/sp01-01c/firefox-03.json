@@ -1,0 +1,218 @@
+{
+  "story": "SP01-01C",
+  "candidate": "D05 A",
+  "browser": "firefox",
+  "observedAt": "2026-11-30T15:44:30.219Z",
+  "os": "win32 10.0.26100 x64",
+  "packageSha256": "1f9d520ad3320caa537b8e7d69a1f9b8c0ab01c0a1964160d2ca972a68c7a567",
+  "rounds": [
+    {
+      "phase": "off",
+      "notes": "New distinct unsigned profiles. No account sign-in or Brave chain configured.",
+      "started": "2026-11-30T15:44:41.372Z",
+      "elapsedMs": 3136,
+      "source": {
+        "role": "source",
+        "profileAlias": "source-tkyHry",
+        "emptyAtLaunch": true,
+        "version": "160.0",
+        "packageId": "sp01-01a@kagishiro.test",
+        "markerId": "k03-marker@kagishiro.invalid",
+        "brand": {
+          "brands": [],
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "brave": false
+        },
+        "installation": "local manual test installation",
+        "syncSettings": {
+          "page": "about:preferences#sync",
+          "visibleSignedOutControls": [
+            "#noFxaAccount"
+          ],
+          "confirmed": true
+        }
+      },
+      "target": {
+        "role": "target-off",
+        "profileAlias": "target-off-FjqsOk",
+        "emptyAtLaunch": true,
+        "version": "160.0",
+        "packageId": "sp01-01a@kagishiro.test",
+        "markerId": "k03-marker@kagishiro.invalid",
+        "brand": {
+          "brands": [],
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+          "brave": false
+        },
+        "installation": "local manual test installation",
+        "syncSettings": {
+          "page": "about:preferences#sync",
+          "visibleSignedOutControls": [
+            "#noFxaAccount"
+          ],
+          "confirmed": true
+        }
+      },
+      "alias": "k03-4e1e56cd-1e08-4465-836d-e95400043a62",
+      "before": {
+        "preference": false,
+        "bookmark": false
+      },
+      "sourceMarker": {
+        "preference": true,
+        "bookmark": true
+      },
+      "targetMarker": {
+        "preference": false,
+        "bookmark": false
+      },
+      "sourceProof": {
+        "issuedChallenges": [
+          "4za3DTtN7qbzNpi2OFTw2n51J0k46fYgBezFIIWlC3k",
+          "JPGXHypFBDWXs2vxmzSNkP1PtJCvcUcGJ_wPXXe9WKI"
+        ],
+        "firstProof": {
+          "challenge": "4za3DTtN7qbzNpi2OFTw2n51J0k46fYgBezFIIWlC3k",
+          "signature": "Asup_M0S1ZMveYwkBbUits5RO8mYKOeoqF6GrkZDJDxXQtmJuCprqBMMPj02J6AvQFvztGNz5XdVvcMJUiqyDA",
+          "publicKey": "BHDuGSyvt60hANjZWH33CPEHqCETARIkWdg-M3OGRVR-a0zATIcZ0QYznGno2GZ-_LTftCNWOa8XCuGDlQaJmgE",
+          "otherPublicKey": "BDk6oxP4A8-2LvcaRvp8zs470DLW5skGyA-AGrL0yMrwQKoy9ty4JlDC05Gvna1AOQ7fnZ9F0-UDl2XvjPBRkLI",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        "proof": {
+          "challenge": "JPGXHypFBDWXs2vxmzSNkP1PtJCvcUcGJ_wPXXe9WKI",
+          "signature": "aIZJU9D_qSCWvTgKit2L-fjtdOnDhWjeJv9GBu0UBNiaD4nYkXgqtKTpVDRlqeUrWnCuusWd6XvbSlR5iH7JMQ",
+          "publicKey": "BHDuGSyvt60hANjZWH33CPEHqCETARIkWdg-M3OGRVR-a0zATIcZ0QYznGno2GZ-_LTftCNWOa8XCuGDlQaJmgE",
+          "otherPublicKey": "BJ-Z1MYIV7bfyh3V1wkCFrXnIUCPTJs-NQPo-eYhr_uxUk9FAMR3lsxid4-LR4M_EvhoGTQe6hBUW1rOm6ozVCo",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        "verified": {
+          "passed": true,
+          "first": {
+            "passed": true,
+            "distinctKeys": true,
+            "sourceVerified": true,
+            "controlVerified": false
+          },
+          "second": {
+            "passed": true,
+            "distinctKeys": true,
+            "sourceVerified": true,
+            "controlVerified": false
+          },
+          "distinctChallenges": true,
+          "sameDevice": true,
+          "matchesIssuedChallenges": true
+        }
+      },
+      "targetProof": {
+        "issuedChallenges": [
+          "FqHdGW5aqn9Ws3S3kC1cBcSTEf6hKNUu3DqLBwHpeHA",
+          "pKxU36LhlWPSM_M3JFRajhkvfw-bqcsMYGXGGHmIwRo"
+        ],
+        "firstProof": {
+          "challenge": "FqHdGW5aqn9Ws3S3kC1cBcSTEf6hKNUu3DqLBwHpeHA",
+          "signature": "doufsq3Z2mJI0jQ6I2tSmJScZ6wRpK926airjRDSvf2lDVJycGqCatnM8OICb_0c1t9KGXTnHzCVwytHBtkJzw",
+          "publicKey": "BJDXCNmtp3H96MZx3FK1vvumTS-THRRJKw7vK0XM726fOuZE8d5vzWD8uBEuIX50xWyEsWEOWv_fQf2TTDj6d-Q",
+          "otherPublicKey": "BMNCLKOdWXGTPs1QW4mYpfju_c724tg_XTgRpnfhzehkwLKb6Mh-Ch435Gq-YSzxrWYyFo3fimjgJk70K539oIg",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        "proof": {
+          "challenge": "pKxU36LhlWPSM_M3JFRajhkvfw-bqcsMYGXGGHmIwRo",
+          "signature": "wmvs3G5i6w4AzIwoiSKq4RSBrWMsaNTvveUu17hfkdmtKiwksSwbCn5v4v5UKiq0VTYQoUoL5lWxL7e53MSCyw",
+          "publicKey": "BJDXCNmtp3H96MZx3FK1vvumTS-THRRJKw7vK0XM726fOuZE8d5vzWD8uBEuIX50xWyEsWEOWv_fQf2TTDj6d-Q",
+          "otherPublicKey": "BOQjyn1uEiTyBtGqN7xbLS-3JKdb8ri1CT-HyJaKLUb7fHXYGFup5bglzB04cdRt53LFitdbFU_lKgHJ5XMVWXQ",
+          "verified": true,
+          "wrongKeyVerified": false,
+          "signingKeyExportRejected": true,
+          "wrappingKeyExportRejected": true,
+          "unwrapVerified": true,
+          "signingAlgorithm": "ECDSA-P256-SHA256",
+          "signingUsages": [
+            "sign"
+          ],
+          "wrappingAlgorithm": "AES-KW-256",
+          "wrappingUsages": [
+            "wrapKey",
+            "unwrapKey"
+          ],
+          "challengeSource": "verifier-input"
+        },
+        "verified": {
+          "passed": true,
+          "first": {
+            "passed": true,
+            "distinctKeys": true,
+            "sourceVerified": true,
+            "controlVerified": false
+          },
+          "second": {
+            "passed": true,
+            "distinctKeys": true,
+            "sourceVerified": true,
+            "controlVerified": false
+          },
+          "distinctChallenges": true,
+          "sameDevice": true,
+          "matchesIssuedChallenges": true
+        }
+      },
+      "targetAsSource": false,
+      "envelopeSha256": "cad3948ed8967e952cd2e94b63eee5074870a465c2e2c71d328ada0e82849e24",
+      "sourceVault": {
+        "opened": true,
+        "reason": "AES-GCM plaintext comparison"
+      },
+      "targetVault": {
+        "opened": false,
+        "reason": "AES-KW unwrap OperationError"
+      }
+    }
+  ],
+  "sync": {
+    "enabled": "not run",
+    "reconnect": "not run",
+    "reason": "No dedicated vendor sync account supplied"
+  }
+}

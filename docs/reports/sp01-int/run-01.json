@@ -1,0 +1,584 @@
+{
+  "story": "SP01-INT",
+  "scope": [
+    "AC01",
+    "AC02",
+    "AC03"
+  ],
+  "release": "sp01-int.ac01-03.1",
+  "pin": "2314aa79a21734ee0bd95ac8c89923e7f8c8a9325a54b7368954ba030cfb6c96",
+  "startedAt": "2026-11-30T16:37:33.855Z",
+  "os": [
+    "win32",
+    "10.0.26100",
+    "x64"
+  ],
+  "node": "v22.6.0",
+  "trials": {
+    "original": {
+      "events": [
+        {
+          "at": "2026-11-30T16:37:33.872Z",
+          "type": "verify-start"
+        },
+        {
+          "at": "2026-11-30T16:37:33.876Z",
+          "type": "verify-accepted"
+        },
+        {
+          "at": "2026-11-30T16:37:34.043Z",
+          "type": "browser-start",
+          "caseId": "AC01",
+          "pid": 53984
+        },
+        {
+          "at": "2026-11-30T16:37:34.818Z",
+          "type": "delivery",
+          "caseId": "AC01",
+          "snapshot": "S1",
+          "receipt": {
+            "itemId": "P3",
+            "version": 1,
+            "field": "label",
+            "value": "demo-p3-old",
+            "count": 1
+          }
+        },
+        {
+          "at": "2026-11-30T16:37:34.926Z",
+          "type": "delivery",
+          "caseId": "AC01",
+          "snapshot": "L",
+          "receipt": {
+            "itemId": "P3",
+            "version": 2,
+            "field": "label",
+            "value": "demo-p3-new",
+            "count": 2
+          }
+        },
+        {
+          "at": "2026-11-30T16:37:35.408Z",
+          "type": "delivery",
+          "caseId": "AC02",
+          "stage": "baseline",
+          "receipt": {
+            "itemId": "P3",
+            "version": 1,
+            "field": "label",
+            "value": "demo-p3-old",
+            "count": 1
+          }
+        },
+        {
+          "at": "2026-11-30T16:37:35.414Z",
+          "type": "delivery",
+          "caseId": "AC02",
+          "stage": "recovered",
+          "receipt": {
+            "itemId": "P3",
+            "version": 1,
+            "field": "label",
+            "value": "demo-p3-old",
+            "count": 2
+          }
+        }
+      ],
+      "originLookup": "ENOENT",
+      "metadata": {
+        "manifest": "0fff20838e48044026914be402582dad04385d87ecb97d1b6a27404922b4a6d3",
+        "signature": "0a4ea224fe5d4236a0674ccb3f3d0ffb1b7cf7c3b102fb25023b9584d1b4172e"
+      },
+      "verification": {
+        "accepted": true,
+        "format": "kagishiro-offline-manifest/1",
+        "project": "kagishiro",
+        "purpose": "sprint-test-artifacts",
+        "version": "sp01-int.ac01-03.1",
+        "signer": "2314aa79a21734ee0bd95ac8c89923e7f8c8a9325a54b7368954ba030cfb6c96",
+        "files": [
+          {
+            "path": "config.json",
+            "sha256": "d57f47ae7d64d334af4a7193606791ccefff2eaba8642948d7cb9070bc8eeed4"
+          },
+          {
+            "path": "extensions/device-proof.zip",
+            "sha256": "35aad5afa51f203b9e21c87285c0067dde4ebdfef198af133a81e9da25eb24e5"
+          },
+          {
+            "path": "extensions/lifecycle.zip",
+            "sha256": "c363639da5dc48be68c7ae88cc19583ad86107627f6bfbb92ecad2933a23bdb9"
+          },
+          {
+            "path": "rescue/L/attachment.bin",
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          },
+          {
+            "path": "rescue/L/p3.json",
+            "sha256": "b3676d95cd3b1ae88d0af32c0985d49f7aa64c87e5eae2034ec1759c45f93a9d"
+          },
+          {
+            "path": "rescue/L/vault.json",
+            "sha256": "43135835e7346bbce185f2097d6459e720b46d398b3fee314107b1ab614e4cbb"
+          },
+          {
+            "path": "rescue/S1/attachment.bin",
+            "sha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+          },
+          {
+            "path": "rescue/S1/p3.json",
+            "sha256": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75"
+          },
+          {
+            "path": "rescue/S1/vault.json",
+            "sha256": "29f2fca0a58b2282db6db949de8d466d774b50f603ebc373eb2c62104885c8d4"
+          }
+        ]
+      },
+      "configuration": "sp01-03-aws-rescue-v1",
+      "locators": {
+        "S1": [
+          "rescue/S1/vault.json",
+          "rescue/S1/attachment.bin",
+          "rescue/S1/p3.json"
+        ],
+        "L": [
+          "rescue/L/vault.json",
+          "rescue/L/attachment.bin",
+          "rescue/L/p3.json"
+        ]
+      },
+      "browser": {
+        "ac01": {
+          "browser": {
+            "url": "chrome-extension://iinjbalhjgemomkcbplidmhaijlkloig/index.html",
+            "id": "iinjbalhjgemomkcbplidmhaijlkloig",
+            "packageName": "Kagishiro Device Proof Lab",
+            "packageVersion": "0.1.0",
+            "brands": [
+              {
+                "brand": "Chromium",
+                "version": "158"
+              },
+              {
+                "brand": "Not.A/Brand",
+                "version": "24"
+              },
+              {
+                "brand": "Google Chrome",
+                "version": "158"
+              }
+            ],
+            "product": "Chrome/158.0.8127.89",
+            "targetId": "938CBED52D9A153F143A47B9471AAF07",
+            "installMethod": "Extensions.loadUnpacked",
+            "at": "2026-11-30T16:37:34.489Z"
+          },
+          "proof": {
+            "issuedChallenges": [
+              "wBPKnAXIoZahojGPXVticPakOrNELgkecEf0oIARi_4",
+              "I9R4Qax8mJ-FR0xkxDBI8jkUWImjaG1CdlVDyO6gU9o"
+            ],
+            "firstProof": {
+              "challenge": "wBPKnAXIoZahojGPXVticPakOrNELgkecEf0oIARi_4",
+              "signature": "o-n_M2UxsH970qC-UvEn64FJbT20Q2rhHYDa9oQxWi4RhrA8SBk-FsGZuLvAsFbLuRvXLHIQLpqrdSYAKLlEiw",
+              "publicKey": "BMF70_kMSNA1YNT9qLn9xOOQnwdI3OZLlpZsrvfJRAJ1im8KLerKi3n_wCNffaHjeP2KLh08iBnVoPQ-B0hlyNQ",
+              "otherPublicKey": "BM_xD2kBI-J28EB_ISUee07uWgm0GBiVi5_7kSxZYMeiriBYYklPtXrNOKQQON3WUSsK2vXR9sPo_-SACZnJqeM",
+              "verified": true,
+              "wrongKeyVerified": false,
+              "signingKeyExportRejected": true,
+              "wrappingKeyExportRejected": true,
+              "unwrapVerified": true,
+              "signingAlgorithm": "ECDSA-P256-SHA256",
+              "signingUsages": [
+                "sign"
+              ],
+              "wrappingAlgorithm": "AES-KW-256",
+              "wrappingUsages": [
+                "wrapKey",
+                "unwrapKey"
+              ],
+              "challengeSource": "verifier-input"
+            },
+            "proof": {
+              "challenge": "I9R4Qax8mJ-FR0xkxDBI8jkUWImjaG1CdlVDyO6gU9o",
+              "signature": "UZ7FPnf5WyUFF4zNQAy_-CxYI2YzqzB4cV3iA-npoKqklr7sqkhurJ6xkqYEt8Z6NLY_v_TalTM-OSal2ZMnSw",
+              "publicKey": "BMF70_kMSNA1YNT9qLn9xOOQnwdI3OZLlpZsrvfJRAJ1im8KLerKi3n_wCNffaHjeP2KLh08iBnVoPQ-B0hlyNQ",
+              "otherPublicKey": "BCHLjZRsIF-Vg58nsMwsGQZgZpkNdnhRic3OLqklBxUWrYNt37YEuqJe2yi6gkODDBPGq7IbVpMT8Y9XdSfbZAk",
+              "verified": true,
+              "wrongKeyVerified": false,
+              "signingKeyExportRejected": true,
+              "wrappingKeyExportRejected": true,
+              "unwrapVerified": true,
+              "signingAlgorithm": "ECDSA-P256-SHA256",
+              "signingUsages": [
+                "sign"
+              ],
+              "wrappingAlgorithm": "AES-KW-256",
+              "wrappingUsages": [
+                "wrapKey",
+                "unwrapKey"
+              ],
+              "challengeSource": "verifier-input"
+            },
+            "verification": {
+              "passed": true,
+              "first": {
+                "passed": true,
+                "distinctKeys": true,
+                "sourceVerified": true,
+                "controlVerified": false
+              },
+              "second": {
+                "passed": true,
+                "distinctKeys": true,
+                "sourceVerified": true,
+                "controlVerified": false
+              },
+              "distinctChallenges": true,
+              "sameDevice": true,
+              "matchesIssuedChallenges": true
+            },
+            "observed": [
+              {
+                "requestedAt": "2026-11-30T16:37:34.490Z",
+                "observedAt": "2026-11-30T16:37:34.596Z"
+              },
+              {
+                "requestedAt": "2026-11-30T16:37:34.596Z",
+                "observedAt": "2026-11-30T16:37:34.707Z"
+              }
+            ],
+            "at": "2026-11-30T16:37:34.710Z"
+          },
+          "reads": {
+            "S1": {
+              "fileInput": {
+                "method": "DOM.setFileInputFiles",
+                "path": "received/rescue/S1/p3.json",
+                "requestedAt": "2026-11-30T16:37:34.711Z",
+                "observedAt": "2026-11-30T16:37:34.816Z",
+                "name": "p3.json",
+                "size": 83,
+                "field": "label",
+                "sha256": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75"
+              },
+              "requestedAt": "2026-11-30T16:37:34.816Z",
+              "observedAt": "2026-11-30T16:37:34.818Z",
+              "receipt": {
+                "itemId": "P3",
+                "version": 1,
+                "field": "label",
+                "value": "demo-p3-old",
+                "count": 1
+              },
+              "beforeCount": 0,
+              "afterCount": 1
+            },
+            "L": {
+              "fileInput": {
+                "method": "DOM.setFileInputFiles",
+                "path": "received/rescue/L/p3.json",
+                "requestedAt": "2026-11-30T16:37:34.818Z",
+                "observedAt": "2026-11-30T16:37:34.925Z",
+                "name": "p3.json",
+                "size": 83,
+                "field": "label",
+                "sha256": "b3676d95cd3b1ae88d0af32c0985d49f7aa64c87e5eae2034ec1759c45f93a9d"
+              },
+              "requestedAt": "2026-11-30T16:37:34.925Z",
+              "observedAt": "2026-11-30T16:37:34.926Z",
+              "receipt": {
+                "itemId": "P3",
+                "version": 2,
+                "field": "label",
+                "value": "demo-p3-new",
+                "count": 2
+              },
+              "beforeCount": 1,
+              "afterCount": 2
+            }
+          }
+        },
+        "ac02": {
+          "browser": {
+            "url": "chrome-extension://fpnacbmkdpbkfgcipimjcmcknnpmlglg/index.html",
+            "id": "fpnacbmkdpbkfgcipimjcmcknnpmlglg",
+            "packageName": "Kagishiro Lifecycle Lab",
+            "packageVersion": "0.1.1",
+            "brands": [
+              {
+                "brand": "Chromium",
+                "version": "158"
+              },
+              {
+                "brand": "Not.A/Brand",
+                "version": "24"
+              },
+              {
+                "brand": "Google Chrome",
+                "version": "158"
+              }
+            ],
+            "product": "Chrome/158.0.8127.89",
+            "targetId": "AF90825FB239267AB4124A145B248DE1",
+            "installMethod": "Extensions.loadUnpacked",
+            "at": "2026-11-30T16:37:35.084Z"
+          },
+          "fileInput": {
+            "method": "DOM.setFileInputFiles",
+            "path": "received/rescue/S1/p3.json",
+            "requestedAt": "2026-11-30T16:37:35.084Z",
+            "observedAt": "2026-11-30T16:37:35.192Z",
+            "name": "p3.json",
+            "size": 83,
+            "field": "label",
+            "sha256": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75"
+          },
+          "controls": {
+            "unlock": {
+              "requestedAt": "2026-11-30T16:37:35.194Z",
+              "observedAt": "2026-11-30T16:37:35.298Z",
+              "response": {
+                "action": "unlock",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": true
+              }
+            },
+            "lock": {
+              "requestedAt": "2026-11-30T16:37:35.410Z",
+              "observedAt": "2026-11-30T16:37:35.410Z",
+              "response": {
+                "action": "lock",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": false
+              }
+            },
+            "reunlock": {
+              "requestedAt": "2026-11-30T16:37:35.412Z",
+              "observedAt": "2026-11-30T16:37:35.413Z",
+              "response": {
+                "action": "unlock",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": true
+              }
+            }
+          },
+          "steps": {
+            "baseline": {
+              "before": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 0,
+                "lastReceipt": null
+              },
+              "after": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 1,
+                "lastReceipt": {
+                  "itemId": "P3",
+                  "version": 1,
+                  "field": "label",
+                  "value": "demo-p3-old",
+                  "count": 1
+                }
+              },
+              "requestedAt": "2026-11-30T16:37:35.299Z",
+              "observedAt": "2026-11-30T16:37:35.408Z",
+              "receipt": {
+                "itemId": "P3",
+                "version": 1,
+                "field": "label",
+                "value": "demo-p3-old",
+                "count": 1
+              },
+              "gate": {
+                "action": "permit",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": true
+              },
+              "delta": 1
+            },
+            "locked": {
+              "before": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 1,
+                "lastReceipt": {
+                  "itemId": "P3",
+                  "version": 1,
+                  "field": "label",
+                  "value": "demo-p3-old",
+                  "count": 1
+                }
+              },
+              "after": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 1,
+                "lastReceipt": {
+                  "itemId": "P3",
+                  "version": 1,
+                  "field": "label",
+                  "value": "demo-p3-old",
+                  "count": 1
+                }
+              },
+              "requestedAt": "2026-11-30T16:37:35.411Z",
+              "observedAt": "2026-11-30T16:37:35.411Z",
+              "receipt": {
+                "denied": true,
+                "gate": {
+                  "action": "permit",
+                  "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                  "allowed": false
+                }
+              },
+              "gate": {
+                "action": "permit",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": false
+              },
+              "delta": 0
+            },
+            "recovered": {
+              "before": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 1,
+                "lastReceipt": {
+                  "itemId": "P3",
+                  "version": 1,
+                  "field": "label",
+                  "value": "demo-p3-old",
+                  "count": 1
+                }
+              },
+              "after": {
+                "receiverId": "6fbb558d-9be6-425e-b01c-74c7f908047b",
+                "count": 2,
+                "lastReceipt": {
+                  "itemId": "P3",
+                  "version": 1,
+                  "field": "label",
+                  "value": "demo-p3-old",
+                  "count": 2
+                }
+              },
+              "requestedAt": "2026-11-30T16:37:35.413Z",
+              "observedAt": "2026-11-30T16:37:35.414Z",
+              "receipt": {
+                "itemId": "P3",
+                "version": 1,
+                "field": "label",
+                "value": "demo-p3-old",
+                "count": 2
+              },
+              "gate": {
+                "action": "permit",
+                "instance": "522bb1d4-7bae-4f4d-a690-42a51b6efa14",
+                "allowed": true
+              },
+              "delta": 1
+            }
+          }
+        }
+      },
+      "snapshots": {
+        "S1": {
+          "p3": {
+            "type": "login",
+            "title": "旅途入口",
+            "version": 1,
+            "fields": {
+              "username": "丙",
+              "password": "demo-p3-old",
+              "url": "https://c.example.invalid"
+            }
+          },
+          "p2Listed": false,
+          "p2Tombstone": 2,
+          "p2Lookup": {
+            "exit": 1,
+            "stdout": "",
+            "stderr": "fixture: 'P2'"
+          }
+        },
+        "L": {
+          "p3": {
+            "type": "login",
+            "title": "旅途入口",
+            "version": 2,
+            "fields": {
+              "username": "丙",
+              "password": "demo-p3-new",
+              "url": "https://c.example.invalid"
+            }
+          },
+          "p2Listed": false,
+          "p2Tombstone": 2,
+          "p2Lookup": {
+            "exit": 1,
+            "stdout": "",
+            "stderr": "fixture: 'P2'"
+          }
+        }
+      },
+      "counts": {
+        "browser-start": 1,
+        "delivery": 4
+      }
+    },
+    "changed": {
+      "replaced": [
+        {
+          "locator": "rescue/S1/vault.json",
+          "replacement": "rescue/L/vault.json",
+          "before": "29f2fca0a58b2282db6db949de8d466d774b50f603ebc373eb2c62104885c8d4",
+          "after": "43135835e7346bbce185f2097d6459e720b46d398b3fee314107b1ab614e4cbb"
+        },
+        {
+          "locator": "rescue/S1/attachment.bin",
+          "replacement": "rescue/L/attachment.bin",
+          "before": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+          "after": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea"
+        },
+        {
+          "locator": "rescue/S1/p3.json",
+          "replacement": "rescue/L/p3.json",
+          "before": "760a32eae2f73afa006dce267d59eadd8212e26df61855513d75440da1344e75",
+          "after": "b3676d95cd3b1ae88d0af32c0985d49f7aa64c87e5eae2034ec1759c45f93a9d"
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-11-30T16:37:35.748Z",
+          "type": "verify-start"
+        },
+        {
+          "at": "2026-11-30T16:37:35.750Z",
+          "type": "verify-rejected"
+        }
+      ],
+      "originLookup": "ENOENT",
+      "metadata": {
+        "manifest": "0fff20838e48044026914be402582dad04385d87ecb97d1b6a27404922b4a6d3",
+        "signature": "0a4ea224fe5d4236a0674ccb3f3d0ffb1b7cf7c3b102fb25023b9584d1b4172e"
+      },
+      "verification": {
+        "accepted": false,
+        "code": "DIGEST_MISMATCH",
+        "message": "Digest differs: rescue/S1/p3.json"
+      },
+      "counts": {
+        "browser-start": 0,
+        "delivery": 0
+      }
+    }
+  },
+  "independentAnswersSha256": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4",
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass",
+    "AC04": "not run",
+    "AC05": "not run"
+  },
+  "finishedAt": "2026-11-30T16:37:35.751Z"
+}
