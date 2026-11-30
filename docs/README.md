@@ -2,6 +2,8 @@
 
 Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。專案目前處於規格與架構規劃階段。
 
+專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
+
 | 文件 | 閱讀重點 |
 | --- | --- |
 | [Project Context v0.2](./project-context-v0.2.md) | 原始專案背景、安全原則與部署範圍 |
@@ -20,6 +22,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D04 使用者身分與設備持有證明驗證計畫](./d04-identity-device-proof-validation.md) | DPoP 與獨立設備證明、OIDC／MFA 的驗證責任，以及權杖複製、重放、續期與撤銷 |
 | [D04 第三階段身分與設備證明測試清單](./d04-stage3-identity-device-proof-test-checklist.md) · [證據紀錄表](./d04-stage3-evidence-record.md) | 以同一 Owner 的兩台設備比較 DPoP 與每實例 mTLS，逐層核對 MFA、會話與公鑰綁定、跨入口重放、續期及撤銷 |
 | [D06 記錄完整性與可信歷史驗證計畫](./d06-record-integrity-trusted-history-validation.md) | 設備版本狀態與獨立檢查點、並行衝突、舊資料重放及全設備遺失後可驗證的歷史 |
+| [D06 第三階段測試清單](./d06-stage3-record-integrity-test-checklist.md) · [E09／E07 證據紀錄表](./d06-stage3-evidence-record.md) | 以同一段並行改寫、刪除與撤銷歷史比較兩個候選，核對全失換機及明示還原舊快照的資料與授權 |
 | [D07 搜尋與表單策略驗證計畫](./d07-search-form-strategy-validation.md) | 無持久快取的搜尋比較、來源與頁框核對、填寫意圖及儲存與更新的版本條件 |
 | [D08 入口、部署准入與配置漂移驗證計畫](./d08-ingress-admission-drift-validation.md) | AWS Gateway／WAF／Edge 比較、原始後端隔離、啟用關口及 Owner 封鎖與恢復 |
 | [D08 第二階段入口與准入測試清單](./d08-stage2-ingress-admission-test-checklist.md) · [證據紀錄表](./d08-stage2-evidence-record.md) | 三種入口配置、後端隔離與四道關卡、兩次准入、漂移告警及 Owner 分段重開 |

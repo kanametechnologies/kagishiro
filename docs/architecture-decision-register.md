@@ -105,6 +105,8 @@
 
 兩案的歷史判讀、並行寫入與重放、合法還原及證據要求見 [D06 記錄完整性與可信歷史驗證計畫](./d06-record-integrity-trusted-history-validation.md)。
 
+第三階段按 D06-01 至 D06-10 分別填兩案的逐筆觀測、全失時仍可證的版本及恢復後的新授權。候選維持待決。[執行清單](./d06-stage3-record-integrity-test-checklist.md) · [E09／E07 紀錄表](./d06-stage3-evidence-record.md)
+
 **待決**　客戶端如何確認一筆記錄屬於正確的部署、記錄及金鑰版本？遇到真實但陳舊的資料時，靠什麼歷史判斷新舊？
 
 需求 F04、F06、F11、F12、F17、F21。安全要求 S02、S03、S07。信任邊界 B2、B4、B5、B7。

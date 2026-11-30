@@ -7,7 +7,7 @@
 **Organization:** Kaname  
 **Project Category:** Password Management / Cybersecurity  
 **Architecture:** Zero-Knowledge, BYOI, Cloud-native, Self-hosted  
-**License:** Apache License 2.0（Proposed）  
+**License:** Apache License 2.0（Apache-2.0，Owner 已確認）。§5 保留 v0.2 提案時的措辭，現行條款見[根目錄 LICENSE](../LICENSE)。<br>
 **Project Status:** Requirement Analysis & Architecture Planning  
 **Security Classification:** Security-critical Application  
 
