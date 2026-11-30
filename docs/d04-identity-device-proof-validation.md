@@ -29,7 +29,9 @@ DPoP 檢查依權杖端點與受保護資源端點分別驗收，只有後者以
 
 ## 三、續期、撤銷與中斷的判定
 
-**Owner 選擇的日常驗證檔位。** D04-A／B 均須依同一份 F08／F10／F19 規則驗「每次開機」、「每 24 小時（含關機時間）」及「每次使用密碼」。前兩者由可驗證的 MFA 事件決定普通操作能否繼續，後者由可信擴充套件在交付明文前逐次核對 Master Password。後端仍獨立執行會話及設備授權。1Password 的公開文件分別描述帳戶雙因素驗證與本機解鎖預設，可作互動設計參考。三檔的觸發條件以 Kagishiro 需求為準。[Kagishiro 需求](./mvp-requirements.md) · [1Password 雙因素驗證](https://support.1password.com/two-factor-authentication/) · [1Password 解鎖設定](https://support.1password.com/unlock-auto-lock/)
+**Owner 選擇的日常驗證檔位。** D04-A／B 逐檔核對 F08 的 MFA 期限與 F10／F19 的本地提示。在本機揭示、複製或填寫前，逐次檔須驗本次主密碼；改為任一信任檔時，另驗綁定該設備與目標檔位的變更確認。後端持續核對會話、設備授權及適用的 MFA 紀錄，客戶端檢查每次明文的最終接收方。D05 提供開機識別證據，D07-06 提供驗對主密碼後切換目標的交付結果。[三檔規則](./mvp-requirements.md#已授權設備的日常驗證檔位) · [D04 執行清單](./d04-stage3-identity-device-proof-test-checklist.md)
+
+1Password 的公開文件分別描述帳戶雙因素驗證與本機解鎖預設，可作互動設計參考。[1Password 雙因素驗證](https://support.1password.com/two-factor-authentication/) · [1Password 解鎖設定](https://support.1password.com/unlock-auto-lock/)
 
 - **續期。** A 若對公開客戶端發 Refresh Token，驗證續期需要原來綁定的 DPoP 金鑰與一份新的權杖端點證明。B 說明 IdP 用傳送者約束或輪換與重用偵測保護 Refresh Token，再驗 Kagishiro 的會話仍屬於同一有效設備。新權杖的簽發時間不能重設使用者完成 MFA 的時間。對兩案分別記錄「IdP 有否發新權杖」及「Vault API 有否授權」。缺私鑰、會話或 MFA 已失效時，不得靜默延長 Vault 存取。[RFC 9449 §5](https://datatracker.ietf.org/doc/html/rfc9449#section-5) · [RFC 9700 §4.14](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.14)
 - **撤銷。** 分別量測收到請求、權威狀態提交、各入口／後端開始拒絕及 Owner 看見完成的時點。生效後，目標設備持舊 Access Token、Refresh Token、原私鑰或仍有效的 IdP 會話，均不得繼續讀寫、批准設備或藉續期恢復權利。其他有效設備應可繼續使用。已在途讀寫依 D03 的交付／提交順序判定。不可證明跨區快取已失效時須查權威來源，查不到即拒絕。[D03 配對與撤銷](./d03-device-pairing-revocation-validation.md)
@@ -61,7 +63,7 @@ DPoP 檢查依權杖端點與受保護資源端點分別驗收，只有後者以
 
 ## 五、待決事項與結案條件
 
-- **會話與加強驗證。** 24 小時是該檔的固定上限。D04／D05 須驗證各平台能否辨別同一次開機，D01／D02／D04 須交付乾淨設備的主密碼驗證及每項操作的 MFA 來源。Access／Refresh Token、應用會話、證明及 nonce 的期限與時鐘精度仍待測，應逐一測到期前、恰到期及到期後。[D01 金鑰生命週期](./d01-cryptographic-protocol-key-lifecycle-validation.md) · [D02 首台信任](./d02-deployment-trust-first-device-validation.md)
+- **會話與加強驗證。** 信任設備的 24 小時檔以上次實際 MFA 為起點，逐次檔則以建立本次登入會話的 MFA 為起點。後者到期須建立新會話。D04／D05 須驗證各平台能否辨別同一次開機，D01／D02／D04 須交付乾淨設備的主密碼驗證及每項操作的 MFA 來源。Access／Refresh Token、應用會話、證明及 nonce 的實際效期與時鐘精度仍待測。逐一測到期前、恰到期及到期後，確認持有仍有效的權杖也無法延長檔位規定的期限。[D01 金鑰生命週期](./d01-cryptographic-protocol-key-lifecycle-validation.md) · [D02 首台信任](./d02-deployment-trust-first-device-validation.md)
 
   跨部署恢復的發碼前證明以獨立端災前註冊、當次主密碼協議最後確認、新設備持有及請求綁定取證。以現行聯絡點 V2 還原列有 V1 的快照，確認只向 V2 投遞。重用舊結果、僅在客戶端顯示成功或無現行版本均不得發碼。[D09 災後 Owner 核認](./d09-backup-recovery-validation.md#災後如何認定原-owner)
 - **入口與平台。** D04／D05／D08 須交付實際瀏覽器 × IdP × Gateway 矩陣，列明每一欄由誰驗、證據如何到後端、哪一步能拒絕。A 要有授權伺服器實際約束金鑰與端到端驗證的證據。B 要有從設備憑證核發到切換、失效、撤銷的證據，以及同一 Owner 下的跨實例隔離結果。
