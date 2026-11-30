@@ -12,6 +12,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [MVP System Architecture Specification](./mvp-system-architecture.md) | 模組職責、資料流與首版 AWS 部署 |
 | [Architecture Decision Register](./architecture-decision-register.md) | D01–D11 的候選方案、相依性、驗證證據與決策順序 |
 | [MVP 驗證總計畫](./mvp-validation-master-plan.md) | 六階段執行順序、P0／安全要求與信任邊界對照、E01–E10 交付物及各決策的定案缺口 |
+| [MVP 敏捷實作計畫](./mvp-agile-implementation-plan.md) | 開工前待驗的決策、11 個 Sprint 的可重建交付物、獨立驗收與可平行認領的工作 |
 | [D05 瀏覽器金鑰保護與生命週期驗證計畫](./d05-browser-key-lifecycle-validation.md) | Chrome、Firefox、Edge、Brave 的能力矩陣與實測要求 |
 | [D05 第一階段測試清單](./d05-stage1-browser-test-checklist.md) · [證據紀錄表](./d05-stage1-evidence-record.md) | 四款瀏覽器各九項操作、通過條件、E03／E08 取證及候選 A／B 比較 |
 | [D01 密碼協議與金鑰生命週期驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) | 金鑰持有人、輪替、恢復與失陷情境 |
@@ -19,11 +20,13 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [D02 部署信任與首台設備註冊驗證計畫](./d02-deployment-trust-first-device-validation.md) | Owner 核對部署、首台單次授權、過期與重放、並行及中斷後的唯一結果 |
 | [D02 第三階段首台註冊測試清單](./d02-stage3-first-device-test-checklist.md) · [證據紀錄表](./d02-stage3-evidence-record.md) | 比較管理端發起與設備提出兩案，追查部署身分、首台公鑰、授權期限、並行提交與回覆遺失後的唯一結果 |
 | [D03 設備配對與撤銷驗證計畫](./d03-device-pairing-revocation-validation.md) | 新設備主密碼與雙通道驗證、舊設備核對公鑰、撤銷生效點及離線副本的處置 |
+| [D03 第四階段設備配對與撤銷清單](./d03-stage4-pairing-test-checklist.md) · [證據紀錄表](./d03-stage4-evidence-record.md) | 新設備批准、受保護交付、撤銷、在途操作與遺失替換的 E05／E06 驗收條件 |
 | [D04 使用者身分與設備持有證明驗證計畫](./d04-identity-device-proof-validation.md) | DPoP 與獨立設備證明、OIDC／MFA 的驗證責任，以及權杖複製、重放、續期與撤銷 |
 | [D04 第三階段身分與設備證明測試清單](./d04-stage3-identity-device-proof-test-checklist.md) · [證據紀錄表](./d04-stage3-evidence-record.md) | 以同一 Owner 的兩台設備比較 DPoP 與每實例 mTLS，逐層核對 MFA、會話與公鑰綁定、跨入口重放、續期及撤銷 |
 | [D06 記錄完整性與可信歷史驗證計畫](./d06-record-integrity-trusted-history-validation.md) | 設備版本狀態與獨立檢查點、並行衝突、舊資料重放及全設備遺失後可驗證的歷史 |
 | [D06 第三階段測試清單](./d06-stage3-record-integrity-test-checklist.md) · [E09／E07 證據紀錄表](./d06-stage3-evidence-record.md) | 以同一段並行改寫、刪除與撤銷歷史比較兩個候選，核對全失換機及明示還原舊快照的資料與授權 |
 | [D07 搜尋與表單策略驗證計畫](./d07-search-form-strategy-validation.md) | 無持久快取的搜尋比較、來源與頁框核對、填寫意圖及儲存與更新的版本條件 |
+| [D07 第四階段搜尋與表單清單](./d07-stage4-search-form-test-checklist.md) · [證據紀錄表](./d07-stage4-evidence-record.md) | 搜尋 A/B、來源與 Frame、逐次授權、條件更新及故障狀態的 E08／E09 驗收條件 |
 | [D08 入口、部署准入與配置漂移驗證計畫](./d08-ingress-admission-drift-validation.md) | AWS Gateway／WAF／Edge 比較、原始後端隔離、啟用關口及 Owner 封鎖與恢復 |
 | [D08 第二階段入口與准入測試清單](./d08-stage2-ingress-admission-test-checklist.md) · [證據紀錄表](./d08-stage2-evidence-record.md) | 三種入口配置、後端隔離與四道關卡、兩次准入、漂移告警及 Owner 分段重開 |
 | [D09 備份與恢復驗證計畫](./d09-backup-recovery-validation.md) | 全設備遺失與整個部署遺失時的自助恢復、備份完整性及離線猜測風險 |

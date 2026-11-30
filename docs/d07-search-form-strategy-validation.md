@@ -2,6 +2,8 @@
 
 **草案 v0.1。D07 待決，所有案例均未執行。** 單一 Owner 應能在已解鎖的瀏覽器擴充套件找到正確帳號，選擇交給哪個網站，並決定要新增記錄或更新哪一筆既有記錄。搜尋相符只代表可以在可信介面列出候選。每次填寫、儲存及更新都須另行核對來源、目標及當次意圖。
 
+第四階段以合成網站與已授權設備比較各瀏覽器的搜尋、實際填寫與版本更新。[測試清單](./d07-stage4-search-form-test-checklist.md) · [E08／E09 證據表](./d07-stage4-evidence-record.md)
+
 主需求為 **F12、F13、F15、F16、F17**，安全要求為 **S02、S04**。主要證據為 **E08 瀏覽器與明文出口、E09 記錄完整性與版本**。B1 是網頁、Content Script 與擴充套件的邊界，B2 是特權客戶端與本地金鑰，B3 是設備與部署入口，B4 判斷請求授權，B5 讀寫密文與版本。以下比較均沿用無持久離線 Vault 快取的 MVP 範圍。[需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構](./mvp-system-architecture.md) · [決策登錄表](./architecture-decision-register.md)
 
 ## 一、用同一批記錄比較兩種搜尋方案

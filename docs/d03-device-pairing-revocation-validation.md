@@ -4,6 +4,8 @@
 
 主需求為 **F05 使用者自有註冊入口、F07 新增設備、F09 設備密碼學授權、F20 設備管理與撤銷**。主要證據為 **E05 配對與交付、E06 撤銷**。F08、F10、F11、F19、F21 補充身分、本地解鎖、金鑰與恢復條件。安全要求沿用 S01、S02、S03、S07，涉及本地明文時另驗 S04。[需求規格](./mvp-requirements.md) · [安全架構](./mvp-security-architecture.md) · [系統架構與信任邊界](./mvp-system-architecture.md) · [決策登錄表](./architecture-decision-register.md)
 
+第四階段逐案驗證配對與撤銷，含原部署遺失設備替換。[測試清單](./d03-stage4-pairing-test-checklist.md) · [E05／E06 證據表](./d03-stage4-evidence-record.md)
+
 ## 一、Owner 在兩台設備上如何配對
 
 | 步驟 | Owner 的操作 | 邊界與可觀察的結果 |
