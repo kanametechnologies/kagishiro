@@ -1,6 +1,6 @@
 # D04 第三階段｜使用者身分與設備持有證明測試清單
 
-**草案 v0.1 · D04 待決，全部案例未執行。** 同一位 Owner 可有兩台合法設備。先驗甲機的會話只有甲機可以使用，再驗撤銷甲機後，即使 IdP 仍認得 Owner，Vault 也會拒絕甲機並繼續服務乙機。兩個候選使用相同部署、操作及資料版本，逐次記錄身分、設備、資源及本地明文的決定。[空白證據紀錄表](./d04-stage3-evidence-record.md) · [D04 原驗證計畫](./d04-identity-device-proof-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**草案 v0.1 · D04 候選待決。** 同一位 Owner 可有兩台合法設備。先驗甲機的會話只有甲機可以使用，再驗撤銷甲機後，即使 IdP 仍認得 Owner，Vault 也會拒絕甲機並繼續服務乙機。兩個候選使用相同部署、操作及資料版本，逐次記錄身分、設備、資源及本地明文的決定。Sprint 02 的單卡實測與完整輪次記於證據表。[證據紀錄表](./d04-stage3-evidence-record.md) · [D04 原驗證計畫](./d04-identity-device-proof-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
 
 ## 1．準備一輪可比較的驗收
 

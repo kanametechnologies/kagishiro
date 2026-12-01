@@ -1,6 +1,6 @@
 # D01 第二階段｜密碼協議與金鑰生命週期測試清單
 
-**執行版 v0.1 · V01–V07 均未執行 · 兩案待決。** 每輪用同一個合成 Vault，比較 D01-A 與 D01-B 在誰能解密、金鑰交給誰、輪替會影響幾台設備，以及災後實際讀回哪一版資料上的差異。第二階段先交付可審查的協議、材料清冊及測試向量。配對、撤銷與跨部署恢復須用相符的整合制品補證。[證據紀錄表](./d01-stage2-evidence-record.md) · [D01 原驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**執行版 v0.1 · 兩案待決。** 每輪用同一個合成 Vault，比較 D01-A 與 D01-B 在誰能解密、金鑰交給誰、輪替會影響幾台設備，以及災後實際讀回哪一版資料上的差異。Sprint 02 的本地材料、向量與發碼前驗證結果已列入證據紀錄表。配對、撤銷與跨部署恢復須用相符的整合制品補證。[證據紀錄表](./d01-stage2-evidence-record.md) · [D01 原驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
 
 ## 先固定兩個候選的比較條件
 

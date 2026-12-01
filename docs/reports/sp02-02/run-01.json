@@ -1,0 +1,1118 @@
+{
+  "story": "SP02-02",
+  "startedAt": "2026-12-01T13:57:46.193Z",
+  "platform": [
+    "win32",
+    "10.0.26100",
+    "x64"
+  ],
+  "node": "v22.6.0",
+  "answerSha256": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4",
+  "cases": [
+    {
+      "candidate": "A",
+      "snapshot": "S1",
+      "writer": "chrome",
+      "reader": "firefox",
+      "vectorSha256": "52d2dcc95c808891358d17b2ab487c05d686df1a36edab3095fd7f9ac03f287a",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 1,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 3,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "139dc1bdfe8cabe79ce9907375c791a3765fc2aa4513341abfb264845a856218",
+      "freshSalt": "-kHaW2YgVEsrAYofDJPwuA",
+      "freshNonces": [
+        "dTNgGqAPMnLjvIET",
+        "5ITJ8EXYiulGhP51",
+        "9-FfktX0zpCyRpca"
+      ]
+    },
+    {
+      "candidate": "A",
+      "snapshot": "L",
+      "writer": "chrome",
+      "reader": "firefox",
+      "vectorSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 3,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "d2d25572bcbcdc2d9eab35edf9a6d7236d55185fa1ad637a543a330013258bd6",
+      "freshSalt": "9BEDmesz5AIyJTNgip_khA",
+      "freshNonces": [
+        "MwTZh6pJlfMtI-lT",
+        "cSbuCihLaIatp-OD",
+        "AEoHwmuVWX737qbq"
+      ]
+    },
+    {
+      "candidate": "B",
+      "snapshot": "S1",
+      "writer": "chrome",
+      "reader": "firefox",
+      "vectorSha256": "b25e543d37b3368019e47ca035190cb29a9226e9dbf676f57821113bf6acbe74",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 1,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 3,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "50781aac9f53585348b58ce4c6a70f4cfd66e34c8b7080ff67a5bc6d5a7445da",
+      "freshSalt": "TtsZ8yAAwAse2S-rbZjlzg",
+      "freshNonces": [
+        "LBjhElHz3sDzg38O",
+        "QEFrv1a8nza2uG6J",
+        "-34K-E9o-bIJO7uQ",
+        "VgJMBgWoKkbYdKLp"
+      ]
+    },
+    {
+      "candidate": "B",
+      "snapshot": "L",
+      "writer": "chrome",
+      "reader": "firefox",
+      "vectorSha256": "4c004795f7cb9d17a540cb6e045a725de2d00f0c2b11b26757cc9605024f244e",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 3,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "920fb9bfb80de8c153f4fb6bd8ba6dad9905737e829e6ed35a5d24f4da9ae97a",
+      "freshSalt": "li-GlHsNMoqtEK7Xoc39GQ",
+      "freshNonces": [
+        "USSh3KgYtWqGpHlf",
+        "pDzLtD9ZpxWcgLwP",
+        "LaZ6d4Ow_cZpKL7G",
+        "nVzmERVkmM0zitOe"
+      ]
+    },
+    {
+      "candidate": "A",
+      "snapshot": "S1",
+      "writer": "firefox",
+      "reader": "chrome",
+      "vectorSha256": "52d2dcc95c808891358d17b2ab487c05d686df1a36edab3095fd7f9ac03f287a",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 1,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 3,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "fce0b8afc01886318bffa997c71e3db9612f33f981532ff7e0b6e123ab693aec",
+      "freshSalt": "wI3V1LDONElsfSJW_W9Hsw",
+      "freshNonces": [
+        "Pz1mE3YfnTACkyKJ",
+        "wzOyPzBXtLxSFJHB",
+        "80SB0bQCbiALFzc7"
+      ]
+    },
+    {
+      "candidate": "A",
+      "snapshot": "L",
+      "writer": "firefox",
+      "reader": "chrome",
+      "vectorSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 3,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "abc7e0c4cb955ed82f187ac5a802c7c84eed13ffeb593317a760127d8259a84e",
+      "freshSalt": "pQPB5tH2VgA1MtG8FYTQdg",
+      "freshNonces": [
+        "greyC7dYZJ7yoTnH",
+        "-Shwn6RJz20IEucP",
+        "Ik3RgDOKfl5LFIU4"
+      ]
+    },
+    {
+      "candidate": "B",
+      "snapshot": "S1",
+      "writer": "firefox",
+      "reader": "chrome",
+      "vectorSha256": "b25e543d37b3368019e47ca035190cb29a9226e9dbf676f57821113bf6acbe74",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 1,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 2,
+            "revision": 1
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 1
+          },
+          "after": {
+            "count": 3,
+            "revision": 1
+          },
+          "item": {
+            "id": "P3",
+            "revision": 1,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "c703e6bb12654128f2be7b2d2862717a397ee3f072589260ca15139869651aa5",
+      "freshSalt": "tQMgIOV5mcbVDHCfufpQ5g",
+      "freshNonces": [
+        "1kGMke4a3KR2Lsre",
+        "khZ_kI8mh5KTZ8bM",
+        "O85DR5eUYlyDpJyO",
+        "NGr07GwdFzjFRJ1t"
+      ]
+    },
+    {
+      "candidate": "B",
+      "snapshot": "L",
+      "writer": "firefox",
+      "reader": "chrome",
+      "vectorSha256": "4c004795f7cb9d17a540cb6e045a725de2d00f0c2b11b26757cc9605024f244e",
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "name": "fixed-python-vector",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 0,
+            "revision": null
+          },
+          "after": {
+            "count": 1,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "fresh-peer-write",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 1,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        },
+        {
+          "name": "wrong-daily-key",
+          "result": "daily-vault-key-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "wrong-vault",
+          "result": "vault-context",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "changed-attachment-ciphertext",
+          "result": "attachment-authentication",
+          "delivered": 0,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 2,
+            "revision": 2
+          }
+        },
+        {
+          "name": "restored-original",
+          "result": "accepted",
+          "delivered": 1,
+          "before": {
+            "count": 2,
+            "revision": 2
+          },
+          "after": {
+            "count": 3,
+            "revision": 2
+          },
+          "item": {
+            "id": "P3",
+            "revision": 2,
+            "attachmentId": "att-01",
+            "attachmentLength": 12,
+            "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+            "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+            "title": "旅途入口",
+            "username": "丙"
+          }
+        }
+      ],
+      "freshEnvelopeSha256": "6feb2ea951532ba47c91d4f5d1aff10ef7731463ab7ecbab38678bfc0fd5580e",
+      "freshSalt": "YGRTjUH-09SiOmBEgpdscg",
+      "freshNonces": [
+        "tGN094HC22YRnzZf",
+        "NA223KT1DAwEtuS1",
+        "mZILHM2IKKibkAwp",
+        "vtQSCMx0e12EgcZc"
+      ]
+    }
+  ],
+  "browsers": [
+    {
+      "browser": "chrome",
+      "version": "Chrome/158.0.8127.89",
+      "device": "device-a",
+      "originScheme": "chrome-extension:",
+      "packageVersion": "0.2.0",
+      "packageSha256": "a6341197e49ff1ebbafdcd007974bba97d5b7a723cfa731f6782ce89d0ec37ec",
+      "install": "Extensions.loadUnpacked",
+      "isolatedProfile": true
+    },
+    {
+      "browser": "firefox",
+      "version": "160.0",
+      "device": "device-b",
+      "originScheme": "moz-extension:",
+      "packageVersion": "0.2.0",
+      "packageSha256": "c272167c0d677cd948dbd185f1e6ec766c14163f943135083792705145cc8a92",
+      "install": "BiDi webExtension.install (temporary)",
+      "isolatedProfile": true
+    }
+  ],
+  "distinctFreshSalts": 8,
+  "distinctFreshNonces": 28,
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  },
+  "finishedAt": "2026-12-01T14:03:58.192Z"
+}

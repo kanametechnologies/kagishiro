@@ -1,0 +1,40 @@
+{
+  "startUtc": "2026-11-30T16:56:54.113721+00:00",
+  "os": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "mode": "offline",
+  "rounds": [
+    {
+      "round": 1,
+      "exit": 0,
+      "stdout": [
+        "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091 plans.json",
+        "cf9692eeb67096baf0f595f98ea1b8662c1525f249df1786f619814db0be638f results.json"
+      ]
+    },
+    {
+      "round": 2,
+      "exit": 0,
+      "stdout": [
+        "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091 plans.json",
+        "cf9692eeb67096baf0f595f98ea1b8662c1525f249df1786f619814db0be638f results.json"
+      ]
+    }
+  ],
+  "verify": {
+    "exit": 0,
+    "stdout": [
+      "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091 plans.json",
+      "cf9692eeb67096baf0f595f98ea1b8662c1525f249df1786f619814db0be638f results.json"
+    ]
+  },
+  "finishUtc": "2026-11-30T16:56:54.984597+00:00",
+  "reviewFindings": {
+    "edgeCertificateRemoved": {
+      "incorrectlyAllowed": true
+    },
+    "ownerTestInputBroadenedTo24": {
+      "incorrectlyAllowed": true
+    }
+  }
+}

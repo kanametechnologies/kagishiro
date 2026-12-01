@@ -1,6 +1,6 @@
 # Kagishiro 規格與驗證計畫
 
-Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Owner 已接受 Sprint 01 的七份交付報告。此次審閱涵蓋整合 AC01–AC03 的實測。
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Owner 已接受 Sprint 01 的七份交付報告及 Sprint 02 計畫，Sprint 02 首批涵蓋可攜密文、發碼前密碼證明及 AWS 入口的本地驗收。
 
 專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
@@ -15,6 +15,9 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [MVP 敏捷實作計畫](./mvp-agile-implementation-plan.md) | 11 個 Sprint 的交付順序、開工前的 Story 與估點規則、逐條 AC 驗收及每輪整合測試 |
 | [Sprint 01 Stories 與逐條驗收表](./sprint-01-stories.md) | 七張可獨立測試的交付 Story、一張 Integration Story、各自點數與證據欄 |
 | [SP01-INT 整合驗收報告](./reports/sp01-int/README.md) | 快照讀取、鎖定交付與替換拒絕三項實測及重跑入口 |
+| [Sprint 02 Stories 與整合計畫](./sprint-02-stories.md) | 8 張 Story、相依順序及驗收條件。第二批審閱 SP02-02、04、06，之後 07 與 INT 採本地 IaC stack |
+| [SP02-01 可攜密文與金鑰](./reports/sp02-01/README.md) · [SP02-03 新設備發碼前證明](./reports/sp02-03/README.md) · [SP02-05 AWS 入口本地驗收](./reports/sp02-05/README.md) | 首批三張 Story 的 AC 原文、觀測結果、原始證據與重跑方式，供 Owner 分別審閱 |
+| [SP02-02 瀏覽器密文互通](./reports/sp02-02/README.md) · [SP02-04 雙通道核驗](./reports/sp02-04/README.md) · [SP02-06 設備持有證明](./reports/sp02-06/README.md) | 第二批各張 Story 的 AC 原文、實測判定、拒絕案例與重跑證據 |
 | [SP01-01A 詳細驗收報告](./reports/sp01-01a/README.md) | 四款瀏覽器的設備證明、收件結果、Firefox 自動選檔限制、原始證據與固定套件 |
 | [SP01-01B 設定檔副本](./reports/sp01-01b/README.md) · [SP01-01C 瀏覽器同步](./reports/sp01-01c/README.md) · [SP01-01D 鎖定與重啟](./reports/sp01-01d/README.md) | 四款瀏覽器逐條 AC 的實測、原始證據及待驗項目 |
 | [SP01-02 Vault 快照](./reports/sp01-02/README.md) · [SP01-03 備份配置](./reports/sp01-03/README.md) · [SP01-04 離線驗簽](./reports/sp01-04/README.md) | 三張並行 Story 的逐條驗收、重跑入口與適用範圍 |

@@ -1,0 +1,54 @@
+{
+  "format": "kagishiro-envelope",
+  "version": 1,
+  "suite": "scrypt-hkdf-sha256-aes256gcm-v1",
+  "candidate": "B",
+  "deployment": "deploy-fixture",
+  "owner": "owner-fixture",
+  "vault": "vault-fixture",
+  "snapshot": "S1",
+  "vaultGeneration": 1,
+  "kdf": {
+    "name": "scrypt",
+    "N": 32768,
+    "r": 8,
+    "p": 1,
+    "salt": "EQyGhPYxGOmEgOiYVvMtcA"
+  },
+  "daily": {
+    "device-a": {
+      "purpose": "daily-vault-key",
+      "id": "device-a",
+      "revision": 1,
+      "nonce": "98LZhHQ7LGy-gVaj",
+      "ciphertext": "aOyblu-LFLXEVdXSdHwM0RDwyj9i6SJnx6Z6u84qXnE",
+      "tag": "nnXU4awMnlVpZm6kr7Zi1Q"
+    },
+    "device-b": {
+      "purpose": "daily-vault-key",
+      "id": "device-b",
+      "revision": 1,
+      "nonce": "8MqLib8JnTu1W80w",
+      "ciphertext": "qqJeuyTyTs1mevHEg4acYtqH4s1u-qjmltXHIlf_r4Q",
+      "tag": "uJUdNpmjJjetDwbpd7TcQg"
+    }
+  },
+  "objects": {
+    "record": {
+      "purpose": "record",
+      "id": "P3",
+      "revision": 1,
+      "nonce": "Zr_LKh2UZy1lS7uS",
+      "ciphertext": "kLYwzo92PFSGsUxoozlbqZXzFPj5BOYtOj8LOoIGYekS5DVDR2XH28OfLrIIG_T3ylbIMevdwk3g3kCVOVJYJ7Zwn5x3xCC_",
+      "tag": "TfDhZaVZMO6yPkYcGxrz9g"
+    },
+    "attachment": {
+      "purpose": "attachment",
+      "id": "att-01",
+      "revision": 1,
+      "nonce": "v_lIUr7dibgxco9T",
+      "ciphertext": "pSYgYvFzkL7X4uIE",
+      "tag": "ZUsPQUbISFRU14D_AAaC4A"
+    }
+  }
+}

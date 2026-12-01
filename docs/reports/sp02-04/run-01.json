@@ -1,0 +1,1195 @@
+{
+  "story": "SP02-04",
+  "startedUTC": "2026-12-01T13:56:52.2870889Z",
+  "goVersion": "go1.26.5",
+  "platform": "windows/amd64",
+  "contactFixtureSHA256": "b7c07dd616efdc352766eb322bcd8a27fcbc1b66107df3e1991745db5625a68a",
+  "trials": [
+    {
+      "case": "AC01-valid-concurrent-retries",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "repeat-dispatch",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "repeat-dispatch",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "dispatch-without-original-handle",
+          "expectedDecision": "permit-context-mismatch",
+          "observedDecision": "permit-context-mismatch",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-r1",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-r1",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-r1",
+          "expectedDecision": "channel-already-verified",
+          "observedDecision": "channel-already-verified",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-r1",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-r1",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 1,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "repeat-continuation",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 1,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "repeat-continuation",
+          "expectedDecision": "already-continued",
+          "observedDecision": "already-continued",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 1,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 1,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "r1",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "r1",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-no-permit",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-no-permit",
+          "expectedDecision": "no-live-permit",
+          "observedDecision": "no-live-permit",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-absent",
+          "expectedDecision": "unknown-request",
+          "observedDecision": "unknown-request",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-only-sms",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-single",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-single",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-single",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "single",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "single",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-only-email",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-single",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-single",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-single",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "single",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "single",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-expired-permit",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-at-expiry",
+          "expectedDecision": "expired",
+          "observedDecision": "expired",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-expired-permit",
+          "expectedDecision": "unknown-request",
+          "observedDecision": "unknown-request",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-expired-second-response",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-expired-response",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-expired-response",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-expired-response",
+          "expectedDecision": "expired",
+          "observedDecision": "expired",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-expired-response",
+          "expectedDecision": "expired",
+          "observedDecision": "expired",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "expired-response",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "expired-response",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-cross-request-pair",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-pair-a",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "dispatch-pair-b",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-pair-a",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-pair-b",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-a-with-b-email",
+          "expectedDecision": "invalid-channel-response",
+          "observedDecision": "invalid-channel-response",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-pair-a",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-pair-b",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 2,
+            "emailSent": 2,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 2,
+        "emailSent": 2,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "pair-a",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "pair-b",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "pair-a",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "pair-b",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-mismatched-purpose",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-bound",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-bound",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-with-changed-purpose",
+          "expectedDecision": "transaction-mismatch",
+          "observedDecision": "transaction-mismatch",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-bound",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "bound",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "bound",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-mismatched-device",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-bound",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-bound",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-with-changed-device",
+          "expectedDecision": "transaction-mismatch",
+          "observedDecision": "transaction-mismatch",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-bound",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "bound",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "bound",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-binding-rotated-after-send",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-rotation",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-rotation",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-rotation",
+          "expectedDecision": "stale-contact-generation",
+          "observedDecision": "stale-contact-generation",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-rotation",
+          "expectedDecision": "stale-contact-generation",
+          "observedDecision": "stale-contact-generation",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "rotation",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "rotation",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-old-binding-before-send",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-old-binding",
+          "expectedDecision": "invalid-contact-binding",
+          "observedDecision": "invalid-contact-binding",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-wrong-binding",
+          "expectedDecision": "unknown-request",
+          "observedDecision": "unknown-request",
+          "after": {
+            "smsSent": 0,
+            "emailSent": 0,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-channel-swap",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-mixed-channels",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-mixed-channels",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-with-sms-response",
+          "expectedDecision": "invalid-channel-response",
+          "observedDecision": "invalid-channel-response",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-mixed-channels",
+          "expectedDecision": "both-channels-required",
+          "observedDecision": "both-channels-required",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "mixed-channels",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "mixed-channels",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    },
+    {
+      "case": "AC02-expired-after-both-responses",
+      "before": {
+        "smsSent": 0,
+        "emailSent": 0,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "steps": [
+        {
+          "operation": "dispatch-stale-handoff",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-email-stale-handoff",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "confirm-sms-stale-handoff",
+          "expectedDecision": "accepted",
+          "observedDecision": "accepted",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 1,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        },
+        {
+          "operation": "continue-stale-handoff",
+          "expectedDecision": "expired",
+          "observedDecision": "expired",
+          "after": {
+            "smsSent": 1,
+            "emailSent": 1,
+            "eligibleRequests": 0,
+            "continuations": 0,
+            "obsoleteRecipientDeliveries": 0
+          }
+        }
+      ],
+      "after": {
+        "smsSent": 1,
+        "emailSent": 1,
+        "eligibleRequests": 0,
+        "continuations": 0,
+        "obsoleteRecipientDeliveries": 0
+      },
+      "receipts": [
+        {
+          "requestAlias": "stale-handoff",
+          "channel": "sms",
+          "recipientAlias": "TEST-SMS-B",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        },
+        {
+          "requestAlias": "stale-handoff",
+          "channel": "email",
+          "recipientAlias": "owner@example.invalid",
+          "contactGeneration": 2,
+          "purpose": "recover-lost-devices",
+          "deviceAlias": "new-device-fixture"
+        }
+      ],
+      "fixtureDevicesBefore": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      },
+      "fixtureDevicesAfter": {
+        "device-A": "authorized",
+        "device-C": "revoked"
+      }
+    }
+  ]
+}

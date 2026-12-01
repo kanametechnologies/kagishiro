@@ -1,6 +1,8 @@
 # D01 第二階段｜密碼協議與金鑰生命週期證據紀錄表
 
-**空白範本 v0.1 · 尚無實測結果。** 每個「D01 候選 × D05 候選 × 瀏覽器／OS × 協議與包裝版本 × 恢復副本配置」各開一輪。兩案使用同一批測資、相同故障點。以下各表按材料、設備、版本或子情境增列，用輪次 ID 與觀測 ID 連接。[測試步驟、通過條件與 F／S 對照](./d01-stage2-key-lifecycle-test-checklist.md) · [D01 原驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md)
+**完整驗證輪次的空白範本 v0.1。** 每個「D01 候選 × D05 候選 × 瀏覽器／OS × 協議與包裝版本 × 恢復副本配置」各開一輪。兩案使用同一批測資、相同故障點。以下各表按材料、設備、版本或子情境增列，用輪次 ID 與觀測 ID 連接。[測試步驟、通過條件與 F／S 對照](./d01-stage2-key-lifecycle-test-checklist.md) · [D01 原驗證計畫](./d01-cryptographic-protocol-key-lifecycle-validation.md)
+
+Sprint 02 的局部證據涵蓋兩種包裝、固定向量及離線讀取，Windows 上 Chrome 與 Firefox 互讀新產密文，以及乾淨新設備向獨立端證明主密碼的本地實驗。其他瀏覽器／OS、真實雙通道授權與端到端災後恢復仍需後續輪次。[SP02-01](./reports/sp02-01/README.md) · [SP02-02](./reports/sp02-02/README.md) · [SP02-03](./reports/sp02-03/README.md)
 
 ## 1．輪次與依賴
 

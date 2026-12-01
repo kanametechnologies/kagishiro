@@ -1,0 +1,803 @@
+{
+  "edge-http": {
+    "ap-southeast-1": {
+      "AWSTemplateFormatVersion": "2010-09-09",
+      "Conditions": {
+        "OwnerApproved": {
+          "Fn::Equals": [
+            {
+              "Ref": "SyntheticReadGate"
+            },
+            "owner-approved"
+          ]
+        }
+      },
+      "Parameters": {
+        "CertificateArn": {
+          "Description": "Existing ACM certificate ARN in this stack region",
+          "Type": "String"
+        },
+        "SyntheticReadGate": {
+          "AllowedValues": [
+            "closed",
+            "owner-approved"
+          ],
+          "Default": "closed",
+          "Type": "String"
+        }
+      },
+      "Resources": {
+        "Api": {
+          "Properties": {
+            "DisableExecuteApiEndpoint": true,
+            "Name": "sp02-read",
+            "ProtocolType": "HTTP"
+          },
+          "Type": "AWS::ApiGatewayV2::Api"
+        },
+        "Authorizer": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AuthorizerPayloadFormatVersion": "2.0",
+            "AuthorizerResultTtlInSeconds": 0,
+            "AuthorizerType": "REQUEST",
+            "AuthorizerUri": {
+              "Fn::Sub": "arn:${AWS::Partition}:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab/invocations"
+            },
+            "EnableSimpleResponses": false,
+            "IdentitySource": [
+              "$request.header.Authorization",
+              "$request.header.X-Origin-Verify"
+            ],
+            "Name": "owner-device"
+          },
+          "Type": "AWS::ApiGatewayV2::Authorizer"
+        },
+        "Domain": {
+          "Properties": {
+            "DomainName": "origin.sp02.example.invalid",
+            "DomainNameConfigurations": [
+              {
+                "CertificateArn": {
+                  "Ref": "CertificateArn"
+                },
+                "EndpointType": "REGIONAL",
+                "SecurityPolicy": "TLS_1_2"
+              }
+            ]
+          },
+          "Type": "AWS::ApiGatewayV2::DomainName"
+        },
+        "IngressLogs": {
+          "Properties": {
+            "RetentionInDays": 1
+          },
+          "Type": "AWS::Logs::LogGroup"
+        },
+        "Integration": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "IntegrationMethod": "POST",
+            "IntegrationType": "AWS_PROXY",
+            "IntegrationUri": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab"
+            },
+            "PayloadFormatVersion": "2.0"
+          },
+          "Type": "AWS::ApiGatewayV2::Integration"
+        },
+        "InvokeAuthorizer": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/authorizers/${Authorizer}"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "InvokeRead": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/lab/GET/item"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "Mapping": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "DomainName": {
+              "Ref": "Domain"
+            },
+            "Stage": {
+              "Ref": "Stage"
+            }
+          },
+          "Type": "AWS::ApiGatewayV2::ApiMapping"
+        },
+        "Read": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AuthorizationType": "CUSTOM",
+            "AuthorizerId": {
+              "Ref": "Authorizer"
+            },
+            "RouteKey": "GET /item",
+            "Target": {
+              "Fn::Sub": "integrations/${Integration}"
+            }
+          },
+          "Type": "AWS::ApiGatewayV2::Route"
+        },
+        "Stage": {
+          "Properties": {
+            "AccessLogSettings": {
+              "DestinationArn": {
+                "Fn::GetAtt": [
+                  "IngressLogs",
+                  "Arn"
+                ]
+              },
+              "Format": "{\"requestId\":\"$context.requestId\",\"status\":\"$context.status\"}"
+            },
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AutoDeploy": true,
+            "DefaultRouteSettings": {
+              "ThrottlingBurstLimit": 10,
+              "ThrottlingRateLimit": 5
+            },
+            "StageName": "lab"
+          },
+          "Type": "AWS::ApiGatewayV2::Stage"
+        }
+      }
+    },
+    "us-east-1": {
+      "AWSTemplateFormatVersion": "2010-09-09",
+      "Conditions": {
+        "OwnerApproved": {
+          "Fn::Equals": [
+            {
+              "Ref": "SyntheticReadGate"
+            },
+            "owner-approved"
+          ]
+        }
+      },
+      "Parameters": {
+        "CertificateArn": {
+          "Description": "Existing ACM certificate ARN in this stack region",
+          "Type": "String"
+        },
+        "SyntheticReadGate": {
+          "AllowedValues": [
+            "closed",
+            "owner-approved"
+          ],
+          "Default": "closed",
+          "Type": "String"
+        }
+      },
+      "Resources": {
+        "Edge": {
+          "Properties": {
+            "DistributionConfig": {
+              "Aliases": [
+                "vault.sp02.example.invalid"
+              ],
+              "DefaultCacheBehavior": {
+                "AllowedMethods": [
+                  "GET",
+                  "HEAD"
+                ],
+                "CachePolicyId": "4135ea2d-6df8-44a3-9df3-4b5a84be39ad",
+                "CachedMethods": [
+                  "GET",
+                  "HEAD"
+                ],
+                "OriginRequestPolicyId": "b689b0a8-53d0-40ab-baf2-68738e2966ac",
+                "TargetOriginId": "regional",
+                "ViewerProtocolPolicy": "https-only"
+              },
+              "Enabled": {
+                "Fn::If": [
+                  "OwnerApproved",
+                  true,
+                  false
+                ]
+              },
+              "Origins": [
+                {
+                  "CustomOriginConfig": {
+                    "OriginProtocolPolicy": "https-only",
+                    "OriginSSLProtocols": [
+                      "TLSv1.2"
+                    ]
+                  },
+                  "DomainName": "origin.sp02.example.invalid",
+                  "Id": "regional",
+                  "OriginCustomHeaders": [
+                    {
+                      "HeaderName": "X-Origin-Verify",
+                      "HeaderValue": "{{resolve:secretsmanager:sp02/edge-origin:SecretString:originToken}}"
+                    }
+                  ]
+                }
+              ],
+              "ViewerCertificate": {
+                "AcmCertificateArn": {
+                  "Ref": "CertificateArn"
+                },
+                "MinimumProtocolVersion": "TLSv1.2_2021",
+                "SslSupportMethod": "sni-only"
+              },
+              "WebACLId": {
+                "Fn::GetAtt": [
+                  "WebAcl",
+                  "Arn"
+                ]
+              }
+            }
+          },
+          "Type": "AWS::CloudFront::Distribution"
+        },
+        "OwnerNetwork": {
+          "Properties": {
+            "Addresses": [
+              "192.0.2.12/32"
+            ],
+            "IPAddressVersion": "IPV4",
+            "Scope": "CLOUDFRONT"
+          },
+          "Type": "AWS::WAFv2::IPSet"
+        },
+        "WebAcl": {
+          "Properties": {
+            "DefaultAction": {
+              "Allow": {}
+            },
+            "Rules": [
+              {
+                "Action": {
+                  "Block": {}
+                },
+                "Name": "BlockUnapprovedIngress",
+                "Priority": 0,
+                "Statement": {
+                  "NotStatement": {
+                    "Statement": {
+                      "AndStatement": {
+                        "Statements": [
+                          {
+                            "IPSetReferenceStatement": {
+                              "ARN": {
+                                "Fn::GetAtt": [
+                                  "OwnerNetwork",
+                                  "Arn"
+                                ]
+                              }
+                            }
+                          },
+                          {
+                            "ByteMatchStatement": {
+                              "FieldToMatch": {
+                                "SingleHeader": {
+                                  "Name": "host"
+                                }
+                              },
+                              "PositionalConstraint": "EXACTLY",
+                              "SearchString": "vault.sp02.example.invalid",
+                              "TextTransformations": [
+                                {
+                                  "Priority": 0,
+                                  "Type": "LOWERCASE"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                "VisibilityConfig": {
+                  "CloudWatchMetricsEnabled": true,
+                  "MetricName": "sp02-block",
+                  "SampledRequestsEnabled": false
+                }
+              }
+            ],
+            "Scope": "CLOUDFRONT",
+            "VisibilityConfig": {
+              "CloudWatchMetricsEnabled": true,
+              "MetricName": "sp02-acl",
+              "SampledRequestsEnabled": false
+            }
+          },
+          "Type": "AWS::WAFv2::WebACL"
+        }
+      }
+    }
+  },
+  "regional-http": {
+    "ap-southeast-1": {
+      "AWSTemplateFormatVersion": "2010-09-09",
+      "Conditions": {
+        "OwnerApproved": {
+          "Fn::Equals": [
+            {
+              "Ref": "SyntheticReadGate"
+            },
+            "owner-approved"
+          ]
+        }
+      },
+      "Parameters": {
+        "CertificateArn": {
+          "Description": "Existing ACM certificate ARN in this stack region",
+          "Type": "String"
+        },
+        "SyntheticReadGate": {
+          "AllowedValues": [
+            "closed",
+            "owner-approved"
+          ],
+          "Default": "closed",
+          "Type": "String"
+        }
+      },
+      "Resources": {
+        "Api": {
+          "Properties": {
+            "DisableExecuteApiEndpoint": true,
+            "Name": "sp02-read",
+            "ProtocolType": "HTTP"
+          },
+          "Type": "AWS::ApiGatewayV2::Api"
+        },
+        "Authorizer": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AuthorizerPayloadFormatVersion": "2.0",
+            "AuthorizerResultTtlInSeconds": 0,
+            "AuthorizerType": "REQUEST",
+            "AuthorizerUri": {
+              "Fn::Sub": "arn:${AWS::Partition}:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab/invocations"
+            },
+            "EnableSimpleResponses": false,
+            "IdentitySource": [
+              "$request.header.Authorization"
+            ],
+            "Name": "owner-device"
+          },
+          "Type": "AWS::ApiGatewayV2::Authorizer"
+        },
+        "Domain": {
+          "Properties": {
+            "DomainName": "vault.sp02.example.invalid",
+            "DomainNameConfigurations": [
+              {
+                "CertificateArn": {
+                  "Ref": "CertificateArn"
+                },
+                "EndpointType": "REGIONAL",
+                "SecurityPolicy": "TLS_1_2"
+              }
+            ]
+          },
+          "Type": "AWS::ApiGatewayV2::DomainName"
+        },
+        "IngressLogs": {
+          "Properties": {
+            "RetentionInDays": 1
+          },
+          "Type": "AWS::Logs::LogGroup"
+        },
+        "Integration": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "IntegrationMethod": "POST",
+            "IntegrationType": "AWS_PROXY",
+            "IntegrationUri": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab"
+            },
+            "PayloadFormatVersion": "2.0"
+          },
+          "Type": "AWS::ApiGatewayV2::Integration"
+        },
+        "InvokeAuthorizer": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/authorizers/${Authorizer}"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "InvokeRead": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/lab/GET/item"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "Mapping": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "DomainName": {
+              "Ref": "Domain"
+            },
+            "Stage": {
+              "Ref": "Stage"
+            }
+          },
+          "Type": "AWS::ApiGatewayV2::ApiMapping"
+        },
+        "Read": {
+          "Properties": {
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AuthorizationType": "CUSTOM",
+            "AuthorizerId": {
+              "Ref": "Authorizer"
+            },
+            "RouteKey": "GET /item",
+            "Target": {
+              "Fn::Sub": "integrations/${Integration}"
+            }
+          },
+          "Type": "AWS::ApiGatewayV2::Route"
+        },
+        "Stage": {
+          "Properties": {
+            "AccessLogSettings": {
+              "DestinationArn": {
+                "Fn::GetAtt": [
+                  "IngressLogs",
+                  "Arn"
+                ]
+              },
+              "Format": "{\"requestId\":\"$context.requestId\",\"status\":\"$context.status\"}"
+            },
+            "ApiId": {
+              "Ref": "Api"
+            },
+            "AutoDeploy": true,
+            "DefaultRouteSettings": {
+              "ThrottlingBurstLimit": 10,
+              "ThrottlingRateLimit": 5
+            },
+            "StageName": "lab"
+          },
+          "Type": "AWS::ApiGatewayV2::Stage"
+        }
+      }
+    }
+  },
+  "rest-waf": {
+    "ap-southeast-1": {
+      "AWSTemplateFormatVersion": "2010-09-09",
+      "Conditions": {
+        "OwnerApproved": {
+          "Fn::Equals": [
+            {
+              "Ref": "SyntheticReadGate"
+            },
+            "owner-approved"
+          ]
+        }
+      },
+      "Parameters": {
+        "CertificateArn": {
+          "Description": "Existing ACM certificate ARN in this stack region",
+          "Type": "String"
+        },
+        "SyntheticReadGate": {
+          "AllowedValues": [
+            "closed",
+            "owner-approved"
+          ],
+          "Default": "closed",
+          "Type": "String"
+        }
+      },
+      "Resources": {
+        "Api": {
+          "Properties": {
+            "DisableExecuteApiEndpoint": true,
+            "EndpointConfiguration": {
+              "Types": [
+                "REGIONAL"
+              ]
+            },
+            "Name": "sp02-read"
+          },
+          "Type": "AWS::ApiGateway::RestApi"
+        },
+        "Authorizer": {
+          "Properties": {
+            "AuthorizerResultTtlInSeconds": 0,
+            "AuthorizerUri": {
+              "Fn::Sub": "arn:${AWS::Partition}:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab/invocations"
+            },
+            "IdentitySource": "method.request.header.Authorization",
+            "Name": "owner-device",
+            "RestApiId": {
+              "Ref": "Api"
+            },
+            "Type": "REQUEST"
+          },
+          "Type": "AWS::ApiGateway::Authorizer"
+        },
+        "Deployment": {
+          "DependsOn": "Read",
+          "Properties": {
+            "RestApiId": {
+              "Ref": "Api"
+            }
+          },
+          "Type": "AWS::ApiGateway::Deployment"
+        },
+        "Domain": {
+          "Properties": {
+            "DomainName": "vault.sp02.example.invalid",
+            "EndpointConfiguration": {
+              "Types": [
+                "REGIONAL"
+              ]
+            },
+            "RegionalCertificateArn": {
+              "Ref": "CertificateArn"
+            },
+            "SecurityPolicy": "TLS_1_2"
+          },
+          "Type": "AWS::ApiGateway::DomainName"
+        },
+        "IngressLogs": {
+          "Properties": {
+            "RetentionInDays": 1
+          },
+          "Type": "AWS::Logs::LogGroup"
+        },
+        "InvokeAuthorizer": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-auth:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/authorizers/${Authorizer}"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "InvokeRead": {
+          "Condition": "OwnerApproved",
+          "Properties": {
+            "Action": "lambda:InvokeFunction",
+            "FunctionName": {
+              "Fn::Sub": "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab"
+            },
+            "Principal": "apigateway.amazonaws.com",
+            "SourceAccount": {
+              "Ref": "AWS::AccountId"
+            },
+            "SourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/lab/GET/item"
+            }
+          },
+          "Type": "AWS::Lambda::Permission"
+        },
+        "Item": {
+          "Properties": {
+            "ParentId": {
+              "Fn::GetAtt": [
+                "Api",
+                "RootResourceId"
+              ]
+            },
+            "PathPart": "item",
+            "RestApiId": {
+              "Ref": "Api"
+            }
+          },
+          "Type": "AWS::ApiGateway::Resource"
+        },
+        "Mapping": {
+          "Properties": {
+            "DomainName": {
+              "Ref": "Domain"
+            },
+            "RestApiId": {
+              "Ref": "Api"
+            },
+            "Stage": {
+              "Ref": "Stage"
+            }
+          },
+          "Type": "AWS::ApiGateway::BasePathMapping"
+        },
+        "OwnerNetwork": {
+          "Properties": {
+            "Addresses": [
+              "192.0.2.12/32"
+            ],
+            "IPAddressVersion": "IPV4",
+            "Scope": "REGIONAL"
+          },
+          "Type": "AWS::WAFv2::IPSet"
+        },
+        "Read": {
+          "Properties": {
+            "AuthorizationType": "CUSTOM",
+            "AuthorizerId": {
+              "Ref": "Authorizer"
+            },
+            "HttpMethod": "GET",
+            "Integration": {
+              "IntegrationHttpMethod": "POST",
+              "Type": "AWS_PROXY",
+              "Uri": {
+                "Fn::Sub": "arn:${AWS::Partition}:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:sp02-read:lab/invocations"
+              }
+            },
+            "ResourceId": {
+              "Ref": "Item"
+            },
+            "RestApiId": {
+              "Ref": "Api"
+            }
+          },
+          "Type": "AWS::ApiGateway::Method"
+        },
+        "Stage": {
+          "Properties": {
+            "AccessLogSetting": {
+              "DestinationArn": {
+                "Fn::GetAtt": [
+                  "IngressLogs",
+                  "Arn"
+                ]
+              },
+              "Format": "{\"requestId\":\"$context.requestId\",\"status\":\"$context.status\"}"
+            },
+            "CacheClusterEnabled": false,
+            "DeploymentId": {
+              "Ref": "Deployment"
+            },
+            "MethodSettings": [
+              {
+                "CachingEnabled": false,
+                "DataTraceEnabled": false,
+                "HttpMethod": "*",
+                "ResourcePath": "/*",
+                "ThrottlingBurstLimit": 10,
+                "ThrottlingRateLimit": 5
+              }
+            ],
+            "RestApiId": {
+              "Ref": "Api"
+            },
+            "StageName": "lab",
+            "TracingEnabled": false
+          },
+          "Type": "AWS::ApiGateway::Stage"
+        },
+        "StageAcl": {
+          "DependsOn": "Stage",
+          "Properties": {
+            "ResourceArn": {
+              "Fn::Sub": "arn:${AWS::Partition}:apigateway:${AWS::Region}::/restapis/${Api}/stages/lab"
+            },
+            "WebACLArn": {
+              "Fn::GetAtt": [
+                "WebAcl",
+                "Arn"
+              ]
+            }
+          },
+          "Type": "AWS::WAFv2::WebACLAssociation"
+        },
+        "WebAcl": {
+          "Properties": {
+            "DefaultAction": {
+              "Allow": {}
+            },
+            "Rules": [
+              {
+                "Action": {
+                  "Block": {}
+                },
+                "Name": "BlockUnapprovedIngress",
+                "Priority": 0,
+                "Statement": {
+                  "NotStatement": {
+                    "Statement": {
+                      "IPSetReferenceStatement": {
+                        "ARN": {
+                          "Fn::GetAtt": [
+                            "OwnerNetwork",
+                            "Arn"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "VisibilityConfig": {
+                  "CloudWatchMetricsEnabled": true,
+                  "MetricName": "sp02-block",
+                  "SampledRequestsEnabled": false
+                }
+              }
+            ],
+            "Scope": "REGIONAL",
+            "VisibilityConfig": {
+              "CloudWatchMetricsEnabled": true,
+              "MetricName": "sp02-acl",
+              "SampledRequestsEnabled": false
+            }
+          },
+          "Type": "AWS::WAFv2::WebACL"
+        }
+      }
+    }
+  }
+}

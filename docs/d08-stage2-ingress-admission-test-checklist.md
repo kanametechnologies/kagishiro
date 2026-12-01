@@ -1,6 +1,6 @@
 # D08 第二階段｜入口隔離、部署准入與配置漂移測試清單
 
-**執行版 v0.1 · D08-01 至 D08-09 均未執行 · 候選待決。** 每個配置與區域各填一份紀錄，追溯一筆受保護操作經過的入口、Owner 允許部署進入「待初始化」的依據，以及漂移後最後一條受影響路徑實際封閉的時刻。第二階段交付入口與驗證點清冊、准入判據、禁止直連路徑及待整合項目。[證據紀錄表](./d08-stage2-evidence-record.md) · [D08 原驗證計畫](./d08-ingress-admission-drift-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**執行版 v0.1 · D08-01 至 D08-09 的 AWS 實測待執行 · 候選待決。** 每個配置與區域各填一份紀錄，追溯一筆受保護操作經過的入口、Owner 允許部署進入「待初始化」的依據，以及漂移後最後一條受影響路徑實際封閉的時刻。三案的本地資源計畫、准入檢查與估價列入證據紀錄表。[證據紀錄表](./d08-stage2-evidence-record.md) · [D08 原驗證計畫](./d08-ingress-admission-drift-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
 
 ## 一、在相同條件下比較入口
 

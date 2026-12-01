@@ -1,0 +1,373 @@
+{
+  "story": "SP02-03",
+  "runStartedUTC": "2026-11-30T16:55:49Z",
+  "toolchain": "go1.26.5",
+  "platform": "windows/amd64",
+  "positiveTransactions": [
+    {
+      "owner": "owner-fixture",
+      "deployment": "origin-fixture",
+      "vault": "vault-fixture",
+      "purpose": "recover-lost-devices",
+      "contactGeneration": 2,
+      "targetDeployment": "",
+      "snapshot": "",
+      "request": "I6FGTCWKZLRCJUPER6TDC5KEWY",
+      "deviceFingerprint": "7656239932c336e80067ba481d9f917e016557aac218b6a4188c74657699c006",
+      "verifierFingerprint": "456269dc554822f603ca1b4df581fdd3a35b7e0272b33f2dfa37d58b8fa94123",
+      "issuedUnix": 1796057749,
+      "expiresUnix": 1796057839
+    },
+    {
+      "owner": "owner-fixture",
+      "deployment": "origin-fixture",
+      "vault": "vault-fixture",
+      "purpose": "migrate-deployment",
+      "contactGeneration": 2,
+      "targetDeployment": "new-deployment-fixture",
+      "snapshot": "S1",
+      "request": "77M5NL32THBZ2SW55Q6G64FTEP",
+      "deviceFingerprint": "76cdaf9908b3e5bd1a34094e6c2b83bb6de0855351f7ed19ed34daebb2cc9591",
+      "verifierFingerprint": "456269dc554822f603ca1b4df581fdd3a35b7e0272b33f2dfa37d58b8fa94123",
+      "issuedUnix": 1796057929,
+      "expiresUnix": 1796058019
+    }
+  ],
+  "wireFieldAllowlistChecked": {
+    "deviceToVerifier": [
+      "devicePublicKey",
+      "deviceSignature",
+      "ke3",
+      "transaction",
+      "transactionMAC"
+    ],
+    "transaction": [
+      "contactGeneration",
+      "deployment",
+      "deviceFingerprint",
+      "expiresUnix",
+      "issuedUnix",
+      "owner",
+      "purpose",
+      "request",
+      "snapshot",
+      "targetDeployment",
+      "vault",
+      "verifierFingerprint"
+    ],
+    "verifierToDevice": [
+      "ke2",
+      "transaction"
+    ]
+  },
+  "cases": [
+    {
+      "case": "A2-positive-proof",
+      "firstDecision": "accepted",
+      "delta": {
+        "permits": 1,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "A2-record-permitted-sinks",
+      "firstDecision": "accepted",
+      "delta": {
+        "permits": 0,
+        "smsSink": 1,
+        "emailSink": 1
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "previous-success-result",
+      "firstDecision": "no-live-request",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-second-use",
+      "firstDecision": "no-live-permit",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "wrong-current-password",
+      "firstDecision": "client-authentication-failed",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "unknown-verifier",
+      "firstDecision": "untrusted-verifier",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "different-new-key",
+      "firstDecision": "device-proof-failed",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "invalid-device-signature",
+      "firstDecision": "device-proof-failed",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "invalid-session-binding",
+      "firstDecision": "session-binding-failed",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "contact-rotated-before-finish",
+      "firstDecision": "stale-contact-generation",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "finish-at-expiry",
+      "firstDecision": "expired",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-at-expiry",
+      "firstDecision": "expired",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "contact-rotated-before-sink",
+      "firstDecision": "stale-contact-generation",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "old-generation-at-start",
+      "firstDecision": "stale-contact-generation",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "B-migration-concurrent-finish",
+      "firstDecision": "accepted",
+      "delta": {
+        "permits": 1,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-owner",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-deployment",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-vault",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-purpose",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-contact-generation",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-request",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-device",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-verifier",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-issued",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-expiry",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-target",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "permit-wrong-snapshot",
+      "firstDecision": "permit-context-mismatch",
+      "delta": {
+        "permits": 0,
+        "smsSink": 0,
+        "emailSink": 0
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    },
+    {
+      "case": "B-record-permitted-sinks",
+      "firstDecision": "accepted",
+      "delta": {
+        "permits": 0,
+        "smsSink": 1,
+        "emailSink": 1
+      },
+      "beforeVaultRead": false,
+      "afterVaultRead": false
+    }
+  ]
+}

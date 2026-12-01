@@ -1,6 +1,8 @@
 # D04 第三階段｜使用者身分與設備持有證明證據紀錄表
 
-**空白範本 v0.1 · 兩案均未執行。** 每個實測配置複製一份表，為每個子案分配輪次及操作代號。以同一代號追溯客戶端、IdP、Gateway／授權器、後端與權威登錄的決定。時間附時區與精度，零交付／零提交須附可觀測時窗及合法對照。[執行清單與 F／S／B 對照](./d04-stage3-identity-device-proof-test-checklist.md) · [D04 原驗證計畫](./d04-identity-device-proof-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**完整配置的空白範本 v0.1。** 每個實測配置複製一份表，為每個子案分配輪次及操作代號。以同一代號追溯客戶端、IdP、Gateway／授權器、後端與權威登錄的決定。時間附時區與精度，零交付／零提交須附可觀測時窗及合法對照。[執行清單與 F／S／B 對照](./d04-stage3-identity-device-proof-test-checklist.md) · [D04 原驗證計畫](./d04-identity-device-proof-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+
+**Sprint 02 的 E03 本地證據。** SP02-04 涵蓋同一請求的兩個合成收件端、許可期限及一次性續辦。SP02-06 涵蓋受控簽發端、DPoP／mTLS、Gateway 與後端對設備及會話的實際判定。真實 IdP、通知投遞、跨點撤銷及端到端整合仍按各自範圍取證。[SP02-04](./reports/sp02-04/README.md) · [SP02-06](./reports/sp02-06/README.md)
 
 ## 1．案例、配置與平台
 

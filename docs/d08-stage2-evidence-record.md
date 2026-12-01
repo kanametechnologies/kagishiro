@@ -1,6 +1,8 @@
 # D08 第二階段｜入口、准入與配置漂移證據紀錄表
 
-**空白範本 v0.1 · 三種配置均未執行。** 以下各表以「配置 ID、區域、基線版本、輪次、觀測 ID」串接。每個 stage、路由、IP 家族、有／無指定關卡及故障事件各自增列。用戶端、控制面、告警及後端可以用同一個非秘密觀測 ID 對時。[操作清單與需求／邊界對照](./d08-stage2-ingress-admission-test-checklist.md) · [D08 原驗證計畫](./d08-ingress-admission-drift-validation.md)
+**AWS 實測輪次的空白範本 v0.1。** 以下各表以「配置 ID、區域、基線版本、輪次、觀測 ID」串接。每個 stage、路由、IP 家族、有／無指定關卡及故障事件各自增列。用戶端、控制面、告警及後端可以用同一個非秘密觀測 ID 對時。[操作清單與需求／邊界對照](./d08-stage2-ingress-admission-test-checklist.md) · [D08 原驗證計畫](./d08-ingress-admission-drift-validation.md)
+
+Sprint 02 已為三種候選建立本地資源計畫、准入檢查與同用量估價。下表保留 AWS 實測狀態，待隔離環境取得 TLS、呼叫權、授權交接及故障處置的實際觀測。[SP02-05 本地驗收報告](./reports/sp02-05/README.md)
 
 | 原案例 | A · REST＋WAF | B · HTTP API | B · CloudFront＋WAF＋HTTP API | 交付證據 |
 | --- | --- | --- | --- | --- |

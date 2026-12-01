@@ -1,0 +1,16 @@
+{
+  "version": "sp02-05.ingress/1",
+  "accountAlias": "isolated-owner-lab",
+  "region": "ap-southeast-1",
+  "edgeControlRegion": "us-east-1",
+  "apiDomain": "vault.sp02.example.invalid",
+  "originDomain": "origin.sp02.example.invalid",
+  "ownerTestCidr": "192.0.2.12/32",
+  "stage": "lab",
+  "backendAlias": "sp02-read:lab",
+  "authorizerAlias": "sp02-auth:lab",
+  "originSecretName": "sp02/edge-origin",
+  "window": {"monthHours": 744, "hours": 2, "requests": 10000, "requestBytes": 1024, "responseBytes": 4096, "logBytesPerRequest": 2048, "retentionDays": 1},
+  "ownerApprovedBudgetUsd": null,
+  "ownerApprovedWindow": null
+}

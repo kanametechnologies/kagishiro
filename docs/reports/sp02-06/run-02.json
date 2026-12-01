@@ -1,0 +1,902 @@
+{
+  "story": "SP02-06",
+  "started": "2026-12-01T14:00:43.962805+00:00",
+  "environment": {
+    "os": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "pyjwt": "2.13.0",
+    "cryptography": "48.0.0",
+    "tls": "OpenSSL 3.0.16 11 Feb 2025"
+  },
+  "fixture": {
+    "name": "A-L-daily.json",
+    "sourceSha256LF": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+    "canonicalEnvelopeSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+    "id": "P3",
+    "revision": 2
+  },
+  "sourceSha256LF": {
+    "device_stack.py": "1a79bf9edc1e7462435331ebd65b61a6b228edcc02227abf915e530237c39b36",
+    "exercise.py": "bf4365d2e218a35770c5b51591b0ebf17f5053e748d09fe4b92984f3efab8f06",
+    "local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333",
+    "profile_cases.py": "af93b06a624aeb19aa4f0605efad3f22f38701bcc09fe6e802239f62fcbe5939",
+    "protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f"
+  },
+  "cases": [
+    {
+      "candidate": "A",
+      "case": "approved-alpha",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "A-approved-alpha",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-approved-alpha",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "wQG-PWTdjy2DxMyibSTqhEL5B1ttX2QBhzP9vtOwfRE",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "A-approved-alpha",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "approved-beta",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "A-approved-beta",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-approved-beta",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "wwijM3Udd5rHG_zQGe4baJPKhekFexkHoAe1Araba3g",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "A-approved-beta",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "wrong-device",
+      "status": 403,
+      "reason": "session-device-binding",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-wrong-device",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-wrong-device",
+          "layer": "gateway",
+          "decision": "session-device-binding"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "missing-proof",
+      "status": 403,
+      "reason": "missing-device-proof",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-missing-proof",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-missing-proof",
+          "layer": "gateway",
+          "decision": "missing-device-proof"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "expired-session",
+      "status": 403,
+      "reason": "expired-session",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-expired-session",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-expired-session",
+          "layer": "gateway",
+          "decision": "expired-session"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "expired-mfa",
+      "status": 403,
+      "reason": "expired-mfa",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-expired-mfa",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-expired-mfa",
+          "layer": "gateway",
+          "decision": "expired-mfa"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "untrusted-handoff",
+      "status": 403,
+      "reason": "untrusted-gateway-handoff",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-untrusted-handoff",
+          "layer": "backend",
+          "decision": "untrusted-gateway-handoff"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "after-handoff-expired-session",
+      "status": 403,
+      "reason": "expired-session",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-after-handoff-expired-session",
+          "layer": "backend",
+          "decision": "expired-session"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "after-handoff-expired-mfa",
+      "status": 403,
+      "reason": "expired-mfa",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-after-handoff-expired-mfa",
+          "layer": "backend",
+          "decision": "expired-mfa"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "object-permission-removed",
+      "status": 403,
+      "reason": "object-not-authorized",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-object-permission-removed",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-object-permission-removed",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "wQG-PWTdjy2DxMyibSTqhEL5B1ttX2QBhzP9vtOwfRE",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "A-object-permission-removed",
+          "layer": "backend",
+          "decision": "object-not-authorized"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "device-inactive",
+      "status": 403,
+      "reason": "inactive-device",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "A-device-inactive",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-device-inactive",
+          "layer": "gateway",
+          "decision": "inactive-device"
+        }
+      ]
+    },
+    {
+      "candidate": "A",
+      "case": "restored-positive",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "A-restored-positive",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "A-restored-positive",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "wQG-PWTdjy2DxMyibSTqhEL5B1ttX2QBhzP9vtOwfRE",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "A-restored-positive",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "approved-alpha",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "B-approved-alpha",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-approved-alpha",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "B",
+          "publicBinding": "q7YHvqz-zp4W7MRkqpAB2Og9cZ8VSDBN_wxRSlM8PjM",
+          "proofOrigin": "openssl-peer-certificate"
+        },
+        {
+          "op": "B-approved-alpha",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "B",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "approved-beta",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "B-approved-beta",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "ImFgDvj4CH1uqucLMUL-UfrlhW2T8sD-3CyZiwjhovc"
+        },
+        {
+          "op": "B-approved-beta",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "B",
+          "publicBinding": "8z_PtMBmyRf8Eo1Fem8Ze3RNwEXml5FShn_G1QwSylY",
+          "proofOrigin": "openssl-peer-certificate"
+        },
+        {
+          "op": "B-approved-beta",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "B",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "wrong-device",
+      "status": 403,
+      "reason": "session-device-binding",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-wrong-device",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "ImFgDvj4CH1uqucLMUL-UfrlhW2T8sD-3CyZiwjhovc"
+        },
+        {
+          "op": "B-wrong-device",
+          "layer": "gateway",
+          "decision": "session-device-binding"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "missing-proof",
+      "status": 403,
+      "reason": "missing-mtls-peer",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-missing-proof",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "B-missing-proof",
+          "layer": "gateway",
+          "decision": "missing-mtls-peer"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "expired-session",
+      "status": 403,
+      "reason": "expired-session",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-expired-session",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-expired-session",
+          "layer": "gateway",
+          "decision": "expired-session"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "expired-mfa",
+      "status": 403,
+      "reason": "expired-mfa",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-expired-mfa",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-expired-mfa",
+          "layer": "gateway",
+          "decision": "expired-mfa"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "untrusted-handoff",
+      "status": 403,
+      "reason": "untrusted-gateway-handoff",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-untrusted-handoff",
+          "layer": "backend",
+          "decision": "untrusted-gateway-handoff"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "after-handoff-expired-session",
+      "status": 403,
+      "reason": "expired-session",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-after-handoff-expired-session",
+          "layer": "backend",
+          "decision": "expired-session"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "after-handoff-expired-mfa",
+      "status": 403,
+      "reason": "expired-mfa",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-after-handoff-expired-mfa",
+          "layer": "backend",
+          "decision": "expired-mfa"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "object-permission-removed",
+      "status": 403,
+      "reason": "object-not-authorized",
+      "firstDenyLayer": "backend",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-object-permission-removed",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-object-permission-removed",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "B",
+          "publicBinding": "q7YHvqz-zp4W7MRkqpAB2Og9cZ8VSDBN_wxRSlM8PjM",
+          "proofOrigin": "openssl-peer-certificate"
+        },
+        {
+          "op": "B-object-permission-removed",
+          "layer": "backend",
+          "decision": "object-not-authorized"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "device-inactive",
+      "status": 403,
+      "reason": "inactive-device",
+      "firstDenyLayer": "gateway",
+      "deliveries": 0,
+      "clientCiphertextReceipts": 0,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": null,
+      "events": [
+        {
+          "op": "B-device-inactive",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-device-inactive",
+          "layer": "gateway",
+          "decision": "inactive-device"
+        }
+      ]
+    },
+    {
+      "candidate": "B",
+      "case": "restored-positive",
+      "status": 200,
+      "reason": null,
+      "firstDenyLayer": null,
+      "deliveries": 1,
+      "clientCiphertextReceipts": 1,
+      "revisionBefore": 2,
+      "revisionAfter": 2,
+      "snapshotUnchanged": true,
+      "returnedEnvelopeSHA256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+      "events": [
+        {
+          "op": "B-restored-positive",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+        },
+        {
+          "op": "B-restored-positive",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "B",
+          "publicBinding": "q7YHvqz-zp4W7MRkqpAB2Og9cZ8VSDBN_wxRSlM8PjM",
+          "proofOrigin": "openssl-peer-certificate"
+        },
+        {
+          "op": "B-restored-positive",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "B",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ]
+    }
+  ],
+  "issuance": [
+    {
+      "op": "A-login-alpha",
+      "layer": "issuer",
+      "decision": "issued",
+      "candidate": "A",
+      "scheme": "DPoP",
+      "publicBinding": "wQG-PWTdjy2DxMyibSTqhEL5B1ttX2QBhzP9vtOwfRE",
+      "idTokenAudience": "kagishiro:synthetic-client",
+      "accessTokenAudience": "kagishiro:synthetic-api",
+      "proofOrigin": "token-endpoint-dpop",
+      "oidcMfa": true
+    },
+    {
+      "op": "A-login-beta",
+      "layer": "issuer",
+      "decision": "issued",
+      "candidate": "A",
+      "scheme": "DPoP",
+      "publicBinding": "wwijM3Udd5rHG_zQGe4baJPKhekFexkHoAe1Araba3g",
+      "idTokenAudience": "kagishiro:synthetic-client",
+      "accessTokenAudience": "kagishiro:synthetic-api",
+      "proofOrigin": "token-endpoint-dpop",
+      "oidcMfa": true
+    },
+    {
+      "op": "B-login-alpha",
+      "layer": "issuer",
+      "decision": "issued",
+      "candidate": "B",
+      "scheme": "Bearer",
+      "publicBinding": "q7YHvqz-zp4W7MRkqpAB2Og9cZ8VSDBN_wxRSlM8PjM",
+      "idTokenAudience": "kagishiro:synthetic-client",
+      "accessTokenAudience": "kagishiro:synthetic-api",
+      "proofOrigin": "openssl-peer-certificate",
+      "oidcMfa": true
+    },
+    {
+      "op": "B-login-beta",
+      "layer": "issuer",
+      "decision": "issued",
+      "candidate": "B",
+      "scheme": "Bearer",
+      "publicBinding": "8z_PtMBmyRf8Eo1Fem8Ze3RNwEXml5FShn_G1QwSylY",
+      "idTokenAudience": "kagishiro:synthetic-client",
+      "accessTokenAudience": "kagishiro:synthetic-api",
+      "proofOrigin": "openssl-peer-certificate",
+      "oidcMfa": true
+    }
+  ],
+  "tokenEndpointTLS": [
+    {
+      "op": "A-login-alpha",
+      "layer": "tls",
+      "decision": "handshake-accepted",
+      "tlsVersion": "TLSv1.3",
+      "verifiedPeerCertSHA256": null
+    },
+    {
+      "op": "A-login-beta",
+      "layer": "tls",
+      "decision": "handshake-accepted",
+      "tlsVersion": "TLSv1.3",
+      "verifiedPeerCertSHA256": null
+    },
+    {
+      "op": "B-login-alpha",
+      "layer": "tls",
+      "decision": "handshake-accepted",
+      "tlsVersion": "TLSv1.3",
+      "verifiedPeerCertSHA256": "euqtdpW_XvMzjOeQ5dVz80Pg5Dt8VNOUz26D9oawwfQ"
+    },
+    {
+      "op": "B-login-beta",
+      "layer": "tls",
+      "decision": "handshake-accepted",
+      "tlsVersion": "TLSv1.3",
+      "verifiedPeerCertSHA256": "ImFgDvj4CH1uqucLMUL-UfrlhW2T8sD-3CyZiwjhovc"
+    }
+  ],
+  "protocolChecks": [
+    {
+      "case": "id-token-valid",
+      "expected": "accepted",
+      "observed": "accepted"
+    },
+    {
+      "case": "id-token-issuer",
+      "expected": "invalid-signed-token",
+      "observed": "invalid-signed-token"
+    },
+    {
+      "case": "id-token-audience",
+      "expected": "invalid-signed-token",
+      "observed": "invalid-signed-token"
+    },
+    {
+      "case": "id-token-type",
+      "expected": "token-type",
+      "observed": "token-type"
+    },
+    {
+      "case": "id-token-signature",
+      "expected": "invalid-signed-token",
+      "observed": "invalid-signed-token"
+    },
+    {
+      "case": "id-token-nonce",
+      "expected": "oidc-login",
+      "observed": "oidc-login"
+    },
+    {
+      "case": "id-token-subject",
+      "expected": "oidc-login",
+      "observed": "oidc-login"
+    },
+    {
+      "case": "id-token-mfa",
+      "expected": "oidc-mfa",
+      "observed": "oidc-mfa"
+    },
+    {
+      "case": "dpop-valid",
+      "expected": "accepted",
+      "observed": "accepted"
+    },
+    {
+      "case": "dpop-method",
+      "expected": "dpop-target",
+      "observed": "dpop-target"
+    },
+    {
+      "case": "dpop-uri",
+      "expected": "dpop-target",
+      "observed": "dpop-target"
+    },
+    {
+      "case": "dpop-token-hash",
+      "expected": "dpop-token-hash",
+      "observed": "dpop-token-hash"
+    },
+    {
+      "case": "dpop-freshness",
+      "expected": "dpop-time",
+      "observed": "dpop-time"
+    },
+    {
+      "case": "dpop-duplicate-id",
+      "expected": "duplicate-proof",
+      "observed": "duplicate-proof"
+    },
+    {
+      "case": "dpop-signature",
+      "expected": "dpop-signature-or-format",
+      "observed": "dpop-signature-or-format"
+    },
+    {
+      "case": "dpop-type",
+      "expected": "dpop-header",
+      "observed": "dpop-header"
+    }
+  ],
+  "finished": "2026-12-01T14:00:44.377056+00:00"
+}

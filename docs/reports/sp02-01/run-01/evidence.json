@@ -1,0 +1,763 @@
+{
+  "story": "SP02-01",
+  "startedAt": "2026-11-30T16:52:46.934Z",
+  "os": [
+    "win32",
+    "10.0.26100",
+    "x64"
+  ],
+  "node": "v22.6.0",
+  "nodeOpenSSL": "3.0.13+quic",
+  "python": "3.12.10 48.0.0",
+  "answerSha256": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4",
+  "vectorDigests": {
+    "A-L-complete.json": "47d28bb253b8c20a36eec1ddb3750db03fab98104be86896dd10177b13ef640b",
+    "A-L-daily.json": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+    "A-L-rotated.json": "d9079ce9388db1af145e33e0f3524cbf4a29db3e7ae17e2c4504d23fa97ba649",
+    "A-S1-complete.json": "e92b32d844ecefa5f7a3c9c8983419ab6e00416f21d5616471ed7e9e76806874",
+    "A-S1-daily.json": "52d2dcc95c808891358d17b2ab487c05d686df1a36edab3095fd7f9ac03f287a",
+    "B-L-complete.json": "2fc25004d782c0335fb8f979a34b437d8fb70797644b0a7e67dd207c8caeaa2b",
+    "B-L-daily.json": "4c004795f7cb9d17a540cb6e045a725de2d00f0c2b11b26757cc9605024f244e",
+    "B-L-rotated.json": "e0bccce56ad1d367d8a873a6b048cea47624132549d2d62ea4dd822b1b07ac50",
+    "B-S1-complete.json": "080ee7fafe254bf08e5814aa347de6645456f543b432d03557c345ceb8c96f4e",
+    "B-S1-daily.json": "b25e543d37b3368019e47ca035190cb29a9226e9dbf676f57821113bf6acbe74"
+  },
+  "observations": [
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "device-a-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "device-b-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "backend-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "backup-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "pre-code-verifier-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "session-key-substituted-for-material",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "independent-read",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "unknown-version",
+      "result": "unsupported-format",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "wrong-object-purpose",
+      "result": "unexpected-purpose-or-object",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "relabelled-record-as-attachment",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "damaged-attachment-tag",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "unexpected-vault",
+      "result": "wrong-context",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "unrecognized-kdf-cost",
+      "result": "unsupported-kdf",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "daily-only-plus-password-no-device",
+      "result": "missing-local-material",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "daily-only-clean-recovery",
+      "result": "no-recovery-envelope",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "daily-only-wrong-master-with-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "complete-correct-master-clean-device",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "S1",
+      "test": "complete-wrong-master-clean-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-a-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-b-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "backend-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "backup-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "pre-code-verifier-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "session-key-substituted-for-material",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "independent-read",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "unknown-version",
+      "result": "unsupported-format",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "wrong-object-purpose",
+      "result": "unexpected-purpose-or-object",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "relabelled-record-as-attachment",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "damaged-attachment-tag",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "unexpected-vault",
+      "result": "wrong-context",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "unrecognized-kdf-cost",
+      "result": "unsupported-kdf",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "daily-only-plus-password-no-device",
+      "result": "missing-local-material",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "daily-only-clean-recovery",
+      "result": "no-recovery-envelope",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "daily-only-wrong-master-with-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "complete-correct-master-clean-device",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC03",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "complete-wrong-master-clean-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-a-old-material-after-rotation",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-a-current-material-after-rotation",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-b-old-material-after-rotation",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "A",
+      "snapshot": "L",
+      "test": "device-b-current-material-after-rotation",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "device-a-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "device-b-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "A-material-for-B-envelope",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "backend-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "backup-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "pre-code-verifier-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "session-key-substituted-for-material",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "independent-read",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "unknown-version",
+      "result": "unsupported-format",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "wrong-object-purpose",
+      "result": "unexpected-purpose-or-object",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "relabelled-record-as-attachment",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "damaged-attachment-tag",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "unexpected-vault",
+      "result": "wrong-context",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "unrecognized-kdf-cost",
+      "result": "unsupported-kdf",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "daily-only-plus-password-no-device",
+      "result": "missing-local-material",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "daily-only-clean-recovery",
+      "result": "no-recovery-envelope",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "daily-only-wrong-master-with-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "complete-correct-master-clean-device",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "0af050dbfad70f61b756e32903e52a7b61bdbd5a3a296926dc2e3203c4e1e98f",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 1
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "S1",
+      "test": "complete-wrong-master-clean-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-a-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-b-own-material",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "A-material-for-B-envelope",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "backend-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "backup-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "pre-code-verifier-without-master-input",
+      "result": "missing-master-input",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "session-key-substituted-for-material",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "independent-read",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "unknown-version",
+      "result": "unsupported-format",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "wrong-object-purpose",
+      "result": "unexpected-purpose-or-object",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "relabelled-record-as-attachment",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "damaged-attachment-tag",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "unexpected-vault",
+      "result": "wrong-context",
+      "delivered": 0
+    },
+    {
+      "ac": "AC02",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "unrecognized-kdf-cost",
+      "result": "unsupported-kdf",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "daily-only-plus-password-no-device",
+      "result": "missing-local-material",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "daily-only-clean-recovery",
+      "result": "no-recovery-envelope",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "daily-only-wrong-master-with-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "complete-correct-master-clean-device",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC03",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "complete-wrong-master-clean-device",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-a-old-material-after-rotation",
+      "result": "authentication-failed",
+      "delivered": 0
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-a-current-material-after-rotation",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-b-old-material-after-rotation",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    },
+    {
+      "ac": "AC01",
+      "candidate": "B",
+      "snapshot": "L",
+      "test": "device-b-current-material-after-rotation",
+      "result": "accepted",
+      "delivered": 1,
+      "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+      "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+      "p3Revision": 2
+    }
+  ],
+  "distinctNonceContexts": 20,
+  "deviceCapabilities": {
+    "sourceSignatureVerified": true,
+    "otherDeviceAcceptedSignature": false,
+    "backendCouldSignWithPublicKey": false,
+    "intendedRecipientMatchedMarker": true,
+    "otherRecipientCouldOpen": false,
+    "signingKeyCouldPerformAgreement": false,
+    "sample": "fresh-memory-only",
+    "testedPayload": "synthetic 32-byte handoff marker"
+  },
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  },
+  "finishedAt": "2026-11-30T16:52:53.438Z"
+}
