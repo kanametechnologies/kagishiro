@@ -1,0 +1,4849 @@
+{
+  "story": "SP03-INT",
+  "startedUTC": "2026-12-01T15:36:45.148Z",
+  "platform": "10.0.26100",
+  "node": "v22.6.0",
+  "sourceSha256LF": {
+    "clients/shared/browser-envelope-lab/session.mjs": "ec8f71a052217d552e55bde9569148621128166c5777a34cf64ff65e77066b9d",
+    "clients/shared/first-enrollment-lab/build.py": "4ac96f384b05715a7e3f0afa64715c574b41158769a0835c8f735014582f4bf5",
+    "clients/shared/first-enrollment-lab/client.js": "4c1d15bdd652e0d91a34f3a2c5f29ddf288b4377810941c73b23d45ba860b2fc",
+    "clients/shared/first-enrollment-lab/index.html": "e1585b274b5418febcafaa21852a2f75ff284f74308889ec0d47c26d9454e6a3",
+    "clients/shared/first-enrollment-lab/session.mjs": "d12ec42224d45ca83fe0bd3e23b505eb02e43c0458ccfe235c5b1d1711f5fd70",
+    "clients/shared/first-enrollment-lab/smoke.mjs": "69906202ef0a3fb0ff98f371eb1f85d0d6222837682143ae5813195be8fd91a6",
+    "clients/shared/first-enrollment-lab/vault.js": "af69424bcd7cf22cc9c6dd682b80157ac09c2b6e473ae29a5ee7ab30151ea965",
+    "clients/shared/local-transport/page.js": "16d10dff465f6bf889c11ddd7bbe0e915a21a7c394cf5a971029c2189134c369",
+    "clients/shared/local-transport/transport.mjs": "4ea3a27472edccaf6cd4b9d27c1a0d5ad18d81cfbde0c2d3aeb139d40f8734e4",
+    "core/auth/device-proof-lab/device_stack.py": "783c5a287e953e2d9ca8641eabd13084b25525abed407a3953215590908691a9",
+    "core/auth/device-proof-lab/local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "core/enrollment/approval-lab/approval.py": "c246d506905fd31d57c7ca4e5b93c8e564880dfe303c4e6dcd307e92d0705cd2",
+    "core/enrollment/approval-lab/exercise.py": "05a2abe79255da59124f535c2f1c1856ce65e984b7d606435b756cc491f62d28",
+    "core/enrollment/browser-stack-lab/enrollment-routes.json": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446",
+    "core/enrollment/browser-stack-lab/serve.py": "a1d4801cd7580d7af780e1360206cf43eb3e4906c81aefc4d4f572a5aef81e72",
+    "core/enrollment/browser-stack-lab/stack.py": "0fa5005efd90e1bc1381d15adc3dc33a8e7de4f2e7c5033d8596354ff5c186e4",
+    "core/enrollment/commit-lab/enrollment.py": "de7ef09dbf411c27002970811455ee3a984d99a79809914c05c11191a6a96996",
+    "core/enrollment/retry-lab/verify_retries.py": "d2dd5e09de53b72a417552981f4aad416af842f8a0058fe92a5a48ace5729238",
+    "core/infra/local/ingress-lab/local_ingress.py": "badd03a2e5bf3e6ee2a59f44a24558b3a426e29fbe9c9741957e83a51608927e",
+    "core/infra/local/ingress-lab/stack.json": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+    "docs/stories/sprint-03/sp03-int.md": "ea8fda67e2deb955fa87d018bdf6827d49859e220a20cf50267045496072e8fd",
+    "test-fixtures/vault-history/review/answers.json": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4",
+    "tools/local-stack-process.mjs": "821494f5b1fface12da71d9f3dcac00027f77fecb942795acf0c9f8acee7785a",
+    "tools/sprint-03-integration/run.mjs": "5d68696851185ce60a8b71db60ff956324f6e449103503d1d6f4c09a8ad75a1f"
+  },
+  "upstream": {
+    "story": "SP02-INT",
+    "file": "comparison.json",
+    "sha256": "2d90d51c264be91bf8e11fcab8360a082a596900cfb1b3160105804e51b89e45"
+  },
+  "browsers": [
+    {
+      "browser": {
+        "browser": "chrome",
+        "version": "Chrome/158.0.8127.89",
+        "originScheme": "chrome-extension:",
+        "packageVersion": "0.3.0",
+        "packageSha256": "ff582e284420dc74f09170f3c2227f7833d5ace155740097060972ba92121479",
+        "install": "Extensions.loadUnpacked",
+        "isolatedProfile": true
+      },
+      "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "configuration": {
+        "profile": "rest-waf",
+        "mode": "A",
+        "ownerCidr": "127.0.0.1/32",
+        "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+        "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+        "deviceVerifier": "DPoP",
+        "networkOpen": true,
+        "routes": {
+          "gateway": [
+            "POST /token",
+            "GET /item",
+            "POST /enroll/challenge",
+            "POST /enroll/commit",
+            "POST /enroll/result"
+          ],
+          "backend": [
+            "POST /deliver"
+          ]
+        },
+        "listeners": {
+          "backend": {
+            "host": "127.0.0.1",
+            "port": 61776,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          },
+          "gateway": {
+            "host": "127.0.0.1",
+            "port": 61777,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          }
+        },
+        "enrollmentOverlaySha256": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446"
+      },
+      "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+      "otherKeyJkt": "hdJAFvVk4rD16S8kseMmR6SHj3rF10Lnxp8x8AKn0jM",
+      "request": "4ce311c443b2cfeedc310d4a",
+      "trust": {
+        "descriptor": {
+          "deployment": "deploy-fixture",
+          "portal": "https://127.0.0.1:61778",
+          "gateway": "https://127.0.0.1:61777",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "XXV17u7CCl9-LTwqCWzJ-_PiCXukbumaNrJSr4OO0Go",
+        "peer": {
+          "origin": "https://127.0.0.1:61778",
+          "tls": "TLSv1.3",
+          "leafSha256": "87793463aab91b1f42f4872a5ef7a1da17ac649d29857987f2cf4f2d26fe62eb",
+          "protocol": "kagishiro-enroll-v1",
+          "verifiedIdentity": "XXV17u7CCl9-LTwqCWzJ-_PiCXukbumaNrJSr4OO0Go"
+        }
+      },
+      "approved": {
+        "request": "4ce311c443b2cfeedc310d4a",
+        "deployment": "deploy-fixture",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796139507,
+        "candidate": "A",
+        "device": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+        "approvedAt": 1796139417
+      },
+      "commit": {
+        "status": 0,
+        "body": null,
+        "received": 0,
+        "connectionClosed": true
+      },
+      "lookup": {
+        "result": "2a0490a6cb19855307bfec3cfb327c85",
+        "vault": "vault-fixture",
+        "key_version": 1
+      },
+      "afterCommit": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "2a0490a6cb19855307bfec3cfb327c85",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "4ce311c443b2cfeedc310d4a",
+            "committed": 1796139418,
+            "state": "consumed",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea"
+          }
+        ]
+      },
+      "originalCiphertextSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+      "wrongPasswordUnlocked": false,
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "label": "authorized",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 0
+            },
+            "after": {
+              "count": 1
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-network",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "gateway",
+              "network-admission"
+            ]
+          ],
+          "denial": "network-admission"
+        },
+        {
+          "label": "network-restored",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 1
+            },
+            "after": {
+              "count": 2
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-session",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "expired-session"
+            ]
+          ],
+          "denial": "expired-session"
+        },
+        {
+          "label": "session-restored",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 2
+            },
+            "after": {
+              "count": 3
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-proof",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "missing-device-proof"
+            ]
+          ],
+          "denial": "missing-device-proof"
+        },
+        {
+          "label": "proof-restored",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 3
+            },
+            "after": {
+              "count": 4
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "locked",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "locked",
+            "delivered": 0,
+            "before": {
+              "count": 4
+            },
+            "after": {
+              "count": 4
+            }
+          }
+        },
+        {
+          "label": "restored",
+          "operation": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "EC:1C:BD:5B:60:AE:C1:C0:42:9C:AF:F3:EC:D4:EB:FC:05:AB:BC:8B:3D:71:29:B1:D0:45:1F:C1:D9:28:C7:9B"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 4
+            },
+            "after": {
+              "count": 5
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        }
+      ],
+      "audit": {
+        "state": {
+          "counts": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "linked": [
+            {
+              "result": "2a0490a6cb19855307bfec3cfb327c85",
+              "issuer": "https://idp.fixture.invalid",
+              "subject": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "vault": "vault-fixture",
+              "key_version": 1,
+              "request": "4ce311c443b2cfeedc310d4a",
+              "committed": 1796139418,
+              "state": "consumed",
+              "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+              "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea"
+            }
+          ]
+        },
+        "events": [
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/trust",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/identity",
+            "fields": [
+              "challenge"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/login/start",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/login/finish",
+            "fields": [
+              "identity",
+              "nonce"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/reserve",
+            "fields": [
+              "intendedKey",
+              "intendedKey.crv",
+              "intendedKey.kty",
+              "intendedKey.x",
+              "intendedKey.y"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/challenge",
+            "fields": [
+              "request"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "deployment-verified",
+            "device": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "protocol": "kagishiro-enroll-v1"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/device",
+            "fields": [
+              "key",
+              "key.crv",
+              "key.kty",
+              "key.x",
+              "key.y",
+              "proof",
+              "request"
+            ],
+            "headers": [
+              "connection",
+              "content-length",
+              "content-type",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/review",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/approve",
+            "fields": [
+              "observedKey",
+              "observedRequest",
+              "request"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "approved-key-bound-to-store",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "request": "4ce311c443b2cfeedc310d4a",
+            "owner": "owner-fixture",
+            "issuer": "https://idp.fixture.invalid",
+            "verifiedMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/commit",
+            "fields": [
+              "challenge",
+              "envelope",
+              "envelope.candidate",
+              "envelope.daily",
+              "envelope.daily.owner",
+              "envelope.daily.owner.ciphertext",
+              "envelope.daily.owner.id",
+              "envelope.daily.owner.nonce",
+              "envelope.daily.owner.purpose",
+              "envelope.daily.owner.revision",
+              "envelope.daily.owner.tag",
+              "envelope.deployment",
+              "envelope.format",
+              "envelope.kdf",
+              "envelope.kdf.N",
+              "envelope.kdf.name",
+              "envelope.kdf.p",
+              "envelope.kdf.r",
+              "envelope.kdf.salt",
+              "envelope.objects",
+              "envelope.objects.attachment",
+              "envelope.objects.attachment.ciphertext",
+              "envelope.objects.attachment.id",
+              "envelope.objects.attachment.nonce",
+              "envelope.objects.attachment.purpose",
+              "envelope.objects.attachment.revision",
+              "envelope.objects.attachment.tag",
+              "envelope.objects.record",
+              "envelope.objects.record.ciphertext",
+              "envelope.objects.record.id",
+              "envelope.objects.record.nonce",
+              "envelope.objects.record.purpose",
+              "envelope.objects.record.revision",
+              "envelope.objects.record.tag",
+              "envelope.owner",
+              "envelope.snapshot",
+              "envelope.suite",
+              "envelope.vault",
+              "envelope.vaultGeneration",
+              "envelope.version",
+              "request",
+              "signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/commit",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.envelope",
+              "request.envelope.candidate",
+              "request.envelope.daily",
+              "request.envelope.daily.owner",
+              "request.envelope.daily.owner.ciphertext",
+              "request.envelope.daily.owner.id",
+              "request.envelope.daily.owner.nonce",
+              "request.envelope.daily.owner.purpose",
+              "request.envelope.daily.owner.revision",
+              "request.envelope.daily.owner.tag",
+              "request.envelope.deployment",
+              "request.envelope.format",
+              "request.envelope.kdf",
+              "request.envelope.kdf.N",
+              "request.envelope.kdf.name",
+              "request.envelope.kdf.p",
+              "request.envelope.kdf.r",
+              "request.envelope.kdf.salt",
+              "request.envelope.objects",
+              "request.envelope.objects.attachment",
+              "request.envelope.objects.attachment.ciphertext",
+              "request.envelope.objects.attachment.id",
+              "request.envelope.objects.attachment.nonce",
+              "request.envelope.objects.attachment.purpose",
+              "request.envelope.objects.attachment.revision",
+              "request.envelope.objects.attachment.tag",
+              "request.envelope.objects.record",
+              "request.envelope.objects.record.ciphertext",
+              "request.envelope.objects.record.id",
+              "request.envelope.objects.record.nonce",
+              "request.envelope.objects.record.purpose",
+              "request.envelope.objects.record.revision",
+              "request.envelope.objects.record.tag",
+              "request.envelope.owner",
+              "request.envelope.snapshot",
+              "request.envelope.suite",
+              "request.envelope.vault",
+              "request.envelope.vaultGeneration",
+              "request.envelope.version",
+              "request.request",
+              "request.signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "storage",
+            "decision": "first-device-committed",
+            "result": "2a0490a6cb19855307bfec3cfb327c85",
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "portal",
+            "decision": "connection-closed-before-commit-response"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/result",
+            "fields": [
+              "challenge",
+              "digest",
+              "request",
+              "signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/result",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.digest",
+              "request.request",
+              "request.signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "storage",
+            "decision": "original-result-returned",
+            "result": "2a0490a6cb19855307bfec3cfb327c85",
+            "vault": "vault-fixture",
+            "key_version": 1
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "issuer",
+            "decision": "portal-session-bound-to-committed-device",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "result": "2a0490a6cb19855307bfec3cfb327c85",
+            "owner": "owner-fixture"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "token-request",
+            "fields": [
+              "grant"
+            ],
+            "headers": [
+              "connection",
+              "content-length",
+              "content-type",
+              "dpop",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "bytes": 873,
+            "envelopeSha256": "53faf7c46f9a7500b93ed643e25780ec482c2cedfaf73375c2bc7656de4c0aea",
+            "version": 2
+          }
+        ],
+        "portalEvents": [
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/trust",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "portal",
+            "path": "/identity",
+            "fields": [
+              "challenge"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "portal",
+            "path": "/login/start",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "portal",
+            "path": "/login/finish",
+            "fields": [
+              "identity",
+              "nonce"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/reserve",
+            "fields": [
+              "intendedKey",
+              "intendedKey.crv",
+              "intendedKey.kty",
+              "intendedKey.x",
+              "intendedKey.y"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "portal",
+            "path": "/challenge",
+            "fields": [
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "portal",
+            "path": "/device",
+            "fields": [
+              "key",
+              "key.crv",
+              "key.kty",
+              "key.x",
+              "key.y",
+              "proof",
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/review",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/approve",
+            "fields": [
+              "observedKey",
+              "observedRequest",
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/commit",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.envelope",
+              "request.envelope.candidate",
+              "request.envelope.daily",
+              "request.envelope.daily.owner",
+              "request.envelope.daily.owner.ciphertext",
+              "request.envelope.daily.owner.id",
+              "request.envelope.daily.owner.nonce",
+              "request.envelope.daily.owner.purpose",
+              "request.envelope.daily.owner.revision",
+              "request.envelope.daily.owner.tag",
+              "request.envelope.deployment",
+              "request.envelope.format",
+              "request.envelope.kdf",
+              "request.envelope.kdf.N",
+              "request.envelope.kdf.name",
+              "request.envelope.kdf.p",
+              "request.envelope.kdf.r",
+              "request.envelope.kdf.salt",
+              "request.envelope.objects",
+              "request.envelope.objects.attachment",
+              "request.envelope.objects.attachment.ciphertext",
+              "request.envelope.objects.attachment.id",
+              "request.envelope.objects.attachment.nonce",
+              "request.envelope.objects.attachment.purpose",
+              "request.envelope.objects.attachment.revision",
+              "request.envelope.objects.attachment.tag",
+              "request.envelope.objects.record",
+              "request.envelope.objects.record.ciphertext",
+              "request.envelope.objects.record.id",
+              "request.envelope.objects.record.nonce",
+              "request.envelope.objects.record.purpose",
+              "request.envelope.objects.record.revision",
+              "request.envelope.objects.record.tag",
+              "request.envelope.owner",
+              "request.envelope.snapshot",
+              "request.envelope.suite",
+              "request.envelope.vault",
+              "request.envelope.vaultGeneration",
+              "request.envelope.version",
+              "request.request",
+              "request.signature"
+            ],
+            "status": null,
+            "result": "closed-without-reply"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/result",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.digest",
+              "request.request",
+              "request.signature"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          }
+        ],
+        "portalAuthorityDecisions": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          }
+        ],
+        "deviceEvents": [
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/commit"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "upstream-reply-lost"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/result"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-enroll",
+            "layer": "issuer",
+            "decision": "issued",
+            "candidate": "A",
+            "scheme": "DPoP",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "idTokenAudience": "kagishiro:synthetic-client",
+            "accessTokenAudience": "kagishiro:synthetic-api",
+            "proofOrigin": "token-endpoint-dpop",
+            "oidcMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-authorized",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-network",
+            "layer": "gateway",
+            "decision": "network-admission",
+            "peer": "127.0.0.1"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-network-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-session",
+            "layer": "gateway",
+            "decision": "expired-session"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-session-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-no-proof",
+            "layer": "gateway",
+            "decision": "missing-device-proof"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-proof-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-locked",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "5i-6aAPq83m5Q6Sx-3iDVpwWPQqazolJtzyZR910muo",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "chrome-46b532cd-90fd-4a53-ae34-855776e8fc31-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          }
+        ],
+        "fields": {
+          "management": [
+            "accept-encoding",
+            "content-length",
+            "content-type",
+            "cookie",
+            "handoff",
+            "host",
+            "intendedKey",
+            "intendedKey.crv",
+            "intendedKey.kty",
+            "intendedKey.x",
+            "intendedKey.y",
+            "observedKey",
+            "observedRequest",
+            "origin",
+            "request",
+            "request.action",
+            "request.challenge",
+            "request.digest",
+            "request.envelope",
+            "request.envelope.candidate",
+            "request.envelope.daily",
+            "request.envelope.daily.owner",
+            "request.envelope.daily.owner.ciphertext",
+            "request.envelope.daily.owner.id",
+            "request.envelope.daily.owner.nonce",
+            "request.envelope.daily.owner.purpose",
+            "request.envelope.daily.owner.revision",
+            "request.envelope.daily.owner.tag",
+            "request.envelope.deployment",
+            "request.envelope.format",
+            "request.envelope.kdf",
+            "request.envelope.kdf.N",
+            "request.envelope.kdf.name",
+            "request.envelope.kdf.p",
+            "request.envelope.kdf.r",
+            "request.envelope.kdf.salt",
+            "request.envelope.objects",
+            "request.envelope.objects.attachment",
+            "request.envelope.objects.attachment.ciphertext",
+            "request.envelope.objects.attachment.id",
+            "request.envelope.objects.attachment.nonce",
+            "request.envelope.objects.attachment.purpose",
+            "request.envelope.objects.attachment.revision",
+            "request.envelope.objects.attachment.tag",
+            "request.envelope.objects.record",
+            "request.envelope.objects.record.ciphertext",
+            "request.envelope.objects.record.id",
+            "request.envelope.objects.record.nonce",
+            "request.envelope.objects.record.purpose",
+            "request.envelope.objects.record.revision",
+            "request.envelope.objects.record.tag",
+            "request.envelope.owner",
+            "request.envelope.snapshot",
+            "request.envelope.suite",
+            "request.envelope.vault",
+            "request.envelope.vaultGeneration",
+            "request.envelope.version",
+            "request.request",
+            "request.signature",
+            "x-lab-run"
+          ],
+          "portal": [
+            "accept-encoding",
+            "challenge",
+            "connection",
+            "content-length",
+            "content-type",
+            "host",
+            "identity",
+            "key",
+            "key.crv",
+            "key.kty",
+            "key.x",
+            "key.y",
+            "nonce",
+            "origin",
+            "proof",
+            "request",
+            "x-lab-run"
+          ],
+          "gateway": [
+            "accept-encoding",
+            "action",
+            "authorization",
+            "challenge",
+            "connection",
+            "content-length",
+            "content-type",
+            "digest",
+            "dpop",
+            "envelope",
+            "envelope.candidate",
+            "envelope.daily",
+            "envelope.daily.owner",
+            "envelope.daily.owner.ciphertext",
+            "envelope.daily.owner.id",
+            "envelope.daily.owner.nonce",
+            "envelope.daily.owner.purpose",
+            "envelope.daily.owner.revision",
+            "envelope.daily.owner.tag",
+            "envelope.deployment",
+            "envelope.format",
+            "envelope.kdf",
+            "envelope.kdf.N",
+            "envelope.kdf.name",
+            "envelope.kdf.p",
+            "envelope.kdf.r",
+            "envelope.kdf.salt",
+            "envelope.objects",
+            "envelope.objects.attachment",
+            "envelope.objects.attachment.ciphertext",
+            "envelope.objects.attachment.id",
+            "envelope.objects.attachment.nonce",
+            "envelope.objects.attachment.purpose",
+            "envelope.objects.attachment.revision",
+            "envelope.objects.attachment.tag",
+            "envelope.objects.record",
+            "envelope.objects.record.ciphertext",
+            "envelope.objects.record.id",
+            "envelope.objects.record.nonce",
+            "envelope.objects.record.purpose",
+            "envelope.objects.record.revision",
+            "envelope.objects.record.tag",
+            "envelope.owner",
+            "envelope.snapshot",
+            "envelope.suite",
+            "envelope.vault",
+            "envelope.vaultGeneration",
+            "envelope.version",
+            "grant",
+            "host",
+            "request",
+            "signature",
+            "x-lab-run",
+            "x-vault-nonce",
+            "x-vault-proof"
+          ],
+          "backend": [
+            "handoff",
+            "nonce",
+            "proof",
+            "token"
+          ]
+        },
+        "runtime": {
+          "profile": "rest-waf",
+          "mode": "A",
+          "ownerCidr": "127.0.0.1/32",
+          "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+          "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+          "deviceVerifier": "DPoP",
+          "networkOpen": true,
+          "routes": {
+            "gateway": [
+              "POST /token",
+              "GET /item",
+              "POST /enroll/challenge",
+              "POST /enroll/commit",
+              "POST /enroll/result"
+            ],
+            "backend": [
+              "POST /deliver"
+            ]
+          },
+          "listeners": {
+            "backend": {
+              "host": "127.0.0.1",
+              "port": 61776,
+              "minimumTls": "TLSv1_2",
+              "verifyMode": "CERT_OPTIONAL"
+            },
+            "gateway": {
+              "host": "127.0.0.1",
+              "port": 61777,
+              "minimumTls": "TLSv1_2",
+              "verifyMode": "CERT_OPTIONAL"
+            }
+          },
+          "enrollmentOverlaySha256": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446"
+        }
+      }
+    },
+    {
+      "browser": {
+        "browser": "firefox",
+        "version": "160.0",
+        "originScheme": "moz-extension:",
+        "packageVersion": "0.3.0",
+        "packageSha256": "504358f6b041a1c93c2fe2c91f72184baa061aefac4a7c6b8027c30b464a1a84",
+        "install": "BiDi webExtension.install (temporary)",
+        "isolatedProfile": true
+      },
+      "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "configuration": {
+        "profile": "rest-waf",
+        "mode": "A",
+        "ownerCidr": "127.0.0.1/32",
+        "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+        "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+        "deviceVerifier": "DPoP",
+        "networkOpen": true,
+        "routes": {
+          "gateway": [
+            "POST /token",
+            "GET /item",
+            "POST /enroll/challenge",
+            "POST /enroll/commit",
+            "POST /enroll/result"
+          ],
+          "backend": [
+            "POST /deliver"
+          ]
+        },
+        "listeners": {
+          "backend": {
+            "host": "127.0.0.1",
+            "port": 51287,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          },
+          "gateway": {
+            "host": "127.0.0.1",
+            "port": 51288,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          }
+        },
+        "enrollmentOverlaySha256": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446"
+      },
+      "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+      "otherKeyJkt": "TuMrl_AO-SpiR8GCq_9lqsvDBlediJmYJu3xhb_OLeQ",
+      "request": "2fdaa8e5f5e558dfc472e2cf",
+      "trust": {
+        "descriptor": {
+          "deployment": "deploy-fixture",
+          "portal": "https://127.0.0.1:51289",
+          "gateway": "https://127.0.0.1:51288",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "WdN-HI7PAHz2ovMfBHPNijZRYBo_0ltqyCtCqGRarXM",
+        "peer": {
+          "origin": "https://127.0.0.1:51289",
+          "tls": "TLSv1.3",
+          "leafSha256": "6c8c7a3074a1197f752ee0764106885518cbb2e8e474cab7eea2f65bbad1cff6",
+          "protocol": "kagishiro-enroll-v1",
+          "verifiedIdentity": "WdN-HI7PAHz2ovMfBHPNijZRYBo_0ltqyCtCqGRarXM"
+        }
+      },
+      "approved": {
+        "request": "2fdaa8e5f5e558dfc472e2cf",
+        "deployment": "deploy-fixture",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796139541,
+        "candidate": "A",
+        "device": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+        "approvedAt": 1796139451
+      },
+      "commit": {
+        "status": 0,
+        "body": null,
+        "received": 0,
+        "connectionClosed": true
+      },
+      "lookup": {
+        "result": "377e014959c7e14784ad691da4ba9694",
+        "vault": "vault-fixture",
+        "key_version": 1
+      },
+      "afterCommit": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "377e014959c7e14784ad691da4ba9694",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "2fdaa8e5f5e558dfc472e2cf",
+            "committed": 1796139452,
+            "state": "consumed",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799"
+          }
+        ]
+      },
+      "originalCiphertextSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+      "wrongPasswordUnlocked": false,
+      "expectedItem": {
+        "id": "P3",
+        "revision": 2,
+        "attachmentId": "att-01",
+        "attachmentLength": 12,
+        "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+        "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+        "title": "旅途入口",
+        "username": "丙"
+      },
+      "observations": [
+        {
+          "label": "authorized",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 0
+            },
+            "after": {
+              "count": 1
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-network",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "gateway",
+              "network-admission"
+            ]
+          ],
+          "denial": "network-admission"
+        },
+        {
+          "label": "network-restored",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 1
+            },
+            "after": {
+              "count": 2
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-session",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "expired-session"
+            ]
+          ],
+          "denial": "expired-session"
+        },
+        {
+          "label": "session-restored",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 2
+            },
+            "after": {
+              "count": 3
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "no-proof",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+          "http": 403,
+          "ciphertextReceived": 0,
+          "backendDeliveries": 0,
+          "storageReads": 0,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "missing-device-proof"
+            ]
+          ],
+          "denial": "missing-device-proof"
+        },
+        {
+          "label": "proof-restored",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 3
+            },
+            "after": {
+              "count": 4
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        },
+        {
+          "label": "locked",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "locked",
+            "delivered": 0,
+            "before": {
+              "count": 4
+            },
+            "after": {
+              "count": 4
+            }
+          }
+        },
+        {
+          "label": "restored",
+          "operation": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+          "http": 200,
+          "ciphertextReceived": 1,
+          "backendDeliveries": 1,
+          "storageReads": 1,
+          "requestSent": true,
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "leafSha256": "0F:F7:35:30:B3:24:87:73:C2:C9:04:03:6C:2A:63:DD:77:17:8D:5E:4C:5A:3B:35:35:8B:7F:7C:FE:CB:AC:F1"
+          },
+          "stageDecisions": [
+            [
+              "gateway",
+              "verified-owner-handoff"
+            ],
+            [
+              "tls",
+              "handshake-accepted"
+            ],
+            [
+              "gateway",
+              "device-verified"
+            ],
+            [
+              "backend",
+              "ciphertext-delivered"
+            ]
+          ],
+          "receiver": {
+            "result": "accepted",
+            "delivered": 1,
+            "before": {
+              "count": 4
+            },
+            "after": {
+              "count": 5
+            },
+            "item": {
+              "id": "P3",
+              "revision": 2,
+              "attachmentId": "att-01",
+              "attachmentLength": 12,
+              "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+              "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+              "title": "旅途入口",
+              "username": "丙"
+            }
+          }
+        }
+      ],
+      "audit": {
+        "state": {
+          "counts": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "linked": [
+            {
+              "result": "377e014959c7e14784ad691da4ba9694",
+              "issuer": "https://idp.fixture.invalid",
+              "subject": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "vault": "vault-fixture",
+              "key_version": 1,
+              "request": "2fdaa8e5f5e558dfc472e2cf",
+              "committed": 1796139452,
+              "state": "consumed",
+              "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+              "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799"
+            }
+          ]
+        },
+        "events": [
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/trust",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/identity",
+            "fields": [
+              "challenge"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/login/start",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/login/finish",
+            "fields": [
+              "identity",
+              "nonce"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/reserve",
+            "fields": [
+              "intendedKey",
+              "intendedKey.crv",
+              "intendedKey.kty",
+              "intendedKey.x",
+              "intendedKey.y"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/challenge",
+            "fields": [
+              "request"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "deployment-verified",
+            "device": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "protocol": "kagishiro-enroll-v1"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "received",
+            "path": "/device",
+            "fields": [
+              "key",
+              "key.crv",
+              "key.kty",
+              "key.x",
+              "key.y",
+              "proof",
+              "request"
+            ],
+            "headers": [
+              "connection",
+              "content-length",
+              "content-type",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/review",
+            "fields": [],
+            "headers": [
+              "accept-encoding",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/approve",
+            "fields": [
+              "observedKey",
+              "observedRequest",
+              "request"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "content-type",
+              "cookie",
+              "host",
+              "origin"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "approved-key-bound-to-store",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "request": "2fdaa8e5f5e558dfc472e2cf",
+            "owner": "owner-fixture",
+            "issuer": "https://idp.fixture.invalid",
+            "verifiedMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/commit",
+            "fields": [
+              "challenge",
+              "envelope",
+              "envelope.candidate",
+              "envelope.daily",
+              "envelope.daily.owner",
+              "envelope.daily.owner.ciphertext",
+              "envelope.daily.owner.id",
+              "envelope.daily.owner.nonce",
+              "envelope.daily.owner.purpose",
+              "envelope.daily.owner.revision",
+              "envelope.daily.owner.tag",
+              "envelope.deployment",
+              "envelope.format",
+              "envelope.kdf",
+              "envelope.kdf.N",
+              "envelope.kdf.name",
+              "envelope.kdf.p",
+              "envelope.kdf.r",
+              "envelope.kdf.salt",
+              "envelope.objects",
+              "envelope.objects.attachment",
+              "envelope.objects.attachment.ciphertext",
+              "envelope.objects.attachment.id",
+              "envelope.objects.attachment.nonce",
+              "envelope.objects.attachment.purpose",
+              "envelope.objects.attachment.revision",
+              "envelope.objects.attachment.tag",
+              "envelope.objects.record",
+              "envelope.objects.record.ciphertext",
+              "envelope.objects.record.id",
+              "envelope.objects.record.nonce",
+              "envelope.objects.record.purpose",
+              "envelope.objects.record.revision",
+              "envelope.objects.record.tag",
+              "envelope.owner",
+              "envelope.snapshot",
+              "envelope.suite",
+              "envelope.vault",
+              "envelope.vaultGeneration",
+              "envelope.version",
+              "request",
+              "signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/commit",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.envelope",
+              "request.envelope.candidate",
+              "request.envelope.daily",
+              "request.envelope.daily.owner",
+              "request.envelope.daily.owner.ciphertext",
+              "request.envelope.daily.owner.id",
+              "request.envelope.daily.owner.nonce",
+              "request.envelope.daily.owner.purpose",
+              "request.envelope.daily.owner.revision",
+              "request.envelope.daily.owner.tag",
+              "request.envelope.deployment",
+              "request.envelope.format",
+              "request.envelope.kdf",
+              "request.envelope.kdf.N",
+              "request.envelope.kdf.name",
+              "request.envelope.kdf.p",
+              "request.envelope.kdf.r",
+              "request.envelope.kdf.salt",
+              "request.envelope.objects",
+              "request.envelope.objects.attachment",
+              "request.envelope.objects.attachment.ciphertext",
+              "request.envelope.objects.attachment.id",
+              "request.envelope.objects.attachment.nonce",
+              "request.envelope.objects.attachment.purpose",
+              "request.envelope.objects.attachment.revision",
+              "request.envelope.objects.attachment.tag",
+              "request.envelope.objects.record",
+              "request.envelope.objects.record.ciphertext",
+              "request.envelope.objects.record.id",
+              "request.envelope.objects.record.nonce",
+              "request.envelope.objects.record.purpose",
+              "request.envelope.objects.record.revision",
+              "request.envelope.objects.record.tag",
+              "request.envelope.owner",
+              "request.envelope.snapshot",
+              "request.envelope.suite",
+              "request.envelope.vault",
+              "request.envelope.vaultGeneration",
+              "request.envelope.version",
+              "request.request",
+              "request.signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "storage",
+            "decision": "first-device-committed",
+            "result": "377e014959c7e14784ad691da4ba9694",
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "portal",
+            "decision": "connection-closed-before-commit-response"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/result",
+            "fields": [
+              "challenge",
+              "digest",
+              "request",
+              "signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/result",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.digest",
+              "request.request",
+              "request.signature"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "storage",
+            "decision": "original-result-returned",
+            "result": "377e014959c7e14784ad691da4ba9694",
+            "vault": "vault-fixture",
+            "key_version": 1
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "issuer",
+            "decision": "portal-session-bound-to-committed-device",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "result": "377e014959c7e14784ad691da4ba9694",
+            "owner": "owner-fixture"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "token-request",
+            "fields": [
+              "grant"
+            ],
+            "headers": [
+              "connection",
+              "content-length",
+              "content-type",
+              "dpop",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "POST /enroll/challenge",
+            "fields": [
+              "action",
+              "digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "authorization",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "management",
+            "decision": "received",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "headers": [
+              "accept-encoding",
+              "content-length",
+              "host",
+              "x-lab-run"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "gateway",
+            "decision": "received",
+            "path": "read-request",
+            "fields": [],
+            "headers": [
+              "authorization",
+              "connection",
+              "dpop",
+              "host",
+              "x-lab-run",
+              "x-vault-nonce",
+              "x-vault-proof"
+            ]
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "backend",
+            "decision": "received",
+            "path": "handoff-received",
+            "fields": [
+              "handoff",
+              "nonce",
+              "proof",
+              "token"
+            ],
+            "headers": []
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "storage",
+            "decision": "authorized-vault-read",
+            "publicKeyJkt": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "bytes": 873,
+            "envelopeSha256": "66aad8279adaf6a0ca21675ec3ebb10b682fcd9ae42c436940224d8f2a0b4799",
+            "version": 2
+          }
+        ],
+        "portalEvents": [
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/trust",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "portal",
+            "path": "/identity",
+            "fields": [
+              "challenge"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "portal",
+            "path": "/login/start",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "portal",
+            "path": "/login/finish",
+            "fields": [
+              "identity",
+              "nonce"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/reserve",
+            "fields": [
+              "intendedKey",
+              "intendedKey.crv",
+              "intendedKey.kty",
+              "intendedKey.x",
+              "intendedKey.y"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "portal",
+            "path": "/challenge",
+            "fields": [
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "portal",
+            "path": "/device",
+            "fields": [
+              "key",
+              "key.crv",
+              "key.kty",
+              "key.x",
+              "key.y",
+              "proof",
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/review",
+            "fields": [],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/approve",
+            "fields": [
+              "observedKey",
+              "observedRequest",
+              "request"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/commit",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.envelope",
+              "request.envelope.candidate",
+              "request.envelope.daily",
+              "request.envelope.daily.owner",
+              "request.envelope.daily.owner.ciphertext",
+              "request.envelope.daily.owner.id",
+              "request.envelope.daily.owner.nonce",
+              "request.envelope.daily.owner.purpose",
+              "request.envelope.daily.owner.revision",
+              "request.envelope.daily.owner.tag",
+              "request.envelope.deployment",
+              "request.envelope.format",
+              "request.envelope.kdf",
+              "request.envelope.kdf.N",
+              "request.envelope.kdf.name",
+              "request.envelope.kdf.p",
+              "request.envelope.kdf.r",
+              "request.envelope.kdf.salt",
+              "request.envelope.objects",
+              "request.envelope.objects.attachment",
+              "request.envelope.objects.attachment.ciphertext",
+              "request.envelope.objects.attachment.id",
+              "request.envelope.objects.attachment.nonce",
+              "request.envelope.objects.attachment.purpose",
+              "request.envelope.objects.attachment.revision",
+              "request.envelope.objects.attachment.tag",
+              "request.envelope.objects.record",
+              "request.envelope.objects.record.ciphertext",
+              "request.envelope.objects.record.id",
+              "request.envelope.objects.record.nonce",
+              "request.envelope.objects.record.purpose",
+              "request.envelope.objects.record.revision",
+              "request.envelope.objects.record.tag",
+              "request.envelope.owner",
+              "request.envelope.snapshot",
+              "request.envelope.suite",
+              "request.envelope.vault",
+              "request.envelope.vaultGeneration",
+              "request.envelope.version",
+              "request.request",
+              "request.signature"
+            ],
+            "status": null,
+            "result": "closed-without-reply"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "listener": "management",
+            "path": "/internal/enroll/result",
+            "fields": [
+              "handoff",
+              "request",
+              "request.challenge",
+              "request.digest",
+              "request.request",
+              "request.signature"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "listener": "management",
+            "path": "/internal/enroll/challenge",
+            "fields": [
+              "handoff",
+              "request",
+              "request.action",
+              "request.digest"
+            ],
+            "status": 200,
+            "result": "accepted"
+          }
+        ],
+        "portalAuthorityDecisions": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          }
+        ],
+        "deviceEvents": [
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/commit"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "upstream-reply-lost"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/result"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-enroll",
+            "layer": "issuer",
+            "decision": "issued",
+            "candidate": "A",
+            "scheme": "DPoP",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "idTokenAudience": "kagishiro:synthetic-client",
+            "accessTokenAudience": "kagishiro:synthetic-api",
+            "proofOrigin": "token-endpoint-dpop",
+            "oidcMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-authorized",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-network",
+            "layer": "gateway",
+            "decision": "network-admission",
+            "peer": "127.0.0.1"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-network-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-session",
+            "layer": "gateway",
+            "decision": "expired-session"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-session-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-no-proof",
+            "layer": "gateway",
+            "decision": "missing-device-proof"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-proof-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-locked",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "gateway",
+            "decision": "verified-owner-handoff",
+            "route": "POST /enroll/challenge"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "tls",
+            "decision": "handshake-accepted",
+            "tlsVersion": "TLSv1.3",
+            "verifiedPeerCertSHA256": null
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "gateway",
+            "decision": "device-verified",
+            "candidate": "A",
+            "publicBinding": "sVhDrpnnW1d8iR_Hk9ixXhPlhN5xlP5rDan7p_vbiJc",
+            "proofOrigin": "verified-dpop"
+          },
+          {
+            "op": "firefox-183f5797-bd98-45ef-9d8d-b65f2543d29c-restored",
+            "layer": "backend",
+            "decision": "ciphertext-delivered",
+            "version": 2,
+            "candidate": "A",
+            "owner": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "objectId": "P3",
+            "gatewaySignature": true,
+            "currentSessionAndMfa": true
+          }
+        ],
+        "fields": {
+          "management": [
+            "accept-encoding",
+            "content-length",
+            "content-type",
+            "cookie",
+            "handoff",
+            "host",
+            "intendedKey",
+            "intendedKey.crv",
+            "intendedKey.kty",
+            "intendedKey.x",
+            "intendedKey.y",
+            "observedKey",
+            "observedRequest",
+            "origin",
+            "request",
+            "request.action",
+            "request.challenge",
+            "request.digest",
+            "request.envelope",
+            "request.envelope.candidate",
+            "request.envelope.daily",
+            "request.envelope.daily.owner",
+            "request.envelope.daily.owner.ciphertext",
+            "request.envelope.daily.owner.id",
+            "request.envelope.daily.owner.nonce",
+            "request.envelope.daily.owner.purpose",
+            "request.envelope.daily.owner.revision",
+            "request.envelope.daily.owner.tag",
+            "request.envelope.deployment",
+            "request.envelope.format",
+            "request.envelope.kdf",
+            "request.envelope.kdf.N",
+            "request.envelope.kdf.name",
+            "request.envelope.kdf.p",
+            "request.envelope.kdf.r",
+            "request.envelope.kdf.salt",
+            "request.envelope.objects",
+            "request.envelope.objects.attachment",
+            "request.envelope.objects.attachment.ciphertext",
+            "request.envelope.objects.attachment.id",
+            "request.envelope.objects.attachment.nonce",
+            "request.envelope.objects.attachment.purpose",
+            "request.envelope.objects.attachment.revision",
+            "request.envelope.objects.attachment.tag",
+            "request.envelope.objects.record",
+            "request.envelope.objects.record.ciphertext",
+            "request.envelope.objects.record.id",
+            "request.envelope.objects.record.nonce",
+            "request.envelope.objects.record.purpose",
+            "request.envelope.objects.record.revision",
+            "request.envelope.objects.record.tag",
+            "request.envelope.owner",
+            "request.envelope.snapshot",
+            "request.envelope.suite",
+            "request.envelope.vault",
+            "request.envelope.vaultGeneration",
+            "request.envelope.version",
+            "request.request",
+            "request.signature",
+            "x-lab-run"
+          ],
+          "portal": [
+            "accept-encoding",
+            "challenge",
+            "connection",
+            "content-length",
+            "content-type",
+            "host",
+            "identity",
+            "key",
+            "key.crv",
+            "key.kty",
+            "key.x",
+            "key.y",
+            "nonce",
+            "origin",
+            "proof",
+            "request",
+            "x-lab-run"
+          ],
+          "gateway": [
+            "accept-encoding",
+            "action",
+            "authorization",
+            "challenge",
+            "connection",
+            "content-length",
+            "content-type",
+            "digest",
+            "dpop",
+            "envelope",
+            "envelope.candidate",
+            "envelope.daily",
+            "envelope.daily.owner",
+            "envelope.daily.owner.ciphertext",
+            "envelope.daily.owner.id",
+            "envelope.daily.owner.nonce",
+            "envelope.daily.owner.purpose",
+            "envelope.daily.owner.revision",
+            "envelope.daily.owner.tag",
+            "envelope.deployment",
+            "envelope.format",
+            "envelope.kdf",
+            "envelope.kdf.N",
+            "envelope.kdf.name",
+            "envelope.kdf.p",
+            "envelope.kdf.r",
+            "envelope.kdf.salt",
+            "envelope.objects",
+            "envelope.objects.attachment",
+            "envelope.objects.attachment.ciphertext",
+            "envelope.objects.attachment.id",
+            "envelope.objects.attachment.nonce",
+            "envelope.objects.attachment.purpose",
+            "envelope.objects.attachment.revision",
+            "envelope.objects.attachment.tag",
+            "envelope.objects.record",
+            "envelope.objects.record.ciphertext",
+            "envelope.objects.record.id",
+            "envelope.objects.record.nonce",
+            "envelope.objects.record.purpose",
+            "envelope.objects.record.revision",
+            "envelope.objects.record.tag",
+            "envelope.owner",
+            "envelope.snapshot",
+            "envelope.suite",
+            "envelope.vault",
+            "envelope.vaultGeneration",
+            "envelope.version",
+            "grant",
+            "host",
+            "request",
+            "signature",
+            "x-lab-run",
+            "x-vault-nonce",
+            "x-vault-proof"
+          ],
+          "backend": [
+            "handoff",
+            "nonce",
+            "proof",
+            "token"
+          ]
+        },
+        "runtime": {
+          "profile": "rest-waf",
+          "mode": "A",
+          "ownerCidr": "127.0.0.1/32",
+          "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+          "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+          "deviceVerifier": "DPoP",
+          "networkOpen": true,
+          "routes": {
+            "gateway": [
+              "POST /token",
+              "GET /item",
+              "POST /enroll/challenge",
+              "POST /enroll/commit",
+              "POST /enroll/result"
+            ],
+            "backend": [
+              "POST /deliver"
+            ]
+          },
+          "listeners": {
+            "backend": {
+              "host": "127.0.0.1",
+              "port": 51287,
+              "minimumTls": "TLSv1_2",
+              "verifyMode": "CERT_OPTIONAL"
+            },
+            "gateway": {
+              "host": "127.0.0.1",
+              "port": 51288,
+              "minimumTls": "TLSv1_2",
+              "verifyMode": "CERT_OPTIONAL"
+            }
+          },
+          "enrollmentOverlaySha256": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446"
+        }
+      }
+    }
+  ],
+  "finishedUTC": "2026-12-01T15:37:48.126Z",
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

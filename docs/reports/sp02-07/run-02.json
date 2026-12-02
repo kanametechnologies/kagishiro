@@ -1,0 +1,570 @@
+{
+  "story": "SP02-07",
+  "startedUTC": "2026-12-01T15:31:36.680305+00:00",
+  "finishedUTC": "2026-12-01T15:31:45.272864+00:00",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "ssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "cryptography": "48.0.0",
+  "pyjwt": "2.13.0",
+  "sourceSha256LF": {
+    "core/infra/local/ingress-lab/local_ingress.py": "badd03a2e5bf3e6ee2a59f44a24558b3a426e29fbe9c9741957e83a51608927e",
+    "core/infra/local/ingress-lab/verify.py": "40022cf7363cd7eceefd89aba0f81d9fa6646d57f0c69a872cd45267bb9dcb85",
+    "core/infra/local/ingress-lab/stack.json": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+    "core/infra/aws/ingress-lab/plan.py": "e02fa7819db6a4fd550a3402106e57d7f4990021f3446f6796c4b445e1fffa51",
+    "core/infra/aws/ingress-lab/templates.py": "464e9a15a203ac83ef04ec430dc1016845dc52a0ccf8ceb7b72c711c6b163d43",
+    "core/infra/aws/ingress-lab/parameters.json": "f3fa3cd3d08d0e1e47f26072eb6ab0b1dc34c1a40699efd0f39f35ef8f2f7a0d",
+    "docs/reports/sp02-05/plans.json": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+    "core/auth/device-proof-lab/device_stack.py": "783c5a287e953e2d9ca8641eabd13084b25525abed407a3953215590908691a9",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "core/auth/device-proof-lab/local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333",
+    "core/auth/device-proof-lab/requirements.txt": "2f9e025e5a5980daa401ca31b2ab32f3411ec97dbb7b2c1836e4fb4e91763090",
+    "docs/sprint-02-stories.md": "5a53ca3ea3db22b932c03ea4c0410865a696bd22a9a04b4ff1a2aa47703d250c"
+  },
+  "fixtureSha256LF": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+  "expectedEnvelopeSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5",
+  "matrix": [
+    {
+      "profile": "rest-waf",
+      "mode": "A",
+      "status": "locally-tested",
+      "resolved": {
+        "profile": "rest-waf",
+        "mode": "A",
+        "ownerCidr": "127.0.0.1/32",
+        "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+        "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+        "deviceVerifier": "DPoP",
+        "networkOpen": true,
+        "routes": {
+          "gateway": [
+            "POST /token",
+            "GET /item",
+            "POST /recovery"
+          ],
+          "backend": [
+            "POST /deliver"
+          ]
+        },
+        "listeners": {
+          "backend": {
+            "host": "127.0.0.1",
+            "port": 55730,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          },
+          "gateway": {
+            "host": "127.0.0.1",
+            "port": 55731,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          }
+        }
+      },
+      "issuer": [
+        {
+          "op": "first-login",
+          "layer": "issuer",
+          "decision": "issued",
+          "candidate": "A",
+          "scheme": "DPoP",
+          "publicBinding": "sp4dxufu1XrFdUF3Eua5ebvSDAku0IbQOz82sfSDkBU",
+          "idTokenAudience": "kagishiro:synthetic-client",
+          "accessTokenAudience": "kagishiro:synthetic-api",
+          "proofOrigin": "token-endpoint-dpop",
+          "oidcMfa": true
+        },
+        {
+          "op": "second-login",
+          "layer": "issuer",
+          "decision": "issued",
+          "candidate": "A",
+          "scheme": "DPoP",
+          "publicBinding": "7cSoduw8EKTqjVWzdrzq28MFvIILge3OzVIbY0qirEQ",
+          "idTokenAudience": "kagishiro:synthetic-client",
+          "accessTokenAudience": "kagishiro:synthetic-api",
+          "proofOrigin": "token-endpoint-dpop",
+          "oidcMfa": true
+        }
+      ],
+      "sinkCalibration": {
+        "sms": 1,
+        "email": 1
+      },
+      "observations": [
+        {
+          "case": "valid",
+          "op": "A-valid",
+          "status": 200,
+          "events": [
+            {
+              "op": "A-valid",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": null
+            },
+            {
+              "op": "A-valid",
+              "layer": "gateway",
+              "decision": "device-verified",
+              "candidate": "A",
+              "publicBinding": "sp4dxufu1XrFdUF3Eua5ebvSDAku0IbQOz82sfSDkBU",
+              "proofOrigin": "verified-dpop"
+            },
+            {
+              "op": "A-valid",
+              "layer": "backend",
+              "decision": "ciphertext-delivered",
+              "version": 2,
+              "candidate": "A",
+              "owner": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "objectId": "P3",
+              "gatewaySignature": true,
+              "currentSessionAndMfa": true
+            }
+          ],
+          "protectedDeliveries": 1,
+          "recipientCount": 1,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "receivedSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5"
+        },
+        {
+          "case": "outside-owner-cidr",
+          "op": "A-outside-owner-cidr",
+          "status": 403,
+          "events": [
+            {
+              "op": "A-outside-owner-cidr",
+              "layer": "gateway",
+              "decision": "network-admission",
+              "peer": "127.0.0.2"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "network-admission",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "other-device",
+          "op": "A-other-device",
+          "status": 403,
+          "events": [
+            {
+              "op": "A-other-device",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": null
+            },
+            {
+              "op": "A-other-device",
+              "layer": "gateway",
+              "decision": "session-device-binding"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "session-device-binding",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "undeclared-route",
+          "op": "A-undeclared-route",
+          "status": 403,
+          "events": [
+            {
+              "op": "A-undeclared-route",
+              "layer": "gateway",
+              "decision": "route-not-approved",
+              "peer": "127.0.0.1"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "route-not-approved",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "backend-without-handoff",
+          "op": "A-backend-without-handoff",
+          "status": 403,
+          "events": [
+            {
+              "op": "A-backend-without-handoff",
+              "layer": "backend",
+              "decision": "untrusted-gateway-handoff"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "untrusted-gateway-handoff",
+          "firstDenyLayer": "backend"
+        },
+        {
+          "case": "restored",
+          "op": "A-restored",
+          "status": 200,
+          "events": [
+            {
+              "op": "A-restored",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": null
+            },
+            {
+              "op": "A-restored",
+              "layer": "gateway",
+              "decision": "device-verified",
+              "candidate": "A",
+              "publicBinding": "sp4dxufu1XrFdUF3Eua5ebvSDAku0IbQOz82sfSDkBU",
+              "proofOrigin": "verified-dpop"
+            },
+            {
+              "op": "A-restored",
+              "layer": "backend",
+              "decision": "ciphertext-delivered",
+              "version": 2,
+              "candidate": "A",
+              "owner": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "objectId": "P3",
+              "gatewaySignature": true,
+              "currentSessionAndMfa": true
+            }
+          ],
+          "protectedDeliveries": 1,
+          "recipientCount": 1,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "receivedSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5"
+        }
+      ],
+      "cleanup": {
+        "backend": "connection-refused",
+        "gateway": "connection-refused"
+      }
+    },
+    {
+      "profile": "rest-waf",
+      "mode": "B",
+      "status": "locally-tested",
+      "resolved": {
+        "profile": "rest-waf",
+        "mode": "B",
+        "ownerCidr": "127.0.0.1/32",
+        "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+        "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+        "deviceVerifier": "mTLS",
+        "networkOpen": true,
+        "routes": {
+          "gateway": [
+            "POST /token",
+            "GET /item",
+            "POST /recovery"
+          ],
+          "backend": [
+            "POST /deliver"
+          ]
+        },
+        "listeners": {
+          "backend": {
+            "host": "127.0.0.1",
+            "port": 54233,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          },
+          "gateway": {
+            "host": "127.0.0.1",
+            "port": 54234,
+            "minimumTls": "TLSv1_2",
+            "verifyMode": "CERT_OPTIONAL"
+          }
+        }
+      },
+      "issuer": [
+        {
+          "op": "first-login",
+          "layer": "issuer",
+          "decision": "issued",
+          "candidate": "B",
+          "scheme": "Bearer",
+          "publicBinding": "8-93g3vVdxssnXSRqEmTWZ7N9M5h1BgYjzrUCcZpyCU",
+          "idTokenAudience": "kagishiro:synthetic-client",
+          "accessTokenAudience": "kagishiro:synthetic-api",
+          "proofOrigin": "openssl-peer-certificate",
+          "oidcMfa": true
+        },
+        {
+          "op": "second-login",
+          "layer": "issuer",
+          "decision": "issued",
+          "candidate": "B",
+          "scheme": "Bearer",
+          "publicBinding": "WDMWUkZgYMlqL4eY18VoUoL9_j8b-OrDk5JJ3E7Vh5s",
+          "idTokenAudience": "kagishiro:synthetic-client",
+          "accessTokenAudience": "kagishiro:synthetic-api",
+          "proofOrigin": "openssl-peer-certificate",
+          "oidcMfa": true
+        }
+      ],
+      "sinkCalibration": {
+        "sms": 1,
+        "email": 1
+      },
+      "observations": [
+        {
+          "case": "valid",
+          "op": "B-valid",
+          "status": 200,
+          "events": [
+            {
+              "op": "B-valid",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": "xOQa6G7Poph1phrPYDC0kQKtL4egSYUelJsw8FWQlyM"
+            },
+            {
+              "op": "B-valid",
+              "layer": "gateway",
+              "decision": "device-verified",
+              "candidate": "B",
+              "publicBinding": "8-93g3vVdxssnXSRqEmTWZ7N9M5h1BgYjzrUCcZpyCU",
+              "proofOrigin": "openssl-peer-certificate"
+            },
+            {
+              "op": "B-valid",
+              "layer": "backend",
+              "decision": "ciphertext-delivered",
+              "version": 2,
+              "candidate": "B",
+              "owner": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "objectId": "P3",
+              "gatewaySignature": true,
+              "currentSessionAndMfa": true
+            }
+          ],
+          "protectedDeliveries": 1,
+          "recipientCount": 1,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "receivedSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5"
+        },
+        {
+          "case": "outside-owner-cidr",
+          "op": "B-outside-owner-cidr",
+          "status": 403,
+          "events": [
+            {
+              "op": "B-outside-owner-cidr",
+              "layer": "gateway",
+              "decision": "network-admission",
+              "peer": "127.0.0.2"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "network-admission",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "other-device",
+          "op": "B-other-device",
+          "status": 403,
+          "events": [
+            {
+              "op": "B-other-device",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": "Kwiv_rLyRpCxS6WXpoWqAKxqHOVeUS0_oGiMIQs-C4k"
+            },
+            {
+              "op": "B-other-device",
+              "layer": "gateway",
+              "decision": "session-device-binding"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "session-device-binding",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "undeclared-route",
+          "op": "B-undeclared-route",
+          "status": 403,
+          "events": [
+            {
+              "op": "B-undeclared-route",
+              "layer": "gateway",
+              "decision": "route-not-approved",
+              "peer": "127.0.0.1"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "route-not-approved",
+          "firstDenyLayer": "gateway"
+        },
+        {
+          "case": "backend-without-handoff",
+          "op": "B-backend-without-handoff",
+          "status": 403,
+          "events": [
+            {
+              "op": "B-backend-without-handoff",
+              "layer": "backend",
+              "decision": "untrusted-gateway-handoff"
+            }
+          ],
+          "protectedDeliveries": 0,
+          "recipientCount": 0,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "firstDenial": "untrusted-gateway-handoff",
+          "firstDenyLayer": "backend"
+        },
+        {
+          "case": "restored",
+          "op": "B-restored",
+          "status": 200,
+          "events": [
+            {
+              "op": "B-restored",
+              "layer": "tls",
+              "decision": "handshake-accepted",
+              "tlsVersion": "TLSv1.3",
+              "verifiedPeerCertSHA256": "xOQa6G7Poph1phrPYDC0kQKtL4egSYUelJsw8FWQlyM"
+            },
+            {
+              "op": "B-restored",
+              "layer": "gateway",
+              "decision": "device-verified",
+              "candidate": "B",
+              "publicBinding": "8-93g3vVdxssnXSRqEmTWZ7N9M5h1BgYjzrUCcZpyCU",
+              "proofOrigin": "openssl-peer-certificate"
+            },
+            {
+              "op": "B-restored",
+              "layer": "backend",
+              "decision": "ciphertext-delivered",
+              "version": 2,
+              "candidate": "B",
+              "owner": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "objectId": "P3",
+              "gatewaySignature": true,
+              "currentSessionAndMfa": true
+            }
+          ],
+          "protectedDeliveries": 1,
+          "recipientCount": 1,
+          "notificationDelta": {
+            "sms": 0,
+            "email": 0
+          },
+          "beforeVersion": 2,
+          "afterVersion": 2,
+          "receivedSha256": "4971dd3b41d7835c3b2d6a6bb7e69628a8fe88598e8f6026f63628809a333ac5"
+        }
+      ],
+      "cleanup": {
+        "backend": "connection-refused",
+        "gateway": "connection-refused"
+      }
+    },
+    {
+      "profile": "regional-http",
+      "mode": "A",
+      "status": "not-run",
+      "reason": "SP02-05 template only; local declaration has no adapter for this ingress"
+    },
+    {
+      "profile": "regional-http",
+      "mode": "B",
+      "status": "not-run",
+      "reason": "SP02-05 template only; local declaration has no adapter for this ingress"
+    },
+    {
+      "profile": "edge-http",
+      "mode": "A",
+      "status": "not-run",
+      "reason": "SP02-05 template only; local declaration has no adapter for this ingress"
+    },
+    {
+      "profile": "edge-http",
+      "mode": "B",
+      "status": "not-run",
+      "reason": "SP02-05 template only; local declaration has no adapter for this ingress"
+    }
+  ],
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

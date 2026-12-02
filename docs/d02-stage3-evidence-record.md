@@ -1,6 +1,10 @@
 # D02 第三階段｜部署信任與首台設備註冊證據紀錄表
 
-**空白範本 v0.1 · 兩個候選均未執行。** 每個「候選 × 部署配置 × 瀏覽器 × 案例／子案」複製一份對應表格。以輪次、案例、操作及附件代號串接管理端、客戶端、最終授權點與權威儲存。保留同輪的成功對照、拒絕及中間狀態，供另一人重新判讀。[操作與需求／邊界對照](./d02-stage3-first-device-test-checklist.md) · [D02 原驗證計畫](./d02-deployment-trust-first-device-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**完整配置的空白範本 v0.1。** 每個「候選 × 部署配置 × 瀏覽器 × 案例／子案」複製一份對應表格。以輪次、案例、操作及附件代號串接管理端、客戶端、最終授權點與權威儲存。保留同輪的成功對照、拒絕及中間狀態，供另一人重新判讀。[操作與需求／邊界對照](./d02-stage3-first-device-test-checklist.md) · [D02 原驗證計畫](./d02-deployment-trust-first-device-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+
+**已收集的本地 E04 證據。** SP03-01 涵蓋 D02-01 至 04 的部署核對與 Owner 核准。SP03-02 涵蓋 D02-01 的原子提交、D02-05 的期限與撤換，以及 D02-09 的程序重啟。SP03-03 涵蓋 D02-06 至 08 的本地競爭提交、程序中斷及受保護結果查詢。[SP03-01 核准畫面](./reports/sp03-01/README.md) · [SP03-02 持久狀態](./reports/sp03-02/README.md) · [SP03-03 並行與中斷證據](./reports/sp03-03/README.md)
+
+SP03-04、INT 補上 Chrome 與 Firefox 經本地核准入口完成首機註冊、讀回合成資料，以及提交成功後連線中斷而原設備仍能查回結果的 E03／E04 證據。清除瀏覽器續辦材料後的處置、正式身分服務及其他部署配置仍待驗。[瀏覽器實測](./reports/sp03-04/README.md) · [中斷查回與四道關卡](./reports/sp03-int/README.md)
 
 ## 1．覆蓋與判定
 

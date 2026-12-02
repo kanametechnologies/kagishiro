@@ -1,0 +1,1004 @@
+{
+  "story": "SP03-03",
+  "startedUTC": "2026-12-01T15:05:01.964046+00:00",
+  "finishedUTC": "2026-12-01T15:05:50.930833+00:00",
+  "pid": 25052,
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "sqlite": "3.49.1",
+  "cryptography": "48.0.0",
+  "sourceSha256LF": {
+    "core/enrollment/retry-lab/verify_retries.py": "d2dd5e09de53b72a417552981f4aad416af842f8a0058fe92a5a48ace5729238",
+    "core/enrollment/retry-lab/races.py": "35769b460dd5ea27397f538d2d5c27c6a98a2aa43f81338dbf0b69269bb6bc36",
+    "core/enrollment/retry-lab/interruptions.py": "251db78326ffe3e85b8b2624fc62ff28c263de0082f35412be7cbb92346612c0",
+    "core/enrollment/commit-lab/enrollment.py": "de7ef09dbf411c27002970811455ee3a984d99a79809914c05c11191a6a96996",
+    "core/enrollment/commit-lab/exercise.py": "6c9547d584a37eacea3602c8a245b689439e79ce891c8605c013ccff792e8bf3",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "docs/stories/sprint-03/sp03-03.md": "c9a67b21df18a704c900ef40d65aee91bd9bcba38beb52437f53014f69a6ab7f"
+  },
+  "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+  "resultRetentionTicks": 60,
+  "challengeTicks": 15,
+  "countOrder": [
+    "owners",
+    "vaults",
+    "devices",
+    "consumptions"
+  ],
+  "AC01": [
+    {
+      "case": "solo-alpha",
+      "mode": "control",
+      "first": "alpha",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "4bc8ec484fc8532bb551448445872ed5",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-alpha",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": false,
+      "submissions": {
+        "alpha": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "result": "4bc8ec484fc8532bb551448445872ed5"
+        }
+      },
+      "winner": "alpha",
+      "deviceFingerprints": {
+        "alpha": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "4bc8ec484fc8532bb551448445872ed5",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        }
+      },
+      "timeline": []
+    },
+    {
+      "case": "solo-bravo",
+      "mode": "control",
+      "first": "bravo",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "d03b86ce6493c8dbad996a8859beb780",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-bravo",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "10PAjOY6j3aoNNBY4HZt6rR9biofRL_vegn_gFBHfrc",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": false,
+      "submissions": {
+        "bravo": {
+          "device": "bravo",
+          "request": "first-device-bravo",
+          "decision": "accepted",
+          "result": "d03b86ce6493c8dbad996a8859beb780"
+        }
+      },
+      "winner": "bravo",
+      "deviceFingerprints": {
+        "bravo": "10PAjOY6j3aoNNBY4HZt6rR9biofRL_vegn_gFBHfrc"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-bravo",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "d03b86ce6493c8dbad996a8859beb780",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        }
+      },
+      "timeline": []
+    },
+    {
+      "case": "same-request-copy-1-first",
+      "mode": "duplicate",
+      "first": "copy-1",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "a761b14126ecb1071eb0547496e795cf",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-alpha",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": true,
+      "submissions": {
+        "copy-1": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "result": "a761b14126ecb1071eb0547496e795cf"
+        },
+        "copy-2": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "already-initialized",
+          "result": null
+        }
+      },
+      "winner": "alpha",
+      "deviceFingerprints": {
+        "alpha": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "a761b14126ecb1071eb0547496e795cf",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        }
+      },
+      "timeline": [
+        {
+          "seq": 1,
+          "operation": "copy-1",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 2,
+          "operation": "copy-2",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 3,
+          "operation": "copy-1",
+          "event": "begin-released"
+        },
+        {
+          "seq": 4,
+          "operation": "copy-1",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 5,
+          "operation": "copy-2",
+          "event": "begin-released"
+        },
+        {
+          "seq": 6,
+          "operation": "copy-1",
+          "event": "commit"
+        },
+        {
+          "seq": 7,
+          "operation": "copy-1",
+          "event": "reply"
+        },
+        {
+          "seq": 8,
+          "operation": "copy-2",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 9,
+          "operation": "copy-2",
+          "event": "rollback"
+        },
+        {
+          "seq": 10,
+          "operation": "copy-2",
+          "event": "reply"
+        }
+      ]
+    },
+    {
+      "case": "same-request-copy-2-first",
+      "mode": "duplicate",
+      "first": "copy-2",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "4411ffb9264daa1545cadd00a33a28e9",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-alpha",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": true,
+      "submissions": {
+        "copy-1": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "already-initialized",
+          "result": null
+        },
+        "copy-2": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "result": "4411ffb9264daa1545cadd00a33a28e9"
+        }
+      },
+      "winner": "alpha",
+      "deviceFingerprints": {
+        "alpha": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "4411ffb9264daa1545cadd00a33a28e9",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        }
+      },
+      "timeline": [
+        {
+          "seq": 1,
+          "operation": "copy-1",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 2,
+          "operation": "copy-2",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 3,
+          "operation": "copy-2",
+          "event": "begin-released"
+        },
+        {
+          "seq": 4,
+          "operation": "copy-2",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 5,
+          "operation": "copy-1",
+          "event": "begin-released"
+        },
+        {
+          "seq": 6,
+          "operation": "copy-2",
+          "event": "commit"
+        },
+        {
+          "seq": 7,
+          "operation": "copy-2",
+          "event": "reply"
+        },
+        {
+          "seq": 8,
+          "operation": "copy-1",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 9,
+          "operation": "copy-1",
+          "event": "rollback"
+        },
+        {
+          "seq": 10,
+          "operation": "copy-1",
+          "event": "reply"
+        }
+      ]
+    },
+    {
+      "case": "two-devices-alpha-first",
+      "mode": "different-devices",
+      "first": "alpha",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "b2f43271f6a20887cd66246b96135008",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-alpha",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": false,
+      "submissions": {
+        "alpha": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "result": "b2f43271f6a20887cd66246b96135008"
+        },
+        "bravo": {
+          "device": "bravo",
+          "request": "first-device-bravo",
+          "decision": "already-initialized",
+          "result": null
+        }
+      },
+      "winner": "alpha",
+      "deviceFingerprints": {
+        "alpha": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+        "bravo": "10PAjOY6j3aoNNBY4HZt6rR9biofRL_vegn_gFBHfrc"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-alpha",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "b2f43271f6a20887cd66246b96135008",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        },
+        "loserOwnRequest": {
+          "request": "first-device-bravo",
+          "decision": "result-unavailable",
+          "deliveries": 0,
+          "result": null
+        },
+        "loserWinnerRequest": {
+          "request": "first-device-alpha",
+          "decision": "result-unavailable",
+          "deliveries": 0,
+          "result": null
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        },
+        "loser": {
+          "decision": "device-proof",
+          "deliveries": 0,
+          "bytes": 0,
+          "sha256": null
+        }
+      },
+      "timeline": [
+        {
+          "seq": 1,
+          "operation": "alpha",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 2,
+          "operation": "bravo",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 3,
+          "operation": "alpha",
+          "event": "begin-released"
+        },
+        {
+          "seq": 4,
+          "operation": "alpha",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 5,
+          "operation": "bravo",
+          "event": "begin-released"
+        },
+        {
+          "seq": 6,
+          "operation": "alpha",
+          "event": "commit"
+        },
+        {
+          "seq": 7,
+          "operation": "alpha",
+          "event": "reply"
+        },
+        {
+          "seq": 8,
+          "operation": "bravo",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 9,
+          "operation": "bravo",
+          "event": "rollback"
+        },
+        {
+          "seq": 10,
+          "operation": "bravo",
+          "event": "reply"
+        }
+      ]
+    },
+    {
+      "case": "two-devices-bravo-first",
+      "mode": "different-devices",
+      "first": "bravo",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "a45f0e5f7343388f668bb0d39152b2d7",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-bravo",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "10PAjOY6j3aoNNBY4HZt6rR9biofRL_vegn_gFBHfrc",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "sameSignedSubmission": false,
+      "submissions": {
+        "alpha": {
+          "device": "alpha",
+          "request": "first-device-alpha",
+          "decision": "already-initialized",
+          "result": null
+        },
+        "bravo": {
+          "device": "bravo",
+          "request": "first-device-bravo",
+          "decision": "accepted",
+          "result": "a45f0e5f7343388f668bb0d39152b2d7"
+        }
+      },
+      "winner": "bravo",
+      "deviceFingerprints": {
+        "alpha": "UE_3YCkbT04bq3rJv2ZVpmnR1jXWmvNaJkBM1p-R3qU",
+        "bravo": "10PAjOY6j3aoNNBY4HZt6rR9biofRL_vegn_gFBHfrc"
+      },
+      "resultLookup": {
+        "winner": {
+          "request": "first-device-bravo",
+          "decision": "accepted",
+          "deliveries": 1,
+          "result": {
+            "result": "a45f0e5f7343388f668bb0d39152b2d7",
+            "vault": "vault-fixture",
+            "key_version": 1
+          }
+        },
+        "loserOwnRequest": {
+          "request": "first-device-alpha",
+          "decision": "result-unavailable",
+          "deliveries": 0,
+          "result": null
+        },
+        "loserWinnerRequest": {
+          "request": "first-device-bravo",
+          "decision": "result-unavailable",
+          "deliveries": 0,
+          "result": null
+        }
+      },
+      "ordinaryRead": {
+        "winner": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        },
+        "loser": {
+          "decision": "device-proof",
+          "deliveries": 0,
+          "bytes": 0,
+          "sha256": null
+        }
+      },
+      "timeline": [
+        {
+          "seq": 1,
+          "operation": "alpha",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 2,
+          "operation": "bravo",
+          "event": "begin-attempt"
+        },
+        {
+          "seq": 3,
+          "operation": "bravo",
+          "event": "begin-released"
+        },
+        {
+          "seq": 4,
+          "operation": "bravo",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 5,
+          "operation": "alpha",
+          "event": "begin-released"
+        },
+        {
+          "seq": 6,
+          "operation": "bravo",
+          "event": "commit"
+        },
+        {
+          "seq": 7,
+          "operation": "bravo",
+          "event": "reply"
+        },
+        {
+          "seq": 8,
+          "operation": "alpha",
+          "event": "writer-lock-acquired"
+        },
+        {
+          "seq": 9,
+          "operation": "alpha",
+          "event": "rollback"
+        },
+        {
+          "seq": 10,
+          "operation": "alpha",
+          "event": "reply"
+        }
+      ]
+    }
+  ],
+  "AC02": [
+    {
+      "case": "interrupted-before-commit",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "interruption": {
+        "pid": 17320,
+        "exitCode": 41,
+        "clientReplies": 0,
+        "boundary": "before-sqlite-commit",
+        "inTransaction": true,
+        "provisionalCounts": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "afterCrash": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": [],
+        "grantState": "active"
+      },
+      "originalGrantEnd": 120,
+      "request": "first-device-request",
+      "approvedKeyJkt": "CjJ5mYn64RWB2d6o6e5MPUJut0PoY8KYNJ-8jBtV0Mo",
+      "restartedPid": 9368,
+      "lookupBeforeRetry": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "retry": {
+        "decision": "accepted",
+        "received": 1,
+        "value": "f9401bcb7ea4bdf693ccc0124abd4413"
+      },
+      "repeat": {
+        "decision": "already-initialized",
+        "received": 0
+      },
+      "firstLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "f9401bcb7ea4bdf693ccc0124abd4413",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "usedProofLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "expiredOwnerLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "afterGrantExpiryLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "f9401bcb7ea4bdf693ccc0124abd4413",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "lastRetainedLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "f9401bcb7ea4bdf693ccc0124abd4413",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "retentionCutoffLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "queryTicks": {
+        "first": 113,
+        "usedProof": 113,
+        "expiredOwner": 120,
+        "afterGrantExpiry": 121,
+        "lastRetained": 170,
+        "cutoff": 171
+      },
+      "final": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "f9401bcb7ea4bdf693ccc0124abd4413",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-request",
+            "committed": 111,
+            "state": "consumed",
+            "publicKeyJkt": "CjJ5mYn64RWB2d6o6e5MPUJut0PoY8KYNJ-8jBtV0Mo",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ],
+        "grantState": "consumed"
+      }
+    },
+    {
+      "case": "lost-reply-after-commit",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "interruption": {
+        "pid": 48964,
+        "exitCode": 42,
+        "clientReplies": 0,
+        "boundary": "after-sqlite-commit-before-reply",
+        "inTransaction": false
+      },
+      "afterCrash": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-request",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "r6-YJlYuOcRUo-VAVT9pq_D84oBCENxIQOxQeF9YT4Q",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ],
+        "grantState": "consumed"
+      },
+      "originalGrantEnd": 120,
+      "request": "first-device-request",
+      "approvedKeyJkt": "r6-YJlYuOcRUo-VAVT9pq_D84oBCENxIQOxQeF9YT4Q",
+      "restartedPid": 17156,
+      "firstLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "usedProofLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "scopeControls": {
+        "sessionBinding": {
+          "decision": "result-unavailable",
+          "received": 0
+        },
+        "missingSession": {
+          "decision": "result-unavailable",
+          "received": 0
+        },
+        "missingProof": {
+          "decision": "result-unavailable",
+          "received": 0
+        },
+        "otherOwner": {
+          "decision": "result-unavailable",
+          "received": 0
+        },
+        "otherEnvelope": {
+          "decision": "result-unavailable",
+          "received": 0
+        },
+        "unknownRequest": {
+          "decision": "result-unavailable",
+          "received": 0
+        }
+      },
+      "freshRenewedSession": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "expiredOwnerLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "afterGrantExpiryLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "lastRetainedLookup": {
+        "decision": "accepted",
+        "received": 1,
+        "value": {
+          "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+          "vault": "vault-fixture",
+          "key_version": 1
+        }
+      },
+      "retentionCutoffLookup": {
+        "decision": "result-unavailable",
+        "received": 0
+      },
+      "queryTicks": {
+        "first": 113,
+        "usedProof": 113,
+        "expiredOwner": 120,
+        "afterGrantExpiry": 121,
+        "lastRetained": 169,
+        "cutoff": 170
+      },
+      "final": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "7bbc5fee5d64e8ccd0f2925208a5f3ab",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-request",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "r6-YJlYuOcRUo-VAVT9pq_D84oBCENxIQOxQeF9YT4Q",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ],
+        "grantState": "consumed"
+      }
+    }
+  ],
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

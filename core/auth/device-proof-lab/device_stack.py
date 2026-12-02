@@ -192,7 +192,13 @@ class DeviceStack:
             self.log(operation, "gateway", "device-verified", candidate=mode, publicBinding=device,
                      proofOrigin="verified-dpop" if mode == "A" else "openssl-peer-certificate")
         return request_json(self.backend_url, self.tls.anonymous, "POST", "/deliver",
-                            {"X-Lab-Run": operation}, {"token": compact, "handoff": handoff})
+                            {"X-Lab-Run": operation}, self.handoff_payload(compact, handoff, headers))
+
+    def handoff_payload(self, compact, handoff, headers):
+        return {"token": compact, "handoff": handoff}
+
+    def authorized_envelope(self, operation, claims, attestation, payload):
+        return self.envelope
 
     def deliver(self, operation, payload):
         with self.lock:
@@ -209,10 +215,11 @@ class DeviceStack:
             claims = self.access_claims(compact)
             self.active(claims, att["device"])
             check(self.object_key in self.acl.get(claims["sub"], set()), "object-not-authorized")
+            envelope = self.authorized_envelope(operation, claims, att, payload)
             self.log(operation, "backend", "ciphertext-delivered", version=self.version,
                      candidate=claims["mode"], owner=claims["sub"], deployment=claims["deployment"],
                      objectId=self.object_key[1], gatewaySignature=True, currentSessionAndMfa=True)
-            return self.envelope
+            return envelope
 
 
 class FixtureHandler(BaseHTTPRequestHandler):

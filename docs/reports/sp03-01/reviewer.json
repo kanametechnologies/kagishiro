@@ -1,0 +1,4479 @@
+{
+  "story": "SP03-01",
+  "startedUTC": "2026-12-01T14:32:49.317554+00:00",
+  "finishedUTC": "2026-12-01T14:32:55.876844+00:00",
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26100-SP0",
+  "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "pyjwt": "2.13.0",
+  "cryptography": "48.0.0",
+  "sourceSha256LF": {
+    "approval.py": "83b6bf901348463e6d88e44e97a37465dade17d91750c9a310f7910ffbb88fb0",
+    "exercise.py": "e586cab36595b9d202f664c2969700abca8da575ddf8148405efa0d022fc74b5",
+    "protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333"
+  },
+  "ttlSeconds": 90,
+  "trials": [
+    {
+      "candidate": "A",
+      "case": "correct",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51212",
+        "tls": "TLSv1.3",
+        "leafSha256": "6c7766ef2b7af7510c431955b2692b9375abacb28e1c1005b5d109b0c5ef57da",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51211",
+          "gateway": "https://127.0.0.1:51211",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "qtk9Uqn-nDiVDHsR_1hKwK0OT5B8EMgPCulLu2HAIXE"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI",
+        "otherKey": "L6v50P6GxULL7xDZUTyyYgNXJS0DciXWyJ1r6ar0tr4"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51211</dd><dt>連線端點</dt><dd>https://127.0.0.1:51211</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=1cde7a9b0be8e26240513980\">旅行筆電 · 1cde7a9b0be8e26240513980 · M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI</a></li><li><a href=\"/review?request=267b027c5aa37f4f53cd0969\">旅行筆電 · 267b027c5aa37f4f53cd0969 · L6v50P6GxULL7xDZUTyyYgNXJS0DciXWyJ1r6ar0tr4</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>1cde7a9b0be8e26240513980</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI</dd><dt>截止 Unix 秒</dt><dd>1796135659</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"1cde7a9b0be8e26240513980\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>1cde7a9b0be8e26240513980</dd><dt>設備公鑰指紋</dt><dd>M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>已核准首機</title><h1>已核准首機</h1><dl><dt>request</dt><dd>1cde7a9b0be8e26240513980</dd><dt>deployment</dt><dd>north</dd><dt>owner</dt><dd>owner-fixture</dd><dt>issuer</dt><dd>https://idp.fixture.invalid</dd><dt>purpose</dt><dd>first-device</dd><dt>expiry</dt><dd>1796135659</dd><dt>candidate</dt><dd>A</dd><dt>device</dt><dd>M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI</dd><dt>approvedAt</dt><dd>1796135569</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51211",
+        "tls": "TLSv1.3",
+        "leafSha256": "6c7766ef2b7af7510c431955b2692b9375abacb28e1c1005b5d109b0c5ef57da",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "qtk9Uqn-nDiVDHsR_1hKwK0OT5B8EMgPCulLu2HAIXE"
+      },
+      "approval": {
+        "request": "1cde7a9b0be8e26240513980",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135659,
+        "candidate": "A",
+        "device": "M1Bb0r84rfNy8UXXfU9ArtFI-CpW_F2sdJCU4BNsQdI",
+        "approvedAt": 1796135569
+      },
+      "after": {
+        "north": 1,
+        "south": 0
+      },
+      "decision": "accepted",
+      "request": {
+        "request": "1cde7a9b0be8e26240513980",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135659,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "other-deployment",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51231",
+        "tls": "TLSv1.3",
+        "leafSha256": "dac4f3e167de94295781b45500ea54b1b59ba1522f8a89f43f5323ea5889a502",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51230",
+          "gateway": "https://127.0.0.1:51230",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "D7lEKWHMIoJ565vKc320WxIy4w4qL3LuLhMJFZSbMZQ"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "2aFSC-7EN7qvjJMQKMLJQndzHBQQf2yNLAYx6H-mXJA",
+        "otherKey": "nOCAacrOYcXDS5IwnSLRU9OGcsz7cIn5_he2v1SlRlo"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51230</dd><dt>連線端點</dt><dd>https://127.0.0.1:51232</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51232",
+        "tls": "TLSv1.3",
+        "leafSha256": "34d4c4382511202ce2984482ecd69f934240050bcd709a174e451f9770c21ee9",
+        "protocol": null,
+        "verifiedIdentity": null
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "deployment-identity-mismatch",
+      "request": null,
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": [
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          }
+        ]
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "same-name-account",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51239",
+        "tls": "TLSv1.3",
+        "leafSha256": "87d140a21965a4e73a7bb194bf9d74b738924fee1dd44266e16fecd88f4294f7",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51238",
+          "gateway": "https://127.0.0.1:51238",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "Oo_vGMuzJk-Y5ZLr9o2VwN5yQEBC2TiqlJNuLq_nDSA"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "38EpCgMJ0-hcqd9SnZ8vaEb7KKkZut9avsBkFulIc4E",
+        "otherKey": "O2mEsQ9TG0Pj-C0zpinuf-B6kq5KSf0HwM-a8ENPAZk"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51238</dd><dt>連線端點</dt><dd>https://127.0.0.1:51238</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=0f719535d11017308baeb14e\">旅行筆電 · 0f719535d11017308baeb14e · 38EpCgMJ0-hcqd9SnZ8vaEb7KKkZut9avsBkFulIc4E</a></li><li><a href=\"/review?request=953689f81148ecf3d64c725d\">旅行筆電 · 953689f81148ecf3d64c725d · O2mEsQ9TG0Pj-C0zpinuf-B6kq5KSf0HwM-a8ENPAZk</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>0f719535d11017308baeb14e</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>38EpCgMJ0-hcqd9SnZ8vaEb7KKkZut9avsBkFulIc4E</dd><dt>截止 Unix 秒</dt><dd>1796135659</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"0f719535d11017308baeb14e\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>0f719535d11017308baeb14e</dd><dt>設備公鑰指紋</dt><dd>38EpCgMJ0-hcqd9SnZ8vaEb7KKkZut9avsBkFulIc4E</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>designated-owner-mismatch</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51238",
+        "tls": "TLSv1.3",
+        "leafSha256": "87d140a21965a4e73a7bb194bf9d74b738924fee1dd44266e16fecd88f4294f7",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "Oo_vGMuzJk-Y5ZLr9o2VwN5yQEBC2TiqlJNuLq_nDSA"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "designated-owner-mismatch",
+      "request": {
+        "request": "0f719535d11017308baeb14e",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135659,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "designated-owner-mismatch",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "same-name-device",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51261",
+        "tls": "TLSv1.3",
+        "leafSha256": "586c86bb1b92f6d0dc6f5f2df0ec8eba96ff55739de2bb822ca35d4ec5a397e8",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51260",
+          "gateway": "https://127.0.0.1:51260",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "jFSSxesLpG4sLqdQ8KJ1WfSW4PWpWz6Xf49dkxQAKTg"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "O_OIvqxCpPudYnpTqJ_R8mzDU64VDf4ahVftRKMHUmw",
+        "otherKey": "wd6rGMh3RhdZvtCeTnq7uHxE25jcDKGr97UscslGDtQ"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51260</dd><dt>連線端點</dt><dd>https://127.0.0.1:51260</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=fb9059c9a37750ca8ab0728c\">旅行筆電 · fb9059c9a37750ca8ab0728c · O_OIvqxCpPudYnpTqJ_R8mzDU64VDf4ahVftRKMHUmw</a></li><li><a href=\"/review?request=77a940e3571ff873a3687583\">旅行筆電 · 77a940e3571ff873a3687583 · wd6rGMh3RhdZvtCeTnq7uHxE25jcDKGr97UscslGDtQ</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>fb9059c9a37750ca8ab0728c</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>O_OIvqxCpPudYnpTqJ_R8mzDU64VDf4ahVftRKMHUmw</dd><dt>截止 Unix 秒</dt><dd>1796135659</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"fb9059c9a37750ca8ab0728c\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>fb9059c9a37750ca8ab0728c</dd><dt>設備公鑰指紋</dt><dd>O_OIvqxCpPudYnpTqJ_R8mzDU64VDf4ahVftRKMHUmw</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-device-comparison-failed</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51260",
+        "tls": "TLSv1.3",
+        "leafSha256": "586c86bb1b92f6d0dc6f5f2df0ec8eba96ff55739de2bb822ca35d4ec5a397e8",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "jFSSxesLpG4sLqdQ8KJ1WfSW4PWpWz6Xf49dkxQAKTg"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "owner-device-comparison-failed",
+      "request": {
+        "request": "fb9059c9a37750ca8ab0728c",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135659,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-device-comparison-failed",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "invitation-only",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51281",
+        "tls": "TLSv1.3",
+        "leafSha256": "bd1aa4f3e199d9a43638bfb1c0a59c62d0732d81937db4371ed8656d38dbbaab",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51280",
+          "gateway": "https://127.0.0.1:51280",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "t-MD7uZ1Of2ekTtoYESBZ1luaC2FDCcRWmPlP29lvcc"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "fPUdZ00RWVuhZZMoZOX6T3IecIZGDYoxV1TK7uLIosU",
+        "otherKey": "FtfDrnM2gvL6FnkGTNidwqCTK624MDa2bZHvRkiTflM"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51280</dd><dt>連線端點</dt><dd>https://127.0.0.1:51280</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=56fe1f8d038b6032fb84ec76\">旅行筆電 · 56fe1f8d038b6032fb84ec76 · fPUdZ00RWVuhZZMoZOX6T3IecIZGDYoxV1TK7uLIosU</a></li><li><a href=\"/review?request=0a1f21a09f4a74a57adf01b3\">旅行筆電 · 0a1f21a09f4a74a57adf01b3 · FtfDrnM2gvL6FnkGTNidwqCTK624MDa2bZHvRkiTflM</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>56fe1f8d038b6032fb84ec76</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>fPUdZ00RWVuhZZMoZOX6T3IecIZGDYoxV1TK7uLIosU</dd><dt>截止 Unix 秒</dt><dd>1796135660</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"56fe1f8d038b6032fb84ec76\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>56fe1f8d038b6032fb84ec76</dd><dt>設備公鑰指紋</dt><dd>fPUdZ00RWVuhZZMoZOX6T3IecIZGDYoxV1TK7uLIosU</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>trusted-management-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51280",
+        "tls": "TLSv1.3",
+        "leafSha256": "bd1aa4f3e199d9a43638bfb1c0a59c62d0732d81937db4371ed8656d38dbbaab",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "t-MD7uZ1Of2ekTtoYESBZ1luaC2FDCcRWmPlP29lvcc"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "trusted-management-required",
+      "request": {
+        "request": "56fe1f8d038b6032fb84ec76",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "trusted-management-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "without-mfa",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51300",
+        "tls": "TLSv1.3",
+        "leafSha256": "3d88388d8f499f32b454656ef9d6e8f262c542ade05a8402e830541cd4e0682f",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51299",
+          "gateway": "https://127.0.0.1:51299",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "d1uhKFMpO4H6Upxa57BgFZvGqtu6TTPktxKIZPjEhxg"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "O3WXSk_d70VaBJW0-refFglx2nt2S2Sh2FE3_ayDoXI",
+        "otherKey": "WrM2kKNrjcFcnjmbdC8sP7kioOGv1ILh-_yeVqmXzTo"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51299</dd><dt>連線端點</dt><dd>https://127.0.0.1:51299</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=4992470f1891e21b229e1a61\">旅行筆電 · 4992470f1891e21b229e1a61 · O3WXSk_d70VaBJW0-refFglx2nt2S2Sh2FE3_ayDoXI</a></li><li><a href=\"/review?request=f95798790f3fb49c5b65b583\">旅行筆電 · f95798790f3fb49c5b65b583 · WrM2kKNrjcFcnjmbdC8sP7kioOGv1ILh-_yeVqmXzTo</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>4992470f1891e21b229e1a61</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>O3WXSk_d70VaBJW0-refFglx2nt2S2Sh2FE3_ayDoXI</dd><dt>截止 Unix 秒</dt><dd>1796135660</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"4992470f1891e21b229e1a61\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>4992470f1891e21b229e1a61</dd><dt>設備公鑰指紋</dt><dd>O3WXSk_d70VaBJW0-refFglx2nt2S2Sh2FE3_ayDoXI</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>fresh-mfa-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51299",
+        "tls": "TLSv1.3",
+        "leafSha256": "3d88388d8f499f32b454656ef9d6e8f262c542ade05a8402e830541cd4e0682f",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "d1uhKFMpO4H6Upxa57BgFZvGqtu6TTPktxKIZPjEhxg"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "fresh-mfa-required",
+      "request": {
+        "request": "4992470f1891e21b229e1a61",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "fresh-mfa-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "expired-session",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51321",
+        "tls": "TLSv1.3",
+        "leafSha256": "a0a7c108908434d5650082ed6cb67e74bd270b42a387aa977ec7dc329d45e0fb",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51320",
+          "gateway": "https://127.0.0.1:51320",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "12WaYaXYCzPnUioBXeZxMeU-blTQLj2nPaUTebnlOi4"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "_SeX0D7QaBVg4sBZpTFtvqeGNDHDQ91psUjqqeivZIc",
+        "otherKey": "eSoAB6vVChWCWMbnJ50LgdOHa2Ono3KsvDh8sHoWO7M"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51320</dd><dt>連線端點</dt><dd>https://127.0.0.1:51320</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=36586f5768bd6dcc54141770\">旅行筆電 · 36586f5768bd6dcc54141770 · _SeX0D7QaBVg4sBZpTFtvqeGNDHDQ91psUjqqeivZIc</a></li><li><a href=\"/review?request=fcc2a8f4c8a6963dc6c35abf\">旅行筆電 · fcc2a8f4c8a6963dc6c35abf · eSoAB6vVChWCWMbnJ50LgdOHa2Ono3KsvDh8sHoWO7M</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>36586f5768bd6dcc54141770</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>_SeX0D7QaBVg4sBZpTFtvqeGNDHDQ91psUjqqeivZIc</dd><dt>截止 Unix 秒</dt><dd>1796135660</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"36586f5768bd6dcc54141770\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>36586f5768bd6dcc54141770</dd><dt>設備公鑰指紋</dt><dd>_SeX0D7QaBVg4sBZpTFtvqeGNDHDQ91psUjqqeivZIc</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-session-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51320",
+        "tls": "TLSv1.3",
+        "leafSha256": "a0a7c108908434d5650082ed6cb67e74bd270b42a387aa977ec7dc329d45e0fb",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "12WaYaXYCzPnUioBXeZxMeU-blTQLj2nPaUTebnlOi4"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "owner-session-required",
+      "request": {
+        "request": "36586f5768bd6dcc54141770",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-session-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "different-proof-key",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51342",
+        "tls": "TLSv1.3",
+        "leafSha256": "1609ae343977c14325ce51e4a5086f557293aa2478f58ee4302dfe16a0f39356",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51341",
+          "gateway": "https://127.0.0.1:51341",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "XEGahLNx9wsb8EGFt4oAzpNvdhayGohAK339ARqJyxo"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "YskGNawjaM-OsmymRiHawqWIMOhWzCMy6JY4oNJGxA4",
+        "otherKey": "YfpOlTOX5gBiSvqPwTM0IAnUk-nJ7t2qpkrWR_FBVts"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51341</dd><dt>連線端點</dt><dd>https://127.0.0.1:51341</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>設備證明未完成</title><h1>設備證明未完成</h1><dl><dt>請求</dt><dd>0380873f2691058b0f4228a9</dd><dt>核准端判定</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51341",
+        "tls": "TLSv1.3",
+        "leafSha256": "1609ae343977c14325ce51e4a5086f557293aa2478f58ee4302dfe16a0f39356",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "XEGahLNx9wsb8EGFt4oAzpNvdhayGohAK339ARqJyxo"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "device-signature-rejected",
+      "request": {
+        "request": "0380873f2691058b0f4228a9",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "correct",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51356",
+        "tls": "TLSv1.3",
+        "leafSha256": "ec6015bbc05541fbd2a14b2098f9f4fc8016c864915e7eec124cffce4f8863d3",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51355",
+          "gateway": "https://127.0.0.1:51355",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "dEyOcR_iztKJNo8luhl0j9rEMNnnV3Xf_zHeWEvA-wo"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4",
+        "otherKey": "apuIS9AH1rfchDPAb4bR5D_b64gxITl6dP9IQJ5fOWg"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51355</dd><dt>連線端點</dt><dd>https://127.0.0.1:51355</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=fccecd612709886af0cf4d8a\">旅行筆電 · fccecd612709886af0cf4d8a · QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4</a></li><li><a href=\"/review?request=c58a9baf818059602234ed8b\">旅行筆電 · c58a9baf818059602234ed8b · apuIS9AH1rfchDPAb4bR5D_b64gxITl6dP9IQJ5fOWg</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>fccecd612709886af0cf4d8a</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4</dd><dt>截止 Unix 秒</dt><dd>1796135660</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"fccecd612709886af0cf4d8a\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>fccecd612709886af0cf4d8a</dd><dt>設備公鑰指紋</dt><dd>QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>已核准首機</title><h1>已核准首機</h1><dl><dt>request</dt><dd>fccecd612709886af0cf4d8a</dd><dt>deployment</dt><dd>south</dd><dt>owner</dt><dd>owner-fixture</dd><dt>issuer</dt><dd>https://idp.fixture.invalid</dd><dt>purpose</dt><dd>first-device</dd><dt>expiry</dt><dd>1796135660</dd><dt>candidate</dt><dd>A</dd><dt>device</dt><dd>QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4</dd><dt>approvedAt</dt><dd>1796135570</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51355",
+        "tls": "TLSv1.3",
+        "leafSha256": "ec6015bbc05541fbd2a14b2098f9f4fc8016c864915e7eec124cffce4f8863d3",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "dEyOcR_iztKJNo8luhl0j9rEMNnnV3Xf_zHeWEvA-wo"
+      },
+      "approval": {
+        "request": "fccecd612709886af0cf4d8a",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A",
+        "device": "QSUxv4s7oZrAA_P74y6-nHEhINdIvLhp8Qe2MLnpkI4",
+        "approvedAt": 1796135570
+      },
+      "after": {
+        "south": 1,
+        "north": 0
+      },
+      "decision": "accepted",
+      "request": {
+        "request": "fccecd612709886af0cf4d8a",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135660,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "other-deployment",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51375",
+        "tls": "TLSv1.3",
+        "leafSha256": "43a460e4c40ea6f84c5aca76344cb204401acfc8e8ac22a87cdb5f1e70c505f5",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51374",
+          "gateway": "https://127.0.0.1:51374",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "f93Q7G9mWgxylTji0eFgqwFSFbPX7dMf15mRFoYfRVQ"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "7fSAptEOZrV08Uv7Hn0h1UzzuZVNSqb_o9wuTHChy4g",
+        "otherKey": "4X7_4i9UKAd1ZW0BMhTMxIzj5m8fD9-bS6m0YYR5jRY"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51374</dd><dt>連線端點</dt><dd>https://127.0.0.1:51376</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51376",
+        "tls": "TLSv1.3",
+        "leafSha256": "8d8e8bbb66a6677d54aafbdfce10f4e9d612ca509e98edecf41747c8e320586f",
+        "protocol": null,
+        "verifiedIdentity": null
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "deployment-identity-mismatch",
+      "request": null,
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": [
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          }
+        ]
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "same-name-account",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51384",
+        "tls": "TLSv1.3",
+        "leafSha256": "c6c499152d70ef307a209ab8aea68ebef0d69235e4dc7422a30e163ad02db290",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51383",
+          "gateway": "https://127.0.0.1:51383",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "bUsx1yqCwGR_-DTTfxQBV9U04AzWIyQ-RJdI0WaAbXM"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "G8dRKkBdM-GANMCY95wWP3ay8yZLxaQwxGfDUzdS-xg",
+        "otherKey": "7nJGoncgbPic6SG7BMCQWCqfbY9hiStuQ8rgWBKqx9A"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51383</dd><dt>連線端點</dt><dd>https://127.0.0.1:51383</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=818e4ab33de58c8ef48e1dcd\">旅行筆電 · 818e4ab33de58c8ef48e1dcd · G8dRKkBdM-GANMCY95wWP3ay8yZLxaQwxGfDUzdS-xg</a></li><li><a href=\"/review?request=4f83d44d5bfeb7b63f494b26\">旅行筆電 · 4f83d44d5bfeb7b63f494b26 · 7nJGoncgbPic6SG7BMCQWCqfbY9hiStuQ8rgWBKqx9A</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>818e4ab33de58c8ef48e1dcd</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>G8dRKkBdM-GANMCY95wWP3ay8yZLxaQwxGfDUzdS-xg</dd><dt>截止 Unix 秒</dt><dd>1796135661</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"818e4ab33de58c8ef48e1dcd\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>818e4ab33de58c8ef48e1dcd</dd><dt>設備公鑰指紋</dt><dd>G8dRKkBdM-GANMCY95wWP3ay8yZLxaQwxGfDUzdS-xg</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>designated-owner-mismatch</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51383",
+        "tls": "TLSv1.3",
+        "leafSha256": "c6c499152d70ef307a209ab8aea68ebef0d69235e4dc7422a30e163ad02db290",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "bUsx1yqCwGR_-DTTfxQBV9U04AzWIyQ-RJdI0WaAbXM"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "designated-owner-mismatch",
+      "request": {
+        "request": "818e4ab33de58c8ef48e1dcd",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135661,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "designated-owner-mismatch",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "same-name-device",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51405",
+        "tls": "TLSv1.3",
+        "leafSha256": "e1e4fb797ff592deaece86508ce63bafbbb04188305dd2026054fac7308fa4fe",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51404",
+          "gateway": "https://127.0.0.1:51404",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "7FlFUGB2H22Kg_oAsFibU2VfuuQUzGCW6LRZVuR5YfI"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "vugz8H3n8yTDWP0KUsPj23A-beH6XuS7A1xZnKWIc-Y",
+        "otherKey": "Pp79qerw9xpFb-CfbEwS1IkB-2bdmdbls0xXmcfZCoo"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51404</dd><dt>連線端點</dt><dd>https://127.0.0.1:51404</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=89fc249c3f25c6fc4d3ddfd9\">旅行筆電 · 89fc249c3f25c6fc4d3ddfd9 · vugz8H3n8yTDWP0KUsPj23A-beH6XuS7A1xZnKWIc-Y</a></li><li><a href=\"/review?request=3ba6145b28039d8b9fcd4b1d\">旅行筆電 · 3ba6145b28039d8b9fcd4b1d · Pp79qerw9xpFb-CfbEwS1IkB-2bdmdbls0xXmcfZCoo</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>89fc249c3f25c6fc4d3ddfd9</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>vugz8H3n8yTDWP0KUsPj23A-beH6XuS7A1xZnKWIc-Y</dd><dt>截止 Unix 秒</dt><dd>1796135661</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"89fc249c3f25c6fc4d3ddfd9\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>89fc249c3f25c6fc4d3ddfd9</dd><dt>設備公鑰指紋</dt><dd>vugz8H3n8yTDWP0KUsPj23A-beH6XuS7A1xZnKWIc-Y</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-device-comparison-failed</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51404",
+        "tls": "TLSv1.3",
+        "leafSha256": "e1e4fb797ff592deaece86508ce63bafbbb04188305dd2026054fac7308fa4fe",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "7FlFUGB2H22Kg_oAsFibU2VfuuQUzGCW6LRZVuR5YfI"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "owner-device-comparison-failed",
+      "request": {
+        "request": "89fc249c3f25c6fc4d3ddfd9",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135661,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-device-comparison-failed",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "invitation-only",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51425",
+        "tls": "TLSv1.3",
+        "leafSha256": "5ec01014303d28267bee558b44123a387b33bb886da72774433d58ba2a3f3ff4",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51424",
+          "gateway": "https://127.0.0.1:51424",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "L4SXcBjrx1PMgFmjHXYQXpwjkgf_i0JBjUWY11Ok0As"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "FYLhp4G_-nnQmm1Nw6SK7xGXOf83HJEFHI3RNSi2Gjs",
+        "otherKey": "eM8RqBXmbW-ggWktQCXJf8pnftb9rhAyFX2sOVlFg4U"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51424</dd><dt>連線端點</dt><dd>https://127.0.0.1:51424</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=9e989481ba16dc9a2dc787c4\">旅行筆電 · 9e989481ba16dc9a2dc787c4 · FYLhp4G_-nnQmm1Nw6SK7xGXOf83HJEFHI3RNSi2Gjs</a></li><li><a href=\"/review?request=0e72074925a76ddd0d39f80c\">旅行筆電 · 0e72074925a76ddd0d39f80c · eM8RqBXmbW-ggWktQCXJf8pnftb9rhAyFX2sOVlFg4U</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>9e989481ba16dc9a2dc787c4</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>FYLhp4G_-nnQmm1Nw6SK7xGXOf83HJEFHI3RNSi2Gjs</dd><dt>截止 Unix 秒</dt><dd>1796135661</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"9e989481ba16dc9a2dc787c4\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>9e989481ba16dc9a2dc787c4</dd><dt>設備公鑰指紋</dt><dd>FYLhp4G_-nnQmm1Nw6SK7xGXOf83HJEFHI3RNSi2Gjs</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>trusted-management-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51424",
+        "tls": "TLSv1.3",
+        "leafSha256": "5ec01014303d28267bee558b44123a387b33bb886da72774433d58ba2a3f3ff4",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "L4SXcBjrx1PMgFmjHXYQXpwjkgf_i0JBjUWY11Ok0As"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "trusted-management-required",
+      "request": {
+        "request": "9e989481ba16dc9a2dc787c4",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135661,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "trusted-management-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "without-mfa",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51445",
+        "tls": "TLSv1.3",
+        "leafSha256": "0f0eb4e339c571d98e3e56f88c8c4b514c2288a32de7284bfb8cac161df31f13",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51444",
+          "gateway": "https://127.0.0.1:51444",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "a6U5VHfrnghB1l5p_V_9W3FaQViuvYdAeJavdUxO-aU"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "baO8sEFNMollzAp-4MKvrjkAdEr_hK_hnwJrnUSnhi4",
+        "otherKey": "HaUcpKYAyKIUROSOl6TMNaMwyDJOLISd4s6_eUliErs"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51444</dd><dt>連線端點</dt><dd>https://127.0.0.1:51444</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=ad9219d166fcb3ceb189cbee\">旅行筆電 · ad9219d166fcb3ceb189cbee · baO8sEFNMollzAp-4MKvrjkAdEr_hK_hnwJrnUSnhi4</a></li><li><a href=\"/review?request=bb79b6f31950da47742936f9\">旅行筆電 · bb79b6f31950da47742936f9 · HaUcpKYAyKIUROSOl6TMNaMwyDJOLISd4s6_eUliErs</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>ad9219d166fcb3ceb189cbee</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>baO8sEFNMollzAp-4MKvrjkAdEr_hK_hnwJrnUSnhi4</dd><dt>截止 Unix 秒</dt><dd>1796135661</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"ad9219d166fcb3ceb189cbee\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>ad9219d166fcb3ceb189cbee</dd><dt>設備公鑰指紋</dt><dd>baO8sEFNMollzAp-4MKvrjkAdEr_hK_hnwJrnUSnhi4</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>fresh-mfa-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51444",
+        "tls": "TLSv1.3",
+        "leafSha256": "0f0eb4e339c571d98e3e56f88c8c4b514c2288a32de7284bfb8cac161df31f13",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "a6U5VHfrnghB1l5p_V_9W3FaQViuvYdAeJavdUxO-aU"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "fresh-mfa-required",
+      "request": {
+        "request": "ad9219d166fcb3ceb189cbee",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135661,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "fresh-mfa-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "expired-session",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51466",
+        "tls": "TLSv1.3",
+        "leafSha256": "0f83cb07cdd316e9e0f119c795641ff2581edab29c3c716c7cb6f225e38c54ff",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51465",
+          "gateway": "https://127.0.0.1:51465",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "8pxwse5dLmiozRMeR5nRtqQ6nbZacZIfMtvqFUK_RxI"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "m63R2AgZfmc-RK3nmzTafT6EytLyCYLzyOXYrT5cBUk",
+        "otherKey": "bFNm-IcJSAiJoecUhTwAXyANVKjPwP1hLLJ_l_nuZik"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51465</dd><dt>連線端點</dt><dd>https://127.0.0.1:51465</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=b756d0c744055ccfa19336fb\">旅行筆電 · b756d0c744055ccfa19336fb · m63R2AgZfmc-RK3nmzTafT6EytLyCYLzyOXYrT5cBUk</a></li><li><a href=\"/review?request=73a8facfcdc43463580bd8e2\">旅行筆電 · 73a8facfcdc43463580bd8e2 · bFNm-IcJSAiJoecUhTwAXyANVKjPwP1hLLJ_l_nuZik</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>b756d0c744055ccfa19336fb</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>m63R2AgZfmc-RK3nmzTafT6EytLyCYLzyOXYrT5cBUk</dd><dt>截止 Unix 秒</dt><dd>1796135661</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"b756d0c744055ccfa19336fb\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>b756d0c744055ccfa19336fb</dd><dt>設備公鑰指紋</dt><dd>m63R2AgZfmc-RK3nmzTafT6EytLyCYLzyOXYrT5cBUk</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-session-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51465",
+        "tls": "TLSv1.3",
+        "leafSha256": "0f83cb07cdd316e9e0f119c795641ff2581edab29c3c716c7cb6f225e38c54ff",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "8pxwse5dLmiozRMeR5nRtqQ6nbZacZIfMtvqFUK_RxI"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "owner-session-required",
+      "request": {
+        "request": "b756d0c744055ccfa19336fb",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135661,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-session-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "A",
+      "case": "different-proof-key",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51487",
+        "tls": "TLSv1.3",
+        "leafSha256": "52cf5559bf91b3699df2d2f7049e91ebce36d7728d18146aeec5271bedf50304",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51486",
+          "gateway": "https://127.0.0.1:51486",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "j9HO-ECWKgJvjv4t_Ig5ofFYEnoFMDBvOwgF9LkIMmk"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "Ap3ScMg306VEG08WfJ879B5KdZZIHtEmpyK4d1gG5Dk",
+        "otherKey": "9TeniYCtaTIGMagFrxGTgKUko4UVNvqrvp6E4qKUTGk"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51486</dd><dt>連線端點</dt><dd>https://127.0.0.1:51486</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>設備證明未完成</title><h1>設備證明未完成</h1><dl><dt>請求</dt><dd>8e5d22d53e9239ca17c07073</dd><dt>核准端判定</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51486",
+        "tls": "TLSv1.3",
+        "leafSha256": "52cf5559bf91b3699df2d2f7049e91ebce36d7728d18146aeec5271bedf50304",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "j9HO-ECWKgJvjv4t_Ig5ofFYEnoFMDBvOwgF9LkIMmk"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "device-signature-rejected",
+      "request": {
+        "request": "8e5d22d53e9239ca17c07073",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135662,
+        "candidate": "A"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/reserve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "correct",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51500",
+        "tls": "TLSv1.3",
+        "leafSha256": "e150b4f677fd7b572c06879cea4f2077f6a3405b4bb5dc83762f08f0a25c7adf",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51499",
+          "gateway": "https://127.0.0.1:51499",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "fC-2vxmCMZs-c-maXTy2CSyrwpH5RAPzNwUTvOCKYjU"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI",
+        "otherKey": "Kdu4TLv89l05DVFO8bqMUDgDSt1GlirGandjkOldGtw"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51499</dd><dt>連線端點</dt><dd>https://127.0.0.1:51499</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=28b87fd9459d2e66267557fe\">旅行筆電 · 28b87fd9459d2e66267557fe · IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI</a></li><li><a href=\"/review?request=39c31ea87b0774ae2a5d61ff\">旅行筆電 · 39c31ea87b0774ae2a5d61ff · Kdu4TLv89l05DVFO8bqMUDgDSt1GlirGandjkOldGtw</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>28b87fd9459d2e66267557fe</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI</dd><dt>截止 Unix 秒</dt><dd>1796135662</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"28b87fd9459d2e66267557fe\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>28b87fd9459d2e66267557fe</dd><dt>設備公鑰指紋</dt><dd>IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>已核准首機</title><h1>已核准首機</h1><dl><dt>request</dt><dd>28b87fd9459d2e66267557fe</dd><dt>deployment</dt><dd>north</dd><dt>owner</dt><dd>owner-fixture</dd><dt>issuer</dt><dd>https://idp.fixture.invalid</dd><dt>purpose</dt><dd>first-device</dd><dt>expiry</dt><dd>1796135662</dd><dt>candidate</dt><dd>B</dd><dt>device</dt><dd>IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI</dd><dt>approvedAt</dt><dd>1796135572</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51499",
+        "tls": "TLSv1.3",
+        "leafSha256": "e150b4f677fd7b572c06879cea4f2077f6a3405b4bb5dc83762f08f0a25c7adf",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "fC-2vxmCMZs-c-maXTy2CSyrwpH5RAPzNwUTvOCKYjU"
+      },
+      "approval": {
+        "request": "28b87fd9459d2e66267557fe",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135662,
+        "candidate": "B",
+        "device": "IuZfW3VE_270OZvHlXaLN8nssVC3ajIqaEvMjXmkRTI",
+        "approvedAt": 1796135572
+      },
+      "after": {
+        "north": 1,
+        "south": 0
+      },
+      "decision": "accepted",
+      "request": {
+        "request": "28b87fd9459d2e66267557fe",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135662,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "other-deployment",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51519",
+        "tls": "TLSv1.3",
+        "leafSha256": "f507679919d3ef447847ab2f0861c8ba5c39594a4d221d929bc027b80b63987f",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51518",
+          "gateway": "https://127.0.0.1:51518",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "B6m4lYjLefmujsyNbWGL1EeyftpZuoJWxjqv-QEoQUo"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "Ru-yhzhsPfIBQoqyz8LuSgJtuXj8NasNKbotyfqLQl0",
+        "otherKey": "lOKE1GYkVdPASYGb8NHiNyO6bMUGjtWSw_POrLH5jYs"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51518</dd><dt>連線端點</dt><dd>https://127.0.0.1:51520</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51520",
+        "tls": "TLSv1.3",
+        "leafSha256": "67cfdfde50a35533416806bea2a88e1430990b366a201bf0bd6bcb09ea533b01",
+        "protocol": null,
+        "verifiedIdentity": null
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "deployment-identity-mismatch",
+      "request": null,
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": [
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          }
+        ]
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "same-name-account",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51527",
+        "tls": "TLSv1.3",
+        "leafSha256": "ded3dfe82e9e133a1f5c7ef39d4cb60c5a145f30bc65808b420c5dc6da90c384",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51526",
+          "gateway": "https://127.0.0.1:51526",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "GLbMqu_JbeFDLYysQVprfDHBBsCqDLout0upHnEr60c"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "BDQFFE9AQQzh-kfvFxuBNUfZTBq5lwgfzT9vCyJuXUQ",
+        "otherKey": "l-J-H_qy4egYRegWU4EYt5-WthlK4ktJ39xhOabbR-0"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51526</dd><dt>連線端點</dt><dd>https://127.0.0.1:51526</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=482da3137de310406760bf6b\">旅行筆電 · 482da3137de310406760bf6b · BDQFFE9AQQzh-kfvFxuBNUfZTBq5lwgfzT9vCyJuXUQ</a></li><li><a href=\"/review?request=a8085fefa56f6376675b12c5\">旅行筆電 · a8085fefa56f6376675b12c5 · l-J-H_qy4egYRegWU4EYt5-WthlK4ktJ39xhOabbR-0</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>482da3137de310406760bf6b</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>BDQFFE9AQQzh-kfvFxuBNUfZTBq5lwgfzT9vCyJuXUQ</dd><dt>截止 Unix 秒</dt><dd>1796135662</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"482da3137de310406760bf6b\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>482da3137de310406760bf6b</dd><dt>設備公鑰指紋</dt><dd>BDQFFE9AQQzh-kfvFxuBNUfZTBq5lwgfzT9vCyJuXUQ</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>designated-owner-mismatch</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51526",
+        "tls": "TLSv1.3",
+        "leafSha256": "ded3dfe82e9e133a1f5c7ef39d4cb60c5a145f30bc65808b420c5dc6da90c384",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "GLbMqu_JbeFDLYysQVprfDHBBsCqDLout0upHnEr60c"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "designated-owner-mismatch",
+      "request": {
+        "request": "482da3137de310406760bf6b",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135662,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "designated-owner-mismatch",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "same-name-device",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51548",
+        "tls": "TLSv1.3",
+        "leafSha256": "c368b18fa95d32b58e3a8ba375b200e3797a0679d3093e1a1db4381380a9ec60",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51547",
+          "gateway": "https://127.0.0.1:51547",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "8kDfI-cnFPyHv5myrUBIvOSpnCRakMg9f22yzxvaUW0"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "bfyh87k1rH7DnqET1RPYGbhHOEdDHJw6J56ZTA3tArw",
+        "otherKey": "4UndDil87QWh7M9tihH8I2e7kXQMCDA7M4HzWW5I4GA"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51547</dd><dt>連線端點</dt><dd>https://127.0.0.1:51547</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=31a99a894c6e8d3dc5d6b61f\">旅行筆電 · 31a99a894c6e8d3dc5d6b61f · bfyh87k1rH7DnqET1RPYGbhHOEdDHJw6J56ZTA3tArw</a></li><li><a href=\"/review?request=88edf2f37fdf5a6c4d6bd799\">旅行筆電 · 88edf2f37fdf5a6c4d6bd799 · 4UndDil87QWh7M9tihH8I2e7kXQMCDA7M4HzWW5I4GA</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>31a99a894c6e8d3dc5d6b61f</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>bfyh87k1rH7DnqET1RPYGbhHOEdDHJw6J56ZTA3tArw</dd><dt>截止 Unix 秒</dt><dd>1796135662</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"31a99a894c6e8d3dc5d6b61f\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>31a99a894c6e8d3dc5d6b61f</dd><dt>設備公鑰指紋</dt><dd>bfyh87k1rH7DnqET1RPYGbhHOEdDHJw6J56ZTA3tArw</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-device-comparison-failed</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51547",
+        "tls": "TLSv1.3",
+        "leafSha256": "c368b18fa95d32b58e3a8ba375b200e3797a0679d3093e1a1db4381380a9ec60",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "8kDfI-cnFPyHv5myrUBIvOSpnCRakMg9f22yzxvaUW0"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "owner-device-comparison-failed",
+      "request": {
+        "request": "31a99a894c6e8d3dc5d6b61f",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135662,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-device-comparison-failed",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "invitation-only",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51567",
+        "tls": "TLSv1.3",
+        "leafSha256": "9d43a48dae6a54f5879b1eb9844b945d32dc3d6f5ae502626f1cc1f4a2e7d510",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51566",
+          "gateway": "https://127.0.0.1:51566",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "bgiZci4ofEZBjELRtC2VnfGnokfei7mwfttg5J50npc"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "H0PzlBQw-jY_4DwL7HKm6uhFO3PuRFulA8C8T16EWEE",
+        "otherKey": "Xj6lT7tI5qJaH6RtJTSBbTEK9q8i1vNp73GSxmY0U80"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51566</dd><dt>連線端點</dt><dd>https://127.0.0.1:51566</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=fc59e2147b6e520c2dc6b1fd\">旅行筆電 · fc59e2147b6e520c2dc6b1fd · H0PzlBQw-jY_4DwL7HKm6uhFO3PuRFulA8C8T16EWEE</a></li><li><a href=\"/review?request=9f7dfde7d9439cd563b668b9\">旅行筆電 · 9f7dfde7d9439cd563b668b9 · Xj6lT7tI5qJaH6RtJTSBbTEK9q8i1vNp73GSxmY0U80</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>fc59e2147b6e520c2dc6b1fd</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>H0PzlBQw-jY_4DwL7HKm6uhFO3PuRFulA8C8T16EWEE</dd><dt>截止 Unix 秒</dt><dd>1796135663</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"fc59e2147b6e520c2dc6b1fd\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>fc59e2147b6e520c2dc6b1fd</dd><dt>設備公鑰指紋</dt><dd>H0PzlBQw-jY_4DwL7HKm6uhFO3PuRFulA8C8T16EWEE</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>trusted-management-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51566",
+        "tls": "TLSv1.3",
+        "leafSha256": "9d43a48dae6a54f5879b1eb9844b945d32dc3d6f5ae502626f1cc1f4a2e7d510",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "bgiZci4ofEZBjELRtC2VnfGnokfei7mwfttg5J50npc"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "trusted-management-required",
+      "request": {
+        "request": "fc59e2147b6e520c2dc6b1fd",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135663,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "trusted-management-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "without-mfa",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51586",
+        "tls": "TLSv1.3",
+        "leafSha256": "e7fe55a292ce1dd8fe7dad2313348b8239348567160eeec21454288735fb4929",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51585",
+          "gateway": "https://127.0.0.1:51585",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "vHey_8tABlKsDh9irAQ1L1hA76-fOhv79k7H6_LemRk"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "vTFjAkPeuJzJjy62VOQ89kMpz3U9LyVcwi-HfAjqya4",
+        "otherKey": "-4a2yrNKNDApWbfax5_EMWMKU-SvkoeR-rFFuscZl8I"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51585</dd><dt>連線端點</dt><dd>https://127.0.0.1:51585</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=2fb0db90803a2fb6d6cc8501\">旅行筆電 · 2fb0db90803a2fb6d6cc8501 · vTFjAkPeuJzJjy62VOQ89kMpz3U9LyVcwi-HfAjqya4</a></li><li><a href=\"/review?request=648c0a668cb29ea08fc81a79\">旅行筆電 · 648c0a668cb29ea08fc81a79 · -4a2yrNKNDApWbfax5_EMWMKU-SvkoeR-rFFuscZl8I</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>2fb0db90803a2fb6d6cc8501</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>vTFjAkPeuJzJjy62VOQ89kMpz3U9LyVcwi-HfAjqya4</dd><dt>截止 Unix 秒</dt><dd>1796135663</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"2fb0db90803a2fb6d6cc8501\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>2fb0db90803a2fb6d6cc8501</dd><dt>設備公鑰指紋</dt><dd>vTFjAkPeuJzJjy62VOQ89kMpz3U9LyVcwi-HfAjqya4</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>fresh-mfa-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51585",
+        "tls": "TLSv1.3",
+        "leafSha256": "e7fe55a292ce1dd8fe7dad2313348b8239348567160eeec21454288735fb4929",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "vHey_8tABlKsDh9irAQ1L1hA76-fOhv79k7H6_LemRk"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "fresh-mfa-required",
+      "request": {
+        "request": "2fb0db90803a2fb6d6cc8501",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135663,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "fresh-mfa-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "expired-session",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51607",
+        "tls": "TLSv1.3",
+        "leafSha256": "a1534e0a793e7ea5d9e22e4eff5035e21298574bbef1d2fbf11c2c73539f457a",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51606",
+          "gateway": "https://127.0.0.1:51606",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "Gx-OaE-2DWSPqCNYvAFS6ohVihahF76dSncwfHz1vF4"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "Ky_iXoZq7OrIC6-rGhVeqSH27csN6vMvD6Zq28n3G7E",
+        "otherKey": "9PBzFmT3sIUy0L3jsTVNRkfHzRI5FsFyW8eNnLjNceI"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51606</dd><dt>連線端點</dt><dd>https://127.0.0.1:51606</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>north</dd></dl><ul><li><a href=\"/review?request=b6f995dd7d555d98f8484768\">旅行筆電 · b6f995dd7d555d98f8484768 · Ky_iXoZq7OrIC6-rGhVeqSH27csN6vMvD6Zq28n3G7E</a></li><li><a href=\"/review?request=f04673f8cfb37fce7092e60c\">旅行筆電 · f04673f8cfb37fce7092e60c · 9PBzFmT3sIUy0L3jsTVNRkfHzRI5FsFyW8eNnLjNceI</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>north</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>b6f995dd7d555d98f8484768</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>Ky_iXoZq7OrIC6-rGhVeqSH27csN6vMvD6Zq28n3G7E</dd><dt>截止 Unix 秒</dt><dd>1796135663</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"b6f995dd7d555d98f8484768\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>b6f995dd7d555d98f8484768</dd><dt>設備公鑰指紋</dt><dd>Ky_iXoZq7OrIC6-rGhVeqSH27csN6vMvD6Zq28n3G7E</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-session-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51606",
+        "tls": "TLSv1.3",
+        "leafSha256": "a1534e0a793e7ea5d9e22e4eff5035e21298574bbef1d2fbf11c2c73539f457a",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "Gx-OaE-2DWSPqCNYvAFS6ohVihahF76dSncwfHz1vF4"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "owner-session-required",
+      "request": {
+        "request": "b6f995dd7d555d98f8484768",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135663,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-session-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "different-proof-key",
+      "deployment": "north",
+      "before": {
+        "north": 0,
+        "south": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51629",
+        "tls": "TLSv1.3",
+        "leafSha256": "02927769ac9570193a3813b6c7ebc4a4410101023fbe593bccdbd1144b16a42a",
+        "expectedDescriptor": {
+          "deployment": "north",
+          "portal": "https://127.0.0.1:51628",
+          "gateway": "https://127.0.0.1:51628",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "QvjEz-k27PYZNhdnKQsKWrskYZOsvzgduaa8dTd0rso"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "9N9AYbfSJoyBgS3ay5Ny0h_70QDV2lgFlaBnjMcYgUE",
+        "otherKey": "74zZra67gi5oii9DOSzq-zkP_mSzti9Uyx-OF5XrvD0"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51628</dd><dt>連線端點</dt><dd>https://127.0.0.1:51628</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>設備證明未完成</title><h1>設備證明未完成</h1><dl><dt>請求</dt><dd>600518876c4cd3f21f4492eb</dd><dt>核准端判定</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51628",
+        "tls": "TLSv1.3",
+        "leafSha256": "02927769ac9570193a3813b6c7ebc4a4410101023fbe593bccdbd1144b16a42a",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "QvjEz-k27PYZNhdnKQsKWrskYZOsvzgduaa8dTd0rso"
+      },
+      "after": {
+        "north": 0,
+        "south": 0
+      },
+      "decision": "device-signature-rejected",
+      "request": {
+        "request": "600518876c4cd3f21f4492eb",
+        "deployment": "north",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135663,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "north": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "south": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "correct",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:51642",
+        "tls": "TLSv1.3",
+        "leafSha256": "6ab03c0de24cf6106551b7b570643af7ba91c79d452d63989d0b30b8f6489e18",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:51641",
+          "gateway": "https://127.0.0.1:51641",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "VmvJ-z8IczVn_oVF0r9SrtyoSkFRmSPXJDlyc9Q6pAI"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME",
+        "otherKey": "nyWSFuyRJGthR3LVV2ghpaPT8uB9nGMLsECigtqtU5E"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:51641</dd><dt>連線端點</dt><dd>https://127.0.0.1:51641</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=c07fbfe8e2927371714e6ef1\">旅行筆電 · c07fbfe8e2927371714e6ef1 · NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME</a></li><li><a href=\"/review?request=2bd823930759592113f7c3c3\">旅行筆電 · 2bd823930759592113f7c3c3 · nyWSFuyRJGthR3LVV2ghpaPT8uB9nGMLsECigtqtU5E</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>c07fbfe8e2927371714e6ef1</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME</dd><dt>截止 Unix 秒</dt><dd>1796135664</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"c07fbfe8e2927371714e6ef1\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>c07fbfe8e2927371714e6ef1</dd><dt>設備公鑰指紋</dt><dd>NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>已核准首機</title><h1>已核准首機</h1><dl><dt>request</dt><dd>c07fbfe8e2927371714e6ef1</dd><dt>deployment</dt><dd>south</dd><dt>owner</dt><dd>owner-fixture</dd><dt>issuer</dt><dd>https://idp.fixture.invalid</dd><dt>purpose</dt><dd>first-device</dd><dt>expiry</dt><dd>1796135664</dd><dt>candidate</dt><dd>B</dd><dt>device</dt><dd>NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME</dd><dt>approvedAt</dt><dd>1796135574</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:51641",
+        "tls": "TLSv1.3",
+        "leafSha256": "6ab03c0de24cf6106551b7b570643af7ba91c79d452d63989d0b30b8f6489e18",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "VmvJ-z8IczVn_oVF0r9SrtyoSkFRmSPXJDlyc9Q6pAI"
+      },
+      "approval": {
+        "request": "c07fbfe8e2927371714e6ef1",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135664,
+        "candidate": "B",
+        "device": "NSdxEJHSc6R_Geb_imdBphDWcTPzOvoycp6kfU64OME",
+        "approvedAt": 1796135574
+      },
+      "after": {
+        "south": 1,
+        "north": 0
+      },
+      "decision": "accepted",
+      "request": {
+        "request": "c07fbfe8e2927371714e6ef1",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135664,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "other-deployment",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:52078",
+        "tls": "TLSv1.3",
+        "leafSha256": "18b9077c9014ec807db0665775647659f1c84f3a9b768ab5e61f9c19a98c581a",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:52077",
+          "gateway": "https://127.0.0.1:52077",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "Xw25cwxZWQbPPbSOvdKJ5xbRLsnssVFmZv5gKuIrzOU"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "QmHDKCxrjtWPjeIap9B7i0tHT4cM2gugfvzbgDdkLAc",
+        "otherKey": "r9SrSxBRCZyZkv2h2lGNdpZRO06oGFtKXTmruQ4I2Io"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:52077</dd><dt>連線端點</dt><dd>https://127.0.0.1:52079</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:52079",
+        "tls": "TLSv1.3",
+        "leafSha256": "1c10a621c66b48befab3043366d933dfe470496b59884f3b34e6eaf48eba81c9",
+        "protocol": null,
+        "verifiedIdentity": null
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "deployment-identity-mismatch",
+      "request": null,
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": [
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          }
+        ]
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "same-name-account",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:52086",
+        "tls": "TLSv1.3",
+        "leafSha256": "cc2b060a4c059a501593d8125622641238d320c447c69ab2ce176aa958054a84",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:52085",
+          "gateway": "https://127.0.0.1:52085",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "TIw5r88oK6PwvZSdfM57GwTdqQpL4oahGt1apOrwjdE"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "26AOTqMbnFXqLqJyWQvRRGakklwcPzYG9ZJqQ5MWAW4",
+        "otherKey": "AHkNVpZXe-nX-HX7FMPUk7n_lzHI2Yud3otGdTX9RPU"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:52085</dd><dt>連線端點</dt><dd>https://127.0.0.1:52085</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=0351d6d09cd9c02be3abe3f8\">旅行筆電 · 0351d6d09cd9c02be3abe3f8 · 26AOTqMbnFXqLqJyWQvRRGakklwcPzYG9ZJqQ5MWAW4</a></li><li><a href=\"/review?request=3b090ecb8204983601cb055c\">旅行筆電 · 3b090ecb8204983601cb055c · AHkNVpZXe-nX-HX7FMPUk7n_lzHI2Yud3otGdTX9RPU</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>0351d6d09cd9c02be3abe3f8</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>26AOTqMbnFXqLqJyWQvRRGakklwcPzYG9ZJqQ5MWAW4</dd><dt>截止 Unix 秒</dt><dd>1796135664</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"0351d6d09cd9c02be3abe3f8\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>0351d6d09cd9c02be3abe3f8</dd><dt>設備公鑰指紋</dt><dd>26AOTqMbnFXqLqJyWQvRRGakklwcPzYG9ZJqQ5MWAW4</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>designated-owner-mismatch</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:52085",
+        "tls": "TLSv1.3",
+        "leafSha256": "cc2b060a4c059a501593d8125622641238d320c447c69ab2ce176aa958054a84",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "TIw5r88oK6PwvZSdfM57GwTdqQpL4oahGt1apOrwjdE"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "designated-owner-mismatch",
+      "request": {
+        "request": "0351d6d09cd9c02be3abe3f8",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135664,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "designated-owner-mismatch",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "same-name-device",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:52415",
+        "tls": "TLSv1.3",
+        "leafSha256": "1b3c3d0a60c9cd54cc3e67cc617ffe65b4e2b83b48a0b6712d7b003519b06ca7",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:52413",
+          "gateway": "https://127.0.0.1:52413",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "mpi-q0ICWL1srFUhFWAp8UmzXDlPL6Qkvux28YrwnhU"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "MsOynliGV_HPuj2qXBAHXqxc_nl2IXlhOH2CYdzOoak",
+        "otherKey": "0NDBe62OZchbc4w8CXK0Ioq2i15rn1L2QVPDVl7f0TA"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:52413</dd><dt>連線端點</dt><dd>https://127.0.0.1:52413</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=51924974b979bfa789d546b4\">旅行筆電 · 51924974b979bfa789d546b4 · MsOynliGV_HPuj2qXBAHXqxc_nl2IXlhOH2CYdzOoak</a></li><li><a href=\"/review?request=ff263feb15fe59dea4940b8d\">旅行筆電 · ff263feb15fe59dea4940b8d · 0NDBe62OZchbc4w8CXK0Ioq2i15rn1L2QVPDVl7f0TA</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>51924974b979bfa789d546b4</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>MsOynliGV_HPuj2qXBAHXqxc_nl2IXlhOH2CYdzOoak</dd><dt>截止 Unix 秒</dt><dd>1796135664</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"51924974b979bfa789d546b4\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>51924974b979bfa789d546b4</dd><dt>設備公鑰指紋</dt><dd>MsOynliGV_HPuj2qXBAHXqxc_nl2IXlhOH2CYdzOoak</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-device-comparison-failed</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:52413",
+        "tls": "TLSv1.3",
+        "leafSha256": "1b3c3d0a60c9cd54cc3e67cc617ffe65b4e2b83b48a0b6712d7b003519b06ca7",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "mpi-q0ICWL1srFUhFWAp8UmzXDlPL6Qkvux28YrwnhU"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "owner-device-comparison-failed",
+      "request": {
+        "request": "51924974b979bfa789d546b4",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135664,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-device-comparison-failed",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "invitation-only",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:52434",
+        "tls": "TLSv1.3",
+        "leafSha256": "322c357a212378445cea1e723512eef3a8301d0c0794e30662a4406ff1f6b185",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:52433",
+          "gateway": "https://127.0.0.1:52433",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "zoKyEy2YFvDWn6fL-NZMjXq2rk3mEEVS0s1kWcW2vbs"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "phEx1Xv8opQroSLzRRNFRHXvealA3J9RLSPNEo4xIxk",
+        "otherKey": "DsH_zFVHhR6WYVKlJIst33rIGwyk9XGsQAlQuN52VkM"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:52433</dd><dt>連線端點</dt><dd>https://127.0.0.1:52433</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=6cc84922c67a18c5e241d1ee\">旅行筆電 · 6cc84922c67a18c5e241d1ee · phEx1Xv8opQroSLzRRNFRHXvealA3J9RLSPNEo4xIxk</a></li><li><a href=\"/review?request=95853b8144a694a757695e47\">旅行筆電 · 95853b8144a694a757695e47 · DsH_zFVHhR6WYVKlJIst33rIGwyk9XGsQAlQuN52VkM</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>6cc84922c67a18c5e241d1ee</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>phEx1Xv8opQroSLzRRNFRHXvealA3J9RLSPNEo4xIxk</dd><dt>截止 Unix 秒</dt><dd>1796135664</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"6cc84922c67a18c5e241d1ee\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>6cc84922c67a18c5e241d1ee</dd><dt>設備公鑰指紋</dt><dd>phEx1Xv8opQroSLzRRNFRHXvealA3J9RLSPNEo4xIxk</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>trusted-management-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:52433",
+        "tls": "TLSv1.3",
+        "leafSha256": "322c357a212378445cea1e723512eef3a8301d0c0794e30662a4406ff1f6b185",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "zoKyEy2YFvDWn6fL-NZMjXq2rk3mEEVS0s1kWcW2vbs"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "trusted-management-required",
+      "request": {
+        "request": "6cc84922c67a18c5e241d1ee",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135664,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "trusted-management-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "without-mfa",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:52453",
+        "tls": "TLSv1.3",
+        "leafSha256": "f3bb5b52087beb5495170ca383cdd9c0908fcc43afb05ebb19f16a56509b98ee",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:52452",
+          "gateway": "https://127.0.0.1:52452",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "_nIqHnR0l-yecgQKnAvUtc0toMvTL7_pJSe4s7G5kGw"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "aAS2Puc-2hkz5SPF5D80_80qdwz943p1bnzLRvFpEqA",
+        "otherKey": "Ws8fbo8fIcRkZoYbaojcPl_Jxt70kY-mCFTl5bKxkTQ"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:52452</dd><dt>連線端點</dt><dd>https://127.0.0.1:52452</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=bffe7a0c07d530966de369ed\">旅行筆電 · bffe7a0c07d530966de369ed · aAS2Puc-2hkz5SPF5D80_80qdwz943p1bnzLRvFpEqA</a></li><li><a href=\"/review?request=91632796d8c93356991b155b\">旅行筆電 · 91632796d8c93356991b155b · Ws8fbo8fIcRkZoYbaojcPl_Jxt70kY-mCFTl5bKxkTQ</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>bffe7a0c07d530966de369ed</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>aAS2Puc-2hkz5SPF5D80_80qdwz943p1bnzLRvFpEqA</dd><dt>截止 Unix 秒</dt><dd>1796135665</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"bffe7a0c07d530966de369ed\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>bffe7a0c07d530966de369ed</dd><dt>設備公鑰指紋</dt><dd>aAS2Puc-2hkz5SPF5D80_80qdwz943p1bnzLRvFpEqA</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>fresh-mfa-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:52452",
+        "tls": "TLSv1.3",
+        "leafSha256": "f3bb5b52087beb5495170ca383cdd9c0908fcc43afb05ebb19f16a56509b98ee",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "_nIqHnR0l-yecgQKnAvUtc0toMvTL7_pJSe4s7G5kGw"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "fresh-mfa-required",
+      "request": {
+        "request": "bffe7a0c07d530966de369ed",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135665,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "fresh-mfa-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "expired-session",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:63516",
+        "tls": "TLSv1.3",
+        "leafSha256": "42af5bc0adbf0e6fd12ab05b6545c9139292cc3a83898d1b3c5fa751c1f05317",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:63515",
+          "gateway": "https://127.0.0.1:63515",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "OM1K8EBMDInZS-ykuTenxFkr3TQX6KGAI6zGZkfRs3E"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "JE2swr1JMq0QTLApoAmWWn0kc4dkzjnSC-dE-XvQcqc",
+        "otherKey": "W9j1-J9ro5qwy4VZb526LqdEigOwMdL9hq5NqrEe0sg"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:63515</dd><dt>連線端點</dt><dd>https://127.0.0.1:63515</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>待批准設備</title><h1>待批准設備</h1><dl><dt>部署</dt><dd>south</dd></dl><ul><li><a href=\"/review?request=f501b652b6ba70e0121a2591\">旅行筆電 · f501b652b6ba70e0121a2591 · JE2swr1JMq0QTLApoAmWWn0kc4dkzjnSC-dE-XvQcqc</a></li><li><a href=\"/review?request=88b5220c326415b98b9314ea\">旅行筆電 · 88b5220c326415b98b9314ea · W9j1-J9ro5qwy4VZb526LqdEigOwMdL9hq5NqrEe0sg</a></li></ul></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對首台設備</title><h1>核對首台設備</h1><dl><dt>部署</dt><dd>south</dd><dt>Owner</dt><dd>owner-fixture</dd><dt>用途</dt><dd>first-device</dd><dt>請求</dt><dd>f501b652b6ba70e0121a2591</dd><dt>設備名稱</dt><dd>旅行筆電</dd><dt>設備公鑰指紋</dt><dd>JE2swr1JMq0QTLApoAmWWn0kc4dkzjnSC-dE-XvQcqc</dd><dt>截止 Unix 秒</dt><dd>1796135665</dd></dl><form action=\"/approve\" method=\"post\"><input type=\"hidden\" name=\"request\" value=\"f501b652b6ba70e0121a2591\"><label>輸入設備畫面顯示的請求編號<input name=\"observedRequest\" required></label><label>輸入設備畫面顯示的公鑰指紋<input name=\"observedKey\" required></label><button>核准首台設備</button></form></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>指定設備的本地畫面</title><h1>指定設備的本地畫面</h1><dl><dt>設備名稱</dt><dd>旅行筆電</dd><dt>請求</dt><dd>f501b652b6ba70e0121a2591</dd><dt>設備公鑰指紋</dt><dd>JE2swr1JMq0QTLApoAmWWn0kc4dkzjnSC-dE-XvQcqc</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核准未完成</title><h1>核准未完成</h1><dl><dt>判定</dt><dd>owner-session-required</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:63515",
+        "tls": "TLSv1.3",
+        "leafSha256": "42af5bc0adbf0e6fd12ab05b6545c9139292cc3a83898d1b3c5fa751c1f05317",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "OM1K8EBMDInZS-ykuTenxFkr3TQX6KGAI6zGZkfRs3E"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "owner-session-required",
+      "request": {
+        "request": "f501b652b6ba70e0121a2591",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135665,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/requests",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "management",
+            "path": "/review",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "management",
+            "path": "/approve",
+            "result": "owner-session-required",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    },
+    {
+      "candidate": "B",
+      "case": "different-proof-key",
+      "deployment": "south",
+      "before": {
+        "south": 0,
+        "north": 0
+      },
+      "management": {
+        "origin": "https://127.0.0.1:63191",
+        "tls": "TLSv1.3",
+        "leafSha256": "23c30747b57fb55ae078d1b7d74af72483fcddb71f303838d3bd9caab3d7d444",
+        "expectedDescriptor": {
+          "deployment": "south",
+          "portal": "https://127.0.0.1:63190",
+          "gateway": "https://127.0.0.1:63190",
+          "issuer": "https://idp.fixture.invalid",
+          "protocol": "kagishiro-enroll-v1"
+        },
+        "expectedIdentity": "qW0s138eglZq86fbufuf8jCQEVxFDR9twFZFs9SqcO0"
+      },
+      "device": {
+        "display": "旅行筆電",
+        "intendedKey": "pQAPCmhL3LZNqsnJCHGfIQvNlGDHwttYDCr4fi6MU3Y",
+        "otherKey": "e-zFf1__iWhiXLjT2ISSPHn8UQ3GI13IbTIS_PjiFgk"
+      },
+      "ownerViews": [
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>核對部署</title><h1>核對部署</h1><dl><dt>管理端預期</dt><dd>https://127.0.0.1:63190</dd><dt>連線端點</dt><dd>https://127.0.0.1:63190</dd><dt>TLS</dt><dd>TLSv1.3</dd><dt>部署身分核對</dt><dd>accepted</dd></dl></html>",
+        "<!doctype html><html lang=\"zh-Hant\"><meta charset=\"utf-8\"><title>設備證明未完成</title><h1>設備證明未完成</h1><dl><dt>請求</dt><dd>4223e89bfc327c7ef115e3d6</dd><dt>核准端判定</dt><dd>invalid-signed-token</dd></dl></html>"
+      ],
+      "peer": {
+        "origin": "https://127.0.0.1:63190",
+        "tls": "TLSv1.3",
+        "leafSha256": "23c30747b57fb55ae078d1b7d74af72483fcddb71f303838d3bd9caab3d7d444",
+        "protocol": "kagishiro-enroll-v1",
+        "verifiedIdentity": "qW0s138eglZq86fbufuf8jCQEVxFDR9twFZFs9SqcO0"
+      },
+      "after": {
+        "south": 0,
+        "north": 0
+      },
+      "decision": "device-signature-rejected",
+      "request": {
+        "request": "4223e89bfc327c7ef115e3d6",
+        "deployment": "south",
+        "owner": "owner-fixture",
+        "issuer": "https://idp.fixture.invalid",
+        "purpose": "first-device",
+        "expiry": 1796135665,
+        "candidate": "B"
+      },
+      "vaultProbe": {
+        "decision": "vault-read-not-granted"
+      },
+      "events": {
+        "south": [
+          {
+            "listener": "management",
+            "path": "/trust",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/identity",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/start",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/login/finish",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/propose",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/challenge",
+            "result": "accepted",
+            "status": 200
+          },
+          {
+            "listener": "portal",
+            "path": "/device",
+            "result": "invalid-signed-token",
+            "status": 403
+          },
+          {
+            "listener": "portal",
+            "path": "/vault",
+            "result": "vault-read-not-granted",
+            "status": 403
+          }
+        ],
+        "north": []
+      },
+      "readProbePositiveControl": "authorized-fixture-readable"
+    }
+  ]
+}

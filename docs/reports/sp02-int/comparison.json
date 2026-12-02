@@ -1,0 +1,55 @@
+{
+  "story": "SP02-INT",
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  },
+  "runs": [
+    {
+      "file": "run-01.json",
+      "sha256": "91fba77fef25e830e12110d885ad9fc4901ecfc29482125ffa5d3a4238086304"
+    },
+    {
+      "file": "reviewer-01.json",
+      "sha256": "917bd0212c91ddd8943ba47a2e31f430c066cfed6f96f281733921054a62a850"
+    }
+  ],
+  "sharedObservations": {
+    "reads": 7,
+    "recoveryFlows": 5,
+    "positivePlaintextReceipts": 4,
+    "finalCounters": {
+      "continued": 3,
+      "email": 3,
+      "permits": 3,
+      "sms": 3
+    },
+    "finalVersion": 2
+  },
+  "expectedItem": {
+    "id": "P3",
+    "revision": 2,
+    "attachmentId": "att-01",
+    "attachmentLength": 12,
+    "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+    "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+    "title": "旅途入口",
+    "username": "丙"
+  },
+  "profile": "rest-waf",
+  "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+  "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+  "independentInputs": [
+    {
+      "browserDeviceJkt": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+      "freshWireSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "tlsLeaf": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+    },
+    {
+      "browserDeviceJkt": "gs8JrwXr51oE1mTVAlmKUewdZKIuoNtNuXqwqRzGvhE",
+      "freshWireSha256": "43251d523e53b9f11a51c83ff65d403e6c25e2be8620840066f7ebcea1d52e3b",
+      "tlsLeaf": "4D:4B:C0:F2:B0:AD:2C:A6:67:B3:89:80:02:32:17:EB:72:37:96:E1:31:D5:3C:F0:7F:33:9E:02:F7:4D:C6:85"
+    }
+  ]
+}

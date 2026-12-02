@@ -15,7 +15,11 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [MVP 敏捷實作計畫](./mvp-agile-implementation-plan.md) | 11 個 Sprint 的交付順序、開工前的 Story 與估點規則、逐條 AC 驗收及每輪整合測試 |
 | [Sprint 01 Stories 與逐條驗收表](./sprint-01-stories.md) | 七張可獨立測試的交付 Story、一張 Integration Story、各自點數與證據欄 |
 | [SP01-INT 整合驗收報告](./reports/sp01-int/README.md) | 快照讀取、鎖定交付與替換拒絕三項實測及重跑入口 |
-| [Sprint 02 Stories 與整合計畫](./sprint-02-stories.md) | 8 張 Story、相依順序及驗收條件。第二批審閱 SP02-02、04、06，之後 07 與 INT 採本地 IaC stack |
+| [Sprint 02 Stories 與整合計畫](./sprint-02-stories.md) | 8 張 Story、相依順序及驗收條件。[本地入口](./reports/sp02-07/README.md)與[瀏覽器／恢復整合](./reports/sp02-int/README.md)已完成獨立重跑 |
+| [Sprint 03 Stories 與驗收](./sprint-03-stories.md) | 2026-12-03 結案。Owner 已接受五張卡共 19 SP，十條 AC 均有本地實測與獨立重跑 |
+| [SP03-01 核准報告](./reports/sp03-01/README.md) · [SP03-02 提交報告](./reports/sp03-02/README.md) | Owner 已接受兩份報告，四條 AC 的本地實測與獨立重跑證據可逐項查閱 |
+| [SP03-03 並行註冊與中斷重試](./reports/sp03-03/README.md) | 同一請求重送、兩台設備競爭、提交前中斷和提交後遺失回覆，兩條 AC 通過，Owner 已接受 |
+| [SP03-04 瀏覽器首機註冊](./reports/sp03-04/README.md) · [SP03-INT 首機與四道關卡整合](./reports/sp03-int/README.md) | Chrome、Firefox 從空白部署取回第一筆資料、查回遺失回覆的提交結果，逐道驗證密文與明文收件。四條 AC 本地通過，Owner 已接受 |
 | [SP02-01 可攜密文與金鑰](./reports/sp02-01/README.md) · [SP02-03 新設備發碼前證明](./reports/sp02-03/README.md) · [SP02-05 AWS 入口本地驗收](./reports/sp02-05/README.md) | 首批三張 Story 的 AC 原文、觀測結果、原始證據與重跑方式，供 Owner 分別審閱 |
 | [SP02-02 瀏覽器密文互通](./reports/sp02-02/README.md) · [SP02-04 雙通道核驗](./reports/sp02-04/README.md) · [SP02-06 設備持有證明](./reports/sp02-06/README.md) | 第二批各張 Story 的 AC 原文、實測判定、拒絕案例與重跑證據 |
 | [SP01-01A 詳細驗收報告](./reports/sp01-01a/README.md) | 四款瀏覽器的設備證明、收件結果、Firefox 自動選檔限制、原始證據與固定套件 |

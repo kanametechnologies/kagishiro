@@ -1,0 +1,14 @@
+{
+  "schema": "sp02-local-ingress/1",
+  "upstreamPlanSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+  "profile": "rest-waf",
+  "host": "127.0.0.1",
+  "port": 0,
+  "ownerCidr": "127.0.0.1/32",
+  "routes": {
+    "gateway": ["POST /token", "GET /item"],
+    "backend": ["POST /deliver"],
+    "recovery": "POST /recovery"
+  },
+  "proofModes": {"A": "DPoP", "B": "mTLS"}
+}

@@ -4,6 +4,8 @@
 
 Sprint 02 已為三種候選建立本地資源計畫、准入檢查與同用量估價。下表保留 AWS 實測狀態，待隔離環境取得 TLS、呼叫權、授權交接及故障處置的實際觀測。[SP02-05 本地驗收報告](./reports/sp02-05/README.md)
 
+SP02-07 另以本機 REST/WAF 配置實測 DPoP 與逐設備 mTLS，核對准入、拒絕、普通讀取及停機。SP02-INT 由同一配置完成跨瀏覽器讀取與雙通道通知驗證。[本機入口](./reports/sp02-07/README.md) · [整合報告](./reports/sp02-int/README.md)
+
 | 原案例 | A · REST＋WAF | B · HTTP API | B · CloudFront＋WAF＋HTTP API | 交付證據 |
 | --- | --- | --- | --- | --- |
 | D08-01 建立前拒絕 | 未執行 | 未執行 | 未執行 | E02、E10 |

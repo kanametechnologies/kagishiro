@@ -50,11 +50,11 @@ export async function loadFixtures() {
 // Export a narrowly scoped asynchronous call from a real installed extension page.
 // The older Firefox harness JSON-serializes a synchronous page evaluation. Poll
 // settled results by unique task ID so simultaneous calls cannot replace each other.
-async function call(browser, method, args) {
+async function call(browser, method, args, namespace='envelopeLab') {
   const id = JSON.stringify(randomUUID());
   const literal = JSON.stringify(args);
   await browser.evaluate('(() => { const tasks = globalThis.envelopeTasks ??= new Map();' +
-    'envelopeLab['+JSON.stringify(method)+'](...'+literal+').then(value => tasks.set('+id+', {value}),' +
+    'Promise.resolve(globalThis['+JSON.stringify(namespace)+']['+JSON.stringify(method)+'](...'+literal+')).then(value => tasks.set('+id+', {value}),' +
     'error => tasks.set('+id+', {error:String(error.stack || error)})); return true; })()');
   try {
     const reply = await until(() => browser.evaluate('globalThis.envelopeTasks.get('+id+') ?? null'),method,60000);
@@ -63,7 +63,7 @@ async function call(browser, method, args) {
   } finally { await browser.evaluate('globalThis.envelopeTasks.delete('+id+')'); }
 }
 
-export async function withBrowsers(run) {
+export async function withBrowsers(run, {localIngress=false}={}) {
   const binaries = {
     chrome:process.env.KAGISHIRO_CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe',
     firefox:process.env.KAGISHIRO_FIREFOX || 'C:/Program Files/Mozilla Firefox/firefox.exe',
@@ -74,8 +74,9 @@ export async function withBrowsers(run) {
   const temp = await mkdtemp(path.join(tempParent,'kagishiro-envelope-'));
   const build = path.join(temp,'build');
   const drivers = {};
+  const transports = [];
   try {
-    execFileSync('python',['-B',path.join(here,'build.py'),build],{windowsHide:true});
+    execFileSync('python',['-B',path.join(here,'build.py'),build,...(localIngress ? ['--local-ingress'] : [])],{windowsHide:true});
     const endpoints = {};
     for (const [name, binary] of Object.entries(binaries)) {
       const profile = path.join(temp,name+'-profile');
@@ -111,10 +112,24 @@ export async function withBrowsers(run) {
           return call(b,'read',[v,fixtures[candidate+'-'+snapshot].expected,device,fault]);
         },
       };
+      if (localIngress) {
+        await until(() => b.evaluate('Boolean(globalThis.interopIngress)'),name+' ingress module');
+        const {openTransport} = await import('../local-transport/transport.mjs');
+        const transport = await openTransport(identity.origin);
+        transports.push(transport);
+        const invoke = (method,...args) => call(b,method,args,'interopIngress');
+        await invoke('connect',transport.url,transport.proof);
+        endpoints[name].ingress = {
+          trust: (origin,caPem) => transport.trust(origin,caPem),
+          identity: () => invoke('identity'),
+          dpop: (...args) => invoke('dpop',...args),
+          request: (...args) => invoke('request',...args),
+        };
+      }
     }
     return await run({...endpoints,fixtures});
   } finally {
-    try { await Promise.all(Object.values(drivers).map(browser => browser.close())); }
+    try { await Promise.all([...Object.values(drivers).map(browser => browser.close()), ...transports.map(t => t.close())]); }
     finally {
       const owned = await realpath(temp);
       if (path.dirname(owned) !== tempParent || !path.basename(owned).startsWith('kagishiro-envelope-')) {

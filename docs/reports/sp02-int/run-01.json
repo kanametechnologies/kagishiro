@@ -1,0 +1,1517 @@
+{
+  "story": "SP02-INT",
+  "startedUTC": "2026-12-01T15:33:35.334Z",
+  "finishedUTC": "2026-12-01T15:34:12.977Z",
+  "node": "v22.6.0",
+  "platform": [
+    "win32",
+    "10.0.26100",
+    "x64"
+  ],
+  "goVersion": "go version go1.26.5 windows/amd64",
+  "sourceSha256LF": {
+    "SP02-01": {
+      "clients/shared/vault-envelope-lab/FORMAT.md": "b14e6745bdca0e8700273977fb6c20ed6f764b859adf436d351e2c68033aa27d",
+      "docs/reports/sp02-01/holders.md": "e214581047dcb4534c3da758a702a327b874869b575e8d15a8b394f4a5b4ad69",
+      "docs/reports/sp02-01/run-01/vectors/A-L-daily.json": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+    },
+    "SP02-02": {
+      "clients/shared/browser-envelope-lab/session.mjs": "ec8f71a052217d552e55bde9569148621128166c5777a34cf64ff65e77066b9d",
+      "clients/shared/browser-envelope-lab/build.py": "68df6f541cc3238badbe23491b6c859a241435cdd49141e811556c715c40444a",
+      "clients/shared/browser-envelope-lab/envelope.js": "5b41d06755e7e76bebb783a3f7a3d6c3f8029e476a49e91206ee4feddb3c30c8",
+      "clients/shared/browser-envelope-lab/ingress.js": "354d8ab4e398d590fa6f6019168b383be0522f439416fd52e5106b3d87a9147b"
+    },
+    "SP02-03": {
+      "core/recovery/proof-lab/proof.go": "c1de866cced9b23030af9806d12dce5f00e6d467a119baec21e4c155f3a4c6ea",
+      "core/recovery/proof-lab/go.sum": "4b5a5c59f406d61fd92e22a10fea9dadde6fce4f6a30fc4ac63ce3b7c453146e",
+      "core/recovery/proof-lab/integration_wire_test.go": "e0aed86c3dd3d3f519f2d03afb949042df1a8ef98141f9847b265cf3024f2333"
+    },
+    "SP02-04": {
+      "core/recovery/proof-lab/notifications.go": "a6a1d1b4f8cfd3513b7878f50db5cc74915b826f9c9561b89389ff1478eb7601",
+      "test-fixtures/vault-history/snapshots/contact-authority.json": "b7c07dd616efdc352766eb322bcd8a27fcbc1b66107df3e1991745db5625a68a"
+    },
+    "SP02-05": {
+      "core/infra/aws/ingress-lab/plan.py": "e02fa7819db6a4fd550a3402106e57d7f4990021f3446f6796c4b445e1fffa51",
+      "docs/reports/sp02-05/plans.json": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+      "docs/reports/sp02-05/results.json": "e37d50f8a9ea90d05329303f2dae4caf22929792dcd9e1a948c61a78937d372f"
+    },
+    "SP02-06": {
+      "core/auth/device-proof-lab/local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333",
+      "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+      "core/auth/device-proof-lab/device_stack.py": "783c5a287e953e2d9ca8641eabd13084b25525abed407a3953215590908691a9"
+    },
+    "SP02-07": {
+      "core/infra/local/ingress-lab/stack.json": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+      "core/infra/local/ingress-lab/local_ingress.py": "badd03a2e5bf3e6ee2a59f44a24558b3a426e29fbe9c9741957e83a51608927e",
+      "core/infra/local/ingress-lab/verify.py": "40022cf7363cd7eceefd89aba0f81d9fa6646d57f0c69a872cd45267bb9dcb85"
+    },
+    "SP02-INT": {
+      "tools/sprint-02-integration/run.mjs": "f48df9e944420d674b3dbbbe2e8738ed10791023f1886d127c2d73ae49d87044",
+      "tools/sprint-02-integration/baseline.py": "bf626b3847f658ac7cccc486b2cc2ecf1b1687f2071f33c0efbccd62d3789775",
+      "tools/local-stack-process.mjs": "821494f5b1fface12da71d9f3dcac00027f77fecb942795acf0c9f8acee7785a",
+      "clients/shared/local-transport/page.js": "16d10dff465f6bf889c11ddd7bbe0e915a21a7c394cf5a971029c2189134c369",
+      "clients/shared/local-transport/transport.mjs": "4ea3a27472edccaf6cd4b9d27c1a0d5ad18d81cfbde0c2d3aeb139d40f8734e4",
+      "test-fixtures/vault-history/review/answers.json": "f2a2251e13251829dc995c2a06b58a95ec9f1049dea1ee53f779d0f9168093e4"
+    }
+  },
+  "browsers": [
+    {
+      "browser": "chrome",
+      "version": "Chrome/158.0.8127.89",
+      "device": "device-a",
+      "originScheme": "chrome-extension:",
+      "packageVersion": "0.2.0",
+      "packageSha256": "dd6ebd2c9d9e8507343382b00535b915c937334acd64bd7a2aaf408410a8dbd6",
+      "install": "Extensions.loadUnpacked",
+      "isolatedProfile": true
+    },
+    {
+      "browser": "firefox",
+      "version": "160.0",
+      "device": "device-b",
+      "originScheme": "moz-extension:",
+      "packageVersion": "0.2.0",
+      "packageSha256": "0e3760aa3bfec315a85dcc70b63940a8ec5d6725fae71cf154eecdbb8ea5d12e",
+      "install": "BiDi webExtension.install (temporary)",
+      "isolatedProfile": true
+    }
+  ],
+  "freshWireSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+  "expected": {
+    "id": "P3",
+    "revision": 2,
+    "attachmentId": "att-01",
+    "attachmentLength": 12,
+    "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+    "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+    "title": "旅途入口",
+    "username": "丙"
+  },
+  "config": {
+    "profile": "rest-waf",
+    "mode": "A",
+    "ownerCidr": "127.0.0.1/32",
+    "configurationSha256": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+    "planSha256": "101ef8745a5cde4ebf6f87c3c1dfd2967fc245d901a5f32b8742990046330091",
+    "deviceVerifier": "DPoP",
+    "networkOpen": true,
+    "routes": {
+      "gateway": [
+        "POST /token",
+        "GET /item",
+        "POST /recovery"
+      ],
+      "backend": [
+        "POST /deliver"
+      ]
+    },
+    "listeners": {
+      "backend": {
+        "host": "127.0.0.1",
+        "port": 54907,
+        "minimumTls": "TLSv1_2",
+        "verifyMode": "CERT_OPTIONAL"
+      },
+      "gateway": {
+        "host": "127.0.0.1",
+        "port": 54908,
+        "minimumTls": "TLSv1_2",
+        "verifyMode": "CERT_OPTIONAL"
+      }
+    }
+  },
+  "deviceKeyThumbprint": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+  "issue": {
+    "status": 200,
+    "tls": {
+      "authorized": true,
+      "protocol": "TLSv1.3",
+      "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+    },
+    "transport": {
+      "method": "POST",
+      "target": "https://127.0.0.1:54908/token",
+      "requestFields": [
+        "grant"
+      ],
+      "headerNames": [
+        "content-type",
+        "dpop",
+        "x-lab-run"
+      ],
+      "responseBytes": 554
+    }
+  },
+  "reads": [
+    {
+      "op": "positive-read",
+      "status": 200,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 942
+      },
+      "events": [
+        {
+          "op": "positive-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "positive-read",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "positive-read",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ],
+      "countsBefore": {
+        "continued": 0,
+        "email": 0,
+        "permits": 0,
+        "sms": 0
+      },
+      "countsAfter": {
+        "continued": 0,
+        "email": 0,
+        "permits": 0,
+        "sms": 0
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 1,
+      "backendDeliveries": 1,
+      "receivedSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "plaintextReceipt": {
+        "result": "accepted",
+        "delivered": 1,
+        "before": {
+          "count": 0,
+          "revision": null
+        },
+        "after": {
+          "count": 1,
+          "revision": 2
+        },
+        "item": {
+          "id": "P3",
+          "revision": 2,
+          "attachmentId": "att-01",
+          "attachmentLength": 12,
+          "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+          "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+          "title": "旅途入口",
+          "username": "丙"
+        }
+      }
+    },
+    {
+      "op": "network-denied-read",
+      "status": 403,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 31
+      },
+      "events": [
+        {
+          "op": "network-denied-read",
+          "layer": "gateway",
+          "decision": "network-admission",
+          "peer": "127.0.0.1"
+        }
+      ],
+      "countsBefore": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "countsAfter": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 0,
+      "backendDeliveries": 0,
+      "denial": "network-admission"
+    },
+    {
+      "op": "network-restored-read",
+      "status": 200,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 942
+      },
+      "events": [
+        {
+          "op": "network-restored-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "network-restored-read",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "network-restored-read",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ],
+      "countsBefore": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "countsAfter": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 1,
+      "backendDeliveries": 1,
+      "receivedSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "plaintextReceipt": {
+        "result": "accepted",
+        "delivered": 1,
+        "before": {
+          "count": 1,
+          "revision": 2
+        },
+        "after": {
+          "count": 2,
+          "revision": 2
+        },
+        "item": {
+          "id": "P3",
+          "revision": 2,
+          "attachmentId": "att-01",
+          "attachmentLength": 12,
+          "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+          "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+          "title": "旅途入口",
+          "username": "丙"
+        }
+      }
+    },
+    {
+      "op": "missing-device",
+      "status": 403,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "x-lab-run"
+        ],
+        "responseBytes": 34
+      },
+      "events": [
+        {
+          "op": "missing-device",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "missing-device",
+          "layer": "gateway",
+          "decision": "missing-device-proof"
+        }
+      ],
+      "countsBefore": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "countsAfter": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 0,
+      "backendDeliveries": 0,
+      "denial": "missing-device-proof"
+    },
+    {
+      "op": "device-restored",
+      "status": 200,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 942
+      },
+      "events": [
+        {
+          "op": "device-restored",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "device-restored",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "device-restored",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ],
+      "countsBefore": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "countsAfter": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 1,
+      "backendDeliveries": 1,
+      "receivedSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "plaintextReceipt": {
+        "result": "accepted",
+        "delivered": 1,
+        "before": {
+          "count": 2,
+          "revision": 2
+        },
+        "after": {
+          "count": 3,
+          "revision": 2
+        },
+        "item": {
+          "id": "P3",
+          "revision": 2,
+          "attachmentId": "att-01",
+          "attachmentLength": 12,
+          "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+          "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+          "title": "旅途入口",
+          "username": "丙"
+        }
+      }
+    },
+    {
+      "op": "wrong-vault",
+      "status": 200,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 942
+      },
+      "events": [
+        {
+          "op": "wrong-vault",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "wrong-vault",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "wrong-vault",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ],
+      "countsBefore": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "countsAfter": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 1,
+      "backendDeliveries": 1,
+      "receivedSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "plaintextReceipt": {
+        "result": "vault-context",
+        "delivered": 0,
+        "before": {
+          "count": 3,
+          "revision": 2
+        },
+        "after": {
+          "count": 3,
+          "revision": 2
+        }
+      }
+    },
+    {
+      "op": "vault-restored",
+      "status": 200,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "leafSha256": "2A:B2:F9:31:29:5C:67:67:14:67:32:48:A7:A7:5C:91:6E:BE:7A:FD:EF:F8:A0:EC:72:47:74:8B:B2:8E:45:8B"
+      },
+      "transport": {
+        "method": "GET",
+        "target": "https://127.0.0.1:54908/item",
+        "requestFields": [],
+        "headerNames": [
+          "authorization",
+          "dpop",
+          "x-lab-run"
+        ],
+        "responseBytes": 942
+      },
+      "events": [
+        {
+          "op": "vault-restored",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "vault-restored",
+          "layer": "gateway",
+          "decision": "device-verified",
+          "candidate": "A",
+          "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+          "proofOrigin": "verified-dpop"
+        },
+        {
+          "op": "vault-restored",
+          "layer": "backend",
+          "decision": "ciphertext-delivered",
+          "version": 2,
+          "candidate": "A",
+          "owner": "owner-fixture",
+          "deployment": "deploy-fixture",
+          "objectId": "P3",
+          "gatewaySignature": true,
+          "currentSessionAndMfa": true
+        }
+      ],
+      "countsBefore": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "countsAfter": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "version": 2,
+      "registeredDevices": 1,
+      "ciphertextReceived": 1,
+      "backendDeliveries": 1,
+      "receivedSha256": "c7c8d8a576632e0e83d955cea6acfa9f43d30a8e4289df6a7abd6a36e50a7671",
+      "plaintextReceipt": {
+        "result": "accepted",
+        "delivered": 1,
+        "before": {
+          "count": 3,
+          "revision": 2
+        },
+        "after": {
+          "count": 4,
+          "revision": 2
+        },
+        "item": {
+          "id": "P3",
+          "revision": 2,
+          "attachmentId": "att-01",
+          "attachmentLength": 12,
+          "recordSha256": "a77910aba737c025c99405be45a92b74a60783ca5d9a97938c3d2bec5d19bdeb",
+          "attachmentSha256": "997e1c3bb93a897334b882b4883a65c4a95cfd2b9666a08d35cb70615d6aaaea",
+          "title": "旅途入口",
+          "username": "丙"
+        }
+      }
+    }
+  ],
+  "flows": [
+    {
+      "op": "successful-recovery",
+      "events": [
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "begin"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "finish"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "both-channels-required"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "successful-recovery",
+          "layer": "verifier",
+          "decision": "continue"
+        },
+        {
+          "op": "successful-recovery-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "successful-recovery-read",
+          "layer": "gateway",
+          "decision": "missing-access-token"
+        }
+      ],
+      "delta": {
+        "sms": 1,
+        "email": 1,
+        "continued": 1,
+        "permits": 1
+      },
+      "status": 200,
+      "reason": null,
+      "before": {
+        "continued": 0,
+        "email": 0,
+        "permits": 0,
+        "sms": 0
+      },
+      "after": {
+        "continued": 1,
+        "email": 1,
+        "permits": 1,
+        "sms": 1
+      },
+      "sameRequest": "JWWJ5RMKWG4NEOAMAHHBZI36SQ",
+      "singleChannelContinue": 403,
+      "cleanDeviceReadStatus": 403,
+      "cleanDeviceReadDenial": "missing-access-token",
+      "registeredDevices": 1,
+      "version": 2
+    },
+    {
+      "op": "wrong-password",
+      "events": [
+        {
+          "op": "wrong-password",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "wrong-password",
+          "layer": "verifier",
+          "decision": "begin"
+        },
+        {
+          "op": "wrong-password-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "wrong-password-read",
+          "layer": "gateway",
+          "decision": "missing-access-token"
+        }
+      ],
+      "delta": {
+        "sms": 0,
+        "email": 0,
+        "continued": 0,
+        "permits": 0
+      },
+      "status": 403,
+      "reason": "client-authentication-failed",
+      "before": {
+        "continued": 1,
+        "email": 1,
+        "permits": 1,
+        "sms": 1
+      },
+      "after": {
+        "continued": 1,
+        "email": 1,
+        "permits": 1,
+        "sms": 1
+      },
+      "sameRequest": "VY35PWK2XYXIODGYYQKDHWUVY5",
+      "singleChannelContinue": null,
+      "cleanDeviceReadStatus": 403,
+      "cleanDeviceReadDenial": "missing-access-token",
+      "registeredDevices": 1,
+      "version": 2
+    },
+    {
+      "op": "password-restored",
+      "events": [
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "begin"
+        },
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "finish"
+        },
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "both-channels-required"
+        },
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "password-restored",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "password-restored",
+          "layer": "verifier",
+          "decision": "continue"
+        },
+        {
+          "op": "password-restored-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "password-restored-read",
+          "layer": "gateway",
+          "decision": "missing-access-token"
+        }
+      ],
+      "delta": {
+        "sms": 1,
+        "email": 1,
+        "continued": 1,
+        "permits": 1
+      },
+      "status": 200,
+      "reason": null,
+      "before": {
+        "continued": 1,
+        "email": 1,
+        "permits": 1,
+        "sms": 1
+      },
+      "after": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "sameRequest": "YWUKLYPEPXGQO6ZSAS424CK4YV",
+      "singleChannelContinue": 403,
+      "cleanDeviceReadStatus": 403,
+      "cleanDeviceReadDenial": "missing-access-token",
+      "registeredDevices": 1,
+      "version": 2
+    },
+    {
+      "op": "network-denied-recovery",
+      "events": [
+        {
+          "op": "network-denied-recovery",
+          "layer": "gateway",
+          "decision": "network-admission",
+          "peer": "127.0.0.1"
+        },
+        {
+          "op": "network-denied-recovery-read",
+          "layer": "gateway",
+          "decision": "network-admission",
+          "peer": "127.0.0.1"
+        }
+      ],
+      "delta": {
+        "sms": 0,
+        "email": 0,
+        "continued": 0,
+        "permits": 0
+      },
+      "status": 403,
+      "reason": "network-admission",
+      "before": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "after": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "sameRequest": null,
+      "singleChannelContinue": null,
+      "cleanDeviceReadStatus": 403,
+      "cleanDeviceReadDenial": "network-admission",
+      "registeredDevices": 1,
+      "version": 2
+    },
+    {
+      "op": "network-restored-recovery",
+      "events": [
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "begin"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "finish"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "both-channels-required"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "confirm"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "gateway",
+          "decision": "recovery-dispatched"
+        },
+        {
+          "op": "network-restored-recovery",
+          "layer": "verifier",
+          "decision": "continue"
+        },
+        {
+          "op": "network-restored-recovery-read",
+          "layer": "tls",
+          "decision": "handshake-accepted",
+          "tlsVersion": "TLSv1.3",
+          "verifiedPeerCertSHA256": null
+        },
+        {
+          "op": "network-restored-recovery-read",
+          "layer": "gateway",
+          "decision": "missing-access-token"
+        }
+      ],
+      "delta": {
+        "sms": 1,
+        "email": 1,
+        "continued": 1,
+        "permits": 1
+      },
+      "status": 200,
+      "reason": null,
+      "before": {
+        "continued": 2,
+        "email": 2,
+        "permits": 2,
+        "sms": 2
+      },
+      "after": {
+        "continued": 3,
+        "email": 3,
+        "permits": 3,
+        "sms": 3
+      },
+      "sameRequest": "UGK4A35IDUA6RTR62SUJCUK7DV",
+      "singleChannelContinue": 403,
+      "cleanDeviceReadStatus": 403,
+      "cleanDeviceReadDenial": "missing-access-token",
+      "registeredDevices": 1,
+      "version": 2
+    }
+  ],
+  "final": {
+    "events": [
+      {
+        "op": "firefox-issuer",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "firefox-issuer",
+        "layer": "issuer",
+        "decision": "issued",
+        "candidate": "A",
+        "scheme": "DPoP",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "idTokenAudience": "kagishiro:synthetic-client",
+        "accessTokenAudience": "kagishiro:synthetic-api",
+        "proofOrigin": "token-endpoint-dpop",
+        "oidcMfa": true
+      },
+      {
+        "op": "positive-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "positive-read",
+        "layer": "gateway",
+        "decision": "device-verified",
+        "candidate": "A",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "proofOrigin": "verified-dpop"
+      },
+      {
+        "op": "positive-read",
+        "layer": "backend",
+        "decision": "ciphertext-delivered",
+        "version": 2,
+        "candidate": "A",
+        "owner": "owner-fixture",
+        "deployment": "deploy-fixture",
+        "objectId": "P3",
+        "gatewaySignature": true,
+        "currentSessionAndMfa": true
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "begin"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "finish"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "both-channels-required"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "successful-recovery",
+        "layer": "verifier",
+        "decision": "continue"
+      },
+      {
+        "op": "successful-recovery-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "successful-recovery-read",
+        "layer": "gateway",
+        "decision": "missing-access-token"
+      },
+      {
+        "op": "wrong-password",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "wrong-password",
+        "layer": "verifier",
+        "decision": "begin"
+      },
+      {
+        "op": "wrong-password-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "wrong-password-read",
+        "layer": "gateway",
+        "decision": "missing-access-token"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "begin"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "finish"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "both-channels-required"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "password-restored",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "password-restored",
+        "layer": "verifier",
+        "decision": "continue"
+      },
+      {
+        "op": "password-restored-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "password-restored-read",
+        "layer": "gateway",
+        "decision": "missing-access-token"
+      },
+      {
+        "op": "network-denied-read",
+        "layer": "gateway",
+        "decision": "network-admission",
+        "peer": "127.0.0.1"
+      },
+      {
+        "op": "network-denied-recovery",
+        "layer": "gateway",
+        "decision": "network-admission",
+        "peer": "127.0.0.1"
+      },
+      {
+        "op": "network-denied-recovery-read",
+        "layer": "gateway",
+        "decision": "network-admission",
+        "peer": "127.0.0.1"
+      },
+      {
+        "op": "network-restored-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "network-restored-read",
+        "layer": "gateway",
+        "decision": "device-verified",
+        "candidate": "A",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "proofOrigin": "verified-dpop"
+      },
+      {
+        "op": "network-restored-read",
+        "layer": "backend",
+        "decision": "ciphertext-delivered",
+        "version": 2,
+        "candidate": "A",
+        "owner": "owner-fixture",
+        "deployment": "deploy-fixture",
+        "objectId": "P3",
+        "gatewaySignature": true,
+        "currentSessionAndMfa": true
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "begin"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "finish"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "both-channels-required"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "confirm"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "gateway",
+        "decision": "recovery-dispatched"
+      },
+      {
+        "op": "network-restored-recovery",
+        "layer": "verifier",
+        "decision": "continue"
+      },
+      {
+        "op": "network-restored-recovery-read",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "network-restored-recovery-read",
+        "layer": "gateway",
+        "decision": "missing-access-token"
+      },
+      {
+        "op": "missing-device",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "missing-device",
+        "layer": "gateway",
+        "decision": "missing-device-proof"
+      },
+      {
+        "op": "device-restored",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "device-restored",
+        "layer": "gateway",
+        "decision": "device-verified",
+        "candidate": "A",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "proofOrigin": "verified-dpop"
+      },
+      {
+        "op": "device-restored",
+        "layer": "backend",
+        "decision": "ciphertext-delivered",
+        "version": 2,
+        "candidate": "A",
+        "owner": "owner-fixture",
+        "deployment": "deploy-fixture",
+        "objectId": "P3",
+        "gatewaySignature": true,
+        "currentSessionAndMfa": true
+      },
+      {
+        "op": "wrong-vault",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "wrong-vault",
+        "layer": "gateway",
+        "decision": "device-verified",
+        "candidate": "A",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "proofOrigin": "verified-dpop"
+      },
+      {
+        "op": "wrong-vault",
+        "layer": "backend",
+        "decision": "ciphertext-delivered",
+        "version": 2,
+        "candidate": "A",
+        "owner": "owner-fixture",
+        "deployment": "deploy-fixture",
+        "objectId": "P3",
+        "gatewaySignature": true,
+        "currentSessionAndMfa": true
+      },
+      {
+        "op": "vault-restored",
+        "layer": "tls",
+        "decision": "handshake-accepted",
+        "tlsVersion": "TLSv1.3",
+        "verifiedPeerCertSHA256": null
+      },
+      {
+        "op": "vault-restored",
+        "layer": "gateway",
+        "decision": "device-verified",
+        "candidate": "A",
+        "publicBinding": "1Pr8YbrJp6ElVvlPreP9PYMHLB-xORgjSE-Jjv4yZJw",
+        "proofOrigin": "verified-dpop"
+      },
+      {
+        "op": "vault-restored",
+        "layer": "backend",
+        "decision": "ciphertext-delivered",
+        "version": 2,
+        "candidate": "A",
+        "owner": "owner-fixture",
+        "deployment": "deploy-fixture",
+        "objectId": "P3",
+        "gatewaySignature": true,
+        "currentSessionAndMfa": true
+      }
+    ],
+    "version": 2,
+    "registeredDevices": 1,
+    "counts": {
+      "continued": 3,
+      "email": 3,
+      "permits": 3,
+      "sms": 3
+    }
+  },
+  "runVerdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

@@ -18,11 +18,18 @@ def content(path):
     return path.read_text(encoding="utf8").encode("utf8")
 
 
-def build(target, output):
+def build(target, output, local_ingress=False):
     manifest = json.loads(content(HERE.parent / "device-proof" / "manifest.json"))
     manifest.update(name="Kagishiro Envelope Interop Lab", version="0.2.0",
                     description="SP02-02 local synthetic envelope experiment")
     files = {name: content(HERE / name) for name in ("index.html", "envelope.js")}
+    if local_ingress:
+        manifest["host_permissions"] = ["http://127.0.0.1/*"]
+        manifest["content_security_policy"]["extension_pages"] = manifest["content_security_policy"]["extension_pages"].replace(
+            "connect-src 'none'", "connect-src http://127.0.0.1:*")
+        files["page.js"] = content(HERE.parent / "local-transport" / "page.js")
+        files["ingress.js"] = content(HERE / "ingress.js")
+        files["index.html"] = files["index.html"].replace(b"</html>", b'<script type="module" src="ingress.js"></script>\n</html>')
     for name, expected in VENDOR.items():
         data = content(HERE / "vendor" / name)
         if hashlib.sha256(data).hexdigest() != expected:
@@ -48,7 +55,9 @@ def build(target, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    output = parser.parse_args().output
+    parser.add_argument("--local-ingress", action="store_true")
+    args = parser.parse_args()
+    output = args.output
     output.mkdir(parents=True, exist_ok=False)
     for target in ("chromium", "firefox"):
-        build(target, output)
+        build(target, output, local_ingress=args.local_ingress)

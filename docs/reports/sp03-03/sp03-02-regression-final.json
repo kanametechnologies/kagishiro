@@ -1,0 +1,522 @@
+{
+  "story": "SP03-02",
+  "startedUTC": "2026-12-01T15:04:43.245601+00:00",
+  "finishedUTC": "2026-12-01T15:05:11.705177+00:00",
+  "pid": 4676,
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "sqlite": "3.49.1",
+  "cryptography": "48.0.0",
+  "fixtureSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d",
+  "sourceSha256LF": {
+    "enrollment.py": "de7ef09dbf411c27002970811455ee3a984d99a79809914c05c11191a6a96996",
+    "exercise.py": "6c9547d584a37eacea3602c8a245b689439e79ce891c8605c013ccff792e8bf3"
+  },
+  "countOrder": [
+    "boundOwners",
+    "usableVaults",
+    "authorizedFirstDevices",
+    "successfulConsumptions"
+  ],
+  "trials": [
+    {
+      "case": "valid-and-restart",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": 110,
+      "approvedPublicKeyJkt": "a4wPox92Ci9W-tMLV504ipPHJrneRx32xNxRzBnhVAo",
+      "expected": "accepted",
+      "decision": "accepted",
+      "grantState": "consumed",
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "4b90bc061f9c2fe09264156579ebe6fd",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-request",
+            "committed": 110,
+            "state": "consumed",
+            "publicKeyJkt": "a4wPox92Ci9W-tMLV504ipPHJrneRx32xNxRzBnhVAo",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "ordinaryRead": {
+        "decision": "accepted",
+        "deliveries": 1,
+        "bytes": 1139,
+        "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+      },
+      "restart": {
+        "pid": 43484,
+        "state": {
+          "counts": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "linked": [
+            {
+              "result": "4b90bc061f9c2fe09264156579ebe6fd",
+              "issuer": "https://idp.fixture.invalid",
+              "subject": "owner-fixture",
+              "deployment": "deploy-fixture",
+              "vault": "vault-fixture",
+              "key_version": 1,
+              "request": "first-device-request",
+              "committed": 110,
+              "state": "consumed",
+              "publicKeyJkt": "a4wPox92Ci9W-tMLV504ipPHJrneRx32xNxRzBnhVAo",
+              "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+            }
+          ]
+        },
+        "closed": true,
+        "submitAgain": "already-initialized",
+        "read": {
+          "decision": "accepted",
+          "deliveries": 1,
+          "bytes": 1139,
+          "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+        }
+      }
+    },
+    {
+      "case": "one-before",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 118,
+      "challengeExpires": 133,
+      "submissionTick": 119,
+      "authorityDecisionTick": 119,
+      "approvedPublicKeyJkt": "G-QxrB3-y298_vSKZUOYdCO_sef22IAQ1vku7WFwNPY",
+      "expected": "accepted",
+      "decision": "accepted",
+      "grantState": "consumed",
+      "after": {
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linked": [
+          {
+            "result": "3230f749d8a5886d58caa8f2740aa1d7",
+            "issuer": "https://idp.fixture.invalid",
+            "subject": "owner-fixture",
+            "deployment": "deploy-fixture",
+            "vault": "vault-fixture",
+            "key_version": 1,
+            "request": "first-device-request",
+            "committed": 119,
+            "state": "consumed",
+            "publicKeyJkt": "G-QxrB3-y298_vSKZUOYdCO_sef22IAQ1vku7WFwNPY",
+            "envelopeSha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+          }
+        ]
+      },
+      "ordinaryRead": {
+        "decision": "accepted",
+        "deliveries": 1,
+        "bytes": 1139,
+        "sha256": "8db46f7fcfacdde14029609b269111e26bce3ca305627aaa06a4b5937185505d"
+      }
+    },
+    {
+      "case": "at-deadline",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 118,
+      "challengeExpires": 133,
+      "submissionTick": 120,
+      "authorityDecisionTick": 120,
+      "approvedPublicKeyJkt": "SbGJLHBDoV-Z4DTBQIaFadGLwM4OgjbXNb2E47Ga-Lo",
+      "expected": "grant-expired",
+      "decision": "grant-expired",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "after-deadline",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 118,
+      "challengeExpires": 133,
+      "submissionTick": 121,
+      "authorityDecisionTick": 121,
+      "approvedPublicKeyJkt": "3vWSQ0-sfgb9yLo7GAqdGtKUiFZLh_AHRvi-F5Js7LA",
+      "expected": "grant-expired",
+      "decision": "grant-expired",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "cancelled",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": 110,
+      "approvedPublicKeyJkt": "itTcw05GRb9MzmO2eHPOoG1yMpvlEWdrrt9qyeP5j8E",
+      "expected": "grant-cancelled",
+      "decision": "grant-cancelled",
+      "grantState": "cancelled",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "replaced",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": 110,
+      "approvedPublicKeyJkt": "vYrUxUmuiq9jMGFE10I14h6Th9FAMINJrCRcwbz5708",
+      "expected": "grant-replaced",
+      "decision": "grant-replaced",
+      "grantState": "replaced",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "wait-across-expiry",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 118,
+      "challengeExpires": 133,
+      "submissionTick": 119,
+      "authorityDecisionTick": 120,
+      "approvedPublicKeyJkt": "NWCDK_xKUWJeYK178vKf0EFuPK5kCXHwf5sIdZ0cjIE",
+      "expected": "grant-expired",
+      "decision": "grant-expired",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      },
+      "lockObservation": {
+        "arrivedAtTick": 119,
+        "lockReleasedAtTick": 120
+      }
+    },
+    {
+      "case": "stale-proof",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 101,
+      "challengeExpires": 116,
+      "submissionTick": 116,
+      "authorityDecisionTick": 116,
+      "approvedPublicKeyJkt": "o6ET1E13dc5Qzwa6HVnl6O8Bb_Fe5qmT97WIhc-DAkE",
+      "expected": "device-challenge-expired",
+      "decision": "device-challenge-expired",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "other-owner",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": null,
+      "approvedPublicKeyJkt": "foHn7g089A-GYSpMgZpXv8S3Kx4DayjNEuqTAfZaHFQ",
+      "expected": "owner-or-deployment",
+      "decision": "owner-or-deployment",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "other-device",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": null,
+      "approvedPublicKeyJkt": "rqCMSVDd815Q0QZgVsCu-4u3pImwVTnrh4IyWAoUPhs",
+      "expected": "device-proof",
+      "decision": "device-proof",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    },
+    {
+      "case": "missing-key-wrap",
+      "initial": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "request": "first-device-request",
+      "grantIssued": 100,
+      "grantExpires": 120,
+      "ordinaryReadVault": "vault-fixture",
+      "challengeIssued": 109,
+      "challengeExpires": 124,
+      "submissionTick": 110,
+      "authorityDecisionTick": null,
+      "approvedPublicKeyJkt": "pAMdu5ZgZ5CKvS__7fPs2-upEics0ltcI4m_ZWWDEwg",
+      "expected": "missing-or-invalid-key-wrap",
+      "decision": "missing-or-invalid-key-wrap",
+      "grantState": "active",
+      "after": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "linked": []
+      },
+      "ordinaryRead": {
+        "decision": "no-authorized-device-or-vault",
+        "deliveries": 0,
+        "bytes": 0,
+        "sha256": null
+      }
+    }
+  ],
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

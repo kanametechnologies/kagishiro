@@ -1,6 +1,6 @@
 # D02 第三階段｜部署信任與首台設備註冊測試清單
 
-**草案 v0.1 · D02 待決，全部案例未執行。** 一位 Owner 應能從自己的管理環境確認部署，在兩台同名設備中指定正確的一台；即使註冊逾期、兩個提交相遇，或成功回覆遺失，也能查明是否已建立 Vault，以及哪台設備取得權利。每個候選使用相同案例，觀測值填入另冊。[證據紀錄表](./d02-stage3-evidence-record.md) · [D02 原驗證計畫](./d02-deployment-trust-first-device-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
+**草案 v0.1 · D02 候選待決。** 一位 Owner 應能從自己的管理環境確認部署，在兩台同名設備中指定正確的一台；即使註冊逾期、兩個提交相遇，或成功回覆遺失，也能查明是否已建立 Vault，以及哪台設備取得權利。每個候選使用相同案例，觀測值填入另冊。[證據紀錄表](./d02-stage3-evidence-record.md) · [D02 原驗證計畫](./d02-deployment-trust-first-device-validation.md) · [MVP 驗證總計畫](./mvp-validation-master-plan.md)
 
 ## 1．每輪開始前
 

@@ -1,0 +1,6 @@
+{
+  "schema": "sp03-first-device-ingress/1",
+  "baseProfile": "rest-waf",
+  "proofMode": "A",
+  "transactionRoutes": ["POST /enroll/challenge", "POST /enroll/commit", "POST /enroll/result"]
+}
