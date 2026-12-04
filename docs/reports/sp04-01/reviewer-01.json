@@ -1,0 +1,220 @@
+{
+  "story": "SP04-01",
+  "started": "2026-12-02T17:08:13.955036+00:00",
+  "project": "kgsp04-08027cb34bd2",
+  "hostPort": 56707,
+  "sourceSha256LF": {
+    "core/infra/local/rancher/edge.py": "e03a1db5f7f4901621d94ca0b9b499c632422da276e66f06497852efaf44d427",
+    "core/infra/local/rancher/runtime.py": "db3ad4260f928230489e9eac7fab6a62b75ccdd2f3365273f0ceac5dc712e485",
+    "core/infra/local/ingress-lab/local_ingress.py": "badd03a2e5bf3e6ee2a59f44a24558b3a426e29fbe9c9741957e83a51608927e",
+    "core/infra/local/ingress-lab/stack.json": "b3fe511b1b2984f7e7e09df7508f40e8a330cd7bd925fe995eca9715feb5eab7",
+    "core/auth/device-proof-lab/device_stack.py": "783c5a287e953e2d9ca8641eabd13084b25525abed407a3953215590908691a9",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "core/auth/device-proof-lab/local_tls.py": "cd5be27ab3b92d42b0f5855642d55b8ad98b9a8319e6fcc443aeb0ee4757b333",
+    "core/infra/aws/ingress-lab/templates.py": "464e9a15a203ac83ef04ec430dc1016845dc52a0ccf8ceb7b72c711c6b163d43",
+    "core/infra/aws/ingress-lab/plan.py": "e02fa7819db6a4fd550a3402106e57d7f4990021f3446f6796c4b445e1fffa51",
+    "core/infra/aws/ingress-lab/rates.json": "9ec3b9c54244031951d33b6ac1f886cb9ddc0b539b9f33552b652f32d1b54ddb",
+    "core/infra/aws/ingress-lab/parameters.json": "f3fa3cd3d08d0e1e47f26072eb6ab0b1dc34c1a40699efd0f39f35ef8f2f7a0d",
+    "core/enrollment/approval-lab/approval.py": "c246d506905fd31d57c7ca4e5b93c8e564880dfe303c4e6dcd307e92d0705cd2",
+    "core/enrollment/approval-lab/exercise.py": "05a2abe79255da59124f535c2f1c1856ce65e984b7d606435b756cc491f62d28",
+    "core/enrollment/commit-lab/enrollment.py": "de7ef09dbf411c27002970811455ee3a984d99a79809914c05c11191a6a96996",
+    "core/enrollment/browser-stack-lab/stack.py": "0fa5005efd90e1bc1381d15adc3dc33a8e7de4f2e7c5033d8596354ff5c186e4",
+    "core/enrollment/browser-stack-lab/enrollment-routes.json": "6b2b440df5612d315e56d51fc9cf8753fa8cf6762579db582b218c7cf3010446",
+    "core/infra/local/rancher/compose.yaml": "c3db50ef549fd6fae2d8468e877cd2a3b632113b8ab817ae7a1f307dfcedc65f",
+    "core/infra/local/rancher/verify.py": "686aab94b43ed4c1bdf1d75099a8ed9dec43e842324a075976c132524ada8015",
+    "core/infra/local/rancher/build_image.py": "7f4c2f26b6c148100561e440436ec98e6647a4f9c6ed01417059b78d27bad533"
+  },
+  "windows": "10.0.26100",
+  "hostPython": "3.12.10",
+  "hostCrypto": "48.0.0",
+  "hostJwt": "2.13.0",
+  "engine": "29.1.3",
+  "compose": "5.0.1",
+  "rdctl": "rdctl client version: v1.22.3, targeting server version: v1",
+  "initialTopology": {
+    "gateway": {
+      "container": "f86963ee30d7737aaa82467ed2c177c877a7941f73a110660031a9b9830e328e",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kgsp04-08027cb34bd2_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56707"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kgsp04-08027cb34bd2_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "5b11966c82998137088365f4f5cbce80d91e746318e6f71e105fe486f72fb280",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kgsp04-08027cb34bd2_vault",
+          "path": "/data",
+          "writable": true
+        },
+        {
+          "name": "kgsp04-08027cb34bd2_edge",
+          "path": "/edge",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "windowsListeners": [
+    "127.0.0.1"
+  ],
+  "trust": {
+    "deployment": "local-9f62ea9bca0a7b77a4966cf0",
+    "url": "https://127.0.0.1:56707",
+    "caSha256": "b92f9d5c141084c8750d1c1d6bd4663d140839eae5e9122e6b789c892d7fae84"
+  },
+  "startup": {
+    "ready": true,
+    "deployment": "local-9f62ea9bca0a7b77a4966cf0",
+    "url": "https://127.0.0.1:56707",
+    "caSha256": "b92f9d5c141084c8750d1c1d6bd4663d140839eae5e9122e6b789c892d7fae84"
+  },
+  "initialState": {
+    "counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "linked": []
+  },
+  "login": {
+    "missingMfa": 403,
+    "owner": "owner-fixture",
+    "mfaVerified": true
+  },
+  "before": {
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "linked": [
+      {
+        "result": "1063a3ca61a959679f1cb2822ebc1693",
+        "issuer": "https://idp.fixture.invalid",
+        "subject": "owner-fixture",
+        "deployment": "local-9f62ea9bca0a7b77a4966cf0",
+        "vault": "vault-fixture",
+        "key_version": 1,
+        "request": "64e24b6cf31dff27cc896da2",
+        "committed": 1796231308,
+        "state": "consumed",
+        "publicKeyJkt": "g6im1GrKRLbUlKZbmPJd8iZMRkxSDMP2fPa-QQIPs7I",
+        "envelopeSha256": "e51995f0ead68a6074dce25b6d64b63e92ef1ee5eeb94510e00eaa120c50ecc1"
+      }
+    ]
+  },
+  "positiveRead": {
+    "http": 200,
+    "bytes": 903,
+    "sha256": "e51995f0ead68a6074dce25b6d64b63e92ef1ee5eeb94510e00eaa120c50ecc1"
+  },
+  "gatewayStopped": {
+    "error": "ConnectionRefusedError",
+    "ciphertextReceived": 0,
+    "gateway": "",
+    "backend": "5b11966c82998137088365f4f5cbce80d91e746318e6f71e105fe486f72fb280"
+  },
+  "recreatedTopology": {
+    "gateway": {
+      "container": "df764c7f74810fade11ab1e59a179826750becc3d46c2c54a673846d26b893ac",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kgsp04-08027cb34bd2_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56707"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kgsp04-08027cb34bd2_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "cb75dfb25c749a245fa813d4f86d33a273765c41386e66a8360cf5e8dbf31ce9",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kgsp04-08027cb34bd2_vault",
+          "path": "/data",
+          "writable": true
+        },
+        {
+          "name": "kgsp04-08027cb34bd2_edge",
+          "path": "/edge",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "freshLogin": {
+    "missingMfa": 403,
+    "owner": "owner-fixture",
+    "mfaVerified": true
+  },
+  "after": {
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "linked": [
+      {
+        "result": "1063a3ca61a959679f1cb2822ebc1693",
+        "issuer": "https://idp.fixture.invalid",
+        "subject": "owner-fixture",
+        "deployment": "local-9f62ea9bca0a7b77a4966cf0",
+        "vault": "vault-fixture",
+        "key_version": 1,
+        "request": "64e24b6cf31dff27cc896da2",
+        "committed": 1796231308,
+        "state": "consumed",
+        "publicKeyJkt": "g6im1GrKRLbUlKZbmPJd8iZMRkxSDMP2fPa-QQIPs7I",
+        "envelopeSha256": "e51995f0ead68a6074dce25b6d64b63e92ef1ee5eeb94510e00eaa120c50ecc1"
+      }
+    ]
+  },
+  "afterRead": {
+    "http": 200,
+    "bytes": 903,
+    "sha256": "e51995f0ead68a6074dce25b6d64b63e92ef1ee5eeb94510e00eaa120c50ecc1"
+  },
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  },
+  "cleaned": true,
+  "finished": "2026-12-02T17:09:24.516427+00:00"
+}

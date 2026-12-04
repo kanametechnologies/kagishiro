@@ -1,0 +1,20 @@
+services:
+  web:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?Select the locally built Kagishiro image}
+    pull_policy: never
+    command: ["/usr/bin/python3", "-B", "/app/core/infra/local/web-demo/server.py", "--container", "--port", "${KAGISHIRO_WEB_PORT:-18765}", "--database", "/data/web.sqlite"]
+    ports: ["127.0.0.1:${KAGISHIRO_WEB_PORT:-18765}:${KAGISHIRO_WEB_PORT:-18765}"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - vault:/data
+      - ./server.py:/app/core/infra/local/web-demo/server.py:ro
+      - ../../../../clients/local-web:/app/clients/local-web:ro
+      - ../../../../clients/shared/vault-editor/keys.js:/app/clients/shared/vault-editor/keys.js:ro
+      - ../../../../clients/shared/first-enrollment-lab/vault.js:/app/clients/shared/first-enrollment-lab/vault.js:ro
+      - ../../../../clients/shared/local-transport/page.js:/app/clients/shared/local-transport/page.js:ro
+      - ../../../../clients/shared/browser-envelope-lab/vendor/scrypt.js:/app/clients/shared/browser-envelope-lab/vendor/scrypt.js:ro
+      - ../../../server/items/store.py:/app/core/server/items/store.py:ro
+volumes:
+  vault: {}

@@ -1,0 +1,7 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/app/core/infra/local/rancher/trial.py"]
+    volumes:
+      - ./runtime.py:/app/core/infra/local/rancher/runtime.py:ro
+      - ./trial.py:/app/core/infra/local/rancher/trial.py:ro
+      - ../../../server/items:/app/core/server/items:ro

@@ -74,8 +74,16 @@ async function chromium(proc, extension) {
     return targetInfos.filter(x => x.type === 'service_worker' && x.url === origin + '/gate.js')
       .map(x => ({id: x.targetId, url: x.url, type: x.type}));
   }
+  async function formPage(url, interact) {
+    const t = await api.call('Target.createTarget',{url});
+    try {
+      const s = await api.call('Target.attachToTarget',{targetId:t.targetId,flatten:true});
+      return await interact(async expression => (await api.call('Runtime.evaluate',
+        {expression,returnByValue:true},s.sessionId)).result.value);
+    } finally { await api.call('Target.closeTarget',{targetId:t.targetId}); }
+  }
   return { id, origin, targetId, version: product, install: existing ? 'existing extension' : 'Extensions.loadUnpacked',
-    evaluate, backgrounds, close: () => api.call('Browser.close') };
+    evaluate, backgrounds, formPage, close: () => api.call('Browser.close') };
 }
 
 async function firefox(proc, extension, diagnostics) {
@@ -106,7 +114,15 @@ async function firefox(proc, extension, diagnostics) {
   // This enumerates existing windows from the options page, without sending the background a message.
   const backgrounds = () => evaluate(`browser.extension.getViews().filter(view => view.location.pathname === '/_generated_background_page.html')
     .map(view => ({id: view.performance.timeOrigin, url: view.location.href, type: 'event_page'}))`);
-  return { id, origin: tab.url.slice(0, -'/index.html'.length), targetId: tab.context,
+  async function formPage(url, interact) {
+    const {context} = await api.call('browsingContext.create',{type:'tab'});
+    try {
+      await api.call('browsingContext.navigate',{context,url,wait:'complete'});
+      return await interact(async expression => (await api.call('script.evaluate',
+        {target:{context},expression,awaitPromise:true})).result?.value);
+    } finally { await api.call('browsingContext.close',{context}); }
+  }
+  return { id, origin: tab.url.slice(0, -'/index.html'.length), targetId: tab.context, formPage,
     version: capabilities.browserVersion, install: 'BiDi webExtension.install (temporary)', evaluate, backgrounds,
     close: async () => { try { await api.call('browser.close'); } finally { socket.close(); } } };
 }
@@ -130,6 +146,7 @@ export async function open(args, profile) {
   const flags = isFirefox ? ['--headless', '--no-remote', '--profile', profile, '--remote-debugging-port', '0']
     : ['--headless=new', '--remote-debugging-pipe', '--enable-unsafe-extension-debugging', '--disable-background-networking',
        '--disable-sync', '--no-first-run', '--no-default-browser-check', '--user-data-dir=' + profile, 'about:blank'];
+  if (!isFirefox && args.pinnedSpki) flags.unshift('--ignore-certificate-errors-spki-list='+args.pinnedSpki);
   const proc = spawn(args.binary, flags, {windowsHide: true, stdio: isFirefox ? ['ignore','ignore','pipe'] : ['ignore','ignore','pipe','pipe','pipe'],
     env: isFirefox ? {...process.env, MOZ_REMOTE_ALLOW_SYSTEM_ACCESS: '1'} : process.env});
   const exited = new Promise((resolve, reject) => {

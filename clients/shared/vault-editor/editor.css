@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+body { margin: 0; background: Canvas; color: CanvasText; }
+main { margin: 4vh auto; max-width: 36rem; padding: 1.5rem; }
+header,.row { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+header { justify-content: space-between; border-bottom: 1px solid GrayText; }
+h1 { font-size: 1.65rem; }
+label { display: block; margin: .65rem 0; font-weight: 600; }
+input,select { box-sizing: border-box; width: 100%; font: inherit; padding: .45rem; }
+button { font: inherit; padding: .35rem .8rem; cursor: pointer; }
+button:disabled { cursor: default; }
+dl { display: grid; grid-template-columns: 5rem 1fr; gap: .3rem; }
+dd { margin: 0; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }

@@ -1,0 +1,1134 @@
+{
+  "story": "SP04-03",
+  "origin": "http://127.0.0.1:18744",
+  "node": "v22.6.0",
+  "platform": "10.0.26100",
+  "sourceSha256LF": {
+    "../../../docs/stories/sprint-04/sp04-03.md": "bff05c798cfe71d6d2255224255227a52e7d345a5c389bd435ace3fe99759d84",
+    "../../firefox-client/device-proof.gecko.json": "611abc521886020760a4cce7684203fb37636e6e494358c3b55e42efe10e2dce",
+    "../browser-envelope-lab/build.py": "68df6f541cc3238badbe23491b6c859a241435cdd49141e811556c715c40444a",
+    "../browser-envelope-lab/vendor/LICENSE.txt": "77ec43864f44a5705bfc3781c2614a524284c585e60e049e3cdafa420c05aa7d",
+    "../browser-envelope-lab/vendor/scrypt.js": "544292934136527d60acc9e337d8c7b953f412e81314aa551a12d4230afd449d",
+    "../device-proof/build.py": "bf1d5d360ce253dfb4c97246288c5e337bb9d6efafff3c7c1befb025411763dd",
+    "../first-enrollment-lab/vault.js": "af69424bcd7cf22cc9c6dd682b80157ac09c2b6e473ae29a5ee7ab30151ea965",
+    "../lifecycle/browser.mjs": "5ae77e736e5d923ff02d45f3c5e661cbd8cc0355fe78ecda20c413c9427a648d",
+    "../local-transport/page.js": "16d10dff465f6bf889c11ddd7bbe0e915a21a7c394cf5a971029c2189134c369",
+    "api.js": "d490c119391e9408f8a3349abe8fb46a5a5ba39df39b4991571c9acc6c5c9bae",
+    "background.js": "7e820176de15a06e797b07e0f55a9853879f7db5075eb6976ea4a1256deefdf5",
+    "build.py": "d4f108442f6811231f71b03a9109afed8664b4c4607b2f489f5df75959abb8bf",
+    "contract.mjs": "ff036c3e30e771e4ac315338f512c6e6c75961f46fa7419cd5c45a26d628ec4d",
+    "editor.css": "2748eafbe169425e7188fcd35b7d58327a5a5a89d8cf1e6e0b5419ed71d5df64",
+    "editor.js": "2bfe715351cd142783fe4f11aff1497fc6f7a761486d2402b576fe590cf39cf8",
+    "index.html": "06c9124cd7c349f526c6d852cb41fa8f579299b9d16df3a3d309104e115a4737",
+    "keys.js": "8d31dc7b4e5cafee907c7f30c1e8473d6b94d868df827084f0b1958c8f2dfd22",
+    "profile.js": "0a635d213e95cc892e894b2015bce7851aeedf6207f4c8c5c959fcd26b277fad",
+    "serve-contract.mjs": "5da776cd910775a984593f768fe19142b2c0a903b467ea4da7c3e39fea813e5d",
+    "verify.mjs": "9117388831ed31d8d606102f042fa71357465ec9278a1cecceaf6da3ebafb802"
+  },
+  "results": [
+    {
+      "browser": "chrome",
+      "startedUTC": "2026-12-02T17:08:09.403Z",
+      "views": [
+        {
+          "label": "v1 receipt",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v1",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "2ce4b2755480d6ea142914a1740ab2ab0d1107422058e4d52d3ff25e788c42a7"
+        },
+        {
+          "label": "v1 pulled",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v1",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "2ce4b2755480d6ea142914a1740ab2ab0d1107422058e4d52d3ff25e788c42a7"
+        },
+        {
+          "label": "v2 receipt",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v2",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "39660081d69aa541a1ba91b9a247207b8466c759a63b3f6e42bab73f56ec14a0"
+        },
+        {
+          "label": "v2 pulled",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v2",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "39660081d69aa541a1ba91b9a247207b8466c759a63b3f6e42bab73f56ec14a0"
+        },
+        {
+          "label": "locked",
+          "state": "已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        },
+        {
+          "label": "wrong password",
+          "state": "解鎖失敗，Vault 已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        },
+        {
+          "label": "same profile v2",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v2",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "39660081d69aa541a1ba91b9a247207b8466c759a63b3f6e42bab73f56ec14a0"
+        },
+        {
+          "label": "competing editor v3",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v3",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "c20935373033b9feaf90ccee481fc392f1ead8eb45eb68ed3581b9284632d918"
+        },
+        {
+          "label": "stale submission",
+          "state": "已解鎖",
+          "primary": "儲存失敗：版本衝突，請重新拉取",
+          "version": "v2",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "d3cb8ce5981c2895f74de1ff48cce6e4cbcb951239a78b3f7cd04fa42e16d3dc"
+        },
+        {
+          "label": "winner fetched",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v3",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "c20935373033b9feaf90ccee481fc392f1ead8eb45eb68ed3581b9284632d918"
+        },
+        {
+          "label": "missing receipt",
+          "state": "已解鎖",
+          "primary": "結果待確認，請確認上次儲存",
+          "version": "v3",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "84bfea218a0f1060a7eb69a17218b6ff18fd524c56b7ce32676ff812679b9f27"
+        },
+        {
+          "label": "original receipt recovered",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v4",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "84bfea218a0f1060a7eb69a17218b6ff18fd524c56b7ce32676ff812679b9f27"
+        },
+        {
+          "label": "reconciled v4",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v4",
+          "item-id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "84bfea218a0f1060a7eb69a17218b6ff18fd524c56b7ce32676ff812679b9f27"
+        },
+        {
+          "label": "second editor locked",
+          "state": "已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        }
+      ],
+      "epochs": [
+        {
+          "pid": 10660,
+          "version": "Chrome/158.0.8127.89",
+          "extensionId": "dkindbojdgjnnodbdjimkolaepbhhcln",
+          "installation": "Extensions.loadUnpacked",
+          "origin": "chrome-extension://dkindbojdgjnnodbdjimkolaepbhhcln",
+          "initial": {
+            "label": "opened",
+            "state": "已鎖定",
+            "primary": "",
+            "version": "—",
+            "item-id": "—",
+            "backup": "備份未確認",
+            "unlocked": false,
+            "populated": [],
+            "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+          },
+          "shutdown": {
+            "at": "2026-12-02T17:08:38.452Z",
+            "pid": 10660,
+            "code": 0,
+            "signal": null
+          }
+        },
+        {
+          "pid": 34840,
+          "version": "Chrome/158.0.8127.89",
+          "extensionId": "dkindbojdgjnnodbdjimkolaepbhhcln",
+          "installation": "Extensions.loadUnpacked",
+          "origin": "chrome-extension://dkindbojdgjnnodbdjimkolaepbhhcln",
+          "initial": {
+            "label": "opened",
+            "state": "已鎖定",
+            "primary": "",
+            "version": "—",
+            "item-id": "—",
+            "backup": "備份未確認",
+            "unlocked": false,
+            "populated": [],
+            "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+          },
+          "shutdown": {
+            "at": "2026-12-02T17:08:51.904Z",
+            "pid": 34840,
+            "code": 0,
+            "signal": null
+          }
+        }
+      ],
+      "inspections": [
+        {
+          "stores": [
+            "credentials",
+            "itemIds"
+          ],
+          "credentials": [
+            "primary"
+          ],
+          "profileFields": [
+            "deployment",
+            "device",
+            "owner",
+            "ownerMaterial",
+            "salt",
+            "vault",
+            "wrapped"
+          ],
+          "wrappedFields": [
+            "ciphertext",
+            "nonce",
+            "tag"
+          ],
+          "ownerKey": {
+            "type": "secret",
+            "algorithm": "HKDF",
+            "extractable": false
+          },
+          "devicePrivateExtractable": false,
+          "publicDeviceJkt": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "itemIds": [
+            "d06748eb-28a6-428e-b403-6b700c1ee292"
+          ],
+          "indexValues": [
+            true
+          ],
+          "localStorageKeys": [],
+          "sessionStorageKeys": []
+        },
+        {
+          "stores": [
+            "credentials",
+            "itemIds"
+          ],
+          "credentials": [
+            "primary"
+          ],
+          "profileFields": [
+            "deployment",
+            "device",
+            "owner",
+            "ownerMaterial",
+            "salt",
+            "vault",
+            "wrapped"
+          ],
+          "wrappedFields": [
+            "ciphertext",
+            "nonce",
+            "tag"
+          ],
+          "ownerKey": {
+            "type": "secret",
+            "algorithm": "HKDF",
+            "extractable": false
+          },
+          "devicePrivateExtractable": false,
+          "publicDeviceJkt": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "itemIds": [
+            "d06748eb-28a6-428e-b403-6b700c1ee292"
+          ],
+          "indexValues": [
+            true
+          ],
+          "localStorageKeys": [],
+          "sessionStorageKeys": []
+        }
+      ],
+      "diskScan": {
+        "scannedFiles": 380,
+        "utf8AndUtf16PlaintextMarkerFiles": 0
+      },
+      "events": [
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "bdb73d5d-3f27-4bee-87b9-18da6bef74ad",
+          "expectedVersion": null,
+          "ciphertextSha256": "593df08a0542cdb00de12c822ee6556481acf7db9c237b4fac537444efdc0406",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 1,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 1,
+          "ciphertextSha256": "593df08a0542cdb00de12c822ee6556481acf7db9c237b4fac537444efdc0406",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "1289d909-eb26-482e-a0da-5a7ec812a259",
+          "expectedVersion": 1,
+          "ciphertextSha256": "e91271f4b22fa71b7e3ee832b04a6ab1397e8182c5a951d9d81f7bb4a3f03115",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 2,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 2,
+          "ciphertextSha256": "e91271f4b22fa71b7e3ee832b04a6ab1397e8182c5a951d9d81f7bb4a3f03115",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 2,
+          "ciphertextSha256": "e91271f4b22fa71b7e3ee832b04a6ab1397e8182c5a951d9d81f7bb4a3f03115",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 2,
+          "ciphertextSha256": "e91271f4b22fa71b7e3ee832b04a6ab1397e8182c5a951d9d81f7bb4a3f03115",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 2,
+          "ciphertextSha256": "e91271f4b22fa71b7e3ee832b04a6ab1397e8182c5a951d9d81f7bb4a3f03115",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "abf33ee2-dc3b-4353-b1b8-edab13e42eb2",
+          "expectedVersion": 2,
+          "ciphertextSha256": "56d49d25842771959d0d159e0cd24de40fdd93653ab92b860e2ddfbc56d400cf",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 3,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "b8c95da7-2952-453d-881a-38863878df06",
+          "expectedVersion": 2,
+          "ciphertextSha256": "100d6e1615aa00310f6eb9a0a6b277015e290611c28f44fc6d814e3e08c0d905",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "status": 409,
+          "result": "version-conflict"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 3,
+          "ciphertextSha256": "56d49d25842771959d0d159e0cd24de40fdd93653ab92b860e2ddfbc56d400cf",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "5bcc4f54-c589-47d9-99fa-e7ac15e0037c",
+          "expectedVersion": 3,
+          "ciphertextSha256": "98b11b633a1218f99d1cfdeb66295ef2c265b7c1c56d2d52ead3a96c7ad4a956",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 4,
+          "status": null,
+          "result": "connection-closed-after-write"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "operationId": "5bcc4f54-c589-47d9-99fa-e7ac15e0037c",
+          "expectedVersion": 3,
+          "ciphertextSha256": "98b11b633a1218f99d1cfdeb66295ef2c265b7c1c56d2d52ead3a96c7ad4a956",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "replay": true,
+          "version": 4,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "d06748eb-28a6-428e-b403-6b700c1ee292",
+          "device": "YnSRPccICPaa-OEjX-MqENmymywTmyQdbqk97hcazg4",
+          "version": 4,
+          "ciphertextSha256": "98b11b633a1218f99d1cfdeb66295ef2c265b7c1c56d2d52ead3a96c7ad4a956",
+          "status": 200,
+          "result": "ok"
+        }
+      ],
+      "itemId": "d06748eb-28a6-428e-b403-6b700c1ee292",
+      "expectedFieldDigests": {
+        "v1": "2ce4b2755480d6ea142914a1740ab2ab0d1107422058e4d52d3ff25e788c42a7",
+        "v2": "39660081d69aa541a1ba91b9a247207b8466c759a63b3f6e42bab73f56ec14a0",
+        "v3": "c20935373033b9feaf90ccee481fc392f1ead8eb45eb68ed3581b9284632d918",
+        "v4": "84bfea218a0f1060a7eb69a17218b6ff18fd524c56b7ce32676ff812679b9f27"
+      },
+      "ac": {
+        "AC01": "pass",
+        "AC02": "pass",
+        "AC03": "pass"
+      },
+      "finishedUTC": "2026-12-02T17:08:51.905Z",
+      "packageSha256": "ec53aeb88eaa403ec04a999b523a6e70501714fd73a5f43f49854667d7cbf622"
+    },
+    {
+      "browser": "firefox",
+      "startedUTC": "2026-12-02T17:08:51.907Z",
+      "views": [
+        {
+          "label": "v1 receipt",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v1",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "070b5f63797e9e2c83749331a587c62fdad47539cc46970f1a249dc030830f61"
+        },
+        {
+          "label": "v1 pulled",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v1",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "070b5f63797e9e2c83749331a587c62fdad47539cc46970f1a249dc030830f61"
+        },
+        {
+          "label": "v2 receipt",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v2",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "fcdc8e2ceef8ebbc9f015b1fb57dc23fcdcad92f635d367d126dc0f002c695d8"
+        },
+        {
+          "label": "v2 pulled",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v2",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "fcdc8e2ceef8ebbc9f015b1fb57dc23fcdcad92f635d367d126dc0f002c695d8"
+        },
+        {
+          "label": "locked",
+          "state": "已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        },
+        {
+          "label": "wrong password",
+          "state": "解鎖失敗，Vault 已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        },
+        {
+          "label": "same profile v2",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v2",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "fcdc8e2ceef8ebbc9f015b1fb57dc23fcdcad92f635d367d126dc0f002c695d8"
+        },
+        {
+          "label": "competing editor v3",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v3",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "8badf8efbd7e6f1dab093a4c87e74ac093e8d785a70ac5cac14cded3b21a2f60"
+        },
+        {
+          "label": "stale submission",
+          "state": "已解鎖",
+          "primary": "儲存失敗：版本衝突，請重新拉取",
+          "version": "v2",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "6a6400f911acb0213b35527d0a9b108fb39a3d876c4961e84fc3546a369f2d33"
+        },
+        {
+          "label": "winner fetched",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v3",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "8badf8efbd7e6f1dab093a4c87e74ac093e8d785a70ac5cac14cded3b21a2f60"
+        },
+        {
+          "label": "missing receipt",
+          "state": "已解鎖",
+          "primary": "結果待確認，請確認上次儲存",
+          "version": "v3",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "ddad8cc51c67fc99deaa72650e2f26f80fb70f7b9f517381e46fb13bf9249849"
+        },
+        {
+          "label": "original receipt recovered",
+          "state": "已解鎖",
+          "primary": "主庫已保存",
+          "version": "v4",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "ddad8cc51c67fc99deaa72650e2f26f80fb70f7b9f517381e46fb13bf9249849"
+        },
+        {
+          "label": "reconciled v4",
+          "state": "已解鎖",
+          "primary": "已從主庫拉取",
+          "version": "v4",
+          "item-id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "backup": "備份未確認",
+          "unlocked": true,
+          "populated": [
+            "title",
+            "site",
+            "username",
+            "password"
+          ],
+          "fieldsSha256": "ddad8cc51c67fc99deaa72650e2f26f80fb70f7b9f517381e46fb13bf9249849"
+        },
+        {
+          "label": "second editor locked",
+          "state": "已鎖定",
+          "primary": "",
+          "version": "—",
+          "item-id": "—",
+          "backup": "備份未確認",
+          "unlocked": false,
+          "populated": [],
+          "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+        }
+      ],
+      "epochs": [
+        {
+          "pid": 44564,
+          "version": "160.0",
+          "extensionId": "vault-editor@kagishiro.invalid",
+          "installation": "BiDi webExtension.install (temporary)",
+          "origin": "moz-extension://345f10c0-5123-4269-80d2-2bf3c2eaa50c",
+          "initial": {
+            "label": "opened",
+            "state": "已鎖定",
+            "primary": "",
+            "version": "—",
+            "item-id": "—",
+            "backup": "備份未確認",
+            "unlocked": false,
+            "populated": [],
+            "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+          },
+          "shutdown": {
+            "at": "2026-12-02T17:09:08.919Z",
+            "pid": 44564,
+            "code": 0,
+            "signal": null
+          }
+        },
+        {
+          "pid": 28344,
+          "version": "160.0",
+          "extensionId": "vault-editor@kagishiro.invalid",
+          "installation": "BiDi webExtension.install (temporary)",
+          "origin": "moz-extension://345f10c0-5123-4269-80d2-2bf3c2eaa50c",
+          "initial": {
+            "label": "opened",
+            "state": "已鎖定",
+            "primary": "",
+            "version": "—",
+            "item-id": "—",
+            "backup": "備份未確認",
+            "unlocked": false,
+            "populated": [],
+            "fieldsSha256": "b77a9747bccadee99f4ea4859089b36db2e7c6a72f6ddf7906635b0a04710573"
+          },
+          "shutdown": {
+            "at": "2026-12-02T17:09:19.213Z",
+            "pid": 28344,
+            "code": 0,
+            "signal": null
+          }
+        }
+      ],
+      "inspections": [
+        {
+          "stores": [
+            "credentials",
+            "itemIds"
+          ],
+          "credentials": [
+            "primary"
+          ],
+          "profileFields": [
+            "deployment",
+            "device",
+            "owner",
+            "ownerMaterial",
+            "salt",
+            "vault",
+            "wrapped"
+          ],
+          "wrappedFields": [
+            "ciphertext",
+            "nonce",
+            "tag"
+          ],
+          "ownerKey": {
+            "type": "secret",
+            "algorithm": "HKDF",
+            "extractable": false
+          },
+          "devicePrivateExtractable": false,
+          "publicDeviceJkt": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "itemIds": [
+            "f1a40921-9143-435d-a37e-33fecdc2d061"
+          ],
+          "indexValues": [
+            true
+          ],
+          "localStorageKeys": [],
+          "sessionStorageKeys": []
+        },
+        {
+          "stores": [
+            "credentials",
+            "itemIds"
+          ],
+          "credentials": [
+            "primary"
+          ],
+          "profileFields": [
+            "deployment",
+            "device",
+            "owner",
+            "ownerMaterial",
+            "salt",
+            "vault",
+            "wrapped"
+          ],
+          "wrappedFields": [
+            "ciphertext",
+            "nonce",
+            "tag"
+          ],
+          "ownerKey": {
+            "type": "secret",
+            "algorithm": "HKDF",
+            "extractable": false
+          },
+          "devicePrivateExtractable": false,
+          "publicDeviceJkt": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "itemIds": [
+            "f1a40921-9143-435d-a37e-33fecdc2d061"
+          ],
+          "indexValues": [
+            true
+          ],
+          "localStorageKeys": [],
+          "sessionStorageKeys": []
+        }
+      ],
+      "diskScan": {
+        "scannedFiles": 141,
+        "utf8AndUtf16PlaintextMarkerFiles": 0
+      },
+      "events": [
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "2b06e6ba-6604-4959-aff3-ccede6a873fc",
+          "expectedVersion": null,
+          "ciphertextSha256": "5f357a67ddc0cb78938be60e025ffe3649846e7370ef592c4cc81a4b1734911e",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 1,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 1,
+          "ciphertextSha256": "5f357a67ddc0cb78938be60e025ffe3649846e7370ef592c4cc81a4b1734911e",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "ad8a4ab5-a88f-4ea7-a71d-6577b9ea8ac8",
+          "expectedVersion": 1,
+          "ciphertextSha256": "01edfe29647d2826463f27539c9664c9760c49be66392baf6a1ac029ea335e2f",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 2,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 2,
+          "ciphertextSha256": "01edfe29647d2826463f27539c9664c9760c49be66392baf6a1ac029ea335e2f",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 2,
+          "ciphertextSha256": "01edfe29647d2826463f27539c9664c9760c49be66392baf6a1ac029ea335e2f",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 2,
+          "ciphertextSha256": "01edfe29647d2826463f27539c9664c9760c49be66392baf6a1ac029ea335e2f",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 2,
+          "ciphertextSha256": "01edfe29647d2826463f27539c9664c9760c49be66392baf6a1ac029ea335e2f",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "d8a7a69f-d6a3-4582-9c81-a3c5594f9153",
+          "expectedVersion": 2,
+          "ciphertextSha256": "e4e09863e8f48e8d63282c48472ee9d9a90bc387a3e6cd620496348ab28fa179",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 3,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "55415074-ee5e-4e15-9f0b-75d13e505e83",
+          "expectedVersion": 2,
+          "ciphertextSha256": "e6d33ab1b4761cc1d042a14151bc8ad2940014f57d8820bf93311133cd2ac130",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "status": 409,
+          "result": "version-conflict"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 3,
+          "ciphertextSha256": "e4e09863e8f48e8d63282c48472ee9d9a90bc387a3e6cd620496348ab28fa179",
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "040c92de-36cf-4e8a-8615-fee6ddc6da3f",
+          "expectedVersion": 3,
+          "ciphertextSha256": "039610a260aaee369104e8345fe91872fd26d900265fffe16cfe61c4eab0d680",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "version": 4,
+          "status": null,
+          "result": "connection-closed-after-write"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "status": null,
+          "result": "disconnected-before-receipt"
+        },
+        {
+          "method": "PUT",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "operationId": "040c92de-36cf-4e8a-8615-fee6ddc6da3f",
+          "expectedVersion": 3,
+          "ciphertextSha256": "039610a260aaee369104e8345fe91872fd26d900265fffe16cfe61c4eab0d680",
+          "fields": [
+            "ciphertext",
+            "expectedVersion",
+            "operationId"
+          ],
+          "replay": true,
+          "version": 4,
+          "status": 200,
+          "result": "ok"
+        },
+        {
+          "method": "GET",
+          "id": "f1a40921-9143-435d-a37e-33fecdc2d061",
+          "device": "Nwk6FfQ1GoBAz0fTbM_msUPNIlCDGp3fCf0f1BCyrgQ",
+          "version": 4,
+          "ciphertextSha256": "039610a260aaee369104e8345fe91872fd26d900265fffe16cfe61c4eab0d680",
+          "status": 200,
+          "result": "ok"
+        }
+      ],
+      "itemId": "f1a40921-9143-435d-a37e-33fecdc2d061",
+      "expectedFieldDigests": {
+        "v1": "070b5f63797e9e2c83749331a587c62fdad47539cc46970f1a249dc030830f61",
+        "v2": "fcdc8e2ceef8ebbc9f015b1fb57dc23fcdcad92f635d367d126dc0f002c695d8",
+        "v3": "8badf8efbd7e6f1dab093a4c87e74ac093e8d785a70ac5cac14cded3b21a2f60",
+        "v4": "ddad8cc51c67fc99deaa72650e2f26f80fb70f7b9f517381e46fb13bf9249849"
+      },
+      "ac": {
+        "AC01": "pass",
+        "AC02": "pass",
+        "AC03": "pass"
+      },
+      "finishedUTC": "2026-12-02T17:09:19.213Z",
+      "packageSha256": "c957669951e88d3f29d43aebb0b3a0d7dd4a1f4d0e94c2b25c21253a8abfd45c"
+    }
+  ]
+}

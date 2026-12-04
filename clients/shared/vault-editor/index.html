@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kagishiro · 本機 Vault</title>
+<link rel="stylesheet" href="editor.css">
+<main>
+  <header><h1>Kagishiro Vault</h1><button id="lock" hidden>鎖定</button></header>
+  <p id="endpoint"></p>
+  <p id="binding" hidden>請在本機 Portal 登入時核對並貼上設備指紋 <code id="device"></code>，再將 Portal 發出的連線碼填在下方。</p>
+  <form id="access" autocomplete="off">
+    <label>Master Password<input id="master" type="password" autocomplete="off" required></label>
+    <label>本地測試會話憑證<input id="session" type="password" autocomplete="off" required></label>
+    <button id="unlock" disabled>解鎖</button>
+  </form>
+  <p id="state" role="status">已鎖定</p>
+  <section id="workspace" hidden>
+    <div class="row"><label>已保存項目<select id="items"></select></label><button id="add">新增項目</button></div>
+    <form id="editor" autocomplete="off">
+      <label>標題<input id="title" maxlength="250" required></label>
+      <label>網站<input id="site" maxlength="2000"></label>
+      <label>帳號<input id="username" maxlength="1000"></label>
+      <label>密碼<input id="password" type="password" autocomplete="off" maxlength="1000" required></label>
+      <div class="row"><button id="save">儲存</button><button id="pull" type="button">重新拉取</button><button id="retry" type="button" hidden>確認上次儲存</button></div>
+    </form>
+    <dl><dt>項目 ID</dt><dd id="item-id">—</dd><dt>版本</dt><dd id="version">—</dd>
+    <dt>主庫</dt><dd id="primary" role="status"></dd><dt>備份</dt><dd id="backup">備份未確認</dd></dl>
+  </section>
+</main>
+<script src="scrypt.js"></script><script type="module" src="editor.js"></script>
+</html>

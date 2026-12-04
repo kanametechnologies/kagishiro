@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kagishiro · 本地密碼庫</title><link rel="stylesheet" href="/style.css">
+<script defer src="/scrypt.js"></script><script type="module" src="/app.js"></script></head>
+<body>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"></span>Kagishiro</div>
+<div class="mast-actions"><span class="local">本機測試</span><button id="lock" class="subtle" hidden>鎖定</button></div></header>
+<main>
+  <section id="entry" class="entry">
+    <div class="entry-copy"><div class="rule"></div><h1>本地密碼庫</h1><p>在這台電腦上，保存與查看你的測試登入資料。</p></div>
+    <form id="auth" class="panel auth" autocomplete="off">
+      <h2 id="authTitle">連接密碼庫</h2><p id="hint"></p>
+      <label>Master Password<input id="master" type="password" required autocomplete="off" maxlength="1024" autofocus></label>
+      <label id="confirmRow" hidden>確認 Master Password<input id="confirm" type="password" autocomplete="off" maxlength="1024"></label>
+      <button id="enter" class="primary wide" disabled>解鎖</button>
+      <p id="authStatus" class="status" role="status"></p>
+    </form>
+  </section>
+  <section id="desk" hidden>
+    <div class="workspace-heading"><div><div class="rule"></div><h1>我的項目</h1></div>
+      <button id="add" class="primary">＋ 新增項目</button></div>
+    <div class="layout">
+      <aside class="panel library">
+        <div class="list-heading"><h2>登入項目 <span id="count"></span></h2><button id="reload" class="link">重新拉取</button></div>
+        <ul id="items"></ul><p class="muted" id="emptyList">目前沒有已保存的項目。</p>
+      </aside>
+      <section class="panel detail" aria-label="項目詳情">
+        <div id="empty"><h2>尚無項目</h2><p>點選「新增項目」，保存第一筆測試帳密。</p></div>
+        <form id="editor" autocomplete="off" hidden>
+          <div class="detail-heading"><div><small id="revision"></small><h2 id="detailTitle">項目詳情</h2></div><button id="edit" type="button" class="subtle">編輯</button></div>
+          <div class="fields">
+            <label>項目名稱<input id="title" maxlength="250" required></label>
+            <label>網站<input id="site" type="text" maxlength="2000" placeholder="https://"></label>
+            <label>帳號<input id="username" maxlength="1000" autocapitalize="none" spellcheck="false"></label>
+            <label>項目密碼<span class="password-row"><input id="password" type="password" maxlength="1000" autocomplete="off" required><button id="reveal" type="button" class="link" aria-pressed="false">顯示</button></span></label>
+          </div>
+          <div class="actions"><button id="save" class="primary" hidden>保存</button><button id="cancel" class="subtle" type="button" hidden>取消</button></div>
+        </form>
+        <p id="notice" class="status" role="status"></p>
+      </section>
+    </div>
+  </section>
+</main>
+</body></html>

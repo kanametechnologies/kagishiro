@@ -1,0 +1,958 @@
+{
+  "story": "SP04-02",
+  "startedUTC": "2026-12-02T17:02:22.997044+00:00",
+  "finishedUTC": "2026-12-02T17:02:25.771865+00:00",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "sqlite": "3.49.1",
+  "origin": "https://127.0.0.1:57650",
+  "enrollment": {
+    "owner": "owner-fixture",
+    "vault": "vault-fixture",
+    "publicDeviceJkt": "PKu2Uw2iqBRXErADb-JpppMqqqSGYhkVtgh9XMRpLxk",
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "result": "b888296319b129dd92902734ba1b1bf6"
+  },
+  "unregisteredJkt": "OFboyrkjnILb1tIqE2fl6TJi0jK3KvTdMkB8cTryA3s",
+  "item": "de547a99-4235-47f5-bbd4-202fe54257b8",
+  "initialItemVersions": 0,
+  "clientCipher": "AES-256-GCM; AAD = deployment,vault,id,version",
+  "race": {
+    "attempts": [
+      {
+        "thread": 48396,
+        "attemptNs": 22532171000000
+      },
+      {
+        "thread": 38812,
+        "attemptNs": 22532171000000
+      }
+    ],
+    "releaseNs": 22532171000000,
+    "winningOperation": "f733307c-b42a-454e-be3f-e0706c423ff9"
+  },
+  "cases": [
+    {
+      "case": "empty",
+      "request": "empty-6fc7db8249",
+      "method": "GET",
+      "startNs": 22531671000000,
+      "finishNs": 22531687000000,
+      "status": 404,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [],
+      "decisions": [
+        {
+          "request": "empty-6fc7db8249",
+          "layer": "storage",
+          "decision": "item-not-found"
+        }
+      ],
+      "response": {
+        "error": "item-not-found"
+      }
+    },
+    {
+      "case": "create",
+      "request": "create-b21a09dbca",
+      "method": "PUT",
+      "startNs": 22531687000000,
+      "finishNs": 22531828000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "create-b21a09dbca",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        }
+      ],
+      "sent": {
+        "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+        "expectedVersion": null,
+        "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3"
+      },
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 1,
+        "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+        "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3"
+      }
+    },
+    {
+      "case": "read-v1",
+      "request": "read-v1-c8c7e484ba",
+      "method": "GET",
+      "startNs": 22531828000000,
+      "finishNs": 22531828000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 1,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "read-v1-c8c7e484ba",
+          "layer": "storage",
+          "decision": "ciphertext-delivered"
+        }
+      ],
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 1,
+        "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3"
+      },
+      "clientComparison": {
+        "exactSubmittedBytes": true,
+        "allFourPlaintextFields": true
+      }
+    },
+    {
+      "case": "update",
+      "request": "update-1a0dcd91ca",
+      "method": "PUT",
+      "startNs": 22531828000000,
+      "finishNs": 22532000000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "update-1a0dcd91ca",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        }
+      ],
+      "sent": {
+        "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+        "expectedVersion": 1,
+        "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b"
+      },
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 2,
+        "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+        "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b"
+      }
+    },
+    {
+      "case": "read-v2",
+      "request": "read-v2-4844b74c2a",
+      "method": "GET",
+      "startNs": 22532000000000,
+      "finishNs": 22532000000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 1,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "read-v2-4844b74c2a",
+          "layer": "storage",
+          "decision": "ciphertext-delivered"
+        }
+      ],
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 2,
+        "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b"
+      },
+      "clientComparison": {
+        "exactSubmittedBytes": true,
+        "allFourPlaintextFields": true
+      }
+    },
+    {
+      "case": "lose-reply",
+      "request": "lose-reply-09afd135a1",
+      "method": "PUT",
+      "startNs": 22532000000000,
+      "finishNs": 22532140000000,
+      "status": 0,
+      "responseReceived": false,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "lose-reply-09afd135a1",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        },
+        {
+          "request": "lose-reply-09afd135a1",
+          "layer": "test-transport",
+          "decision": "closed-after-commit-before-headers"
+        }
+      ],
+      "sent": {
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "expectedVersion": 2,
+        "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a"
+      },
+      "response": {}
+    },
+    {
+      "case": "retry",
+      "request": "retry-469d859c14",
+      "method": "PUT",
+      "startNs": 22532140000000,
+      "finishNs": 22532140000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "retry-469d859c14",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        }
+      ],
+      "sent": {
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "expectedVersion": 2,
+        "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a"
+      },
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 3,
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a"
+      }
+    },
+    {
+      "case": "repeat-receipt",
+      "request": "repeat-receipt-16a924465f",
+      "method": "PUT",
+      "startNs": 22532140000000,
+      "finishNs": 22532156000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "repeat-receipt-16a924465f",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        }
+      ],
+      "sent": {
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "expectedVersion": 2,
+        "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a"
+      },
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 3,
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a"
+      }
+    },
+    {
+      "case": "altered-retry",
+      "request": "altered-retry-fa03cf5e66",
+      "method": "PUT",
+      "startNs": 22532156000000,
+      "finishNs": 22532156000000,
+      "status": 409,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        }
+      ],
+      "decisions": [
+        {
+          "request": "altered-retry-fa03cf5e66",
+          "layer": "storage",
+          "decision": "operation-id-reused"
+        }
+      ],
+      "sent": {
+        "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+        "expectedVersion": 2,
+        "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b"
+      },
+      "response": {
+        "error": "operation-id-reused"
+      }
+    },
+    {
+      "case": "race-0",
+      "request": "race-0-18adaf98d0",
+      "method": "PUT",
+      "startNs": 22532156000000,
+      "finishNs": 22532312000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "race-0-18adaf98d0",
+          "layer": "storage",
+          "decision": "durable-receipt"
+        }
+      ],
+      "sent": {
+        "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+        "expectedVersion": 3,
+        "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01"
+      },
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 4,
+        "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+        "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01"
+      }
+    },
+    {
+      "case": "race-1",
+      "request": "race-1-4fed646eaf",
+      "method": "PUT",
+      "startNs": 22532156000000,
+      "finishNs": 22532312000000,
+      "status": 409,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "race-1-4fed646eaf",
+          "layer": "storage",
+          "decision": "version-conflict"
+        }
+      ],
+      "sent": {
+        "operationId": "eb62d84b-33f5-4e75-839b-b64a912f910a",
+        "expectedVersion": 3,
+        "ciphertextSha256": "fc8f6b115a2a657f1f12bbc5b83f7d1351bc70f232937e9c15260810bc71f5c3"
+      },
+      "response": {
+        "error": "version-conflict"
+      }
+    },
+    {
+      "case": "race-winner",
+      "request": "race-winner-1b3f902539",
+      "method": "GET",
+      "startNs": 22532312000000,
+      "finishNs": 22532328000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 1,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "race-winner-1b3f902539",
+          "layer": "storage",
+          "decision": "ciphertext-delivered"
+        }
+      ],
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 4,
+        "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01"
+      },
+      "clientComparison": {
+        "exactSubmittedBytes": true,
+        "allFourPlaintextFields": true
+      }
+    },
+    {
+      "case": "expired-GET",
+      "request": "expired-GET-965cff0350",
+      "method": "GET",
+      "startNs": 22532328000000,
+      "finishNs": 22532328000000,
+      "status": 403,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "expired-GET-965cff0350",
+          "layer": "gateway",
+          "decision": "expired-session"
+        }
+      ],
+      "response": {
+        "error": "expired-session"
+      }
+    },
+    {
+      "case": "expired-PUT",
+      "request": "expired-PUT-d100058108",
+      "method": "PUT",
+      "startNs": 22532328000000,
+      "finishNs": 22532343000000,
+      "status": 403,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "expired-PUT-d100058108",
+          "layer": "gateway",
+          "decision": "expired-session"
+        }
+      ],
+      "sent": {
+        "operationId": "df8ba1cd-a667-4d2f-a0fc-4ea1989fc22f",
+        "expectedVersion": 4,
+        "ciphertextSha256": "5dc081cc7adecd49eed811b2ea1bc438a07e71af1059afa12d83d7a82be33d5c"
+      },
+      "response": {
+        "error": "expired-session"
+      }
+    },
+    {
+      "case": "session-restored",
+      "request": "session-restored-20fff4de12",
+      "method": "GET",
+      "startNs": 22532343000000,
+      "finishNs": 22532343000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 1,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "session-restored-20fff4de12",
+          "layer": "storage",
+          "decision": "ciphertext-delivered"
+        }
+      ],
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 4,
+        "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01"
+      },
+      "clientComparison": {
+        "exactSubmittedBytes": true,
+        "allFourPlaintextFields": true
+      }
+    },
+    {
+      "case": "unregistered-GET",
+      "request": "unregistered-GET-ce21f9b668",
+      "method": "GET",
+      "startNs": 22532343000000,
+      "finishNs": 22532343000000,
+      "status": 403,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "unregistered-GET-ce21f9b668",
+          "layer": "gateway",
+          "decision": "session-device-binding"
+        }
+      ],
+      "response": {
+        "error": "session-device-binding"
+      }
+    },
+    {
+      "case": "unregistered-PUT",
+      "request": "unregistered-PUT-9a85708748",
+      "method": "PUT",
+      "startNs": 22532343000000,
+      "finishNs": 22532359000000,
+      "status": 403,
+      "responseReceived": true,
+      "ciphertextReceived": 0,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "unregistered-PUT-9a85708748",
+          "layer": "gateway",
+          "decision": "session-device-binding"
+        }
+      ],
+      "sent": {
+        "operationId": "df8ba1cd-a667-4d2f-a0fc-4ea1989fc22f",
+        "expectedVersion": 4,
+        "ciphertextSha256": "5dc081cc7adecd49eed811b2ea1bc438a07e71af1059afa12d83d7a82be33d5c"
+      },
+      "response": {
+        "error": "session-device-binding"
+      }
+    },
+    {
+      "case": "device-restored",
+      "request": "device-restored-4330155375",
+      "method": "GET",
+      "startNs": 22532359000000,
+      "finishNs": 22532359000000,
+      "status": 200,
+      "responseReceived": true,
+      "ciphertextReceived": 1,
+      "storage": [
+        {
+          "version": 1,
+          "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+          "expectedVersion": null,
+          "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+          "bytes": 168
+        },
+        {
+          "version": 2,
+          "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+          "expectedVersion": 1,
+          "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+          "bytes": 168
+        },
+        {
+          "version": 3,
+          "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+          "expectedVersion": 2,
+          "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+          "bytes": 168
+        },
+        {
+          "version": 4,
+          "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+          "expectedVersion": 3,
+          "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+          "bytes": 167
+        }
+      ],
+      "decisions": [
+        {
+          "request": "device-restored-4330155375",
+          "layer": "storage",
+          "decision": "ciphertext-delivered"
+        }
+      ],
+      "response": {
+        "id": "de547a99-4235-47f5-bbd4-202fe54257b8",
+        "version": 4,
+        "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01"
+      },
+      "clientComparison": {
+        "exactSubmittedBytes": true,
+        "allFourPlaintextFields": true
+      }
+    }
+  ],
+  "finalVersions": [
+    {
+      "version": 1,
+      "operationId": "9ce506e7-a663-432d-866a-1fab555bef23",
+      "expectedVersion": null,
+      "ciphertextSha256": "9b48287c755533b3298ef5acdcbfbe0ae0acf5fc5287038888ae3e4b9a6b71f3",
+      "bytes": 168
+    },
+    {
+      "version": 2,
+      "operationId": "76f5a64a-fa76-43b8-8754-6c3fc93448cc",
+      "expectedVersion": 1,
+      "ciphertextSha256": "7e6d5ddc5cd72c44a12dc71f2ebd9de3406899e11ae44bae7a2fd4a7f5d8b17b",
+      "bytes": 168
+    },
+    {
+      "version": 3,
+      "operationId": "99204b3e-3afc-4214-b33d-7f3fc437930d",
+      "expectedVersion": 2,
+      "ciphertextSha256": "5bd9a0b46b260781fd789594dd489b388d59fd29ee5f0c6aa87c93e15cbea59a",
+      "bytes": 168
+    },
+    {
+      "version": 4,
+      "operationId": "f733307c-b42a-454e-be3f-e0706c423ff9",
+      "expectedVersion": 3,
+      "ciphertextSha256": "ec31fb74f9c1204bff7f5810b61fb221508acb521760d6eeb2f3c626c9afcc01",
+      "bytes": 167
+    }
+  ],
+  "plaintextPasswordMarkersInDb": 0,
+  "sourceSha256LF": {
+    "core/server/items/entrypoint.py": "3f423c6770e2127901560776115acd93f350d3c848a069bc3d983f16d3c84d7b",
+    "core/server/items/store.py": "106bc420e64c6cf55f918f2a08832438fb8b993b40d70a963bd7499f71982f51",
+    "core/server/items/verify.py": "266fd9a46ce6133c0f104466b70000ff2a8808e584edb59a63123adf2db7ded8",
+    "docs/stories/sprint-04/sp04-02.md": "edc67ead995df287e60b5b0e7c632b3712a820a9a56b62ef401037051c41108f",
+    "core/enrollment/browser-stack-lab/stack.py": "0fa5005efd90e1bc1381d15adc3dc33a8e7de4f2e7c5033d8596354ff5c186e4",
+    "core/enrollment/commit-lab/enrollment.py": "de7ef09dbf411c27002970811455ee3a984d99a79809914c05c11191a6a96996",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "clients/shared/vault-envelope-lab/writer.py": "a18fb82f606e8cb274899fe71e7ccf91dce8e837c52b624fa4a503c0daa1d558"
+  },
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

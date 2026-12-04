@@ -6,6 +6,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 
 | 文件 | 閱讀重點 |
 | --- | --- |
+| [本機網頁測試平台與啟停指引](../core/infra/local/web-demo/README.md) | 直接用一般瀏覽器設定 Master Password、查看、新增與修改登入項目，資料保存於專屬的本機加密測試庫 |
 | [Project Context v0.2](./project-context-v0.2.md) | 原始專案背景、安全原則與部署範圍 |
 | [MVP Requirement Specification](./mvp-requirements.md) | P0 功能、強制安全要求與驗收條件 |
 | [MVP Security Architecture Specification](./mvp-security-architecture.md) | 信任邊界、四道存取關卡與設備生命週期 |
@@ -17,6 +18,8 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [SP01-INT 整合驗收報告](./reports/sp01-int/README.md) | 快照讀取、鎖定交付與替換拒絕三項實測及重跑入口 |
 | [Sprint 02 Stories 與整合計畫](./sprint-02-stories.md) | 8 張 Story、相依順序及驗收條件。[本地入口](./reports/sp02-07/README.md)與[瀏覽器／恢復整合](./reports/sp02-int/README.md)已完成獨立重跑 |
 | [Sprint 03 Stories 與驗收](./sprint-03-stories.md) | 2026-12-03 結案。Owner 已接受五張卡共 19 SP，十條 AC 均有本地實測與獨立重跑 |
+| [Sprint 04 第一個交付與 Story Card](./sprint-04-stories.md) | Owner 已接受四張 Story 共 14 SP。本批四份報告均已接受，SP04-INT1 AC01 獨立人工見證待驗。[整合報告與本機試用包](./reports/sp04-int1/README.md) |
+| [SP04-01 Rancher 部署](./reports/sp04-01/README.md) · [SP04-02 密文 API](./reports/sp04-02/README.md) · [SP04-03 瀏覽器編輯](./reports/sp04-03/README.md) | 三份報告各含三條 AC 原文、各層觀測、正式紀錄與獨立重跑證據 |
 | [SP03-01 核准報告](./reports/sp03-01/README.md) · [SP03-02 提交報告](./reports/sp03-02/README.md) | Owner 已接受兩份報告，四條 AC 的本地實測與獨立重跑證據可逐項查閱 |
 | [SP03-03 並行註冊與中斷重試](./reports/sp03-03/README.md) | 同一請求重送、兩台設備競爭、提交前中斷和提交後遺失回覆，兩條 AC 通過，Owner 已接受 |
 | [SP03-04 瀏覽器首機註冊](./reports/sp03-04/README.md) · [SP03-INT 首機與四道關卡整合](./reports/sp03-int/README.md) | Chrome、Firefox 從空白部署取回第一筆資料、查回遺失回覆的提交結果，逐道驗證密文與明文收件。四條 AC 本地通過，Owner 已接受 |

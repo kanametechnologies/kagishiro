@@ -1,0 +1,44 @@
+services:
+  backend:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?set the locally built image digest}
+    pull_policy: never
+    command: ["/usr/bin/python3", "-B", "/app/core/infra/local/rancher/runtime.py", "serve"]
+    environment:
+      KAGISHIRO_LOCAL_PORT: ${KAGISHIRO_LOCAL_PORT:-18443}
+      CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: [/tmp]
+    volumes:
+      - vault:/data
+      - edge:/edge
+    healthcheck:
+      test: ["CMD", "/usr/bin/python3", "-B", "/app/core/infra/local/rancher/runtime.py", "status"]
+      interval: 3s
+      timeout: 5s
+      retries: 12
+  gateway:
+    image: ${KAGISHIRO_LOCAL_IMAGE}
+    pull_policy: never
+    command: ["/usr/bin/python3", "-B", "/app/core/infra/local/rancher/edge.py"]
+    read_only: true
+    user: "65532:65532"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - edge:/edge:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${KAGISHIRO_LOCAL_PORT:-18443}:8443"
+    healthcheck:
+      test: ["CMD", "/usr/bin/python3", "-B", "/app/core/infra/local/rancher/edge.py", "health"]
+      interval: 3s
+      timeout: 5s
+      retries: 12
+volumes:
+  vault: {}
+  edge: {}
