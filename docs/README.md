@@ -19,6 +19,7 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 | [Sprint 02 Stories 與整合計畫](./sprint-02-stories.md) | 8 張 Story、相依順序及驗收條件。[本地入口](./reports/sp02-07/README.md)與[瀏覽器／恢復整合](./reports/sp02-int/README.md)已完成獨立重跑 |
 | [Sprint 03 Stories 與驗收](./sprint-03-stories.md) | 2026-12-03 結案。Owner 已接受五張卡共 19 SP，十條 AC 均有本地實測與獨立重跑 |
 | [Sprint 04 第一個交付與 Story Card](./sprint-04-stories.md) | Owner 已接受四張 Story 共 14 SP。本批四份報告均已接受，SP04-INT1 AC01 獨立人工見證待驗。[整合報告與本機試用包](./reports/sp04-int1/README.md) |
+| [Sprint 04 第二個交付與 Story Card](./sprint-04-backup-restore-stories.md) | 9 張卡共 30 SP。Owner 已接受 [04 主庫交易](./reports/sp04-04/README.md)、[05 備份目的地](./reports/sp04-05/README.md)、[10 五秒判讀器](./reports/sp04-10/README.md) 及 [06 授權唯讀還原](./reports/sp04-06/README.md)、[07 自動補傳](./reports/sp04-07/README.md)、[08 版本附件](./reports/sp04-08/README.md) 六份報告，以及 [09 儲存與備份狀態](./reports/sp04-09/README.md)、[11 可信歷史比較](./reports/sp04-11/README.md)。Owner 於 2026-12-06 接受 [INT2 本機整合報告](./reports/sp04-int2/README.md)，Sprint 04 結案。 |
 | [SP04-01 Rancher 部署](./reports/sp04-01/README.md) · [SP04-02 密文 API](./reports/sp04-02/README.md) · [SP04-03 瀏覽器編輯](./reports/sp04-03/README.md) | 三份報告各含三條 AC 原文、各層觀測、正式紀錄與獨立重跑證據 |
 | [SP03-01 核准報告](./reports/sp03-01/README.md) · [SP03-02 提交報告](./reports/sp03-02/README.md) | Owner 已接受兩份報告，四條 AC 的本地實測與獨立重跑證據可逐項查閱 |
 | [SP03-03 並行註冊與中斷重試](./reports/sp03-03/README.md) | 同一請求重送、兩台設備競爭、提交前中斷和提交後遺失回覆，兩條 AC 通過，Owner 已接受 |

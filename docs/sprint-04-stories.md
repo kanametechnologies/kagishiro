@@ -32,4 +32,4 @@
 
 每份報告要寫明 Story 用途、逐條 AC 原文、預期與實測值、通過／失敗／待驗、版本、重跑步驟及證據位置。整合報告另列三個上游的版本、兩款瀏覽器各自的操作代號與獨立重跑結果。記錄只用合成資料，遮蔽密碼、權杖與私鑰。
 
-本批 14 SP 涵蓋主庫的手動讀寫及重建。Sprint 04 路線圖中的異構備份、斷線補傳、逐版五秒還原與可信歷史比較排在這個展示點之後，另行估點並與本批產物整合。備份服務 99.99% 需另取完整曆月證據。[原始試用流程](./local-rancher-vault-demo.md) · [完整 Sprint 路線圖](./mvp-agile-implementation-plan.md) · [D10 驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md)
+首批 14 SP 涵蓋主庫的手動讀寫及重建。第二批 8 張單卡及 SP04-INT2 共 30 SP，已驗收本機異構備份、斷線補傳、逐版五秒還原與兩種可信歷史候選。Owner 於 2026-12-06 接受 [INT2 整合報告](./reports/sp04-int2/README.md)，Sprint 04 兩批共 13 張卡、44 SP 結案。備份服務 99.99% 需另取完整曆月證據。[第二批 Story、相依與 AC](./sprint-04-backup-restore-stories.md) · [原始試用流程](./local-rancher-vault-demo.md) · [完整 Sprint 路線圖](./mvp-agile-implementation-plan.md) · [D10 驗證計畫](./d10-backup-availability-dr-latency-cost-validation.md)

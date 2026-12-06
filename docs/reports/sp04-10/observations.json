@@ -1,0 +1,2295 @@
+{
+  "schema": "kagishiro/backup-timing/1",
+  "runId": "synthetic-known-answer-v1",
+  "referenceClock": "run-mono",
+  "target": "recovery-files",
+  "clocks": {
+    "mono": {
+      "source": "mono",
+      "referenceClock": "run-mono",
+      "calibrationId": "cal-mono",
+      "referenceMinusLocalNs": 0,
+      "maxErrorNs": 0,
+      "sampleIntervalNs": 0
+    },
+    "src": {
+      "source": "src",
+      "referenceClock": "run-mono",
+      "calibrationId": "cal-src",
+      "referenceMinusLocalNs": 2000000,
+      "maxErrorNs": 1000000,
+      "sampleIntervalNs": 2000000
+    },
+    "reader": {
+      "source": "reader",
+      "referenceClock": "run-mono",
+      "calibrationId": "cal-reader",
+      "referenceMinusLocalNs": -2000000,
+      "maxErrorNs": 2000000,
+      "sampleIntervalNs": 2000000
+    },
+    "unrelated": {
+      "source": "unrelated",
+      "referenceClock": "other-boot",
+      "calibrationId": "cal-unrelated",
+      "referenceMinusLocalNs": 0,
+      "maxErrorNs": 0,
+      "sampleIntervalNs": 0
+    },
+    "uncalibrated": {
+      "source": "reader",
+      "referenceClock": "run-mono",
+      "calibrationId": "cal-reader",
+      "referenceMinusLocalNs": -2000000,
+      "maxErrorNs": null,
+      "sampleIntervalNs": 2000000
+    }
+  },
+  "durableLedger": [
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        1,
+        "initial"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "3edc6d5e2593fab48cd7f35015f0b4bf9b4e89c488fc754bd08d21994b3a344f",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:initial",
+        "attachment:initial"
+      ],
+      "durableCommit": {
+        "id": "commit-initial",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "exact"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "74409c38ca5c435076665f0f484dfaeeb19b4cfe30916b00ccd86a91ceb2cf96",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:exact",
+        "attachment:exact"
+      ],
+      "durableCommit": {
+        "id": "commit-exact",
+        "clock": "mono",
+        "loNs": 40000000000,
+        "hiNs": 40000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        3,
+        "late-ack"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "278f479cfb9f274e3c748b5df59fa65ddcc3f0959a084717573db51719c07867",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:late-ack",
+        "attachment:late-ack"
+      ],
+      "durableCommit": {
+        "id": "commit-late-ack",
+        "clock": "mono",
+        "loNs": 70000000000,
+        "hiNs": 70000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-calibrated",
+        1,
+        "calibrated"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "54ca22e8bb5011f783138d145aa7c3b320d380a7c515797bff1454c7c33b3d1d",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:calibrated",
+        "attachment:calibrated"
+      ],
+      "durableCommit": {
+        "id": "source-bracket",
+        "clock": "src",
+        "loNs": 10000000000,
+        "hiNs": 10002000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-minus-one-ns",
+        1,
+        "minus-one-ns"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "fb2a61e7ff147fbef71f293f5fa0f2ab6faaf9851f2660615a338b4c29e0b1c6",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:minus-one-ns",
+        "attachment:minus-one-ns"
+      ],
+      "durableCommit": {
+        "id": "commit-minus-one-ns",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-one-ns",
+        1,
+        "late-one-ns"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "f22ec8a9b743fdd79aa9fb59edf6d3df2430037dc6202a041ee4509097a9bc49",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:late-one-ns",
+        "attachment:late-one-ns"
+      ],
+      "durableCommit": {
+        "id": "commit-late-one-ns",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borderline",
+        1,
+        "borderline"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "d8e292a6c1d34cb30e18fef0165442a0fdebff98dee6e7af94c9c873cbb7a8ca",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:borderline",
+        "attachment:borderline"
+      ],
+      "durableCommit": {
+        "id": "commit-borderline",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000020,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-missing-t0",
+        1,
+        "missing-t0"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "9dbe5d3244edbe218515c7d93a3cc03fe3adc78ffdecc191597917376806577b",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:missing-t0",
+        "attachment:missing-t0"
+      ]
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-content",
+        1,
+        "wrong-content"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "020b6985bf5dc29b7e29addc840c37b1d2e970c335e8ae71dc0d5badabfb1479",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:wrong-content",
+        "attachment:wrong-content"
+      ],
+      "durableCommit": {
+        "id": "commit-wrong-content",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-version",
+        1,
+        "wrong-version"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "90e1f0d3a18a11b3b62c9a57fe9feae6ad505310d080334d11602d149cbeed43",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:wrong-version",
+        "attachment:wrong-version"
+      ],
+      "durableCommit": {
+        "id": "commit-wrong-version",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-loss",
+        1,
+        "confirmed-loss"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "7fe39bf3c86902ff03421a02cd4a9e98b263b693824ac33153bacf3e85b6f31e",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:confirmed-loss",
+        "attachment:confirmed-loss"
+      ],
+      "durableCommit": {
+        "id": "commit-confirmed-loss",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-queue-only",
+        1,
+        "queue-only"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "b21eaf61af6ab44edff70a56aa0985913df1880cd948770422b81f95e937dbcc",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:queue-only",
+        "attachment:queue-only"
+      ],
+      "durableCommit": {
+        "id": "commit-queue-only",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-recovered",
+        1,
+        "late-recovered"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "5f90a7ebad03ea59cd3b4f38bc31cc81b1bbc6f0c2bbfae1d6d11626382e30d4",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:late-recovered",
+        "attachment:late-recovered"
+      ],
+      "durableCommit": {
+        "id": "commit-late-recovered",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-missing-row",
+        1,
+        "missing-row"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "7c495fc62d697cd26fed1d8b311aae9c70d36c42020bdd5f2a8f87905fa7d0bd",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:missing-row",
+        "attachment:missing-row"
+      ],
+      "durableCommit": {
+        "id": "commit-missing-row",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-destination",
+        1,
+        "duplicate-destination"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "0dc1b2668f7a4d7538af28affa36bfb45c22fe35accdfd29862cb487d6073758",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:duplicate-destination",
+        "attachment:duplicate-destination"
+      ],
+      "durableCommit": {
+        "id": "commit-duplicate-destination",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borrowed-read",
+        1,
+        "borrowed-read"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "fed87666a5cbb5d1684fb93e0dcb89789a16d55017836a083a04fcae17f5984d",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:borrowed-read",
+        "attachment:borrowed-read"
+      ],
+      "durableCommit": {
+        "id": "commit-borrowed-read",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-other-timebase",
+        1,
+        "other-timebase"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "67f5d5b8b01d0563f31bdec4c0f044813a762da80fae1723ee1b87a8ad470f4d",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:other-timebase",
+        "attachment:other-timebase"
+      ],
+      "durableCommit": {
+        "id": "commit-other-timebase",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-order",
+        1,
+        "reversed-order"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "d82edb17cf185468cfb9dfba282629197774a3a4651568c626fd76485c30111c",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:reversed-order",
+        "attachment:reversed-order"
+      ],
+      "durableCommit": {
+        "id": "commit-reversed-order",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-precommit-only",
+        1,
+        "precommit-only"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "e32bacc35258b97ecddf85b6a4de294b0c641c135a0751fe37b668d1c896d091",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:precommit-only",
+        "attachment:precommit-only"
+      ],
+      "durableCommit": {
+        "id": "commit-precommit-only",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "precommit-only"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-bracket",
+        1,
+        "reversed-bracket"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "cd1632b28adbdbbfcff5bf151a57052bf5b5c6085acaeab399215abb0a3dbefb",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:reversed-bracket",
+        "attachment:reversed-bracket"
+      ],
+      "durableCommit": {
+        "id": "commit-reversed-bracket",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-moved-manifest",
+        1,
+        "moved-manifest"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "7ee3d79a95b4afde4a7be24377d85513523ad35dc0765997c6d2a32f35dfd0d8",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:moved-manifest",
+        "attachment:moved-manifest"
+      ],
+      "durableCommit": {
+        "id": "commit-moved-manifest",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-target",
+        1,
+        "wrong-target"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "bc83876b1234a4ba435f88151f6b1b3696cad41762358b04428faa79e5fac832",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:wrong-target",
+        "attachment:wrong-target"
+      ],
+      "durableCommit": {
+        "id": "commit-wrong-target",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-overlap-zero",
+        1,
+        "overlap-zero"
+      ],
+      "group": "normal",
+      "expectedContentSha256": "52145d8f08ad8e77b3652e6c75d02759b45b39db1bd54829961263931255bb22",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:overlap-zero",
+        "attachment:overlap-zero"
+      ],
+      "durableCommit": {
+        "id": "commit-overlap-zero",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10001000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-incomplete-materials",
+        1,
+        "incomplete-materials"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "46ee3728b3cf947edb046af7a4212c0e0c38d543b3701ee1b6e2c9c0e28fc744",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:incomplete-materials",
+        "attachment:incomplete-materials"
+      ],
+      "durableCommit": {
+        "id": "commit-incomplete-materials",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-source",
+        1,
+        "duplicate-source"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "293ed8111982b71875fbcfd1e88b4058572a2f5545798a770295c84c8adc209a",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:duplicate-source",
+        "attachment:duplicate-source"
+      ],
+      "durableCommit": {
+        "id": "commit-duplicate-source",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-source",
+        1,
+        "duplicate-source"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "293ed8111982b71875fbcfd1e88b4058572a2f5545798a770295c84c8adc209a",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:duplicate-source",
+        "attachment:duplicate-source"
+      ],
+      "durableCommit": {
+        "id": "commit-duplicate-source",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "80ede9242432d7b845aee586c7d07561ae37b04f42d9305632c131d3e8ece525",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:duplicate-restore",
+        "attachment:duplicate-restore"
+      ],
+      "durableCommit": {
+        "id": "commit-duplicate-restore",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-unknown-clock-error",
+        1,
+        "unknown-clock-error"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "f9bc45094167c2cc201d6fd4d3d429b93e699271df917a4d9b3df73a88c1d79a",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:unknown-clock-error",
+        "attachment:unknown-clock-error"
+      ],
+      "durableCommit": {
+        "id": "commit-unknown-clock-error",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-absent",
+        1,
+        "confirmed-absent"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "5bea86b234b7fe10103438eec05d2ed560f5bd16c6c6f8a42947290c1587ea70",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:confirmed-absent",
+        "attachment:confirmed-absent"
+      ],
+      "durableCommit": {
+        "id": "commit-confirmed-absent",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-contradictory-probe",
+        1,
+        "contradictory-probe"
+      ],
+      "group": "fault",
+      "expectedContentSha256": "4a5e0b1f86a812ad2685ef3b5eaf4561ebb45d7ddf6fb53d4297344eb68ec778",
+      "requiredMaterials": [
+        "base:S0",
+        "wrapped-key:1",
+        "delta:contradictory-probe",
+        "attachment:contradictory-probe"
+      ],
+      "durableCommit": {
+        "id": "commit-contradictory-probe",
+        "clock": "mono",
+        "loNs": 10000000000,
+        "hiNs": 10000000000,
+        "basis": "commit-bracket"
+      }
+    }
+  ],
+  "destinationObservations": [
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        1,
+        "initial"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-initial",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:initial",
+          "attachment:initial"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-initial",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "exact"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-exact",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:exact",
+          "attachment:exact"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-exact",
+          "clock": "mono",
+          "loNs": 45000000000,
+          "hiNs": 45000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        3,
+        "late-ack"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-late-ack",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:late-ack",
+          "attachment:late-ack"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-late-ack",
+          "clock": "mono",
+          "loNs": 74000000000,
+          "hiNs": 74000000000
+        }
+      },
+      "ack": {
+        "id": "late-response",
+        "clock": "mono",
+        "loNs": 78000000000,
+        "hiNs": 78000000000
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-calibrated",
+        1,
+        "calibrated"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-calibrated",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:calibrated",
+          "attachment:calibrated"
+        ],
+        "basis": "last-missing-to-first-complete",
+        "observed": {
+          "id": "reader-bracket",
+          "clock": "reader",
+          "loNs": 14980000000,
+          "hiNs": 14982000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-minus-one-ns",
+        1,
+        "minus-one-ns"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-minus-one-ns",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:minus-one-ns",
+          "attachment:minus-one-ns"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-minus-one-ns",
+          "clock": "mono",
+          "loNs": 14999999999,
+          "hiNs": 14999999999
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-one-ns",
+        1,
+        "late-one-ns"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-late-one-ns",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:late-one-ns",
+          "attachment:late-one-ns"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-late-one-ns",
+          "clock": "mono",
+          "loNs": 15000000001,
+          "hiNs": 15000000001
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borderline",
+        1,
+        "borderline"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-borderline",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:borderline",
+          "attachment:borderline"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-borderline",
+          "clock": "mono",
+          "loNs": 15000000000,
+          "hiNs": 15000000010
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-missing-t0",
+        1,
+        "missing-t0"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-missing-t0",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:missing-t0",
+          "attachment:missing-t0"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-missing-t0",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-content",
+        1,
+        "wrong-content"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-wrong-content",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:wrong-content",
+          "attachment:wrong-content"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-wrong-content",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-version",
+        1,
+        "wrong-version"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-wrong-version",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:wrong-version",
+          "attachment:wrong-version"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-wrong-version",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-loss",
+        1,
+        "confirmed-loss"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-confirmed-loss",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:confirmed-loss",
+          "attachment:confirmed-loss"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-confirmed-loss",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-queue-only",
+        1,
+        "queue-only"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "queued": {
+        "id": "queue-queue-only",
+        "clock": "mono",
+        "loNs": 10001000000,
+        "hiNs": 10001000000
+      },
+      "missing": {
+        "material": "attachment:queue-only",
+        "observed": {
+          "id": "probe-queue-only",
+          "clock": "mono",
+          "loNs": 16000000000,
+          "hiNs": 16000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-recovered",
+        1,
+        "late-recovered"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-late-recovered",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:late-recovered",
+          "attachment:late-recovered"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-late-recovered",
+          "clock": "mono",
+          "loNs": 19000000000,
+          "hiNs": 19000000000
+        }
+      },
+      "queued": {
+        "id": "queue-late-recovered",
+        "clock": "mono",
+        "loNs": 10001000000,
+        "hiNs": 10001000000
+      },
+      "missing": {
+        "material": "attachment:late-recovered",
+        "observed": {
+          "id": "probe-late-recovered",
+          "clock": "mono",
+          "loNs": 16000000000,
+          "hiNs": 16000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-destination",
+        1,
+        "duplicate-destination"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-duplicate-destination",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:duplicate-destination",
+          "attachment:duplicate-destination"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-duplicate-destination",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-destination",
+        1,
+        "duplicate-destination"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-duplicate-destination",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:duplicate-destination",
+          "attachment:duplicate-destination"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-duplicate-destination",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borrowed-read",
+        1,
+        "borrowed-read"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-borrowed-read",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:borrowed-read",
+          "attachment:borrowed-read"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-borrowed-read",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-other-timebase",
+        1,
+        "other-timebase"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-other-timebase",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:other-timebase",
+          "attachment:other-timebase"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-other-timebase",
+          "clock": "unrelated",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-order",
+        1,
+        "reversed-order"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-reversed-order",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:reversed-order",
+          "attachment:reversed-order"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-reversed-order",
+          "clock": "mono",
+          "loNs": 9999999800,
+          "hiNs": 9999999800
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-precommit-only",
+        1,
+        "precommit-only"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-precommit-only",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:precommit-only",
+          "attachment:precommit-only"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-precommit-only",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-bracket",
+        1,
+        "reversed-bracket"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-reversed-bracket",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:reversed-bracket",
+          "attachment:reversed-bracket"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-reversed-bracket",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 13999000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-moved-manifest",
+        1,
+        "moved-manifest"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-moved-manifest",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:moved-manifest",
+          "attachment:moved-manifest"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-moved-manifest",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-target",
+        1,
+        "wrong-target"
+      ],
+      "target": "nearby-copy",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-wrong-target",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:wrong-target",
+          "attachment:wrong-target"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-wrong-target",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-overlap-zero",
+        1,
+        "overlap-zero"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-overlap-zero",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:overlap-zero",
+          "attachment:overlap-zero"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-overlap-zero",
+          "clock": "mono",
+          "loNs": 10000001000,
+          "hiNs": 10002000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-incomplete-materials",
+        1,
+        "incomplete-materials"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-incomplete-materials",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:incomplete-materials"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-incomplete-materials",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-source",
+        1,
+        "duplicate-source"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-duplicate-source",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:duplicate-source",
+          "attachment:duplicate-source"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-duplicate-source",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-duplicate-restore",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:duplicate-restore",
+          "attachment:duplicate-restore"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-duplicate-restore",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-unknown-clock-error",
+        1,
+        "unknown-clock-error"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-unknown-clock-error",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:unknown-clock-error",
+          "attachment:unknown-clock-error"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-unknown-clock-error",
+          "clock": "uncalibrated",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      }
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-absent",
+        1,
+        "confirmed-absent"
+      ],
+      "target": "recovery-files",
+      "independentReader": true
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-contradictory-probe",
+        1,
+        "contradictory-probe"
+      ],
+      "target": "recovery-files",
+      "independentReader": true,
+      "complete": {
+        "manifest": "immutable-contradictory-probe",
+        "materials": [
+          "base:S0",
+          "wrapped-key:1",
+          "delta:contradictory-probe",
+          "attachment:contradictory-probe"
+        ],
+        "basis": "durable-first-publication",
+        "observed": {
+          "id": "ready-contradictory-probe",
+          "clock": "mono",
+          "loNs": 14000000000,
+          "hiNs": 14000000000
+        }
+      },
+      "queued": {
+        "id": "queue-contradictory-probe",
+        "clock": "mono",
+        "loNs": 10001000000,
+        "hiNs": 10001000000
+      },
+      "missing": {
+        "material": "attachment:contradictory-probe",
+        "observed": {
+          "id": "probe-contradictory-probe",
+          "clock": "mono",
+          "loNs": 16000000000,
+          "hiNs": 16000000000
+        }
+      }
+    }
+  ],
+  "isolatedRestores": [
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        1,
+        "initial"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        1,
+        "initial"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-initial",
+      "isolated": true,
+      "isolationId": "isolate-initial",
+      "id": "restore-initial",
+      "elapsedNs": 20000000000,
+      "contentSha256": "3edc6d5e2593fab48cd7f35015f0b4bf9b4e89c488fc754bd08d21994b3a344f"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "exact"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "exact"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-exact",
+      "isolated": true,
+      "isolationId": "isolate-exact",
+      "id": "restore-exact",
+      "elapsedNs": 20000000000,
+      "contentSha256": "74409c38ca5c435076665f0f484dfaeeb19b4cfe30916b00ccd86a91ceb2cf96"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        3,
+        "late-ack"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        3,
+        "late-ack"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-late-ack",
+      "isolated": true,
+      "isolationId": "isolate-late-ack",
+      "id": "restore-late-ack",
+      "elapsedNs": 20000000000,
+      "contentSha256": "278f479cfb9f274e3c748b5df59fa65ddcc3f0959a084717573db51719c07867"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-calibrated",
+        1,
+        "calibrated"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-calibrated",
+        1,
+        "calibrated"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-calibrated",
+      "isolated": true,
+      "isolationId": "isolate-calibrated",
+      "id": "restore-calibrated",
+      "elapsedNs": 20000000000,
+      "contentSha256": "54ca22e8bb5011f783138d145aa7c3b320d380a7c515797bff1454c7c33b3d1d"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-minus-one-ns",
+        1,
+        "minus-one-ns"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-minus-one-ns",
+        1,
+        "minus-one-ns"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-minus-one-ns",
+      "isolated": true,
+      "isolationId": "isolate-minus-one-ns",
+      "id": "restore-minus-one-ns",
+      "elapsedNs": 20000000000,
+      "contentSha256": "fb2a61e7ff147fbef71f293f5fa0f2ab6faaf9851f2660615a338b4c29e0b1c6"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-one-ns",
+        1,
+        "late-one-ns"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-late-one-ns",
+        1,
+        "late-one-ns"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-late-one-ns",
+      "isolated": true,
+      "isolationId": "isolate-late-one-ns",
+      "id": "restore-late-one-ns",
+      "elapsedNs": 20000000000,
+      "contentSha256": "f22ec8a9b743fdd79aa9fb59edf6d3df2430037dc6202a041ee4509097a9bc49"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borderline",
+        1,
+        "borderline"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-borderline",
+        1,
+        "borderline"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-borderline",
+      "isolated": true,
+      "isolationId": "isolate-borderline",
+      "id": "restore-borderline",
+      "elapsedNs": 20000000000,
+      "contentSha256": "d8e292a6c1d34cb30e18fef0165442a0fdebff98dee6e7af94c9c873cbb7a8ca"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-missing-t0",
+        1,
+        "missing-t0"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-missing-t0",
+        1,
+        "missing-t0"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-missing-t0",
+      "isolated": true,
+      "isolationId": "isolate-missing-t0",
+      "id": "restore-missing-t0",
+      "elapsedNs": 20000000000,
+      "contentSha256": "9dbe5d3244edbe218515c7d93a3cc03fe3adc78ffdecc191597917376806577b"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-content",
+        1,
+        "wrong-content"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-content",
+        1,
+        "wrong-content"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-wrong-content",
+      "isolated": true,
+      "isolationId": "isolate-wrong-content",
+      "id": "restore-wrong-content",
+      "elapsedNs": 20000000000,
+      "contentSha256": "1a7f6f119ed7b1aa0e241169a95c176d7c50e95a8705f2edd20128d6b0d7e71e"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-version",
+        1,
+        "wrong-version"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-version",
+        2,
+        "wrong-version"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-wrong-version",
+      "isolated": true,
+      "isolationId": "isolate-wrong-version",
+      "id": "restore-wrong-version",
+      "elapsedNs": 20000000000,
+      "contentSha256": "90e1f0d3a18a11b3b62c9a57fe9feae6ad505310d080334d11602d149cbeed43"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-loss",
+        1,
+        "confirmed-loss"
+      ],
+      "result": "confirmed-missing",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-loss",
+        1,
+        "confirmed-loss"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-confirmed-loss",
+      "isolated": true,
+      "isolationId": "isolate-confirmed-loss",
+      "id": "restore-confirmed-loss",
+      "elapsedNs": 20000000000,
+      "contentSha256": "7fe39bf3c86902ff03421a02cd4a9e98b263b693824ac33153bacf3e85b6f31e",
+      "missingMaterial": "attachment:confirmed-loss"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-recovered",
+        1,
+        "late-recovered"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-late-recovered",
+        1,
+        "late-recovered"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-late-recovered",
+      "isolated": true,
+      "isolationId": "isolate-late-recovered",
+      "id": "restore-late-recovered",
+      "elapsedNs": 20000000000,
+      "contentSha256": "5f90a7ebad03ea59cd3b4f38bc31cc81b1bbc6f0c2bbfae1d6d11626382e30d4"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-destination",
+        1,
+        "duplicate-destination"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-destination",
+        1,
+        "duplicate-destination"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-duplicate-destination",
+      "isolated": true,
+      "isolationId": "isolate-duplicate-destination",
+      "id": "restore-duplicate-destination",
+      "elapsedNs": 20000000000,
+      "contentSha256": "0dc1b2668f7a4d7538af28affa36bfb45c22fe35accdfd29862cb487d6073758"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-borrowed-read",
+        1,
+        "some-other-operation"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-borrowed-read",
+        1,
+        "borrowed-read"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-borrowed-read",
+      "isolated": true,
+      "isolationId": "isolate-borrowed-read",
+      "id": "restore-borrowed-read",
+      "elapsedNs": 20000000000,
+      "contentSha256": "fed87666a5cbb5d1684fb93e0dcb89789a16d55017836a083a04fcae17f5984d"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-other-timebase",
+        1,
+        "other-timebase"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-other-timebase",
+        1,
+        "other-timebase"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-other-timebase",
+      "isolated": true,
+      "isolationId": "isolate-other-timebase",
+      "id": "restore-other-timebase",
+      "elapsedNs": 20000000000,
+      "contentSha256": "67f5d5b8b01d0563f31bdec4c0f044813a762da80fae1723ee1b87a8ad470f4d"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-order",
+        1,
+        "reversed-order"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-order",
+        1,
+        "reversed-order"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-reversed-order",
+      "isolated": true,
+      "isolationId": "isolate-reversed-order",
+      "id": "restore-reversed-order",
+      "elapsedNs": 20000000000,
+      "contentSha256": "d82edb17cf185468cfb9dfba282629197774a3a4651568c626fd76485c30111c"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-precommit-only",
+        1,
+        "precommit-only"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-precommit-only",
+        1,
+        "precommit-only"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-precommit-only",
+      "isolated": true,
+      "isolationId": "isolate-precommit-only",
+      "id": "restore-precommit-only",
+      "elapsedNs": 20000000000,
+      "contentSha256": "e32bacc35258b97ecddf85b6a4de294b0c641c135a0751fe37b668d1c896d091"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-bracket",
+        1,
+        "reversed-bracket"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-reversed-bracket",
+        1,
+        "reversed-bracket"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-reversed-bracket",
+      "isolated": true,
+      "isolationId": "isolate-reversed-bracket",
+      "id": "restore-reversed-bracket",
+      "elapsedNs": 20000000000,
+      "contentSha256": "cd1632b28adbdbbfcff5bf151a57052bf5b5c6085acaeab399215abb0a3dbefb"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-moved-manifest",
+        1,
+        "moved-manifest"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-moved-manifest",
+        1,
+        "moved-manifest"
+      ],
+      "target": "recovery-files",
+      "manifest": "different-manifest",
+      "isolated": true,
+      "isolationId": "isolate-moved-manifest",
+      "id": "restore-moved-manifest",
+      "elapsedNs": 20000000000,
+      "contentSha256": "7ee3d79a95b4afde4a7be24377d85513523ad35dc0765997c6d2a32f35dfd0d8"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-target",
+        1,
+        "wrong-target"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-wrong-target",
+        1,
+        "wrong-target"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-wrong-target",
+      "isolated": true,
+      "isolationId": "isolate-wrong-target",
+      "id": "restore-wrong-target",
+      "elapsedNs": 20000000000,
+      "contentSha256": "bc83876b1234a4ba435f88151f6b1b3696cad41762358b04428faa79e5fac832"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-overlap-zero",
+        1,
+        "overlap-zero"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-overlap-zero",
+        1,
+        "overlap-zero"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-overlap-zero",
+      "isolated": true,
+      "isolationId": "isolate-overlap-zero",
+      "id": "restore-overlap-zero",
+      "elapsedNs": 20000000000,
+      "contentSha256": "52145d8f08ad8e77b3652e6c75d02759b45b39db1bd54829961263931255bb22"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-incomplete-materials",
+        1,
+        "incomplete-materials"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-incomplete-materials",
+        1,
+        "incomplete-materials"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-incomplete-materials",
+      "isolated": true,
+      "isolationId": "isolate-incomplete-materials",
+      "id": "restore-incomplete-materials",
+      "elapsedNs": 20000000000,
+      "contentSha256": "46ee3728b3cf947edb046af7a4212c0e0c38d543b3701ee1b6e2c9c0e28fc744"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-source",
+        1,
+        "duplicate-source"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-source",
+        1,
+        "duplicate-source"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-duplicate-source",
+      "isolated": true,
+      "isolationId": "isolate-duplicate-source",
+      "id": "restore-duplicate-source",
+      "elapsedNs": 20000000000,
+      "contentSha256": "293ed8111982b71875fbcfd1e88b4058572a2f5545798a770295c84c8adc209a"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-duplicate-restore",
+      "isolated": true,
+      "isolationId": "isolate-duplicate-restore",
+      "id": "restore-duplicate-restore",
+      "elapsedNs": 20000000000,
+      "contentSha256": "80ede9242432d7b845aee586c7d07561ae37b04f42d9305632c131d3e8ece525"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-duplicate-restore",
+        1,
+        "duplicate-restore"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-duplicate-restore",
+      "isolated": true,
+      "isolationId": "isolate-duplicate-restore",
+      "id": "restore-duplicate-restore",
+      "elapsedNs": 20000000000,
+      "contentSha256": "80ede9242432d7b845aee586c7d07561ae37b04f42d9305632c131d3e8ece525"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-unknown-clock-error",
+        1,
+        "unknown-clock-error"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-unknown-clock-error",
+        1,
+        "unknown-clock-error"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-unknown-clock-error",
+      "isolated": true,
+      "isolationId": "isolate-unknown-clock-error",
+      "id": "restore-unknown-clock-error",
+      "elapsedNs": 20000000000,
+      "contentSha256": "f9bc45094167c2cc201d6fd4d3d429b93e699271df917a4d9b3df73a88c1d79a"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-absent",
+        1,
+        "confirmed-absent"
+      ],
+      "result": "confirmed-missing-version",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-confirmed-absent",
+        1,
+        "confirmed-absent"
+      ],
+      "target": "recovery-files",
+      "isolated": true,
+      "isolationId": "isolate-confirmed-absent",
+      "id": "restore-confirmed-absent",
+      "elapsedNs": 20000000000,
+      "contentSha256": "5bea86b234b7fe10103438eec05d2ed560f5bd16c6c6f8a42947290c1587ea70",
+      "inventorySnapshot": "verified-destination-index"
+    },
+    {
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-contradictory-probe",
+        1,
+        "contradictory-probe"
+      ],
+      "result": "read",
+      "actualKey": [
+        "deployment-test",
+        "vault-test",
+        "item-contradictory-probe",
+        1,
+        "contradictory-probe"
+      ],
+      "target": "recovery-files",
+      "manifest": "immutable-contradictory-probe",
+      "isolated": true,
+      "isolationId": "isolate-contradictory-probe",
+      "id": "restore-contradictory-probe",
+      "elapsedNs": 20000000000,
+      "contentSha256": "4a5e0b1f86a812ad2685ef3b5eaf4561ebb45d7ddf6fb53d4297344eb68ec778"
+    }
+  ],
+  "attempts": [
+    {
+      "outcome": "replay",
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "item-late-recovered",
+        1,
+        "late-recovered"
+      ],
+      "at": {
+        "id": "retry",
+        "clock": "mono",
+        "loNs": 18000000000,
+        "hiNs": 18000000000
+      }
+    },
+    {
+      "outcome": "replay",
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "exact"
+      ],
+      "at": {
+        "id": "original-receipt-retry",
+        "clock": "mono",
+        "loNs": 55000000000,
+        "hiNs": 55000000000
+      }
+    },
+    {
+      "outcome": "conflict",
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        2,
+        "lost-race"
+      ]
+    },
+    {
+      "outcome": "not-committed",
+      "key": [
+        "deployment-test",
+        "vault-test",
+        "updated-item",
+        4,
+        "unwritten"
+      ]
+    }
+  ]
+}

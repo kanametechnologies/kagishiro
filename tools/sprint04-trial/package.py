@@ -28,9 +28,9 @@ def build(output,packages,image):
                 "clients/shared/vault-envelope-lab/writer.py","core/auth/device-proof-lab/protocol.py"):
         include(rel)
     for directory,names in {
-        "core/infra/local/rancher":"compose.yaml trial.yaml trial.py runtime.py verify.py build_image.py",
+        "core/infra/local/rancher":"compose.yaml trial.yaml backup-status.yaml trial.py runtime.py verify.py build_image.py",
         "core/server/items":"store.py entrypoint.py",
-        "core/infra/local/web-demo":"server.py compose.yaml",
+        "core/infra/local/web-demo":"server.py compose.yaml backup-status.yaml",
         "clients/local-web":"app.js index.html login.js endpoint.js style.css",
         "tools/sprint04-trial":"stack.py open.py firefox_trust.py verify.mjs",
     }.items():

@@ -1,0 +1,5 @@
+# For the separate ENOSPC run only. Keep the destination live until all independently verified reads finish.
+services:
+  destination:
+    tmpfs:
+      - /archive/objects:size=4194304,mode=0700

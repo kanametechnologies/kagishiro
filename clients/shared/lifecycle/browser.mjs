@@ -43,7 +43,7 @@ function protocol(send) {
   };
 }
 
-async function chromium(proc, extension) {
+async function chromium(proc, extension, webUrl) {
   const api = protocol(data => proc.stdio[3].write(data + '\0'));
   let buffer = '';
   proc.stdio[3].on('error', api.close);
@@ -58,11 +58,11 @@ async function chromium(proc, extension) {
   });
   const { product } = await api.call('Browser.getVersion');
   // Look first so reopening a previously installed candidate does not implicitly reload it.
-  const { extensions } = await api.call('Extensions.getExtensions');
+  const { extensions } = webUrl ? {extensions:[]} : await api.call('Extensions.getExtensions');
   const existing = extensions.find(item => item.name === 'Kagishiro Lifecycle Lab' && item.version === '0.1.1');
-  const { id } = existing || await api.call('Extensions.loadUnpacked', {path: extension});
-  const origin = 'chrome-extension://' + id;
-  const { targetId } = await api.call('Target.createTarget', {url: origin + '/index.html'});
+  const { id } = webUrl ? {id:null} : existing || await api.call('Extensions.loadUnpacked', {path: extension});
+  const origin = webUrl ? new URL(webUrl).origin : 'chrome-extension://' + id;
+  const { targetId } = await api.call('Target.createTarget', {url: webUrl || origin + '/index.html'});
   const { sessionId } = await api.call('Target.attachToTarget', {targetId, flatten: true});
   const evaluate = async expression => {
     const reply = await api.call('Runtime.evaluate', {expression, returnByValue: true, awaitPromise: true}, sessionId);
@@ -82,7 +82,8 @@ async function chromium(proc, extension) {
         {expression,returnByValue:true},s.sessionId)).result.value);
     } finally { await api.call('Target.closeTarget',{targetId:t.targetId}); }
   }
-  return { id, origin, targetId, version: product, install: existing ? 'existing extension' : 'Extensions.loadUnpacked',
+  const screenshot = async () => (await api.call('Page.captureScreenshot',{},sessionId)).data;
+  return { id, origin, targetId, version: product, screenshot, install: webUrl ? 'extensions disabled' : existing ? 'existing extension' : 'Extensions.loadUnpacked',
     evaluate, backgrounds, formPage, close: () => api.call('Browser.close') };
 }
 
@@ -124,6 +125,7 @@ async function firefox(proc, extension, diagnostics) {
   }
   return { id, origin: tab.url.slice(0, -'/index.html'.length), targetId: tab.context, formPage,
     version: capabilities.browserVersion, install: 'BiDi webExtension.install (temporary)', evaluate, backgrounds,
+    screenshot: async () => (await api.call('browsingContext.captureScreenshot',{context:tab.context})).data,
     close: async () => { try { await api.call('browser.close'); } finally { socket.close(); } } };
 }
 
@@ -147,6 +149,7 @@ export async function open(args, profile) {
     : ['--headless=new', '--remote-debugging-pipe', '--enable-unsafe-extension-debugging', '--disable-background-networking',
        '--disable-sync', '--no-first-run', '--no-default-browser-check', '--user-data-dir=' + profile, 'about:blank'];
   if (!isFirefox && args.pinnedSpki) flags.unshift('--ignore-certificate-errors-spki-list='+args.pinnedSpki);
+  if (args.webUrl) flags.unshift('--disable-extensions');
   const proc = spawn(args.binary, flags, {windowsHide: true, stdio: isFirefox ? ['ignore','ignore','pipe'] : ['ignore','ignore','pipe','pipe','pipe'],
     env: isFirefox ? {...process.env, MOZ_REMOTE_ALLOW_SYSTEM_ACCESS: '1'} : process.env});
   const exited = new Promise((resolve, reject) => {
@@ -159,7 +162,7 @@ export async function open(args, profile) {
   const extension = path.join(args.build, isFirefox ? 'firefox' : 'chromium');
   let browser;
   try {
-    browser = await (isFirefox ? firefox(proc, extension, () => diagnostics) : chromium(proc, extension));
+    browser = await (isFirefox ? firefox(proc, extension, () => diagnostics) : chromium(proc, extension, args.webUrl));
   } catch (error) {
     proc.kill();
     await exited;

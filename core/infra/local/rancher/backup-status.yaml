@@ -1,0 +1,8 @@
+services:
+  backend:
+    volumes:
+      - backup-progress:/backup-progress:ro
+volumes:
+  backup-progress:
+    external: true
+    name: ${KAGISHIRO_PROGRESS_VOLUME:?set the backup worker's progress volume}

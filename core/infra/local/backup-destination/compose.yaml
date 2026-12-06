@@ -1,0 +1,64 @@
+x-base: &base
+  image: ${KAGISHIRO_LOCAL_IMAGE:?set the accepted local image}
+  pull_policy: never
+  working_dir: /opt/backup
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: [/tmp]
+  network_mode: none
+  environment: &env
+    SOURCE_ID: ${SOURCE_ID:?set source ID}
+    VAULT_ID: ${VAULT_ID:?set vault ID}
+    CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+services:
+  destination:
+    <<: *base
+    command: [/usr/bin/python3, -B, store.py]
+    volumes:
+      - .:/opt/backup:ro
+      - archive:/archive
+      - authority:/authority
+      - writer:/writer
+      - reader:/reader
+    healthcheck:
+      test: ["CMD", "/usr/bin/python3", "-Bc", "import socket; s=socket.socket(socket.AF_UNIX); s.connect('/reader/api.sock'); s.close()"]
+      interval: 1s
+      timeout: 3s
+      retries: 20
+  source:
+    <<: *base
+    command: [/usr/bin/python3, -B, fixture.py, source]
+    volumes:
+      - .:/opt/backup:ro
+      - primary:/source
+      - writer:/role:ro
+  snapshot:
+    <<: *base
+    command: [/usr/bin/python3, -uB, snapshot.py]
+    environment:
+      <<: *env
+      BASELINE_SECONDS: ${BASELINE_SECONDS:-3600}
+    volumes:
+      - .:/opt/backup:ro
+      - primary:/source:ro
+      - writer:/role:ro
+    depends_on:
+      destination: {condition: service_healthy}
+  reader:
+    <<: *base
+    command: [/usr/bin/python3, -Bc, "import signal; signal.pause()"]
+    volumes:
+      - .:/opt/backup:ro
+      - reader:/role:ro
+  generator:
+    <<: *base
+    profiles: [acceptance]
+    volumes: [".:/opt/backup:ro"]
+    command: [/usr/bin/python3, -B, fixture.py, generate]
+volumes:
+  archive: {}
+  authority: {}
+  primary: {}
+  writer: {}
+  reader: {}

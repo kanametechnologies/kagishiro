@@ -1,0 +1,556 @@
+{
+  "story": "SP04-05",
+  "project": "kgsp0405-627e70d0a797",
+  "startedUtc": "2026-12-04T19:32:09.543194+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "engine": "29.1.3",
+  "rancherEngine": "moby",
+  "compose": "5.0.1",
+  "sourceSha256LF": {
+    "compose.yaml": "509f2253e2d57a74cf0baede0279ba797f50238ee51ff7f539e68ba965c2fd33",
+    "api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13",
+    "store.py": "023ed630c742c89c4bc618b8d407ddd4d0f46b498159831283f2af35fa9228df",
+    "snapshot.py": "a3cf36928114cf0a9974197ea01a8c4ad6d5f018fdd8658b0797b7228b7e885f",
+    "fixture.py": "72160bfe48cbfe38e57f4823ab8c27ac98c2988358b48bd9364e9386025eea29",
+    "verify.py": "36ae12cca3283e67fe5c780a0f4adb53c810ac484b50151d7258c301a14368ec"
+  },
+  "scope": {
+    "source": "src-d4d9387795a77ea7c9a4",
+    "vault": "vault-cd7954dbfc03fba0fa49"
+  },
+  "initialTopology": {
+    "destination": {
+      "cid": "b28b68c8d42d5b810f9f11666fd59ceef6358ccf2f85f21e12725e2b869eaaf2",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "network": "none",
+      "publishedPorts": {},
+      "mounts": [
+        {
+          "target": "/opt/backup",
+          "kind": "bind",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "target": "/archive",
+          "kind": "volume",
+          "readOnly": false,
+          "volume": "kgsp0405-627e70d0a797_archive"
+        },
+        {
+          "target": "/authority",
+          "kind": "volume",
+          "readOnly": false,
+          "volume": "kgsp0405-627e70d0a797_authority"
+        },
+        {
+          "target": "/writer",
+          "kind": "volume",
+          "readOnly": false,
+          "volume": "kgsp0405-627e70d0a797_writer"
+        },
+        {
+          "target": "/reader",
+          "kind": "volume",
+          "readOnly": false,
+          "volume": "kgsp0405-627e70d0a797_reader"
+        }
+      ]
+    },
+    "source": {
+      "cid": "c291b0ac8e20dde0f8c1042046f38e85675162bd850fd4144f43594a55319536",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "network": "none",
+      "publishedPorts": {},
+      "mounts": [
+        {
+          "target": "/role",
+          "kind": "volume",
+          "readOnly": true,
+          "volume": "kgsp0405-627e70d0a797_writer"
+        },
+        {
+          "target": "/opt/backup",
+          "kind": "bind",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "target": "/source",
+          "kind": "volume",
+          "readOnly": false,
+          "volume": "kgsp0405-627e70d0a797_primary"
+        }
+      ]
+    },
+    "reader": {
+      "cid": "7fb0dc9e8d1a7c32a60b1352c85dd392cae7e71386ae72acc87fd2a738474695",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "network": "none",
+      "publishedPorts": {},
+      "mounts": [
+        {
+          "target": "/opt/backup",
+          "kind": "bind",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "target": "/role",
+          "kind": "volume",
+          "readOnly": true,
+          "volume": "kgsp0405-627e70d0a797_reader"
+        }
+      ]
+    }
+  },
+  "initialBaselineAndDeltas": {
+    "signer": "202bf657363db860dfb2d39f171fba135f47ff33df05d741400d034b749966a8",
+    "versions": {
+      "1": {
+        "sha256": "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b",
+        "operation": "41b850309c87382d2db093c072d36184",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 1,
+            "sha256": "9c1ffcce4e1824dfccbcbddd2fc86987dacb9f1c49bf42f6c7a1c58cd1cc28c2",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 1,
+            "sha256": "6cd5bfc800104284d40c7317c6bbba0929582dcad72500ef40cd063217f29769",
+            "size": 989
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "38d3f75cbbc1b413975f1bf44f8e5d53c3f64aeb14ad17b3058366d557c4e98e",
+            "size": 60
+          }
+        ]
+      },
+      "2": {
+        "sha256": "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31",
+        "operation": "d885aea3f2d3cb654c2f15ccfd85f145",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 2,
+            "sha256": "22b75ab1fc164b856d4522e95b2890ea2ddfa55d1f92e8a64237bda76351f399",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 2,
+            "sha256": "a16e3911d6fa327f12abd3e23ae133e73835f11d06ae7df1fa57dc1e0dc089c2",
+            "size": 990
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 2,
+            "sha256": "32a311bd84f1445b1c3f1433066bd45be274df034a14c7bb21ec2358ad6965d5",
+            "size": 60
+          }
+        ]
+      },
+      "3": {
+        "sha256": "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb",
+        "operation": "e5382e7229c8bf31837a9d5a4299ba34",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 3,
+            "sha256": "40758046c166a26c3790f5ab16a9b6a8e53b4fc1c441f4f1748f31fc48c6ece4",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 3,
+            "sha256": "b020d9440288fcd6d9d89a74681fa682befc6c4078f868ff7a74047b8ca97389",
+            "size": 991
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 3,
+            "sha256": "74d5991054b9c9f155bdfe0086014ff4b7696910f75eaa360b64223487ca0bf3",
+            "size": 60
+          }
+        ]
+      }
+    },
+    "baselines": {
+      "1": {
+        "sha256": "a642abd97c63366a28101e89da7ea5a5c67a4205208dcd18a9244c6a2f7f676b",
+        "versions": [
+          "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b"
+        ]
+      }
+    }
+  },
+  "materialsChecks": [
+    {
+      "seq": 2,
+      "withheld": "attachment",
+      "missingDigest": "a16e3911d6fa327f12abd3e23ae133e73835f11d06ae7df1fa57dc1e0dc089c2",
+      "catalogWhileMissing": {
+        "baselines": [
+          1
+        ],
+        "versions": [
+          1
+        ]
+      },
+      "publishWhileMissing": {
+        "status": 409,
+        "response": {
+          "error": "materials-incomplete"
+        }
+      },
+      "readWhileMissing": {
+        "status": 404,
+        "response": {
+          "error": "not-published"
+        }
+      },
+      "incorrectBlob": {
+        "status": 422,
+        "response": {
+          "error": "object-digest"
+        }
+      },
+      "publishStatus": 201,
+      "retryStatus": 200,
+      "sameSignedReceipt": true,
+      "conflict": {
+        "status": 409,
+        "response": {
+          "error": "immutable-conflict"
+        }
+      },
+      "verifiedVersion": "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31"
+    },
+    {
+      "seq": 3,
+      "withheld": "keywrap",
+      "missingDigest": "74d5991054b9c9f155bdfe0086014ff4b7696910f75eaa360b64223487ca0bf3",
+      "catalogWhileMissing": {
+        "baselines": [
+          1
+        ],
+        "versions": [
+          1,
+          2
+        ]
+      },
+      "publishWhileMissing": {
+        "status": 409,
+        "response": {
+          "error": "materials-incomplete"
+        }
+      },
+      "readWhileMissing": {
+        "status": 404,
+        "response": {
+          "error": "not-published"
+        }
+      },
+      "incorrectBlob": {
+        "status": 422,
+        "response": {
+          "error": "object-digest"
+        }
+      },
+      "publishStatus": 201,
+      "retryStatus": 200,
+      "sameSignedReceipt": true,
+      "conflict": {
+        "status": 409,
+        "response": {
+          "error": "immutable-conflict"
+        }
+      },
+      "verifiedVersion": "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb"
+    }
+  ],
+  "permissions": {
+    "writerDeleteVersion": {
+      "status": 403,
+      "response": {
+        "error": "writer-append-only"
+      }
+    },
+    "writerDeleteBaseline": {
+      "status": 403,
+      "response": {
+        "error": "writer-append-only"
+      }
+    },
+    "writerDeleteObject": {
+      "status": 403,
+      "response": {
+        "error": "writer-append-only"
+      }
+    },
+    "readerChangeVersion": {
+      "status": 403,
+      "response": {
+        "error": "reader-read-only"
+      }
+    },
+    "readerChangeBaseline": {
+      "status": 403,
+      "response": {
+        "error": "reader-read-only"
+      }
+    }
+  },
+  "scheduled": {
+    "intervalSeconds": 2,
+    "frozen": {
+      "event": "baseline-cut",
+      "utc": "2026-12-04T19:32:27.715127+00:00",
+      "cut": 3
+    },
+    "concurrentCommit": {
+      "sourceCommitted": 4
+    },
+    "commitObservedUtc": "2026-12-04T19:32:28.477066+00:00",
+    "published": {
+      "event": "baseline-complete",
+      "utc": "2026-12-04T19:32:28.628482+00:00",
+      "cut": 3,
+      "sha256": "514540de2e07f31530d90ab655adc3cca6012e435b30310492331c3b8ee6a2f2"
+    },
+    "nextPublished": {
+      "event": "baseline-complete",
+      "utc": "2026-12-04T19:32:30.720329+00:00",
+      "cut": 4,
+      "sha256": "bfeed524dcc071c84aff81391ed4564d4b12054090bb11609e8e00d501aa2f18"
+    }
+  },
+  "sourceContainerAndSchedulerRemoved": true,
+  "isolatedReader": {
+    "cid": "355ba14f1b2c7211869b4c62f268ed9fb34c4914a4d0a75a53d649b526fa64d1",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "network": "none",
+    "publishedPorts": {},
+    "mounts": [
+      {
+        "target": "/opt/backup",
+        "kind": "bind",
+        "readOnly": true,
+        "volume": null
+      },
+      {
+        "target": "/role",
+        "kind": "volume",
+        "readOnly": true,
+        "volume": "kgsp0405-627e70d0a797_reader"
+      }
+    ]
+  },
+  "rebuiltDestination": {
+    "cid": "bc5546f6b76dec7fd024cd9b887d5b7b4a6c737776ee335bcfb7cd1437524552",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "network": "none",
+    "publishedPorts": {},
+    "mounts": [
+      {
+        "target": "/opt/backup",
+        "kind": "bind",
+        "readOnly": true,
+        "volume": null
+      },
+      {
+        "target": "/archive",
+        "kind": "volume",
+        "readOnly": false,
+        "volume": "kgsp0405-627e70d0a797_archive"
+      },
+      {
+        "target": "/authority",
+        "kind": "volume",
+        "readOnly": false,
+        "volume": "kgsp0405-627e70d0a797_authority"
+      },
+      {
+        "target": "/writer",
+        "kind": "volume",
+        "readOnly": false,
+        "volume": "kgsp0405-627e70d0a797_writer"
+      },
+      {
+        "target": "/reader",
+        "kind": "volume",
+        "readOnly": false,
+        "volume": "kgsp0405-627e70d0a797_reader"
+      }
+    ]
+  },
+  "expectedManifestSha256": {
+    "1": "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b",
+    "2": "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31",
+    "3": "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb",
+    "4": "03e36e69e056bd1c1903c4fe1c350738a19cc9faee43d6eb914df5f1abd88937"
+  },
+  "afterRebuild": {
+    "signer": "202bf657363db860dfb2d39f171fba135f47ff33df05d741400d034b749966a8",
+    "versions": {
+      "1": {
+        "sha256": "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b",
+        "operation": "41b850309c87382d2db093c072d36184",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 1,
+            "sha256": "9c1ffcce4e1824dfccbcbddd2fc86987dacb9f1c49bf42f6c7a1c58cd1cc28c2",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 1,
+            "sha256": "6cd5bfc800104284d40c7317c6bbba0929582dcad72500ef40cd063217f29769",
+            "size": 989
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "38d3f75cbbc1b413975f1bf44f8e5d53c3f64aeb14ad17b3058366d557c4e98e",
+            "size": 60
+          }
+        ]
+      },
+      "2": {
+        "sha256": "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31",
+        "operation": "d885aea3f2d3cb654c2f15ccfd85f145",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 2,
+            "sha256": "22b75ab1fc164b856d4522e95b2890ea2ddfa55d1f92e8a64237bda76351f399",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 2,
+            "sha256": "a16e3911d6fa327f12abd3e23ae133e73835f11d06ae7df1fa57dc1e0dc089c2",
+            "size": 990
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 2,
+            "sha256": "32a311bd84f1445b1c3f1433066bd45be274df034a14c7bb21ec2358ad6965d5",
+            "size": 60
+          }
+        ]
+      },
+      "3": {
+        "sha256": "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb",
+        "operation": "e5382e7229c8bf31837a9d5a4299ba34",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 3,
+            "sha256": "40758046c166a26c3790f5ab16a9b6a8e53b4fc1c441f4f1748f31fc48c6ece4",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 3,
+            "sha256": "b020d9440288fcd6d9d89a74681fa682befc6c4078f868ff7a74047b8ca97389",
+            "size": 991
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 3,
+            "sha256": "74d5991054b9c9f155bdfe0086014ff4b7696910f75eaa360b64223487ca0bf3",
+            "size": 60
+          }
+        ]
+      },
+      "4": {
+        "sha256": "03e36e69e056bd1c1903c4fe1c350738a19cc9faee43d6eb914df5f1abd88937",
+        "operation": "1180bbdd8f0ed340c47c4099fbc91aaa",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "login",
+            "revision": 4,
+            "sha256": "6e718cbe0147b9476225f9fa53686b0549fb616021996aa1f4d1928d4b874ee8",
+            "size": 188
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-bin",
+            "revision": 4,
+            "sha256": "9d7854ea2e1c78f5137795f38b72d844730cfe6f7309d56f5c316b538965db5b",
+            "size": 992
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 4,
+            "sha256": "783c6f35f9d14a30c305571a17e7f2edf9d4d90b5074f2bc61c1991c9348e533",
+            "size": 60
+          }
+        ]
+      }
+    },
+    "baselines": {
+      "1": {
+        "sha256": "a642abd97c63366a28101e89da7ea5a5c67a4205208dcd18a9244c6a2f7f676b",
+        "versions": [
+          "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b"
+        ]
+      },
+      "3": {
+        "sha256": "514540de2e07f31530d90ab655adc3cca6012e435b30310492331c3b8ee6a2f2",
+        "versions": [
+          "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b",
+          "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31",
+          "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb"
+        ]
+      },
+      "4": {
+        "sha256": "bfeed524dcc071c84aff81391ed4564d4b12054090bb11609e8e00d501aa2f18",
+        "versions": [
+          "adca667e0af5f611a33326e655115d39be343638aea37d88ddbd88a12d4aa43b",
+          "8f9f1c423f0f790c5f8bd09759518c6d2cf29e677605a3f3f95b6e229f14bd31",
+          "acc259bc485f9a6e005c9822c6c139132bacb727d8006b0b95c67c3c3c13cebb",
+          "03e36e69e056bd1c1903c4fe1c350738a19cc9faee43d6eb914df5f1abd88937"
+        ]
+      }
+    }
+  },
+  "isolatedReadEqualsBefore": true,
+  "rebuiltReadEqualsBefore": true,
+  "viewInventorySha256": "9077a9e2a03a3a6531ee6783b4612e6195bbc92cdd8709b6e9af1812ee8db681",
+  "clockNote": "Host and container UTC observations are not a calibrated timing measurement.",
+  "projectVolumesAfterCleanup": [],
+  "finishedUtc": "2026-12-04T19:33:06.386925+00:00",
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

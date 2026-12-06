@@ -22,6 +22,8 @@ from .store import ApiError, IDENTIFIER, MAX_CIPHERTEXT, Mutation
 ITEM_AUDIENCE = "urn:kagishiro:local-items"
 ITEM_SCOPES = "items:read items:write"
 ITEM_PATH = re.compile(r"/items/(" + IDENTIFIER.pattern + ")")
+RECEIPT_PATH = re.compile(ITEM_PATH.pattern + r"/operations/(" + IDENTIFIER.pattern + ")")
+BACKUP_PATH = re.compile(ITEM_PATH.pattern + r"/backup")
 
 
 @dataclass(frozen=True)
@@ -121,14 +123,22 @@ class ItemHandler(BaseHTTPRequestHandler):
                 result = server.authority.exchange(server.origin, self.payload().get("grant"), self.headers.get("DPoP"))
                 event = "token-issued"
             else:
-                match = ITEM_PATH.fullmatch(self.path)
+                lookup = RECEIPT_PATH.fullmatch(self.path) if self.command == "GET" else None
+                backup = BACKUP_PATH.fullmatch(self.path) if self.command == "GET" else None
+                match = lookup or backup or ITEM_PATH.fullmatch(self.path)
                 if not match or self.command not in ("GET", "PUT"):
                     raise ApiError(404, "route-not-found")
                 revalidate = server.authority.authorize(self.command, server.origin + self.path, self.headers)
                 mutation = Mutation.parse(self.payload()) if self.command == "PUT" else None
                 layer = "storage"
-                result = server.store.apply(match[1], mutation, revalidate)
-                event = "ciphertext-delivered" if mutation is None else "durable-receipt"
+                result = server.store.apply(match[1], mutation, revalidate, operation=lookup[2] if lookup else None,
+                                            backup=bool(backup))
+                if backup:
+                    event = "backup-status"
+                elif self.command == "GET" and not lookup:
+                    event = "ciphertext-delivered"
+                else:
+                    event = "durable-receipt"
             server.observe(run, layer, event)
             status = 200
         except (Denial, ApiError) as error:

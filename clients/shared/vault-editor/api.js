@@ -2,9 +2,10 @@ import {origin,integrated} from './endpoint.js';
 import {publicIdentity, signedJwt} from './identity.js';
 import {b64, sha} from './base.js';
 
-export async function requestItem(device, token, id, body, signal) {
+export async function requestItem(device, token, id, body, signal, suffix = '') {
   if (!/^[A-Za-z0-9_-]{1,128}$/.test(id)) throw Error('invalid item ID');
-  const url = origin + '/items/' + id;
+  if (suffix && !/^(?:backup|operations\/[A-Za-z0-9_-]{1,128})$/.test(suffix)) throw Error('invalid item route');
+  const url = origin + '/items/' + id + (suffix ? '/' + suffix : '');
   const method = body ? 'PUT' : 'GET';
   const {jwk} = await publicIdentity(device);
   const proof = await signedJwt(device, {alg: 'ES256', typ: 'dpop+jwt', jwk},

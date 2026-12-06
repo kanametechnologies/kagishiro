@@ -1,3 +1,9 @@
 # These reports are referenced by their byte-for-byte SHA-256 on every platform.
 docs/reports/sp02-07/reviewer-02.json text eol=lf
 docs/reports/sp02-int/*.json text eol=lf
+
+# Preserve the exact recorded bytes, including each evidence writer's line endings.
+docs/reports/sp04-0[4-9]/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/sp04-1[01]/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/sp04-int2/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/sp04-int2/*/versions.md -text whitespace=trailing-space,space-before-tab,cr-at-eol

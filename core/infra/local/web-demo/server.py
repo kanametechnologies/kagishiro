@@ -20,7 +20,7 @@ from cryptography.hazmat.primitives.asymmetric.utils import encode_dss_signature
 
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "core/server/items"))
-from store import ApiError, IDENTIFIER, ItemStore, Mutation, SCHEMA
+from store import ApiError, IDENTIFIER, ItemStore, Mutation, backup_status, initialize_items, lookup_receipt
 
 WEB = ROOT / "clients/local-web"
 SHARED = ROOT / "clients/shared"
@@ -64,7 +64,7 @@ class Vault:
         self.database = database
         with closing(self.connect()) as db:
             db.execute(TABLE)
-            db.execute(SCHEMA)
+            initialize_items(db)
         self.lock = threading.Lock()
         self.challenges = {}
         self.sessions = {}
@@ -202,6 +202,13 @@ class Handler(BaseHTTPRequestHandler):
                 result = {"locked": True}
             elif (method, path) == ("GET", "/api/items"):
                 result = app.items(vault, None)
+            elif method == "GET" and (match := re.fullmatch(r"/api/items/([A-Za-z0-9_-]{1,128})/backup", path)):
+                with closing(app.connect()) as db:
+                    db.execute("BEGIN")
+                    result = backup_status(db, vault, vault, match[1])
+            elif method == "GET" and (match := re.fullmatch(r"/api/items/([A-Za-z0-9_-]{1,128})/operations/([A-Za-z0-9_-]{1,128})", path)):
+                with closing(app.connect()) as db:
+                    result = lookup_receipt(db, vault, "local-web-owner", match[1], match[2])
             elif method == "PUT" and (match := re.fullmatch(r"/api/items/([A-Za-z0-9_-]{1,128})", path)):
                 result = app.items(vault, match[1], Mutation.parse(self.body()))
             else:

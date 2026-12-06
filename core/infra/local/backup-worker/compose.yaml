@@ -1,0 +1,28 @@
+# Add to the SP04-05 destination compose file (first -f). Only start the named services.
+services:
+  worker:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?set the accepted local image}
+    pull_policy: never
+    command: [/usr/bin/python3, -Bu, /worker/worker.py]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    network_mode: none
+    restart: unless-stopped
+    environment:
+      SOURCE_ID: ${SOURCE_ID:?use the item_backup_cut source_id}
+      VAULT_ID: ${VAULT_ID:?use the original vault ID}
+      SOURCE_DB: /source/${SOURCE_DB_FILE:?use web.sqlite or enrollment.sqlite}
+      PYTHONPATH: /opt/backup
+      CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+    volumes:
+      - ../backup-worker:/worker:ro
+      - .:/opt/backup:ro
+      - source-data:/source:ro
+      - progress:/progress
+      - writer:/role:ro
+volumes:
+  progress: {}
+  source-data:
+    external: true
+    name: ${SOURCE_VOLUME:?set the existing source volume}

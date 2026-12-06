@@ -1,0 +1,230 @@
+{
+  "startedUtc": "2026-12-04T20:24:00.851220+00:00",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "scenarios": {
+    "web": {
+      "sourceProject": "kg-evt-2b0211e6fe0791",
+      "destinationProject": "kg09-read-8ac3fee31382",
+      "progressMountReadOnly": true,
+      "source": "59601b99ce67e2a3b4fea522c5a452ac",
+      "vault": "1ff485bd4a5049d09e2cf06c010caea4",
+      "observations": {
+        "noSession": 401,
+        "uncommittedItem": 404,
+        "beforeWorker": {
+          "id": "trial-0027b250a63644268b78f259530a9b76",
+          "sourceVersion": 1,
+          "recoverableVersion": null,
+          "observed": false
+        },
+        "firstVerified": {
+          "id": "trial-0027b250a63644268b78f259530a9b76",
+          "sourceVersion": 1,
+          "recoverableVersion": 1,
+          "observed": true
+        },
+        "pending": {
+          "id": "trial-0027b250a63644268b78f259530a9b76",
+          "sourceVersion": 2,
+          "recoverableVersion": 1,
+          "observed": true
+        },
+        "caughtUp": {
+          "id": "trial-0027b250a63644268b78f259530a9b76",
+          "sourceVersion": 2,
+          "recoverableVersion": 2,
+          "observed": true
+        },
+        "versionManifests": {
+          "1": "91b0a77eac8c02ee571a94b3623a872ee8aef561104165a9fee09048395cdb91",
+          "2": "f36762707bcd99ad449869e1d4998c04f6310d740a4af1ee4005ff7facf30446"
+        },
+        "operations": [
+          "daf35c45bc684e099a81afa974f45183",
+          "d090d7f2bada406694c2a2b7851bd274"
+        ],
+        "invalidLedgerCopies": {
+          "wrong-source": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-vault": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "baseline-unconfirmed": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-baseline": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-sequence": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-operation": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-ciphertext": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "mismatched-receipt": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "not-settled": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "only-v1-confirmed": {
+            "id": "trial-0027b250a63644268b78f259530a9b76",
+            "sourceVersion": 2,
+            "recoverableVersion": 1,
+            "observed": true
+          }
+        }
+      }
+    },
+    "extension": {
+      "sourceProject": "kg-evt-2a3c0b5338a062",
+      "destinationProject": "kg09-read-fc0354b7de0f",
+      "progressMountReadOnly": true,
+      "source": "f4edfeb6273dcdc73d452914bdc74997",
+      "vault": "vault-fixture",
+      "observations": {
+        "noSession": 403,
+        "wrongDeviceProof": 403,
+        "uncommittedItem": 404,
+        "beforeWorker": {
+          "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+          "sourceVersion": 1,
+          "recoverableVersion": null,
+          "observed": false
+        },
+        "firstVerified": {
+          "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+          "sourceVersion": 1,
+          "recoverableVersion": 1,
+          "observed": true
+        },
+        "pending": {
+          "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+          "sourceVersion": 2,
+          "recoverableVersion": 1,
+          "observed": true
+        },
+        "caughtUp": {
+          "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+          "sourceVersion": 2,
+          "recoverableVersion": 2,
+          "observed": true
+        },
+        "versionManifests": {
+          "1": "bebcd870e1fb1d0a37e9b82fe7994d62f86001d44d8dc2764622e5cdd5358d64",
+          "2": "1ea77c73e37f2185d738780843cf713732b366c9701a9361bd330aa029167d1b"
+        },
+        "operations": [
+          "5b44915699954ca599c5af476159b832",
+          "f5c990f7fa2940efa503419b9a87d3be"
+        ],
+        "invalidLedgerCopies": {
+          "wrong-source": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-vault": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "baseline-unconfirmed": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-baseline": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-sequence": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-operation": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "wrong-ciphertext": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "mismatched-receipt": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "not-settled": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": null,
+            "observed": false
+          },
+          "only-v1-confirmed": {
+            "id": "trial-914c5a9507e74c52a39d1e44b0175344",
+            "sourceVersion": 2,
+            "recoverableVersion": 1,
+            "observed": true
+          }
+        }
+      }
+    }
+  },
+  "sourceSha256LF": {
+    "tools/backup-status/verify_backend.py": "c545e86237ee147e8d7a01700a0d79c1353381cb8f0241306b1be7674b7c757c",
+    "tools/backup-status/projection_cases.py": "e707687c7666bdfa0cdc61204f396efdae4c6cc08c437d65dd5ea0b5937e5c46",
+    "core/server/items/store.py": "d0d06b0794f1f7d3a4413d88f701ec05fc2a25a3799e9a52655f23e0fc85c4f6",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/infra/local/web-demo/server.py": "4dd9b7eeca7b8007aa1895b683fb8750dc3867ac0c70d0624e20c003c0663146",
+    "core/infra/local/rancher/trial.py": "48e3758531cf268e068ceebcffefa52a96327a051ad342e077d0ebbfe863db40",
+    "core/infra/local/web-demo/backup-status.yaml": "c76846d7d501f76de9dd017fc38891febae1eeb462979f4719d2595dd482075c",
+    "core/infra/local/rancher/backup-status.yaml": "bc6876c8a23f47e2e288e1c255665667a53aed9e1b1cf9209eec44896bdc0035",
+    "core/infra/local/backup-worker/worker.py": "d9bfbc4ec899988b39f3601dff1bf2bd7aad7d2060c49e484bb789e47c79242b"
+  },
+  "finishedUtc": "2026-12-04T20:25:37.740232+00:00"
+}

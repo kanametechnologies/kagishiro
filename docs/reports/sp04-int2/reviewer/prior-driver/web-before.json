@@ -1,0 +1,835 @@
+{
+  "format": "web",
+  "project": "kg-dr-f0aa19129ddc75",
+  "sourceProject": "kg-evt-6020db22247445",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "mode": "before",
+  "startedUtc": "2026-12-06T04:23:03.229457+00:00",
+  "sourcesSha256LF": {
+    "clients/disaster-restore/archive.js": "76902ed7b6e335aca27cc4704c91f6adfe2432017ae4e93a212292b4e2ceb4b0",
+    "clients/disaster-restore/package.py": "67924bb78101979c938ac919fc91f7572024fd9fdbb643572ffda183255872c3",
+    "clients/disaster-restore/restore.html": "eed60fb50af012b2ca195ca1da83de158f4a9c2b0bda83bbdea52607989c5655",
+    "clients/disaster-restore/restore.js": "f8fb0930441f2b670769e4b553e04d40cc62a1566c844a471af27e3f6aeff9b0",
+    "clients/local-web/app.js": "ebc752e2e3bfaf3f21792fb3ca17fe861d28b96a48d3ec0569b3dcf91e84b0a5",
+    "clients/local-web/endpoint.js": "6e80ca99954b2bb8e5a957a3daf98e4fc2007485ec4705af70fd496bc18a00d6",
+    "clients/local-web/index.html": "835564d8a220e2fd2c36cee47c599236771808c7dd3b784a576201cf31a33a07",
+    "clients/local-web/login.js": "2fd03f227c171702a97a5750a2adcc24d41a265dac8f2c9f1299a9b6bb85847e",
+    "clients/local-web/style.css": "8f0c54898dc2c1f64f7c974ed818e264a1920f0b5a348301b31294cc7ee658e6",
+    "clients/shared/vault-editor/api.js": "a37679457460883e3d26f24cca6894296e50633efc71624d017f614637c4d829",
+    "clients/shared/vault-editor/background.js": "7e820176de15a06e797b07e0f55a9853879f7db5075eb6976ea4a1256deefdf5",
+    "clients/shared/vault-editor/build.py": "38466c453ada96443c7390c56e7eef77653d12cdce4bdd4cb852117d484d77b4",
+    "clients/shared/vault-editor/connect.js": "3089dc24bc02918278886de8d17c2ff46cafb79c00556257d28c6513dbed17a2",
+    "clients/shared/vault-editor/contract.mjs": "ff036c3e30e771e4ac315338f512c6e6c75961f46fa7419cd5c45a26d628ec4d",
+    "clients/shared/vault-editor/editor.css": "2748eafbe169425e7188fcd35b7d58327a5a5a89d8cf1e6e0b5419ed71d5df64",
+    "clients/shared/vault-editor/editor.js": "e0d2ae81ba317f47eefafedb35bc6e1a32da97a34edbdcc36ca004eb2d54152f",
+    "clients/shared/vault-editor/index.html": "4367ec6b619df8dbb644671d6041160a15cbfb65db3b450869bd616bf9c4ccc6",
+    "clients/shared/vault-editor/keys.js": "8b27179a0445fab9613e547556c9adc3c4a3d2178cc47b70d842c2a20a6fc550",
+    "clients/shared/vault-editor/profile.js": "9061310cb78f04ae4933c0dc64c83935dc70ac32cb796602634c6e489fe64b5d",
+    "clients/shared/vault-editor/serve-contract.mjs": "5da776cd910775a984593f768fe19142b2c0a903b467ea4da7c3e39fea813e5d",
+    "clients/shared/vault-editor/ui-test.mjs": "a2c2a118e93191834da40f62e7023ec7eb0d5d55016fe96885c174eefbb65787",
+    "clients/shared/vault-editor/verify.mjs": "73652ecc8f6ceba02dcd3c9729c952ba12717c2c704707be7654765c232b3ffd",
+    "core/infra/local/backup-destination/api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13",
+    "core/infra/local/backup-destination/compose.yaml": "509f2253e2d57a74cf0baede0279ba797f50238ee51ff7f539e68ba965c2fd33",
+    "core/infra/local/backup-destination/fixture.py": "9720caad7a6a335decb37db027423b0c00e66b7cb475b07541f181e7bb33374e",
+    "core/infra/local/backup-destination/reader.py": "b0b0c985036443f21bace3f54d75a5348986942d87202fc6a850c29da569baa1",
+    "core/infra/local/backup-destination/snapshot.py": "d274b3e0f33ab70c6c69017004db4de4daa020147f9fbcf01704fc9d2e856e91",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/infra/local/backup-destination/verify.py": "d9fd197c74f719d2bed47dc2b78ae162c8a967016f4a6f974d07cceede39bd21",
+    "core/infra/local/backup-worker/acceptance/capacity.yaml": "c3a1faa772aa78af2349c6e34973f7a6368affab6fd8dd10e72c5207737bfc13",
+    "core/infra/local/backup-worker/acceptance/clock.py": "9755b7043a161ccf22b00fd2fb6e69f0cb517601e154b2be95c170381dccad9d",
+    "core/infra/local/backup-worker/acceptance/compose.yaml": "a9187c96d23febfe2d6b98077ea2e23d45d53d07cb0d71e9dcb6e7a15e1f742f",
+    "core/infra/local/backup-worker/acceptance/source.py": "2be71a4b4a57bfb040a6f6b2bf0a270bd2fd719f860b39246870cbe433309ee7",
+    "core/infra/local/backup-worker/acceptance/watch.py": "b86c9c990c63643e0f13c7decd522f15b4b0e6bc0d11ef2c5d285833219ad751",
+    "core/infra/local/backup-worker/compose.yaml": "219a2f1930652d9876c8e846253eb960d57a4cad4b38fe434be1937cb58c01b5",
+    "core/infra/local/backup-worker/verify.py": "a012d0bf253a4270c42fbd917d96f707120a3918d9eee5b4264c92d882d50c6c",
+    "core/infra/local/backup-worker/worker.py": "c2fbd57db485a622001c9e06bea344e6d591d77a895579899c6c7f7d58f5fc1a",
+    "core/infra/local/disaster-reader/verifier.py": "ed8271bfed03596793f00a72ae091714ff29e7e4243296e3667a98dec9b22da7",
+    "core/infra/local/rancher/backup-status.yaml": "bc6876c8a23f47e2e288e1c255665667a53aed9e1b1cf9209eec44896bdc0035",
+    "core/infra/local/rancher/build_image.py": "7f4c2f26b6c148100561e440436ec98e6647a4f9c6ed01417059b78d27bad533",
+    "core/infra/local/rancher/compose.yaml": "c3db50ef549fd6fae2d8468e877cd2a3b632113b8ab817ae7a1f307dfcedc65f",
+    "core/infra/local/rancher/edge.py": "e03a1db5f7f4901621d94ca0b9b499c632422da276e66f06497852efaf44d427",
+    "core/infra/local/rancher/runtime.py": "69f50c4f68f7ee5d75d0524ae3f92c372bc50831361cfeea2f84869876c828b6",
+    "core/infra/local/rancher/trial.py": "48e3758531cf268e068ceebcffefa52a96327a051ad342e077d0ebbfe863db40",
+    "core/infra/local/rancher/trial.yaml": "88c3a4a77ad5d36af432cc1574639794f5297bd4e61d467f81973630ea07521f",
+    "core/infra/local/rancher/verify.py": "686aab94b43ed4c1bdf1d75099a8ed9dec43e842324a075976c132524ada8015",
+    "core/infra/local/web-demo/backup-status.yaml": "c76846d7d501f76de9dd017fc38891febae1eeb462979f4719d2595dd482075c",
+    "core/infra/local/web-demo/compose.yaml": "16a20568f25f4dbff977075e8a5a5bcd7a4edd634df1b44caf1e3012755509e4",
+    "core/infra/local/web-demo/server.py": "4dd9b7eeca7b8007aa1895b683fb8750dc3867ac0c70d0624e20c003c0663146",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/server/items/store.py": "d0d06b0794f1f7d3a4413d88f701ec05fc2a25a3799e9a52655f23e0fc85c4f6",
+    "core/server/items/verify.py": "303d5190a1a8f4334d2a6b8983c4d28e24c92cb436fd6e67e3671a70c3a79d09",
+    "tools/backup-events/browser.mjs": "fc779d3f0a6d591f904975f7505fc013a363f1029dbc630d22ff5a6b6983ebbf",
+    "tools/backup-events/fixture/sitecustomize.py": "c09d9c3aaaca64c6869f5574458c203c0c36565ba607185a23b10d475e35a764",
+    "tools/backup-events/verify.py": "18a48e06ed22d813aa78c8a5a47fc91372c08462711795b7ee448b91ea609b0c",
+    "tools/backup-integration/page.js": "24546142f5efd542a1a73c163a713e74354b0a92fcb63bfa7f86f0ca76a99a1c",
+    "tools/backup-integration/probe.py": "dd5710546308d168d96642939a4c14c48de84b4ca466b274fe81577b455fb689",
+    "tools/backup-integration/trial.py": "f8af73d79eb122e30de636d47b3bf18c294cf363e438b603b4b90ac79f3f876d",
+    "tools/backup-restore/browser.py": "d9762e75a47893f257525219b6c39237d873d8aebb99974716f25cb33feb4dd9",
+    "tools/backup-restore/pipe.mjs": "63b4b83bd52dfd4f5558ce063bc820826a9531018ecf3b207154ead03e3ea5a3",
+    "tools/backup-restore/verify.py": "a1dc42a01c443ed755da0efb8587574854c24eec0383a51c3b65262125d325dc"
+  },
+  "composeSha256": "90e5e1fbdf161a11db518ad67a7165e000a67a164c561905b52c8a1f03578264",
+  "rancherOS": "Rancher Desktop WSL Distribution 29.1.3",
+  "scope": {
+    "source": "ae59b807d1901fd60c9f1119c0e983ff",
+    "vault": "45c903e0-1347-40b6-8a3f-c22e860f61c5"
+  },
+  "browser": "Chrome/158.0.8127.108",
+  "pinsBeforeWrites": {
+    "archiveSigner": "d748efc6a7b2aea68e5a646709ead6e6cb37fb936959076cb4a7c3ee184bebb7",
+    "baseline": "9cf6c3ad8972740d847964de7018257cc1ec6f32b049caccf837a280eb05c112",
+    "verifierSigner": "5067b4bf976b6146ee4a8a0391571e1957c9416c94808b7b59ef53859fe93548",
+    "ownerSpki": "510b78c94318edf4693a8595b187eb3f037ce16873d2c8cdea58e9d9412ca560",
+    "time": "2026-12-06T04:23:50.159549+00:00"
+  },
+  "lateAckHit": {
+    "atNs": 1796531032949352183,
+    "monotonicNs": 686525527815,
+    "mode": "before-settlement",
+    "seq": 1,
+    "signedReceiptVerified": true,
+    "sha256": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+    "httpStatus": 201
+  },
+  "outageCatalog": {
+    "start": 704055443866,
+    "end": 704056292604,
+    "catalog": {
+      "baselines": [
+        0
+      ],
+      "versions": [
+        1
+      ]
+    },
+    "boot": "c99ebd01-5a04-428d-aa44-586554dde920"
+  },
+  "sourceEvents": {
+    "versions": [
+      {
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 1,
+        "device": "local-web-owner",
+        "operation_id": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "expected_version": null,
+        "sha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b"
+      },
+      {
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 2,
+        "device": "local-web-owner",
+        "operation_id": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+        "expected_version": 1,
+        "sha256": "dc3b61d5d34405f77b404a51a0d18cdae4589ae4f892f28b079a0ee59b579aa2"
+      },
+      {
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 3,
+        "device": "local-web-owner",
+        "operation_id": "51f98b98-800a-4092-b717-42fb800bd760",
+        "expected_version": 2,
+        "sha256": "a9863bbbb1bc30a41b9468f37fe0b92f80a06000439bc4c54b13e559cad574d5"
+      },
+      {
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+        "version": 1,
+        "device": "local-web-owner",
+        "operation_id": "4e830e47-785e-45c5-984b-93a08c46001c",
+        "expected_version": null,
+        "sha256": "684b0f0ec2a44f607f0f01f757878cc7db53a33829ecf93cc68880de63d591a6"
+      }
+    ],
+    "events": [
+      {
+        "source_id": "ae59b807d1901fd60c9f1119c0e983ff",
+        "baseline_through_seq": 0,
+        "seq": 1,
+        "origin": "incremental",
+        "precommit_utc": "2026-12-06T04:23:52.638Z",
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 1,
+        "device": "local-web-owner",
+        "operation_id": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "expected_version": null,
+        "ciphertext_sha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b"
+      },
+      {
+        "source_id": "ae59b807d1901fd60c9f1119c0e983ff",
+        "baseline_through_seq": 0,
+        "seq": 2,
+        "origin": "incremental",
+        "precommit_utc": "2026-12-06T04:24:00.655Z",
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 2,
+        "device": "local-web-owner",
+        "operation_id": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+        "expected_version": 1,
+        "ciphertext_sha256": "dc3b61d5d34405f77b404a51a0d18cdae4589ae4f892f28b079a0ee59b579aa2"
+      },
+      {
+        "source_id": "ae59b807d1901fd60c9f1119c0e983ff",
+        "baseline_through_seq": 0,
+        "seq": 3,
+        "origin": "incremental",
+        "precommit_utc": "2026-12-06T04:24:02.859Z",
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 3,
+        "device": "local-web-owner",
+        "operation_id": "51f98b98-800a-4092-b717-42fb800bd760",
+        "expected_version": 2,
+        "ciphertext_sha256": "a9863bbbb1bc30a41b9468f37fe0b92f80a06000439bc4c54b13e559cad574d5"
+      },
+      {
+        "source_id": "ae59b807d1901fd60c9f1119c0e983ff",
+        "baseline_through_seq": 0,
+        "seq": 4,
+        "origin": "incremental",
+        "precommit_utc": "2026-12-06T04:24:04.819Z",
+        "vault_result": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "item_id": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+        "version": 1,
+        "device": "local-web-owner",
+        "operation_id": "4e830e47-785e-45c5-984b-93a08c46001c",
+        "expected_version": null,
+        "ciphertext_sha256": "684b0f0ec2a44f607f0f01f757878cc7db53a33829ecf93cc68880de63d591a6"
+      }
+    ],
+    "cut": {
+      "singleton": 1,
+      "source_id": "ae59b807d1901fd60c9f1119c0e983ff",
+      "baseline_through_seq": 0
+    }
+  },
+  "sourceClock": [
+    {
+      "boot": "c99ebd01-5a04-428d-aa44-586554dde920",
+      "ready": true
+    },
+    {
+      "bounds": [
+        686195629933,
+        686294603353
+      ],
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "operation": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+      "seq": 1,
+      "sha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b",
+      "version": 1
+    },
+    {
+      "bounds": [
+        694213904857,
+        694287697576
+      ],
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "operation": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+      "seq": 2,
+      "sha256": "dc3b61d5d34405f77b404a51a0d18cdae4589ae4f892f28b079a0ee59b579aa2",
+      "version": 2
+    },
+    {
+      "bounds": [
+        696425124006,
+        696498848407
+      ],
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "operation": "51f98b98-800a-4092-b717-42fb800bd760",
+      "seq": 3,
+      "sha256": "a9863bbbb1bc30a41b9468f37fe0b92f80a06000439bc4c54b13e559cad574d5",
+      "version": 3
+    },
+    {
+      "bounds": [
+        698388170397,
+        698461981965
+      ],
+      "item": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+      "operation": "4e830e47-785e-45c5-984b-93a08c46001c",
+      "seq": 4,
+      "sha256": "684b0f0ec2a44f607f0f01f757878cc7db53a33829ecf93cc68880de63d591a6",
+      "version": 1
+    }
+  ],
+  "archiveClock": [
+    {
+      "baseline": "9cf6c3ad8972740d847964de7018257cc1ec6f32b049caccf837a280eb05c112",
+      "boot": "c99ebd01-5a04-428d-aa44-586554dde920",
+      "ready": true
+    },
+    {
+      "body": {
+        "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+            "revision": 1,
+            "sha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b",
+            "size": 335
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "12e666e6ffd2543a81030803564015f8b522433cc7bf15ac75de677a208ed034",
+            "size": 515
+          }
+        ],
+        "operation": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "previous": null,
+        "schema": "kagishiro-backup-version-v1",
+        "seq": 1,
+        "source": "ae59b807d1901fd60c9f1119c0e983ff",
+        "vault": "45c903e0-1347-40b6-8a3f-c22e860f61c5",
+        "version": 1
+      },
+      "bounds": [
+        686473861684,
+        686524655482
+      ],
+      "manifest": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+      "seq": 1
+    }
+  ],
+  "progress": {
+    "observedNs": 1796531052131554588,
+    "initialBaseline": {
+      "cut": 0,
+      "receipt_sha": "9cf6c3ad8972740d847964de7018257cc1ec6f32b049caccf837a280eb05c112"
+    },
+    "pending": 3,
+    "settled": 1,
+    "oldestPendingObservedAgeNs": 11292735394,
+    "latestAcknowledgedByItem": {
+      "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f": 1
+    },
+    "jobs": [
+      {
+        "seq": 1,
+        "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 1,
+        "op": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "item_sha": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b",
+        "precommit_utc": "2026-12-06T04:23:52.638Z",
+        "first_seen_ns": 1796531032718975909,
+        "tries": 1,
+        "intended_sha": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+        "receipt_sha": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+        "settled_ns": 1796531038586009493
+      },
+      {
+        "seq": 2,
+        "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 2,
+        "op": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+        "item_sha": "dc3b61d5d34405f77b404a51a0d18cdae4589ae4f892f28b079a0ee59b579aa2",
+        "precommit_utc": "2026-12-06T04:24:00.655Z",
+        "first_seen_ns": 1796531040838819194,
+        "tries": 6,
+        "intended_sha": "6defbd0aa736f05938c39e85037d5f7c9faaee7e9886896633c8abc343a012cb",
+        "receipt_sha": null,
+        "settled_ns": null
+      },
+      {
+        "seq": 3,
+        "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 3,
+        "op": "51f98b98-800a-4092-b717-42fb800bd760",
+        "item_sha": "a9863bbbb1bc30a41b9468f37fe0b92f80a06000439bc4c54b13e559cad574d5",
+        "precommit_utc": "2026-12-06T04:24:02.859Z",
+        "first_seen_ns": 1796531044902117250,
+        "tries": 0,
+        "intended_sha": null,
+        "receipt_sha": null,
+        "settled_ns": null
+      },
+      {
+        "seq": 4,
+        "item": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+        "version": 1,
+        "op": "4e830e47-785e-45c5-984b-93a08c46001c",
+        "item_sha": "684b0f0ec2a44f607f0f01f757878cc7db53a33829ecf93cc68880de63d591a6",
+        "precommit_utc": "2026-12-06T04:24:04.819Z",
+        "first_seen_ns": 1796531044902197537,
+        "tries": 0,
+        "intended_sha": null,
+        "receipt_sha": null,
+        "settled_ns": null
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "seq": 1,
+        "time_ns": 1796531032719073070,
+        "event": "pending",
+        "detail": null
+      },
+      {
+        "id": 2,
+        "seq": 1,
+        "time_ns": 1796531032772296941,
+        "event": "attempt",
+        "detail": "1"
+      },
+      {
+        "id": 3,
+        "seq": 1,
+        "time_ns": 1796531038586074168,
+        "event": "settled",
+        "detail": "201 5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2"
+      },
+      {
+        "id": 4,
+        "seq": 2,
+        "time_ns": 1796531040838920150,
+        "event": "pending",
+        "detail": null
+      },
+      {
+        "id": 5,
+        "seq": 2,
+        "time_ns": 1796531040856037855,
+        "event": "attempt",
+        "detail": "1"
+      },
+      {
+        "id": 6,
+        "seq": 2,
+        "time_ns": 1796531040885238559,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      },
+      {
+        "id": 7,
+        "seq": 2,
+        "time_ns": 1796531041151124953,
+        "event": "attempt",
+        "detail": "2"
+      },
+      {
+        "id": 8,
+        "seq": 2,
+        "time_ns": 1796531041166359846,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      },
+      {
+        "id": 9,
+        "seq": 2,
+        "time_ns": 1796531041684613690,
+        "event": "attempt",
+        "detail": "3"
+      },
+      {
+        "id": 10,
+        "seq": 2,
+        "time_ns": 1796531041755613647,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      },
+      {
+        "id": 11,
+        "seq": 2,
+        "time_ns": 1796531042813818529,
+        "event": "attempt",
+        "detail": "4"
+      },
+      {
+        "id": 12,
+        "seq": 2,
+        "time_ns": 1796531042858961853,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      },
+      {
+        "id": 13,
+        "seq": 3,
+        "time_ns": 1796531044902183723,
+        "event": "pending",
+        "detail": null
+      },
+      {
+        "id": 14,
+        "seq": 4,
+        "time_ns": 1796531044902200320,
+        "event": "pending",
+        "detail": null
+      },
+      {
+        "id": 15,
+        "seq": 2,
+        "time_ns": 1796531044946490175,
+        "event": "attempt",
+        "detail": "5"
+      },
+      {
+        "id": 16,
+        "seq": 2,
+        "time_ns": 1796531044977340812,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      },
+      {
+        "id": 17,
+        "seq": 2,
+        "time_ns": 1796531049032966027,
+        "event": "attempt",
+        "detail": "6"
+      },
+      {
+        "id": 18,
+        "seq": 2,
+        "time_ns": 1796531049058544110,
+        "event": "retry",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+      }
+    ]
+  },
+  "writes": [
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 1,
+      "operation": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 1,
+        "operationId": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "ciphertextSha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b"
+      },
+      "expected": {
+        "fields": {
+          "title": "d052b51696b1dcde46e54e46cfd5cc83a4b2ad19d09f83ae52b8a09c23d0b64e",
+          "username": "57d13223e369c9125f80a2338ef43936caff07a870d3d3ce8b6a413865fc7d86",
+          "password": "3d8854e482a190fa3d33e75ac45aac67fcc4a2b6234aadb6d4c972a00a3bfab7",
+          "site": "55bc3283ddc4fb91d2918455dd4138eda0842a734e7c60c68a9059b5e3fcc340"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 685663621904,
+        "readyNs": 685732893816,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 2453000000,
+      "selectionToWriteReplyNs": 2578000000,
+      "primary": "已保存至本機主庫 · v1",
+      "heldView": "已儲存，待備份 · 主庫 v1 · 尚無可還原版本 · 已超過五秒未確認 · 若主庫遺失，新版本可能無法還原。",
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "d052b51696b1dcde46e54e46cfd5cc83a4b2ad19d09f83ae52b8a09c23d0b64e",
+        "username": "57d13223e369c9125f80a2338ef43936caff07a870d3d3ce8b6a413865fc7d86",
+        "password": "3d8854e482a190fa3d33e75ac45aac67fcc4a2b6234aadb6d4c972a00a3bfab7",
+        "site": "55bc3283ddc4fb91d2918455dd4138eda0842a734e7c60c68a9059b5e3fcc340"
+      }
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 2,
+      "operation": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+      "size": null,
+      "group": "fault",
+      "receipt": {
+        "id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 2,
+        "operationId": "5a9809ab-d2c2-4a22-85da-6e1200758e8c",
+        "ciphertextSha256": "dc3b61d5d34405f77b404a51a0d18cdae4589ae4f892f28b079a0ee59b579aa2"
+      },
+      "expected": {
+        "fields": {
+          "title": "0b792612f6896ce15c2a0001f685f09bfa481f8ade312817b870d233252d968f",
+          "username": "37fea3573e997c9a7728350911c90d3a320aba21f2a352db2e4576c60fdc1bec",
+          "password": "a07d2c12b1e0c5322efd8f0679b7b219d567015924b8dae29bcdefe3b5f038fd",
+          "site": "6294abe3692d12297cbe14b4d4045d3138892b136bb723a5a824f82a42b4b9ae"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 693936771309,
+        "readyNs": 693951717461,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1563000000,
+      "selectionToWriteReplyNs": 1641000000,
+      "primary": "已保存至本機主庫 · v2",
+      "backupUI": "已儲存，待備份 · 主庫 v2 · 最後確認可還原 v1 · 若主庫遺失，新版本可能無法還原。"
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 3,
+      "operation": "51f98b98-800a-4092-b717-42fb800bd760",
+      "size": null,
+      "group": "fault",
+      "receipt": {
+        "id": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+        "version": 3,
+        "operationId": "51f98b98-800a-4092-b717-42fb800bd760",
+        "ciphertextSha256": "a9863bbbb1bc30a41b9468f37fe0b92f80a06000439bc4c54b13e559cad574d5"
+      },
+      "expected": {
+        "fields": {
+          "title": "d7ae3cf6d22aef70c16cda1ccf9b068e18202752eca86eb8a704f6d1ba7ffb9b",
+          "username": "c6a546ab1a7e794c6609a1963602220cb563958bebc21c9df26dc271e8f9d6bd",
+          "password": "f845825319d97bf3dd5ab4ff81a22683bc737942d875bca6d445e286cf70edf9",
+          "site": "c76d277463dae77d25e123732d9abe553c8e5317efbbbc311c729a607513f22f"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 695930616230,
+        "readyNs": 696005155079,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 2125000000,
+      "selectionToWriteReplyNs": 2203000000,
+      "primary": "已保存至本機主庫 · v3",
+      "backupUI": "已儲存，待備份 · 主庫 v3 · 最後確認可還原 v1 · 若主庫遺失，新版本可能無法還原。"
+    },
+    {
+      "item": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+      "version": 1,
+      "operation": "4e830e47-785e-45c5-984b-93a08c46001c",
+      "size": null,
+      "group": "fault",
+      "receipt": {
+        "id": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+        "version": 1,
+        "operationId": "4e830e47-785e-45c5-984b-93a08c46001c",
+        "ciphertextSha256": "684b0f0ec2a44f607f0f01f757878cc7db53a33829ecf93cc68880de63d591a6"
+      },
+      "expected": {
+        "fields": {
+          "title": "b50b2d9f57a6fae0876cf4fb429dc514d4f280dbb60eb52b087702c1a7d49e2e",
+          "username": "123b49fb5eafa95869946d5c9fbdd9c29093b1762164ac5079d32841bf907afd",
+          "password": "f862d3ccfcac3f71a036df9462ad17cd7d78ff0770bb6cce30e551d48288607f",
+          "site": "0794e699fc829595eade89c0c5b76b4d35be681565bbd5439fbcc3107b4be5a5"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 698011134585,
+        "readyNs": 698053319238,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1891000000,
+      "selectionToWriteReplyNs": 2000000000,
+      "primary": "已保存至本機主庫 · v1",
+      "backupUI": "已儲存，待備份 · 主庫 v1 · 尚無可還原版本 · 若主庫遺失，新版本可能無法還原。"
+    }
+  ],
+  "archive": {
+    "signer": "d748efc6a7b2aea68e5a646709ead6e6cb37fb936959076cb4a7c3ee184bebb7",
+    "versions": {
+      "1": {
+        "sha256": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+        "operation": "f218c307-e512-42dc-85c7-21cb3a9d8f67",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+            "revision": 1,
+            "sha256": "6a64b17fadddeffd6083aa9ae86e59d431c9045e4af6e7174b41c60f6234dc4b",
+            "size": 335
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "12e666e6ffd2543a81030803564015f8b522433cc7bf15ac75de677a208ed034",
+            "size": 515
+          }
+        ]
+      }
+    },
+    "baselines": {
+      "0": {
+        "sha256": "9cf6c3ad8972740d847964de7018257cc1ec6f32b049caccf837a280eb05c112",
+        "versions": []
+      }
+    }
+  },
+  "reads": [
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 1,
+      "seq": 1,
+      "selection": "native-directory",
+      "status": "已唯讀開啟 v1",
+      "restoreNs": 2984000000,
+      "attachments": [],
+      "visible": true,
+      "masterCleared": true,
+      "fieldsDelivered": 4,
+      "fieldHashes": {
+        "title": "d052b51696b1dcde46e54e46cfd5cc83a4b2ad19d09f83ae52b8a09c23d0b64e",
+        "site": "55bc3283ddc4fb91d2918455dd4138eda0842a734e7c60c68a9059b5e3fcc340",
+        "username": "57d13223e369c9125f80a2338ef43936caff07a870d3d3ce8b6a413865fc7d86",
+        "password": "3d8854e482a190fa3d33e75ac45aac67fcc4a2b6234aadb6d4c972a00a3bfab7"
+      },
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      },
+      "manifest": "5f778a2b0a1577f04d3c4584c425b4b2d8a86e7a8427a0d24fa08145f8cb32e2",
+      "operation": "f218c307-e512-42dc-85c7-21cb3a9d8f67"
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 2,
+      "seq": 2,
+      "selection": "native-directory",
+      "status": "拒絕：missing-increment",
+      "restoreNs": 62000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      },
+      "operation": "5a9809ab-d2c2-4a22-85da-6e1200758e8c"
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 3,
+      "seq": 3,
+      "selection": "native-directory",
+      "status": "拒絕：missing-increment",
+      "restoreNs": 47000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      },
+      "operation": "51f98b98-800a-4092-b717-42fb800bd760"
+    },
+    {
+      "item": "e264bfe3-1f01-44c8-887e-c1329e80537b",
+      "version": 1,
+      "seq": 4,
+      "selection": "native-directory",
+      "status": "拒絕：missing-increment",
+      "restoreNs": 47000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      },
+      "operation": "4e830e47-785e-45c5-984b-93a08c46001c"
+    }
+  ],
+  "refusals": [
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 1,
+      "seq": 1,
+      "selection": "native-directory",
+      "status": "拒絕：local-unlock",
+      "restoreNs": 7218000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 1,
+      "seq": 1,
+      "selection": "native-directory",
+      "status": "拒絕：device-revoked",
+      "restoreNs": 47000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 2,
+      "seq": 1,
+      "selection": "native-directory",
+      "status": "拒絕：requested-version",
+      "restoreNs": 63000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    {
+      "item": "fc0d6cf1-d36d-4e62-81bd-daa621b5eb0f",
+      "version": 1,
+      "seq": 1,
+      "selection": "native-directory",
+      "status": "拒絕：missing-item",
+      "restoreNs": 7156000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    }
+  ],
+  "isolation": {
+    "sourceContainers": 0,
+    "runningMounts": 0,
+    "originalRequests": 0,
+    "before": {
+      "web.sqlite": "5f629adac12221a854be35dfca477aa7cb96163da3f215ce23fe309eb93c31f8"
+    },
+    "after": {
+      "web.sqlite": "5f629adac12221a854be35dfca477aa7cb96163da3f215ce23fe309eb93c31f8"
+    },
+    "archiveSigner": "d748efc6a7b2aea68e5a646709ead6e6cb37fb936959076cb4a7c3ee184bebb7",
+    "baseline": "9cf6c3ad8972740d847964de7018257cc1ec6f32b049caccf837a280eb05c112",
+    "sourceVolume": "kg-evt-6020db22247445_vault"
+  },
+  "completedUtc": "2026-12-06T04:24:56.373162+00:00",
+  "cleaned": true
+}

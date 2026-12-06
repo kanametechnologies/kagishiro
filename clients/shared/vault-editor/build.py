@@ -20,6 +20,8 @@ def build(output, origin, contract, integrated=False):
         raise ValueError("Supply the exact loopback origin including port, without a path")
     files = {name: read(HERE / name) for name in (
         "index.html", "editor.css", "editor.js", "keys.js", "profile.js", "background.js", "api.js","connect.js")}
+    # The standalone page also serves this module at its original public asset URL.
+    files["backup-status.js"] = read(SHARED.parent / "local-web/endpoint.js")
     files["identity.js"] = read(SHARED / "local-transport/page.js")
     files["base.js"] = read(SHARED / "first-enrollment-lab/vault.js")
     for name, expected in base["VENDOR"].items():

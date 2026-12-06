@@ -1,0 +1,71 @@
+# Overlay the SP04-05 destination Compose file. All paths are relative to that first file.
+x-common: &common
+  image: ${KAGISHIRO_LOCAL_IMAGE:?local image required}
+  pull_policy: never
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  network_mode: none
+  working_dir: /opt/attachments
+  environment:
+    SOURCE_ID: ${SOURCE_ID:?source required}
+    VAULT_ID: ${VAULT_ID:?vault required}
+    PYTHONPATH: /opt/destination:/opt/items
+    CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+
+services:
+  attachment-source:
+    <<: *common
+    command: [/usr/bin/python3, -B, source.py]
+    volumes:
+      - ../backup-attachments:/opt/attachments:ro
+      - .:/opt/destination:ro
+      - ../../../server/items:/opt/items:ro
+      - primary:/primary
+      - ingest:/ingest
+    environment:
+      SOURCE_ID: ${SOURCE_ID}
+      VAULT_ID: ${VAULT_ID}
+      PYTHONPATH: /opt/items:/opt/destination
+      CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+    healthcheck:
+      test: [CMD, /usr/bin/python3, -Bc, "import os; assert os.path.exists('/ingest/api.sock')"]
+      interval: 1s
+      timeout: 2s
+      retries: 20
+  attachment-reader:
+    <<: *common
+    command: [/usr/bin/python3, -B, inspect_version.py]
+    volumes:
+      - ../backup-attachments:/opt/attachments:ro
+      - .:/opt/destination:ro
+      - reader:/role:ro
+      - inspection:/inspection
+    healthcheck:
+      test: [CMD, /usr/bin/python3, -Bc, "import os; assert os.path.exists('/inspection/api.sock')"]
+      interval: 1s
+      timeout: 2s
+      retries: 20
+  attachment-acceptance:
+    <<: *common
+    command: [/usr/bin/python3, -Bc, "import signal; signal.pause()"]
+    volumes:
+      - ../backup-attachments:/opt/attachments:ro
+      - .:/opt/destination:ro
+      - primary:/primary:ro
+      - ingest:/ingest:ro
+      - inspection:/inspection:ro
+      - writer:/role:ro
+      - scratch:/scratch
+  attachment-verifier:
+    <<: *common
+    command: [/usr/bin/python3, -Bc, "import signal; signal.pause()"]
+    volumes:
+      - ../backup-attachments:/opt/attachments:ro
+      - .:/opt/destination:ro
+      - inspection:/inspection:ro
+      - scratch:/scratch:ro
+volumes:
+  ingest: {}
+  inspection: {}
+  scratch: {}

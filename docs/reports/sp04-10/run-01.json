@@ -1,0 +1,1572 @@
+{
+  "suite": "SP04-10",
+  "scope": "synthetic-known-answer",
+  "python": "3.14.4",
+  "shuffleSeed": 1041,
+  "sourceSha256": {
+    "judge.py": "dcb331caccc0e03bd5c2be598dbca4eaab72d6150d231a45b3082bc4909dbdf8",
+    "samples.py": "df7ef508cac6ce3d21b48e6529fa8a1f877c83fa8fdcb8a9931b7401984e3169",
+    "known-answers.csv": "8ed526c6df6a96d577ff42c5b40c39c48325044b9c45dd153ae93a5da4fb03a1",
+    "verify.py": "a3ff0702e6e7304e4f3b136c3343b72b85b92fe26781993446a8a5aaef36a495",
+    "run.py": "a238d2a5e3ccd1e6524ca30110f6cbcdfdc302f73142655f302872d18e320b45"
+  },
+  "canonicalInputSha256": "2c0b54c1b9e29f0cfb6e44ee5257bbd3df583d1a1a739677b60d3ede7a194407",
+  "shuffledInputSha256": "8d05ad906d57d1784d17d3a4c991ba42448304d8e5dd57bea85425b7f59bd2e4",
+  "caseComparisons": [
+    {
+      "operation": "initial",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "exact",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        5000000000,
+        5000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "late-ack",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "calibrated",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        4971000000,
+        4981000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "minus-one-ns",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        4999999999,
+        4999999999
+      ],
+      "matched": true
+    },
+    {
+      "operation": "late-one-ns",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": [
+        5000000001,
+        5000000001
+      ],
+      "matched": true
+    },
+    {
+      "operation": "borderline",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": [
+        4999999980,
+        5000000010
+      ],
+      "matched": true
+    },
+    {
+      "operation": "missing-t0",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "wrong-content",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "wrong-version",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "confirmed-loss",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "queue-only",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "late-recovered",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": [
+        9000000000,
+        9000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "missing-row",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "duplicate-destination",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "borrowed-read",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "other-timebase",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "reversed-order",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "precommit-only",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "reversed-bracket",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "moved-manifest",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "wrong-target",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "overlap-zero",
+      "status": "pass",
+      "expectedStatus": "pass",
+      "boundsNs": [
+        0,
+        2000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "incomplete-materials",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "duplicate-source",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "duplicate-restore",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": [
+        4000000000,
+        4000000000
+      ],
+      "matched": true
+    },
+    {
+      "operation": "unknown-clock-error",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "confirmed-absent",
+      "status": "fail",
+      "expectedStatus": "fail",
+      "boundsNs": null,
+      "matched": true
+    },
+    {
+      "operation": "contradictory-probe",
+      "status": "insufficient",
+      "expectedStatus": "insufficient",
+      "boundsNs": null,
+      "matched": true
+    }
+  ],
+  "gapCheck": [
+    {
+      "issue": "gap-in-durable-sequence",
+      "item": [
+        "deployment-test",
+        "vault-test",
+        "updated-item"
+      ],
+      "missingVersionRange": [
+        2,
+        2
+      ]
+    }
+  ],
+  "queuedBeforeDeadlineCheck": {
+    "key": [
+      "deployment-test",
+      "vault-test",
+      "item-queue-only",
+      1,
+      "queue-only"
+    ],
+    "group": "fault",
+    "status": "insufficient",
+    "reasons": [
+      "missing-or-invalid-complete-time",
+      "missing-correlated-isolated-restore"
+    ],
+    "commitId": "commit-queue-only",
+    "t0BoundsNs": [
+      10000000000,
+      10000000000
+    ],
+    "destinationId": null,
+    "target": "recovery-files",
+    "manifest": null,
+    "missingObservationId": "probe-queue-only",
+    "t1BoundsNs": null,
+    "delayBoundsNs": null,
+    "restoreId": null,
+    "isolationId": null,
+    "restoreElapsedNs": null,
+    "fixedVersionRestored": false,
+    "ackObservation": null,
+    "retries": []
+  },
+  "results": {
+    "schema": "kagishiro/backup-timing/1",
+    "runId": "synthetic-known-answer-v1",
+    "referenceClock": "run-mono",
+    "clocks": {
+      "mono": {
+        "calibrationId": "cal-mono",
+        "maxErrorNs": 0,
+        "referenceClock": "run-mono",
+        "referenceMinusLocalNs": 0,
+        "sampleIntervalNs": 0,
+        "source": "mono"
+      },
+      "reader": {
+        "calibrationId": "cal-reader",
+        "maxErrorNs": 2000000,
+        "referenceClock": "run-mono",
+        "referenceMinusLocalNs": -2000000,
+        "sampleIntervalNs": 2000000,
+        "source": "reader"
+      },
+      "src": {
+        "calibrationId": "cal-src",
+        "maxErrorNs": 1000000,
+        "referenceClock": "run-mono",
+        "referenceMinusLocalNs": 2000000,
+        "sampleIntervalNs": 2000000,
+        "source": "src"
+      },
+      "uncalibrated": {
+        "calibrationId": "cal-reader",
+        "maxErrorNs": null,
+        "referenceClock": "run-mono",
+        "referenceMinusLocalNs": -2000000,
+        "sampleIntervalNs": 2000000,
+        "source": "reader"
+      },
+      "unrelated": {
+        "calibrationId": "cal-unrelated",
+        "maxErrorNs": 0,
+        "referenceClock": "other-boot",
+        "referenceMinusLocalNs": 0,
+        "sampleIntervalNs": 0,
+        "source": "unrelated"
+      }
+    },
+    "thresholdNs": 5000000000,
+    "rows": [
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-borderline",
+          1,
+          "borderline"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "deadline-overlap"
+        ],
+        "commitId": "commit-borderline",
+        "t0BoundsNs": [
+          10000000000,
+          10000000020
+        ],
+        "destinationId": "ready-borderline",
+        "target": "recovery-files",
+        "manifest": "immutable-borderline",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          15000000000,
+          15000000010
+        ],
+        "delayBoundsNs": [
+          4999999980,
+          5000000010
+        ],
+        "restoreId": "restore-borderline",
+        "isolationId": "isolate-borderline",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-borrowed-read",
+          1,
+          "borrowed-read"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-borrowed-read",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-borrowed-read",
+        "target": "recovery-files",
+        "manifest": "immutable-borrowed-read",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": null,
+        "isolationId": null,
+        "restoreElapsedNs": null,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-calibrated",
+          1,
+          "calibrated"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "source-bracket",
+        "t0BoundsNs": [
+          10001000000,
+          10005000000
+        ],
+        "destinationId": "reader-bracket",
+        "target": "recovery-files",
+        "manifest": "immutable-calibrated",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14976000000,
+          14982000000
+        ],
+        "delayBoundsNs": [
+          4971000000,
+          4981000000
+        ],
+        "restoreId": "restore-calibrated",
+        "isolationId": "isolate-calibrated",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-confirmed-absent",
+          1,
+          "confirmed-absent"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "missing-or-invalid-complete-time",
+          "isolated-inventory-confirmed-version-missing"
+        ],
+        "commitId": "commit-confirmed-absent",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": null,
+        "target": "recovery-files",
+        "manifest": null,
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-confirmed-absent",
+        "isolationId": "isolate-confirmed-absent",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-confirmed-loss",
+          1,
+          "confirmed-loss"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "isolated-read-confirmed-missing"
+        ],
+        "commitId": "commit-confirmed-loss",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-confirmed-loss",
+        "target": "recovery-files",
+        "manifest": "immutable-confirmed-loss",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-confirmed-loss",
+        "isolationId": "isolate-confirmed-loss",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-contradictory-probe",
+          1,
+          "contradictory-probe"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "required-material-missing-after-immutable-publication"
+        ],
+        "commitId": "commit-contradictory-probe",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-contradictory-probe",
+        "target": "recovery-files",
+        "manifest": "immutable-contradictory-probe",
+        "missingObservationId": "probe-contradictory-probe",
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": null,
+        "restoreId": "restore-contradictory-probe",
+        "isolationId": "isolate-contradictory-probe",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-destination",
+          1,
+          "duplicate-destination"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "duplicate-destination-row",
+          "missing-independent-destination",
+          "missing-or-invalid-complete-time",
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-duplicate-destination",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": null,
+        "target": "recovery-files",
+        "manifest": null,
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-duplicate-destination",
+        "isolationId": "isolate-duplicate-destination",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-restore",
+          1,
+          "duplicate-restore"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "duplicate-restore-row",
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-duplicate-restore",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-duplicate-restore",
+        "target": "recovery-files",
+        "manifest": "immutable-duplicate-restore",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": null,
+        "isolationId": null,
+        "restoreElapsedNs": null,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-source",
+          1,
+          "duplicate-source"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "duplicate-durable-version"
+        ],
+        "commitId": "commit-duplicate-source",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-duplicate-source",
+        "target": "recovery-files",
+        "manifest": "immutable-duplicate-source",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-duplicate-source",
+        "isolationId": "isolate-duplicate-source",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-incomplete-materials",
+          1,
+          "incomplete-materials"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-complete-time"
+        ],
+        "commitId": "commit-incomplete-materials",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-incomplete-materials",
+        "target": "recovery-files",
+        "manifest": "immutable-incomplete-materials",
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-incomplete-materials",
+        "isolationId": "isolate-incomplete-materials",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-late-one-ns",
+          1,
+          "late-one-ns"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "confirmed-late"
+        ],
+        "commitId": "commit-late-one-ns",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-late-one-ns",
+        "target": "recovery-files",
+        "manifest": "immutable-late-one-ns",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          15000000001,
+          15000000001
+        ],
+        "delayBoundsNs": [
+          5000000001,
+          5000000001
+        ],
+        "restoreId": "restore-late-one-ns",
+        "isolationId": "isolate-late-one-ns",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-late-recovered",
+          1,
+          "late-recovered"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "confirmed-missing-after-deadline",
+          "confirmed-late"
+        ],
+        "commitId": "commit-late-recovered",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-late-recovered",
+        "target": "recovery-files",
+        "manifest": "immutable-late-recovered",
+        "missingObservationId": "probe-late-recovered",
+        "t1BoundsNs": [
+          19000000000,
+          19000000000
+        ],
+        "delayBoundsNs": [
+          9000000000,
+          9000000000
+        ],
+        "restoreId": "restore-late-recovered",
+        "isolationId": "isolate-late-recovered",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": [
+          {
+            "at": {
+              "clock": "mono",
+              "hiNs": 18000000000,
+              "id": "retry",
+              "loNs": 18000000000
+            },
+            "key": [
+              "deployment-test",
+              "vault-test",
+              "item-late-recovered",
+              1,
+              "late-recovered"
+            ],
+            "outcome": "replay"
+          }
+        ]
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-minus-one-ns",
+          1,
+          "minus-one-ns"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "commit-minus-one-ns",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-minus-one-ns",
+        "target": "recovery-files",
+        "manifest": "immutable-minus-one-ns",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14999999999,
+          14999999999
+        ],
+        "delayBoundsNs": [
+          4999999999,
+          4999999999
+        ],
+        "restoreId": "restore-minus-one-ns",
+        "isolationId": "isolate-minus-one-ns",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-missing-row",
+          1,
+          "missing-row"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-independent-destination",
+          "missing-or-invalid-complete-time",
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-missing-row",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": null,
+        "target": "recovery-files",
+        "manifest": null,
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": null,
+        "isolationId": null,
+        "restoreElapsedNs": null,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-missing-t0",
+          1,
+          "missing-t0"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-durable-commit-time"
+        ],
+        "commitId": null,
+        "t0BoundsNs": null,
+        "destinationId": "ready-missing-t0",
+        "target": "recovery-files",
+        "manifest": "immutable-missing-t0",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": null,
+        "restoreId": "restore-missing-t0",
+        "isolationId": "isolate-missing-t0",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-moved-manifest",
+          1,
+          "moved-manifest"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-moved-manifest",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-moved-manifest",
+        "target": "recovery-files",
+        "manifest": "immutable-moved-manifest",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-moved-manifest",
+        "isolationId": "isolate-moved-manifest",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-other-timebase",
+          1,
+          "other-timebase"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-complete-time"
+        ],
+        "commitId": "commit-other-timebase",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-other-timebase",
+        "target": "recovery-files",
+        "manifest": "immutable-other-timebase",
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-other-timebase",
+        "isolationId": "isolate-other-timebase",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-overlap-zero",
+          1,
+          "overlap-zero"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "commit-overlap-zero",
+        "t0BoundsNs": [
+          10000000000,
+          10001000000
+        ],
+        "destinationId": "ready-overlap-zero",
+        "target": "recovery-files",
+        "manifest": "immutable-overlap-zero",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          10000001000,
+          10002000000
+        ],
+        "delayBoundsNs": [
+          0,
+          2000000
+        ],
+        "restoreId": "restore-overlap-zero",
+        "isolationId": "isolate-overlap-zero",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-precommit-only",
+          1,
+          "precommit-only"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-durable-commit-time"
+        ],
+        "commitId": "commit-precommit-only",
+        "t0BoundsNs": null,
+        "destinationId": "ready-precommit-only",
+        "target": "recovery-files",
+        "manifest": "immutable-precommit-only",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": null,
+        "restoreId": "restore-precommit-only",
+        "isolationId": "isolate-precommit-only",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-queue-only",
+          1,
+          "queue-only"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "missing-or-invalid-complete-time",
+          "missing-correlated-isolated-restore",
+          "confirmed-missing-after-deadline"
+        ],
+        "commitId": "commit-queue-only",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": null,
+        "target": "recovery-files",
+        "manifest": null,
+        "missingObservationId": "probe-queue-only",
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": null,
+        "isolationId": null,
+        "restoreElapsedNs": null,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-reversed-bracket",
+          1,
+          "reversed-bracket"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-complete-time"
+        ],
+        "commitId": "commit-reversed-bracket",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-reversed-bracket",
+        "target": "recovery-files",
+        "manifest": "immutable-reversed-bracket",
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-reversed-bracket",
+        "isolationId": "isolate-reversed-bracket",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-reversed-order",
+          1,
+          "reversed-order"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "completion-before-commit"
+        ],
+        "commitId": "commit-reversed-order",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-reversed-order",
+        "target": "recovery-files",
+        "manifest": "immutable-reversed-order",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          9999999800,
+          9999999800
+        ],
+        "delayBoundsNs": null,
+        "restoreId": "restore-reversed-order",
+        "isolationId": "isolate-reversed-order",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-unknown-clock-error",
+          1,
+          "unknown-clock-error"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-or-invalid-complete-time"
+        ],
+        "commitId": "commit-unknown-clock-error",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-unknown-clock-error",
+        "target": "recovery-files",
+        "manifest": "immutable-unknown-clock-error",
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-unknown-clock-error",
+        "isolationId": "isolate-unknown-clock-error",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-wrong-content",
+          1,
+          "wrong-content"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "isolated-read-wrong-content"
+        ],
+        "commitId": "commit-wrong-content",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-wrong-content",
+        "target": "recovery-files",
+        "manifest": "immutable-wrong-content",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-wrong-content",
+        "isolationId": "isolate-wrong-content",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-wrong-target",
+          1,
+          "wrong-target"
+        ],
+        "group": "fault",
+        "status": "insufficient",
+        "reasons": [
+          "missing-independent-destination",
+          "missing-or-invalid-complete-time",
+          "missing-correlated-isolated-restore"
+        ],
+        "commitId": "commit-wrong-target",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-wrong-target",
+        "target": "recovery-files",
+        "manifest": "immutable-wrong-target",
+        "missingObservationId": null,
+        "t1BoundsNs": null,
+        "delayBoundsNs": null,
+        "restoreId": "restore-wrong-target",
+        "isolationId": "isolate-wrong-target",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-wrong-version",
+          1,
+          "wrong-version"
+        ],
+        "group": "fault",
+        "status": "fail",
+        "reasons": [
+          "isolated-read-wrong-version"
+        ],
+        "commitId": "commit-wrong-version",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-wrong-version",
+        "target": "recovery-files",
+        "manifest": "immutable-wrong-version",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-wrong-version",
+        "isolationId": "isolate-wrong-version",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": false,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "updated-item",
+          1,
+          "initial"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "commit-initial",
+        "t0BoundsNs": [
+          10000000000,
+          10000000000
+        ],
+        "destinationId": "ready-initial",
+        "target": "recovery-files",
+        "manifest": "immutable-initial",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          14000000000,
+          14000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-initial",
+        "isolationId": "isolate-initial",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": []
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "updated-item",
+          2,
+          "exact"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "commit-exact",
+        "t0BoundsNs": [
+          40000000000,
+          40000000000
+        ],
+        "destinationId": "ready-exact",
+        "target": "recovery-files",
+        "manifest": "immutable-exact",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          45000000000,
+          45000000000
+        ],
+        "delayBoundsNs": [
+          5000000000,
+          5000000000
+        ],
+        "restoreId": "restore-exact",
+        "isolationId": "isolate-exact",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": null,
+        "retries": [
+          {
+            "at": {
+              "clock": "mono",
+              "hiNs": 55000000000,
+              "id": "original-receipt-retry",
+              "loNs": 55000000000
+            },
+            "key": [
+              "deployment-test",
+              "vault-test",
+              "updated-item",
+              2,
+              "exact"
+            ],
+            "outcome": "replay"
+          }
+        ]
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "updated-item",
+          3,
+          "late-ack"
+        ],
+        "group": "normal",
+        "status": "pass",
+        "reasons": [],
+        "commitId": "commit-late-ack",
+        "t0BoundsNs": [
+          70000000000,
+          70000000000
+        ],
+        "destinationId": "ready-late-ack",
+        "target": "recovery-files",
+        "manifest": "immutable-late-ack",
+        "missingObservationId": null,
+        "t1BoundsNs": [
+          74000000000,
+          74000000000
+        ],
+        "delayBoundsNs": [
+          4000000000,
+          4000000000
+        ],
+        "restoreId": "restore-late-ack",
+        "isolationId": "isolate-late-ack",
+        "restoreElapsedNs": 20000000000,
+        "fixedVersionRestored": true,
+        "ackObservation": {
+          "clock": "mono",
+          "hiNs": 78000000000,
+          "id": "late-response",
+          "loNs": 78000000000
+        },
+        "retries": []
+      }
+    ],
+    "uncommitted": [
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "updated-item",
+          2,
+          "lost-race"
+        ],
+        "outcome": "conflict"
+      },
+      {
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "updated-item",
+          4,
+          "unwritten"
+        ],
+        "outcome": "not-committed"
+      }
+    ],
+    "inventoryDiagnostics": [
+      {
+        "issue": "orphan-restore",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-borrowed-read",
+          1,
+          "some-other-operation"
+        ]
+      },
+      {
+        "issue": "missing-restore-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-borrowed-read",
+          1,
+          "borrowed-read"
+        ]
+      },
+      {
+        "issue": "duplicate-destination-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-destination",
+          1,
+          "duplicate-destination"
+        ]
+      },
+      {
+        "issue": "duplicate-restore-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-restore",
+          1,
+          "duplicate-restore"
+        ]
+      },
+      {
+        "issue": "duplicate-durable-version",
+        "version": [
+          "deployment-test",
+          "vault-test",
+          "item-duplicate-source",
+          1
+        ],
+        "sourceKeys": [
+          [
+            "deployment-test",
+            "vault-test",
+            "item-duplicate-source",
+            1,
+            "duplicate-source"
+          ],
+          [
+            "deployment-test",
+            "vault-test",
+            "item-duplicate-source",
+            1,
+            "duplicate-source"
+          ]
+        ]
+      },
+      {
+        "issue": "missing-destination-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-missing-row",
+          1,
+          "missing-row"
+        ]
+      },
+      {
+        "issue": "missing-restore-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-missing-row",
+          1,
+          "missing-row"
+        ]
+      },
+      {
+        "issue": "missing-restore-row",
+        "key": [
+          "deployment-test",
+          "vault-test",
+          "item-queue-only",
+          1,
+          "queue-only"
+        ]
+      }
+    ],
+    "groups": {
+      "normal": {
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "insufficient": 0,
+        "boundedVersions": 6,
+        "maxObservedUpperNs": 5000000000,
+        "slowestBoundedVersions": [
+          [
+            "deployment-test",
+            "vault-test",
+            "updated-item",
+            2,
+            "exact"
+          ]
+        ]
+      },
+      "fault": {
+        "total": 23,
+        "pass": 0,
+        "fail": 7,
+        "insufficient": 16,
+        "boundedVersions": 8,
+        "maxObservedUpperNs": 9000000000,
+        "slowestBoundedVersions": [
+          [
+            "deployment-test",
+            "vault-test",
+            "item-late-recovered",
+            1,
+            "late-recovered"
+          ]
+        ]
+      }
+    }
+  },
+  "environment": {
+    "engine": "Rancher Desktop WSL Distribution",
+    "dockerVersion": "29.1.3",
+    "containerId": "6a64f3c26c3012b0385df1cbac3658908e51495e60bd42f97603f9bc45a68937",
+    "containerName": "kg-sp04-10-ca2ed5ff70ff3f90",
+    "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "network": "none",
+    "readOnlyRoot": true,
+    "onlyMount": "/work:ro",
+    "exitCode": 0
+  },
+  "startedUTC": "2026-12-04T19:32:28.482685+00:00",
+  "finishedUTC": "2026-12-04T19:32:29.753547+00:00"
+}

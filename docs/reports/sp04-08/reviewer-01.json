@@ -1,0 +1,2135 @@
+{
+  "story": "SP04-08",
+  "project": "kgsp0408-2f9929586568",
+  "startedUtc": "2026-12-04T19:54:42.349604+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "rancherEngine": "moby",
+  "docker": "29.1.3",
+  "compose": "5.0.1",
+  "sourceSha256LF": {
+    "core/infra/local/backup-attachments/attachment_format.py": "5e57bde0fcd3619aa976aa68ae454963ca87adbb0878f14d29b7f3033fbfde35",
+    "core/infra/local/backup-attachments/inspect_version.py": "c1a45c2bd5fd87700a90af5c283d982f27b1c7f2e4931f26bb85390f0e6164e4",
+    "core/infra/local/backup-attachments/local_rpc.py": "e1c35cfabaef9cb5d6c182d14280ffcb1400d4bc561f5007dc1164bdbc666ff0",
+    "core/infra/local/backup-attachments/measure.py": "0f732e3a59840d45c3022500c9d093c0181aeb121ef27c34fdb25518346a42ce",
+    "core/infra/local/backup-attachments/source.py": "64d43f1b9e7588fdc751e66b21be6d948de1c298cf059a90f96382e6313ed207",
+    "core/infra/local/backup-attachments/verify.py": "62b84d4bbb87e16736aa35d257aad660c1f56e0fa567a13ca49b2bff4650c541",
+    "core/infra/local/backup-attachments/compose.yaml": "4937a12b19d5bab294641ae41cc68f200f09df97b473adf4b65f67585a295151",
+    "core/infra/local/backup-destination/compose.yaml": "509f2253e2d57a74cf0baede0279ba797f50238ee51ff7f539e68ba965c2fd33",
+    "core/infra/local/backup-destination/api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/server/items/store.py": "b3653f551e53c0f816006dc717b1fc655e7167dd14c1a4ba7a443ff7870d8c78"
+  },
+  "topology": {
+    "attachment-source": {
+      "container": "17bbe5220447bdbe4f7241021d9b1f942e7785048779c7b515c9568edf4750f6",
+      "network": "none",
+      "publishedPorts": [],
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mounts": [
+        {
+          "path": "/opt/destination",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/opt/items",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/primary",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_primary"
+        },
+        {
+          "path": "/ingest",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_ingest"
+        },
+        {
+          "path": "/opt/attachments",
+          "readOnly": true,
+          "volume": null
+        }
+      ]
+    },
+    "destination": {
+      "container": "1ba3d73e1451981698477ff3a54217190e9cb90ad482470bfee97ef7d59d0c54",
+      "network": "none",
+      "publishedPorts": [],
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mounts": [
+        {
+          "path": "/archive",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_archive"
+        },
+        {
+          "path": "/authority",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_authority"
+        },
+        {
+          "path": "/writer",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_writer"
+        },
+        {
+          "path": "/reader",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_reader"
+        },
+        {
+          "path": "/opt/backup",
+          "readOnly": true,
+          "volume": null
+        }
+      ]
+    },
+    "attachment-reader": {
+      "container": "74cd3c1a13d13e9dc6aba44b67d87e7b113724f9a6b3b3f47a79e79a7f2e86fa",
+      "network": "none",
+      "publishedPorts": [],
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mounts": [
+        {
+          "path": "/opt/attachments",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/opt/destination",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/role",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_reader"
+        },
+        {
+          "path": "/inspection",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_inspection"
+        }
+      ]
+    },
+    "attachment-acceptance": {
+      "container": "8614bf38191ff6616fbf8bff2f148a60d988364a12f93257dcf310fec830abc8",
+      "network": "none",
+      "publishedPorts": [],
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mounts": [
+        {
+          "path": "/inspection",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_inspection"
+        },
+        {
+          "path": "/role",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_writer"
+        },
+        {
+          "path": "/scratch",
+          "readOnly": false,
+          "volume": "kgsp0408-2f9929586568_scratch"
+        },
+        {
+          "path": "/opt/attachments",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/opt/destination",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/primary",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_primary"
+        },
+        {
+          "path": "/ingest",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_ingest"
+        }
+      ]
+    },
+    "attachment-verifier": {
+      "container": "b5ef267f5e43879a21ed9cf11e1a911b7ffe3b2d9136bca80286640eae33252a",
+      "network": "none",
+      "publishedPorts": [],
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mounts": [
+        {
+          "path": "/opt/attachments",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/opt/destination",
+          "readOnly": true,
+          "volume": null
+        },
+        {
+          "path": "/inspection",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_inspection"
+        },
+        {
+          "path": "/scratch",
+          "readOnly": true,
+          "volume": "kgsp0408-2f9929586568_scratch"
+        }
+      ]
+    }
+  },
+  "clock": "Linux CLOCK_MONOTONIC, integer ns; common Rancher VM boot",
+  "bootId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+  "matrix": [
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-none",
+      "version": 1,
+      "operation": "dceadff680be268b425efede798a11e4",
+      "seq": 1,
+      "nominalPlainBytes": null,
+      "expectedBeforeSave": [],
+      "readBack": {
+        "complete": true,
+        "files": [],
+        "manifestSha256": "be682aeae421162f6c33f05dc73dbc0daa814080d12ffaa25b296e2250a70026",
+        "responseBodyBytes": 805
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-none",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-none",
+              "revision": 1,
+              "sha256": "f3a7d5a73072009c04307ff95b0208b672fac8ca30a31ab467b275e40e27cfdb",
+              "size": 46
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            }
+          ],
+          "operation": "dceadff680be268b425efede798a11e4",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 1,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "be682aeae421162f6c33f05dc73dbc0daa814080d12ffaa25b296e2250a70026",
+        "signature": "idWBdyAvREFwNJFLAUQgakkEzcZmI4w99SHcKWRrSGC2pTXNXG16Ml5lQVPb+eIIJw9Yxn8bYNxLGZmKRt8WAw=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "f3a7d5a73072009c04307ff95b0208b672fac8ca30a31ab467b275e40e27cfdb",
+        "id": "matrix-none",
+        "operationId": "dceadff680be268b425efede798a11e4",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558134363428,
+        28558145271962
+      ],
+      "itemCipherBytes": 46,
+      "selectedNs": 28558132757363,
+      "preuploadStartNs": 28558132838196,
+      "commitRequestNs": 28558132838739,
+      "commitBoundaryNs": [
+        28558134363428,
+        28558145271962
+      ],
+      "commitReturnedNs": 28558154171462,
+      "destinationPublishStartNs": 28558175017048,
+      "destinationPublishAckNs": 28558184994617,
+      "independentReadVerifiedNs": 28558213338633,
+      "destinationReadyBoundsNs": [
+        28558175017048,
+        28558213338633
+      ],
+      "selectionToReadVerifiedNs": 80581270,
+      "sourceAttachmentUploadBodyBytes": 0,
+      "sourceCommitBodyBytes": 297,
+      "sourceReplayBodyBytes": 297,
+      "destinationObjectUploadBodyBytes": 106,
+      "destinationManifestBodyBytes": 507,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-none",
+      "version": 2,
+      "operation": "dfdbe61d0f5df94e8e8df52c645f7df4",
+      "seq": 2,
+      "nominalPlainBytes": null,
+      "expectedBeforeSave": [],
+      "readBack": {
+        "complete": true,
+        "files": [],
+        "manifestSha256": "8f76eccef9a8e5965504d540cf54ac5d37aa7f63144e3003be6466e31eaf497a",
+        "responseBodyBytes": 867
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-none",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-none",
+              "revision": 2,
+              "sha256": "cdda5bbe9ace9877580a20877b291010bc165db772b1672687754892737e12b9",
+              "size": 46
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            }
+          ],
+          "operation": "dfdbe61d0f5df94e8e8df52c645f7df4",
+          "previous": "be682aeae421162f6c33f05dc73dbc0daa814080d12ffaa25b296e2250a70026",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 2,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "8f76eccef9a8e5965504d540cf54ac5d37aa7f63144e3003be6466e31eaf497a",
+        "signature": "lMi8OMNaT/4yMxEdIEpkTqR+zHjlw2RtLLNeHj9QendLBu01evI3tgaXYiF7HMjWgDe93VvUwd6zb3so618qDA=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "cdda5bbe9ace9877580a20877b291010bc165db772b1672687754892737e12b9",
+        "id": "matrix-none",
+        "operationId": "dfdbe61d0f5df94e8e8df52c645f7df4",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558214190192,
+        28558222607575
+      ],
+      "itemCipherBytes": 46,
+      "selectedNs": 28558213393499,
+      "preuploadStartNs": 28558213453447,
+      "commitRequestNs": 28558213453923,
+      "commitBoundaryNs": [
+        28558214190192,
+        28558222607575
+      ],
+      "commitReturnedNs": 28558231460171,
+      "destinationPublishStartNs": 28558249486213,
+      "destinationPublishAckNs": 28558258778512,
+      "independentReadVerifiedNs": 28558261127995,
+      "destinationReadyBoundsNs": [
+        28558249486213,
+        28558261127995
+      ],
+      "selectionToReadVerifiedNs": 47734496,
+      "sourceAttachmentUploadBodyBytes": 0,
+      "sourceCommitBodyBytes": 294,
+      "sourceReplayBodyBytes": 294,
+      "destinationObjectUploadBodyBytes": 106,
+      "destinationManifestBodyBytes": 569,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-0",
+      "version": 1,
+      "operation": "0080e1bf8ee534976c20c6329edc8587",
+      "seq": 3,
+      "nominalPlainBytes": 0,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "size": 28,
+            "sha256": "9213322d9394504cbf0e16c010d16678b0307df02ef80419b28e3ec0923fe945"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 0,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "9213322d9394504cbf0e16c010d16678b0307df02ef80419b28e3ec0923fe945",
+              "size": 28
+            },
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "manifestSha256": "0d35abb230e6163dba2383c9684013d14d001e7388f1f945d0426ecdea02d9ed",
+        "responseBodyBytes": 1218
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-0",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-0",
+              "revision": 1,
+              "sha256": "22075c64fd6400adfb5f916d8a499ada9e3fb666200784c2b4212fd0ffa09e6f",
+              "size": 301
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "9213322d9394504cbf0e16c010d16678b0307df02ef80419b28e3ec0923fe945",
+              "size": 28
+            }
+          ],
+          "operation": "0080e1bf8ee534976c20c6329edc8587",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 3,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "0d35abb230e6163dba2383c9684013d14d001e7388f1f945d0426ecdea02d9ed",
+        "signature": "DEuLFc9x9OQo1gRhjj4DqtUfwMxGYKwHf1ZZiSRdsjKVBt2GYIKeuhEZ5K0gIYHgD3ZezBbWG5v1E2f5J5XRCg=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "22075c64fd6400adfb5f916d8a499ada9e3fb666200784c2b4212fd0ffa09e6f",
+        "id": "matrix-0",
+        "operationId": "0080e1bf8ee534976c20c6329edc8587",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558271533967,
+        28558281660960
+      ],
+      "itemCipherBytes": 301,
+      "selectedNs": 28558261179944,
+      "preuploadStartNs": 28558261581800,
+      "commitRequestNs": 28558270801566,
+      "commitBoundaryNs": [
+        28558271533967,
+        28558281660960
+      ],
+      "commitReturnedNs": 28558290329211,
+      "destinationPublishStartNs": 28558314725494,
+      "destinationPublishAckNs": 28558323828232,
+      "independentReadVerifiedNs": 28558326679806,
+      "destinationReadyBoundsNs": [
+        28558314725494,
+        28558326679806
+      ],
+      "selectionToReadVerifiedNs": 65499862,
+      "sourceAttachmentUploadBodyBytes": 28,
+      "sourceCommitBodyBytes": 768,
+      "sourceReplayBodyBytes": 768,
+      "destinationObjectUploadBodyBytes": 389,
+      "destinationManifestBodyBytes": 637,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-0",
+      "version": 2,
+      "operation": "9358ed5139d8901bec9014207a4965ac",
+      "seq": 4,
+      "nominalPlainBytes": 0,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "size": 28,
+            "sha256": "5824d8901f30f9d8a8f0784d309825e3bfa4c43f10be6b246a39340059473cc1"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 0,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "5824d8901f30f9d8a8f0784d309825e3bfa4c43f10be6b246a39340059473cc1",
+              "size": 28
+            },
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "manifestSha256": "cc75af8b7a87c3ecbeb19ff5006f315e503212b70dba0597615a69beed93d6a6",
+        "responseBodyBytes": 1280
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-0",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-0",
+              "revision": 2,
+              "sha256": "7cbe2dced75854de84fa23ef30af9598a9283d8d10a32d87539b25b1264f8e46",
+              "size": 301
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "5824d8901f30f9d8a8f0784d309825e3bfa4c43f10be6b246a39340059473cc1",
+              "size": 28
+            }
+          ],
+          "operation": "9358ed5139d8901bec9014207a4965ac",
+          "previous": "0d35abb230e6163dba2383c9684013d14d001e7388f1f945d0426ecdea02d9ed",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 4,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "cc75af8b7a87c3ecbeb19ff5006f315e503212b70dba0597615a69beed93d6a6",
+        "signature": "dk2kyJm3KqRNXU5lTtL6Z7g8ZovEcVTBYnBIGzWyVyA4DZBueXmpVyvie0/TKaVD4ItL9fsbAXl3rMXatuZNDA=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "7cbe2dced75854de84fa23ef30af9598a9283d8d10a32d87539b25b1264f8e46",
+        "id": "matrix-0",
+        "operationId": "9358ed5139d8901bec9014207a4965ac",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558337464670,
+        28558346526943
+      ],
+      "itemCipherBytes": 301,
+      "selectedNs": 28558326737835,
+      "preuploadStartNs": 28558326991483,
+      "commitRequestNs": 28558336642650,
+      "commitBoundaryNs": [
+        28558337464670,
+        28558346526943
+      ],
+      "commitReturnedNs": 28558360956500,
+      "destinationPublishStartNs": 28558398279407,
+      "destinationPublishAckNs": 28558407813283,
+      "independentReadVerifiedNs": 28558410437123,
+      "destinationReadyBoundsNs": [
+        28558398279407,
+        28558410437123
+      ],
+      "selectionToReadVerifiedNs": 83699288,
+      "sourceAttachmentUploadBodyBytes": 28,
+      "sourceCommitBodyBytes": 765,
+      "sourceReplayBodyBytes": 765,
+      "destinationObjectUploadBodyBytes": 389,
+      "destinationManifestBodyBytes": 699,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-1",
+      "version": 1,
+      "operation": "1b16d95a7771b9137588aadfca4bf083",
+      "seq": 5,
+      "nominalPlainBytes": 1048576,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 1048576,
+          "sha256": "d7ed6e2dc3d5ab5d9c5ecefec9bb90f1b1257a0f96fb4e2ee6aab7fd46a52799",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "size": 1048604,
+            "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 1048576,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4",
+              "size": 1048604
+            },
+            "sha256": "d7ed6e2dc3d5ab5d9c5ecefec9bb90f1b1257a0f96fb4e2ee6aab7fd46a52799"
+          }
+        ],
+        "manifestSha256": "ba00540b3b95875f5b79fb97fd4656d5639efb0c6e4afe1952d3d62e024dfdd1",
+        "responseBodyBytes": 1049810
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-1",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-1",
+              "revision": 1,
+              "sha256": "d692e9a529befe08186ff56b9955c83f8a7a570ee96dcb4b5aadb7ffcc7178c0",
+              "size": 312
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4",
+              "size": 1048604
+            }
+          ],
+          "operation": "1b16d95a7771b9137588aadfca4bf083",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 5,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "ba00540b3b95875f5b79fb97fd4656d5639efb0c6e4afe1952d3d62e024dfdd1",
+        "signature": "YAxBHht/9vfiw78EghfIvFmYCWKGN8as+1k2bVxMRnFqP709LapQoy1LN0QnIVX1tJzGjkPRNbeP2tBii6VKBg=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "d692e9a529befe08186ff56b9955c83f8a7a570ee96dcb4b5aadb7ffcc7178c0",
+        "id": "matrix-1",
+        "operationId": "1b16d95a7771b9137588aadfca4bf083",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558426735284,
+        28558435083121
+      ],
+      "itemCipherBytes": 312,
+      "selectedNs": 28558410492993,
+      "preuploadStartNs": 28558414261850,
+      "commitRequestNs": 28558425990381,
+      "commitBoundaryNs": [
+        28558426735284,
+        28558435083121
+      ],
+      "commitReturnedNs": 28558443725958,
+      "destinationPublishStartNs": 28558484472929,
+      "destinationPublishAckNs": 28558496842364,
+      "independentReadVerifiedNs": 28558500956318,
+      "destinationReadyBoundsNs": [
+        28558484472929,
+        28558500956318
+      ],
+      "selectionToReadVerifiedNs": 90463325,
+      "sourceAttachmentUploadBodyBytes": 1048604,
+      "sourceCommitBodyBytes": 785,
+      "sourceReplayBodyBytes": 785,
+      "destinationObjectUploadBodyBytes": 1048976,
+      "destinationManifestBodyBytes": 642,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-1",
+      "version": 2,
+      "operation": "e6cf2ee23a7ff9b68284385254aa8705",
+      "seq": 6,
+      "nominalPlainBytes": 1048576,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 1048576,
+          "sha256": "205ece630029395180a9da4d9d3f4d32d517f3c697be905d3f22604aba6e6eaf",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "size": 1048604,
+            "sha256": "49df8577ad6d02562dc1495e76ef49e46f6e4d517c4497088206f69bf831f847"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 1048576,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "49df8577ad6d02562dc1495e76ef49e46f6e4d517c4497088206f69bf831f847",
+              "size": 1048604
+            },
+            "sha256": "205ece630029395180a9da4d9d3f4d32d517f3c697be905d3f22604aba6e6eaf"
+          }
+        ],
+        "manifestSha256": "a762e4e35484261c62fb345d662a262ca9cac5dc95d34b8b4e8dfdfcf3d37392",
+        "responseBodyBytes": 1049872
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-1",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-1",
+              "revision": 2,
+              "sha256": "c6f4bf788db847412bc558b9f5df76ad3d9f06e647586242bbd8a0d5d5d1ac28",
+              "size": 312
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "49df8577ad6d02562dc1495e76ef49e46f6e4d517c4497088206f69bf831f847",
+              "size": 1048604
+            }
+          ],
+          "operation": "e6cf2ee23a7ff9b68284385254aa8705",
+          "previous": "ba00540b3b95875f5b79fb97fd4656d5639efb0c6e4afe1952d3d62e024dfdd1",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 6,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "a762e4e35484261c62fb345d662a262ca9cac5dc95d34b8b4e8dfdfcf3d37392",
+        "signature": "oxPXGu6WDLMm2W2sudKXfVEMmSwMG9A+fMPYIfBzZlDcP0kiknBJsH0zdeMwkeEBrOOOImRTT5A94b7qHBVxBw=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "c6f4bf788db847412bc558b9f5df76ad3d9f06e647586242bbd8a0d5d5d1ac28",
+        "id": "matrix-1",
+        "operationId": "e6cf2ee23a7ff9b68284385254aa8705",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558517131600,
+        28558525659158
+      ],
+      "itemCipherBytes": 312,
+      "selectedNs": 28558501014636,
+      "preuploadStartNs": 28558505237235,
+      "commitRequestNs": 28558516329014,
+      "commitBoundaryNs": [
+        28558517131600,
+        28558525659158
+      ],
+      "commitReturnedNs": 28558534472266,
+      "destinationPublishStartNs": 28558567977468,
+      "destinationPublishAckNs": 28558580211198,
+      "independentReadVerifiedNs": 28558584343449,
+      "destinationReadyBoundsNs": [
+        28558567977468,
+        28558584343449
+      ],
+      "selectionToReadVerifiedNs": 83328813,
+      "sourceAttachmentUploadBodyBytes": 1048604,
+      "sourceCommitBodyBytes": 782,
+      "sourceReplayBodyBytes": 782,
+      "destinationObjectUploadBodyBytes": 2884040,
+      "destinationManifestBodyBytes": 704,
+      "failureSamples": [
+        "destination-last-chunk",
+        "wrong-digest"
+      ]
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-10",
+      "version": 1,
+      "operation": "cd278e5afd8551da1b02a415e6c1c538",
+      "seq": 7,
+      "nominalPlainBytes": 10485760,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 10485760,
+          "sha256": "5da881aeadb4879f1fa7dc7b959833850b36037e04b3dcefefa6bcf1c473d0f8",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "size": 10485788,
+            "sha256": "5243cb5ca757a4a8191db90a11c013fd21115e42834a9f8a746fccb981bdbce4"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 10485760,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "5243cb5ca757a4a8191db90a11c013fd21115e42834a9f8a746fccb981bdbce4",
+              "size": 10485788
+            },
+            "sha256": "5da881aeadb4879f1fa7dc7b959833850b36037e04b3dcefefa6bcf1c473d0f8"
+          }
+        ],
+        "manifestSha256": "9059d4fbe49de2a62d617dcd17143897f14e0938ddfaca1a1afd3b94e9523cbf",
+        "responseBodyBytes": 10486999
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-10",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-10",
+              "revision": 1,
+              "sha256": "c7a0da39a3493cd7a8a30bf86759cbf55750faec01cb3d75bcac2652dc4298a9",
+              "size": 314
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "5243cb5ca757a4a8191db90a11c013fd21115e42834a9f8a746fccb981bdbce4",
+              "size": 10485788
+            }
+          ],
+          "operation": "cd278e5afd8551da1b02a415e6c1c538",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 7,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "9059d4fbe49de2a62d617dcd17143897f14e0938ddfaca1a1afd3b94e9523cbf",
+        "signature": "wv2csyuYWu5w92QxFfQcFwfldEEfa3P0B9v5P4QRk7Ghpn7V8gryZftDe5j9PGLmS48HwqODjO4MDjjfq/WLCw=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "c7a0da39a3493cd7a8a30bf86759cbf55750faec01cb3d75bcac2652dc4298a9",
+        "id": "matrix-10",
+        "operationId": "cd278e5afd8551da1b02a415e6c1c538",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558649512470,
+        28558657968859
+      ],
+      "itemCipherBytes": 314,
+      "selectedNs": 28558584454626,
+      "preuploadStartNs": 28558619268127,
+      "commitRequestNs": 28558648729935,
+      "commitBoundaryNs": [
+        28558649512470,
+        28558657968859
+      ],
+      "commitReturnedNs": 28558666846108,
+      "destinationPublishStartNs": 28558707197330,
+      "destinationPublishAckNs": 28558722157093,
+      "independentReadVerifiedNs": 28558738252843,
+      "destinationReadyBoundsNs": [
+        28558707197330,
+        28558738252843
+      ],
+      "selectionToReadVerifiedNs": 153798217,
+      "sourceAttachmentUploadBodyBytes": 15728682,
+      "sourceCommitBodyBytes": 791,
+      "sourceReplayBodyBytes": 791,
+      "destinationObjectUploadBodyBytes": 10486162,
+      "destinationManifestBodyBytes": 645,
+      "failureSamples": [
+        "source-interruption"
+      ]
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-10",
+      "version": 2,
+      "operation": "48701fda24acfee742def4b52e72008d",
+      "seq": 8,
+      "nominalPlainBytes": 10485760,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 10485760,
+          "sha256": "fed81206daa903e8e16433f3fe581d680c3806a9ac6bca7d0894dd75ed0f1604",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "size": 10485788,
+            "sha256": "d3f8dfe9d46a19bada06904b297ce43a74de5569cef49ef2cb4c6ab3a2521396"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 10485760,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "d3f8dfe9d46a19bada06904b297ce43a74de5569cef49ef2cb4c6ab3a2521396",
+              "size": 10485788
+            },
+            "sha256": "fed81206daa903e8e16433f3fe581d680c3806a9ac6bca7d0894dd75ed0f1604"
+          }
+        ],
+        "manifestSha256": "6b4eb6e91765c4b9922d928453cc296f301f1f3554d8ed3ae13b6c9841b0fc0f",
+        "responseBodyBytes": 10487061
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-10",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-10",
+              "revision": 2,
+              "sha256": "f49a9a6ac7ede638add2227235977f673f278fc7961c3777b860669b45a52652",
+              "size": 314
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "d3f8dfe9d46a19bada06904b297ce43a74de5569cef49ef2cb4c6ab3a2521396",
+              "size": 10485788
+            }
+          ],
+          "operation": "48701fda24acfee742def4b52e72008d",
+          "previous": "9059d4fbe49de2a62d617dcd17143897f14e0938ddfaca1a1afd3b94e9523cbf",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 8,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "6b4eb6e91765c4b9922d928453cc296f301f1f3554d8ed3ae13b6c9841b0fc0f",
+        "signature": "QU6PqSrJH5l1yAYl+z1uP7CYWjy+GutjovQ/RjWXUKBRjGyPqxGsGM5jqDHmA44HVJeERInuBNLVaAoV3tiSAg=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "f49a9a6ac7ede638add2227235977f673f278fc7961c3777b860669b45a52652",
+        "id": "matrix-10",
+        "operationId": "48701fda24acfee742def4b52e72008d",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28558790247313,
+        28558798756301
+      ],
+      "itemCipherBytes": 314,
+      "selectedNs": 28558738309679,
+      "preuploadStartNs": 28558767994548,
+      "commitRequestNs": 28558789488591,
+      "commitBoundaryNs": [
+        28558790247313,
+        28558798756301
+      ],
+      "commitReturnedNs": 28558807540785,
+      "destinationPublishStartNs": 28558860320946,
+      "destinationPublishAckNs": 28558879001554,
+      "independentReadVerifiedNs": 28558896464936,
+      "destinationReadyBoundsNs": [
+        28558860320946,
+        28558896464936
+      ],
+      "selectionToReadVerifiedNs": 158155257,
+      "sourceAttachmentUploadBodyBytes": 10485788,
+      "sourceCommitBodyBytes": 788,
+      "sourceReplayBodyBytes": 788,
+      "destinationObjectUploadBodyBytes": 10486162,
+      "destinationManifestBodyBytes": 707,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-25",
+      "version": 1,
+      "operation": "62cb98337472472b3f40a6f333953fb9",
+      "seq": 9,
+      "nominalPlainBytes": 26214400,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 26214400,
+          "sha256": "b87327067824d093a0399d440fede90f6569233b18954a995412b529c7dfe252",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "size": 26214428,
+            "sha256": "c44099f6dfd2510377da8ace9bedfe88e590db76d417f00b9e86975311a2275a"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 26214400,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "c44099f6dfd2510377da8ace9bedfe88e590db76d417f00b9e86975311a2275a",
+              "size": 26214428
+            },
+            "sha256": "b87327067824d093a0399d440fede90f6569233b18954a995412b529c7dfe252"
+          }
+        ],
+        "manifestSha256": "cd9b086d519928591419973bdffafcc560b537f0505ac97cc438da15d67f274c",
+        "responseBodyBytes": 26215639
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-25",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-25",
+              "revision": 1,
+              "sha256": "9728137208ba6dec205a2de23968d9f30dc0589d3737e8f016456391ddc88749",
+              "size": 314
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "c44099f6dfd2510377da8ace9bedfe88e590db76d417f00b9e86975311a2275a",
+              "size": 26214428
+            }
+          ],
+          "operation": "62cb98337472472b3f40a6f333953fb9",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 9,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "cd9b086d519928591419973bdffafcc560b537f0505ac97cc438da15d67f274c",
+        "signature": "5jtXYejyNGaDVmqlMcxqJxW2X9+n8mj2uj16Tgi2Ze3dSjlykyT8BkLdt5NA1MdKTjOH620hpLnfaxloheOsCA=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "9728137208ba6dec205a2de23968d9f30dc0589d3737e8f016456391ddc88749",
+        "id": "matrix-25",
+        "operationId": "62cb98337472472b3f40a6f333953fb9",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28559021311510,
+        28559029654326
+      ],
+      "itemCipherBytes": 314,
+      "selectedNs": 28558896526033,
+      "preuploadStartNs": 28558977798560,
+      "commitRequestNs": 28559020489794,
+      "commitBoundaryNs": [
+        28559021311510,
+        28559029654326
+      ],
+      "commitReturnedNs": 28559038347052,
+      "destinationPublishStartNs": 28559106404528,
+      "destinationPublishAckNs": 28559130716058,
+      "independentReadVerifiedNs": 28559174446062,
+      "destinationReadyBoundsNs": [
+        28559106404528,
+        28559174446062
+      ],
+      "selectionToReadVerifiedNs": 277920029,
+      "sourceAttachmentUploadBodyBytes": 26214428,
+      "sourceCommitBodyBytes": 791,
+      "sourceReplayBodyBytes": 791,
+      "destinationObjectUploadBodyBytes": 26214802,
+      "destinationManifestBodyBytes": 645,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-25",
+      "version": 2,
+      "operation": "4224b73c64708334bcd28e6613b210ca",
+      "seq": 10,
+      "nominalPlainBytes": 26214400,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 26214400,
+          "sha256": "2f3f0acf0023fce8af2fe82be18d3eedeb61a8dfc97a1ec963aa1c38eece4c8a",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "size": 26214428,
+            "sha256": "1b6244572a0544e56136f392906a5a50592250af74d894b0165257c017c9407d"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 26214400,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "1b6244572a0544e56136f392906a5a50592250af74d894b0165257c017c9407d",
+              "size": 26214428
+            },
+            "sha256": "2f3f0acf0023fce8af2fe82be18d3eedeb61a8dfc97a1ec963aa1c38eece4c8a"
+          }
+        ],
+        "manifestSha256": "d15a3ceddc4f9f3a6688cdcc4335dbe74e75d1782bfff1f13193449ec2edb36a",
+        "responseBodyBytes": 26215702
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-25",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-25",
+              "revision": 2,
+              "sha256": "afc66ae8782fe58324b9da1a8eb2563a6c42fcc312b3a15d3ca6eb2ce71b9100",
+              "size": 314
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "1b6244572a0544e56136f392906a5a50592250af74d894b0165257c017c9407d",
+              "size": 26214428
+            }
+          ],
+          "operation": "4224b73c64708334bcd28e6613b210ca",
+          "previous": "cd9b086d519928591419973bdffafcc560b537f0505ac97cc438da15d67f274c",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 10,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "d15a3ceddc4f9f3a6688cdcc4335dbe74e75d1782bfff1f13193449ec2edb36a",
+        "signature": "aF33w3PBVAyZnWdRsvzYK8L40mv2oz/F3GValxkBUgQeNR0vrQU6qLVo5psuLS0dJRS44/HFpFW5ipxPj7jIBg=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "afc66ae8782fe58324b9da1a8eb2563a6c42fcc312b3a15d3ca6eb2ce71b9100",
+        "id": "matrix-25",
+        "operationId": "4224b73c64708334bcd28e6613b210ca",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28559308355587,
+        28559318969243
+      ],
+      "itemCipherBytes": 314,
+      "selectedNs": 28559174505870,
+      "preuploadStartNs": 28559260212863,
+      "commitRequestNs": 28559307338341,
+      "commitBoundaryNs": [
+        28559308355587,
+        28559318969243
+      ],
+      "commitReturnedNs": 28559327518779,
+      "destinationPublishStartNs": 28559386557137,
+      "destinationPublishAckNs": 28559409941916,
+      "independentReadVerifiedNs": 28559453082072,
+      "destinationReadyBoundsNs": [
+        28559386557137,
+        28559453082072
+      ],
+      "selectionToReadVerifiedNs": 278576202,
+      "sourceAttachmentUploadBodyBytes": 26214428,
+      "sourceCommitBodyBytes": 788,
+      "sourceReplayBodyBytes": 788,
+      "destinationObjectUploadBodyBytes": 26214802,
+      "destinationManifestBodyBytes": 708,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-100",
+      "version": 1,
+      "operation": "51250a633d9db978fbf7739eb658ab7f",
+      "seq": 11,
+      "nominalPlainBytes": 104857600,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 104857600,
+          "sha256": "b12cd10c193e1c90766ee78b1844e2999c236bb9d6ca7d568efbfea7ee28795f",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "size": 104857628,
+            "sha256": "81a86f03a742d8fe4134064c3caface40eda8810679e38ee7a221f5f74019a73"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 104857600,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "81a86f03a742d8fe4134064c3caface40eda8810679e38ee7a221f5f74019a73",
+              "size": 104857628
+            },
+            "sha256": "b12cd10c193e1c90766ee78b1844e2999c236bb9d6ca7d568efbfea7ee28795f"
+          }
+        ],
+        "manifestSha256": "9d2d52697ee6f2b78bb06fc7c18ef65e78c19739e7010d72e393ce1f1ad9c7b7",
+        "responseBodyBytes": 104858845
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-100",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-100",
+              "revision": 1,
+              "sha256": "4a9bfd0f5371fb0139f0cd32ad08f3fe3ebccc78082bd00479f2f19bdc652aad",
+              "size": 316
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "81a86f03a742d8fe4134064c3caface40eda8810679e38ee7a221f5f74019a73",
+              "size": 104857628
+            }
+          ],
+          "operation": "51250a633d9db978fbf7739eb658ab7f",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 11,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 1
+        },
+        "sha256": "9d2d52697ee6f2b78bb06fc7c18ef65e78c19739e7010d72e393ce1f1ad9c7b7",
+        "signature": "wTTTblBT5faqdSujEQ46b+hILKvIdSZzKdRWM9+JmAzZ8hkpfPVCOVY55Zif+N3fyIVTi8Lbca/SFRC066zqBA=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "4a9bfd0f5371fb0139f0cd32ad08f3fe3ebccc78082bd00479f2f19bdc652aad",
+        "id": "matrix-100",
+        "operationId": "51250a633d9db978fbf7739eb658ab7f",
+        "version": 1
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 1,
+        "item_backup_events": 1,
+        "attachment_version_materials": 1
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28559953364246,
+        28559962392361
+      ],
+      "itemCipherBytes": 316,
+      "selectedNs": 28559453140363,
+      "preuploadStartNs": 28559819840026,
+      "commitRequestNs": 28559952482830,
+      "commitBoundaryNs": [
+        28559953364246,
+        28559962392361
+      ],
+      "commitReturnedNs": 28559971359202,
+      "destinationPublishStartNs": 28560167018446,
+      "destinationPublishAckNs": 28560235005443,
+      "independentReadVerifiedNs": 28560390455252,
+      "destinationReadyBoundsNs": [
+        28560167018446,
+        28560390455252
+      ],
+      "selectionToReadVerifiedNs": 937314889,
+      "sourceAttachmentUploadBodyBytes": 104857628,
+      "sourceCommitBodyBytes": 797,
+      "sourceReplayBodyBytes": 797,
+      "destinationObjectUploadBodyBytes": 104858004,
+      "destinationManifestBodyBytes": 649,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-100",
+      "version": 2,
+      "operation": "2998f5d17304b7493fc43d95932d9eaf",
+      "seq": 12,
+      "nominalPlainBytes": 104857600,
+      "expectedBeforeSave": [
+        {
+          "filename": "same-name.bin",
+          "bytes": 104857600,
+          "sha256": "75c022565d030428a2dedb25ad5b37f037d68229f2e234317f52459a3b054f61",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "size": 104857628,
+            "sha256": "4dd93eea8bdc92be70694939cef8ec3887ac90a2e9fbaee7753aac4ab95a8fa3"
+          }
+        }
+      ],
+      "readBack": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 104857600,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "4dd93eea8bdc92be70694939cef8ec3887ac90a2e9fbaee7753aac4ab95a8fa3",
+              "size": 104857628
+            },
+            "sha256": "75c022565d030428a2dedb25ad5b37f037d68229f2e234317f52459a3b054f61"
+          }
+        ],
+        "manifestSha256": "21aa7eccc52df97ff31d2adc8c5a0aa494d79aca0aa4a07565c7ab464c76d329",
+        "responseBodyBytes": 104858907
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-100",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-100",
+              "revision": 2,
+              "sha256": "051de0b1e50a2aae59edbeb9847464a94e2df09ec182c428bfd4d4697878740b",
+              "size": 316
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "4dd93eea8bdc92be70694939cef8ec3887ac90a2e9fbaee7753aac4ab95a8fa3",
+              "size": 104857628
+            }
+          ],
+          "operation": "2998f5d17304b7493fc43d95932d9eaf",
+          "previous": "9d2d52697ee6f2b78bb06fc7c18ef65e78c19739e7010d72e393ce1f1ad9c7b7",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 12,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 2
+        },
+        "sha256": "21aa7eccc52df97ff31d2adc8c5a0aa494d79aca0aa4a07565c7ab464c76d329",
+        "signature": "2IkCcbKTboEva1ts4wLYxqbOQ1oVYyWcDuhrsmZ2Xsfwp9g82/BxK6H0dVbnKoi8lhkKIC6CHQ1wKdzge3GuDw=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "051de0b1e50a2aae59edbeb9847464a94e2df09ec182c428bfd4d4697878740b",
+        "id": "matrix-100",
+        "operationId": "2998f5d17304b7493fc43d95932d9eaf",
+        "version": 2
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 2,
+        "item_backup_events": 2,
+        "attachment_version_materials": 2
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28560861527411,
+        28560869993338
+      ],
+      "itemCipherBytes": 316,
+      "selectedNs": 28560390533599,
+      "preuploadStartNs": 28560737089068,
+      "commitRequestNs": 28560860672026,
+      "commitBoundaryNs": [
+        28560861527411,
+        28560869993338
+      ],
+      "commitReturnedNs": 28560878850298,
+      "destinationPublishStartNs": 28561037203902,
+      "destinationPublishAckNs": 28561115934837,
+      "independentReadVerifiedNs": 28561283085525,
+      "destinationReadyBoundsNs": [
+        28561037203902,
+        28561283085525
+      ],
+      "selectionToReadVerifiedNs": 892551926,
+      "sourceAttachmentUploadBodyBytes": 104857628,
+      "sourceCommitBodyBytes": 794,
+      "sourceReplayBodyBytes": 794,
+      "destinationObjectUploadBodyBytes": 104858004,
+      "destinationManifestBodyBytes": 711,
+      "failureSamples": []
+    },
+    {
+      "source": "754bbc4813340ca62e88b81558f5934c",
+      "vault": "vault-d7515fd435d5650f",
+      "item": "matrix-1",
+      "version": 3,
+      "operation": "439c3a5602587ac08397ff207d2cb209",
+      "seq": 13,
+      "nominalPlainBytes": null,
+      "expectedBeforeSave": [],
+      "readBack": {
+        "complete": true,
+        "files": [],
+        "manifestSha256": "bbcc694b8c9857c6e968be237e2f8a0ad6ab7a078054f93841538ee6c9e40926",
+        "responseBodyBytes": 862
+      },
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-1",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-1",
+              "revision": 3,
+              "sha256": "bc4331c34a52a9f123e781c3ce9d6a810582769fcfa9e987bbbe36e4b612a52c",
+              "size": 46
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            }
+          ],
+          "operation": "439c3a5602587ac08397ff207d2cb209",
+          "previous": "a762e4e35484261c62fb345d662a262ca9cac5dc95d34b8b4e8dfdfcf3d37392",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 13,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 3
+        },
+        "sha256": "bbcc694b8c9857c6e968be237e2f8a0ad6ab7a078054f93841538ee6c9e40926",
+        "signature": "5Pq9V8rUjyPlYY+z4zxbnscp5Xi/k27MCms42ZjECnvZg5dcUgpOLtnYE6xrxWLjFWoMNbrmXB/a6LGSzLRPAw=="
+      },
+      "sourceReceipt": {
+        "ciphertextSha256": "bc4331c34a52a9f123e781c3ce9d6a810582769fcfa9e987bbbe36e4b612a52c",
+        "id": "matrix-1",
+        "operationId": "439c3a5602587ac08397ff207d2cb209",
+        "version": 3
+      },
+      "sourceRowsAfterReplay": {
+        "item_versions": 3,
+        "item_backup_events": 3,
+        "attachment_version_materials": 3
+      },
+      "replayReturnedOriginal": true,
+      "replayCommitBoundaryNs": [
+        28561284058795,
+        28561293175270
+      ],
+      "itemCipherBytes": 46,
+      "selectedNs": 28561283147762,
+      "preuploadStartNs": 28561283214661,
+      "commitRequestNs": 28561283215164,
+      "commitBoundaryNs": [
+        28561284058795,
+        28561293175270
+      ],
+      "commitReturnedNs": 28561301790638,
+      "destinationPublishStartNs": 28561317277378,
+      "destinationPublishAckNs": 28561326816584,
+      "independentReadVerifiedNs": 28561329139905,
+      "destinationReadyBoundsNs": [
+        28561317277378,
+        28561329139905
+      ],
+      "selectionToReadVerifiedNs": 45992143,
+      "sourceAttachmentUploadBodyBytes": 0,
+      "sourceCommitBodyBytes": 291,
+      "sourceReplayBodyBytes": 291,
+      "destinationObjectUploadBodyBytes": 106,
+      "destinationManifestBodyBytes": 564,
+      "failureSamples": []
+    }
+  ],
+  "incompleteSamples": [
+    {
+      "scenario": "destination-last-chunk",
+      "item": "matrix-1",
+      "version": 2,
+      "operation": "e6cf2ee23a7ff9b68284385254aa8705",
+      "selectedNs": 28558501014636,
+      "preuploadStartNs": 28558505237235,
+      "commitBoundaryNs": [
+        28558517131600,
+        28558525659158
+      ],
+      "destinationReadyNs": null,
+      "observedNs": 28558553774700,
+      "status": "incomplete",
+      "body": {
+        "status": 400,
+        "sentBodyBytes": 786460,
+        "reply": {
+          "error": "incomplete-object"
+        }
+      },
+      "publishStatus": 409,
+      "rejectedManifestBodyBytes": 704,
+      "reader": {
+        "complete": false,
+        "error": "unpublished-version",
+        "files": []
+      }
+    },
+    {
+      "scenario": "wrong-digest",
+      "item": "matrix-1",
+      "version": 2,
+      "operation": "e6cf2ee23a7ff9b68284385254aa8705",
+      "selectedNs": 28558501014636,
+      "preuploadStartNs": 28558505237235,
+      "commitBoundaryNs": [
+        28558517131600,
+        28558525659158
+      ],
+      "destinationReadyNs": null,
+      "observedNs": 28558557299371,
+      "status": "incomplete",
+      "body": {
+        "status": 422,
+        "sentBodyBytes": 1048604,
+        "reply": {
+          "error": "object-digest"
+        }
+      },
+      "reader": {
+        "complete": false,
+        "error": "unpublished-version",
+        "files": []
+      }
+    },
+    {
+      "scenario": "source-interruption",
+      "item": "matrix-10",
+      "version": 1,
+      "operation": "cd278e5afd8551da1b02a415e6c1c538",
+      "selectedNs": 28558584454626,
+      "preuploadStartNs": 28558619268127,
+      "observedNs": 28558625779684,
+      "status": "incomplete",
+      "commitBoundaryNs": null,
+      "destinationReadyNs": null,
+      "body": {
+        "status": 400,
+        "sentBodyBytes": 5242894,
+        "reply": {
+          "error": "incomplete-upload",
+          "received": 5242894
+        }
+      },
+      "commitAttemptHttp": 409,
+      "commitAttemptBodyBytes": 791,
+      "sourceRowsBefore": {
+        "item_versions": 0,
+        "item_backup_events": 0,
+        "attachment_version_materials": 0
+      },
+      "sourceRowsAfter": {
+        "item_versions": 0,
+        "item_backup_events": 0,
+        "attachment_version_materials": 0
+      }
+    },
+    {
+      "scenario": "wrong-reference",
+      "status": "incomplete",
+      "seq": 14,
+      "item": "matrix-1",
+      "version": 4,
+      "operation": "55662dad01e3e5a2f200395f26b7e5d3",
+      "selectedNs": 28561338941136,
+      "preuploadStartNs": 28561340109128,
+      "commitBoundaryNs": [
+        28561350784460,
+        28561363102307
+      ],
+      "destinationReadyNs": null,
+      "observedNs": 28561411380686,
+      "signedReceipt": {
+        "manifest": {
+          "item": "matrix-1",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "matrix-1",
+              "revision": 4,
+              "sha256": "55f065979dba0706a5493a226e3fd43d9d049928773a700f419d76e0a1a557ec",
+              "size": 310
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "bbc76d11d3aaea7d8dd4fdaa466c22d048a7952828558041aa301fde9bdfdf51",
+              "size": 60
+            },
+            {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 4,
+              "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4",
+              "size": 1048604
+            }
+          ],
+          "operation": "55662dad01e3e5a2f200395f26b7e5d3",
+          "previous": "bbcc694b8c9857c6e968be237e2f8a0ad6ab7a078054f93841538ee6c9e40926",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 14,
+          "source": "754bbc4813340ca62e88b81558f5934c",
+          "vault": "vault-d7515fd435d5650f",
+          "version": 4
+        },
+        "sha256": "10121d284d5f49540b2a122f985963dc414aa94206a78a457cbc93d9014388d8",
+        "signature": "n/F3g0jlWq0SZfi2pLPl6PP+lsvARx+8atQrO7IPtPMbqgE53mSz9WvmJvTq8mFq2GEHhZNqDtOa9JhxsC2RAQ=="
+      },
+      "correctRef": {
+        "kind": "attachment",
+        "name": "file",
+        "revision": 4,
+        "size": 262172,
+        "sha256": "1443be6fa0b3ae0e190e0d46701a2a56a323c9c4d0398c40a84bfa4f723fb08e"
+      },
+      "substitutedRef": {
+        "kind": "attachment",
+        "name": "file",
+        "revision": 4,
+        "size": 1048604,
+        "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4"
+      },
+      "actualPriorRevision": 1,
+      "sourceItem": "matrix-1",
+      "reader": {
+        "complete": false,
+        "error": "item-attachment-binding",
+        "files": []
+      },
+      "sourceAttachmentBodyBytes": 262172,
+      "destinationObjectsBodyBytes": 262542
+    }
+  ],
+  "fixedVersionRereads": [
+    {
+      "seq": 5,
+      "version": 1,
+      "verified": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 1048576,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 1,
+              "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4",
+              "size": 1048604
+            },
+            "sha256": "d7ed6e2dc3d5ab5d9c5ecefec9bb90f1b1257a0f96fb4e2ee6aab7fd46a52799"
+          }
+        ],
+        "manifestSha256": "ba00540b3b95875f5b79fb97fd4656d5639efb0c6e4afe1952d3d62e024dfdd1",
+        "responseBodyBytes": 1049810
+      }
+    },
+    {
+      "seq": 6,
+      "version": 2,
+      "verified": {
+        "complete": true,
+        "files": [
+          {
+            "bytes": 1048576,
+            "filename": "same-name.bin",
+            "ref": {
+              "kind": "attachment",
+              "name": "file",
+              "revision": 2,
+              "sha256": "49df8577ad6d02562dc1495e76ef49e46f6e4d517c4497088206f69bf831f847",
+              "size": 1048604
+            },
+            "sha256": "205ece630029395180a9da4d9d3f4d32d517f3c697be905d3f22604aba6e6eaf"
+          }
+        ],
+        "manifestSha256": "a762e4e35484261c62fb345d662a262ca9cac5dc95d34b8b4e8dfdfcf3d37392",
+        "responseBodyBytes": 1049872
+      }
+    },
+    {
+      "seq": 13,
+      "version": 3,
+      "verified": {
+        "complete": true,
+        "files": [],
+        "manifestSha256": "bbcc694b8c9857c6e968be237e2f8a0ad6ab7a078054f93841538ee6c9e40926",
+        "responseBodyBytes": 862
+      }
+    }
+  ],
+  "itemBodyLimitProbe": {
+    "submittedCipherBytes": 262145,
+    "http": 400,
+    "result": {
+      "error": "invalid-ciphertext"
+    },
+    "rows": {
+      "item_versions": 0,
+      "item_backup_events": 0,
+      "attachment_version_materials": 0
+    }
+  },
+  "rancherVmBootId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+  "removedBeforeReread": [
+    "attachment-source",
+    "attachment-acceptance"
+  ],
+  "runningAtReread": [
+    "attachment-reader",
+    "attachment-verifier",
+    "destination"
+  ],
+  "isolatedRereads": [
+    {
+      "seq": 1,
+      "item": "matrix-none",
+      "version": 1,
+      "complete": true,
+      "files": [],
+      "manifestSha256": "be682aeae421162f6c33f05dc73dbc0daa814080d12ffaa25b296e2250a70026",
+      "responseBodyBytes": 805
+    },
+    {
+      "seq": 2,
+      "item": "matrix-none",
+      "version": 2,
+      "complete": true,
+      "files": [],
+      "manifestSha256": "8f76eccef9a8e5965504d540cf54ac5d37aa7f63144e3003be6466e31eaf497a",
+      "responseBodyBytes": 867
+    },
+    {
+      "seq": 3,
+      "item": "matrix-0",
+      "version": 1,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 0,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "sha256": "9213322d9394504cbf0e16c010d16678b0307df02ef80419b28e3ec0923fe945",
+            "size": 28
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "manifestSha256": "0d35abb230e6163dba2383c9684013d14d001e7388f1f945d0426ecdea02d9ed",
+      "responseBodyBytes": 1218
+    },
+    {
+      "seq": 4,
+      "item": "matrix-0",
+      "version": 2,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 0,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "sha256": "5824d8901f30f9d8a8f0784d309825e3bfa4c43f10be6b246a39340059473cc1",
+            "size": 28
+          },
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "manifestSha256": "cc75af8b7a87c3ecbeb19ff5006f315e503212b70dba0597615a69beed93d6a6",
+      "responseBodyBytes": 1280
+    },
+    {
+      "seq": 5,
+      "item": "matrix-1",
+      "version": 1,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 1048576,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "sha256": "09af5dcaa84f67ee26ad9552dd5ad8cfe27d4e640098f12bee531b44caad6af4",
+            "size": 1048604
+          },
+          "sha256": "d7ed6e2dc3d5ab5d9c5ecefec9bb90f1b1257a0f96fb4e2ee6aab7fd46a52799"
+        }
+      ],
+      "manifestSha256": "ba00540b3b95875f5b79fb97fd4656d5639efb0c6e4afe1952d3d62e024dfdd1",
+      "responseBodyBytes": 1049810
+    },
+    {
+      "seq": 6,
+      "item": "matrix-1",
+      "version": 2,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 1048576,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "sha256": "49df8577ad6d02562dc1495e76ef49e46f6e4d517c4497088206f69bf831f847",
+            "size": 1048604
+          },
+          "sha256": "205ece630029395180a9da4d9d3f4d32d517f3c697be905d3f22604aba6e6eaf"
+        }
+      ],
+      "manifestSha256": "a762e4e35484261c62fb345d662a262ca9cac5dc95d34b8b4e8dfdfcf3d37392",
+      "responseBodyBytes": 1049872
+    },
+    {
+      "seq": 7,
+      "item": "matrix-10",
+      "version": 1,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 10485760,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "sha256": "5243cb5ca757a4a8191db90a11c013fd21115e42834a9f8a746fccb981bdbce4",
+            "size": 10485788
+          },
+          "sha256": "5da881aeadb4879f1fa7dc7b959833850b36037e04b3dcefefa6bcf1c473d0f8"
+        }
+      ],
+      "manifestSha256": "9059d4fbe49de2a62d617dcd17143897f14e0938ddfaca1a1afd3b94e9523cbf",
+      "responseBodyBytes": 10486999
+    },
+    {
+      "seq": 8,
+      "item": "matrix-10",
+      "version": 2,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 10485760,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "sha256": "d3f8dfe9d46a19bada06904b297ce43a74de5569cef49ef2cb4c6ab3a2521396",
+            "size": 10485788
+          },
+          "sha256": "fed81206daa903e8e16433f3fe581d680c3806a9ac6bca7d0894dd75ed0f1604"
+        }
+      ],
+      "manifestSha256": "6b4eb6e91765c4b9922d928453cc296f301f1f3554d8ed3ae13b6c9841b0fc0f",
+      "responseBodyBytes": 10487061
+    },
+    {
+      "seq": 9,
+      "item": "matrix-25",
+      "version": 1,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 26214400,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "sha256": "c44099f6dfd2510377da8ace9bedfe88e590db76d417f00b9e86975311a2275a",
+            "size": 26214428
+          },
+          "sha256": "b87327067824d093a0399d440fede90f6569233b18954a995412b529c7dfe252"
+        }
+      ],
+      "manifestSha256": "cd9b086d519928591419973bdffafcc560b537f0505ac97cc438da15d67f274c",
+      "responseBodyBytes": 26215639
+    },
+    {
+      "seq": 10,
+      "item": "matrix-25",
+      "version": 2,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 26214400,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "sha256": "1b6244572a0544e56136f392906a5a50592250af74d894b0165257c017c9407d",
+            "size": 26214428
+          },
+          "sha256": "2f3f0acf0023fce8af2fe82be18d3eedeb61a8dfc97a1ec963aa1c38eece4c8a"
+        }
+      ],
+      "manifestSha256": "d15a3ceddc4f9f3a6688cdcc4335dbe74e75d1782bfff1f13193449ec2edb36a",
+      "responseBodyBytes": 26215702
+    },
+    {
+      "seq": 11,
+      "item": "matrix-100",
+      "version": 1,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 104857600,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 1,
+            "sha256": "81a86f03a742d8fe4134064c3caface40eda8810679e38ee7a221f5f74019a73",
+            "size": 104857628
+          },
+          "sha256": "b12cd10c193e1c90766ee78b1844e2999c236bb9d6ca7d568efbfea7ee28795f"
+        }
+      ],
+      "manifestSha256": "9d2d52697ee6f2b78bb06fc7c18ef65e78c19739e7010d72e393ce1f1ad9c7b7",
+      "responseBodyBytes": 104858845
+    },
+    {
+      "seq": 12,
+      "item": "matrix-100",
+      "version": 2,
+      "complete": true,
+      "files": [
+        {
+          "bytes": 104857600,
+          "filename": "same-name.bin",
+          "ref": {
+            "kind": "attachment",
+            "name": "file",
+            "revision": 2,
+            "sha256": "4dd93eea8bdc92be70694939cef8ec3887ac90a2e9fbaee7753aac4ab95a8fa3",
+            "size": 104857628
+          },
+          "sha256": "75c022565d030428a2dedb25ad5b37f037d68229f2e234317f52459a3b054f61"
+        }
+      ],
+      "manifestSha256": "21aa7eccc52df97ff31d2adc8c5a0aa494d79aca0aa4a07565c7ab464c76d329",
+      "responseBodyBytes": 104858907
+    },
+    {
+      "seq": 13,
+      "item": "matrix-1",
+      "version": 3,
+      "complete": true,
+      "files": [],
+      "manifestSha256": "bbcc694b8c9857c6e968be237e2f8a0ad6ab7a078054f93841538ee6c9e40926",
+      "responseBodyBytes": 862
+    }
+  ],
+  "projectVolumesAfterCleanup": [],
+  "finishedUtc": "2026-12-04T19:55:14.977063+00:00",
+  "verdict": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

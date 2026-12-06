@@ -1,0 +1,33 @@
+services:
+  worker:
+    command: [/usr/bin/python3, -Bu, /worker/acceptance/watch.py]
+    restart: "no"
+    volumes:
+      - control:/control
+  client:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?}
+    pull_policy: never
+    read_only: true
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    environment:
+      SOURCE_DB: /source/web.sqlite
+      VAULT_ID: ${VAULT_ID:?}
+      PYTHONPATH: /repo/core/server/items
+    entrypoint: [/usr/bin/python3, -B, /repo/core/infra/local/backup-worker/acceptance/source.py]
+    volumes:
+      - ../../../..:/repo:ro
+      - source-data:/source
+      - client-secret:/private
+  reader:
+    volumes:
+      - progress:/progress:ro
+      - ../backup-worker:/worker:ro
+      - control:/control
+    environment:
+      PYTHONPATH: /opt/backup
+      SOURCE_DB: /unused
+volumes:
+  client-secret: {}
+  control: {}

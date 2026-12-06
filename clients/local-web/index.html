@@ -35,9 +35,10 @@
             <label>帳號<input id="username" maxlength="1000" autocapitalize="none" spellcheck="false"></label>
             <label>項目密碼<span class="password-row"><input id="password" type="password" maxlength="1000" autocomplete="off" required><button id="reveal" type="button" class="link" aria-pressed="false">顯示</button></span></label>
           </div>
-          <div class="actions"><button id="save" class="primary" hidden>保存</button><button id="cancel" class="subtle" type="button" hidden>取消</button></div>
+          <div class="actions"><button id="save" class="primary" hidden>保存</button><button id="retry" class="subtle" type="button" hidden>確認上次儲存</button><button id="cancel" class="subtle" type="button" hidden>取消</button></div>
         </form>
         <p id="notice" class="status" role="status"></p>
+        <p id="backup" class="status" role="status"></p>
       </section>
     </div>
   </section>

@@ -1,0 +1,3781 @@
+{
+  "story": "SP04-07",
+  "startedUtc": "2026-12-04T19:56:41.702828+00:00",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "normalVolume": {
+    "project": "kgsp0407-24b2ef2ac7eb",
+    "topology": {
+      "worker": {
+        "container": "812e1a276958b640932292d75d21886213ca27de0cbe9a727e38decea0f82634",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {},
+        "mounts": [
+          {
+            "path": "/control",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_control"
+          },
+          {
+            "path": "/worker",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/source",
+            "rw": false,
+            "volume": "kgsp0407-24b2ef2ac7eb-source"
+          },
+          {
+            "path": "/progress",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_progress"
+          },
+          {
+            "path": "/role",
+            "rw": false,
+            "volume": "kgsp0407-24b2ef2ac7eb_writer"
+          }
+        ]
+      },
+      "reader": {
+        "container": "577329d599bc3c81e8cd5a702e3acfc669095f9e6dbc96fd308679a432bf9851",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {
+          "/tmp": ""
+        },
+        "mounts": [
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/role",
+            "rw": false,
+            "volume": "kgsp0407-24b2ef2ac7eb_reader"
+          },
+          {
+            "path": "/progress",
+            "rw": false,
+            "volume": "kgsp0407-24b2ef2ac7eb_progress"
+          },
+          {
+            "path": "/worker",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/control",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_control"
+          }
+        ]
+      },
+      "destination": {
+        "container": "51bae23a44fb649e2d3b054a18b8d4170967f86460613bcd2d14508ea7a2f226",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {
+          "/tmp": ""
+        },
+        "mounts": [
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/archive",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_archive"
+          },
+          {
+            "path": "/authority",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_authority"
+          },
+          {
+            "path": "/writer",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_writer"
+          },
+          {
+            "path": "/reader",
+            "rw": true,
+            "volume": "kgsp0407-24b2ef2ac7eb_reader"
+          }
+        ]
+      }
+    },
+    "first": {
+      "id": "login",
+      "version": 1,
+      "operationId": "dfcff88037529b4473fd60ea",
+      "ciphertextSha256": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+      "commitLoMonoNs": 28675830425990,
+      "commitHiMonoNs": 28675842138099,
+      "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    "outageAndLateAck": {
+      "disconnectedUtc": "2026-12-04T19:56:48.039946+00:00",
+      "reconnectedUtc": "2026-12-04T19:57:17.083118+00:00",
+      "commits": [
+        {
+          "id": "login",
+          "version": 2,
+          "operationId": "24cb71476be17e1da8f2a0a9",
+          "ciphertextSha256": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+          "commitLoMonoNs": 28677552645534,
+          "commitHiMonoNs": 28677565302643,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        {
+          "id": "login",
+          "version": 3,
+          "operationId": "1b734bd42b458949b70636f2",
+          "ciphertextSha256": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+          "commitLoMonoNs": 28678604550744,
+          "commitHiMonoNs": 28678615698432,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        {
+          "id": "travel",
+          "version": 1,
+          "operationId": "150e48a323cc02b92d1208bc",
+          "ciphertextSha256": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+          "commitLoMonoNs": 28679622760890,
+          "commitHiMonoNs": 28679633761781,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        }
+      ],
+      "beforeWorkerRestart": {
+        "observedNs": 1796414213417704624,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+        },
+        "pending": 3,
+        "settled": 1,
+        "oldestPendingObservedAgeNs": 4474302045,
+        "latestAcknowledgedByItem": {
+          "login": 1
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "dfcff88037529b4473fd60ea",
+            "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "first_seen_ns": 1796414207243006307,
+            "tries": 1,
+            "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "settled_ns": 1796414207329252715
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "24cb71476be17e1da8f2a0a9",
+            "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "first_seen_ns": 1796414208943402579,
+            "tries": 5,
+            "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "receipt_sha": null,
+            "settled_ns": null
+          },
+          {
+            "seq": 3,
+            "item": "login",
+            "version": 3,
+            "op": "1b734bd42b458949b70636f2",
+            "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "first_seen_ns": 1796414210834759684,
+            "tries": 0,
+            "intended_sha": null,
+            "receipt_sha": null,
+            "settled_ns": null
+          },
+          {
+            "seq": 4,
+            "item": "travel",
+            "version": 1,
+            "op": "150e48a323cc02b92d1208bc",
+            "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "first_seen_ns": 1796414212863471123,
+            "tries": 0,
+            "intended_sha": null,
+            "receipt_sha": null,
+            "settled_ns": null
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414207243126805,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414207259061684,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414207329322296,
+            "event": "settled",
+            "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414208943469653,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414208969846018,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414209012692649,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414209288191784,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414209298744418,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 9,
+            "seq": 2,
+            "time_ns": 1796414209816774765,
+            "event": "attempt",
+            "detail": "3"
+          },
+          {
+            "id": 10,
+            "seq": 2,
+            "time_ns": 1796414209825789587,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 11,
+            "seq": 3,
+            "time_ns": 1796414210834820449,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 12,
+            "seq": 2,
+            "time_ns": 1796414210843288007,
+            "event": "attempt",
+            "detail": "4"
+          },
+          {
+            "id": 13,
+            "seq": 2,
+            "time_ns": 1796414210854828238,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 14,
+            "seq": 4,
+            "time_ns": 1796414212863533927,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 15,
+            "seq": 2,
+            "time_ns": 1796414212872713481,
+            "event": "attempt",
+            "detail": "5"
+          },
+          {
+            "id": 16,
+            "seq": 2,
+            "time_ns": 1796414212881678744,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          }
+        ]
+      },
+      "afterWorkerRestart": {
+        "observedNs": 1796414225157092990,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+        },
+        "pending": 3,
+        "settled": 1,
+        "oldestPendingObservedAgeNs": 16213690411,
+        "latestAcknowledgedByItem": {
+          "login": 1
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "dfcff88037529b4473fd60ea",
+            "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "first_seen_ns": 1796414207243006307,
+            "tries": 1,
+            "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "settled_ns": 1796414207329252715
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "24cb71476be17e1da8f2a0a9",
+            "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "first_seen_ns": 1796414208943402579,
+            "tries": 8,
+            "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "receipt_sha": null,
+            "settled_ns": null
+          },
+          {
+            "seq": 3,
+            "item": "login",
+            "version": 3,
+            "op": "1b734bd42b458949b70636f2",
+            "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "first_seen_ns": 1796414210834759684,
+            "tries": 0,
+            "intended_sha": null,
+            "receipt_sha": null,
+            "settled_ns": null
+          },
+          {
+            "seq": 4,
+            "item": "travel",
+            "version": 1,
+            "op": "150e48a323cc02b92d1208bc",
+            "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "first_seen_ns": 1796414212863471123,
+            "tries": 0,
+            "intended_sha": null,
+            "receipt_sha": null,
+            "settled_ns": null
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414207243126805,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414207259061684,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414207329322296,
+            "event": "settled",
+            "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414208943469653,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414208969846018,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414209012692649,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414209288191784,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414209298744418,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 9,
+            "seq": 2,
+            "time_ns": 1796414209816774765,
+            "event": "attempt",
+            "detail": "3"
+          },
+          {
+            "id": 10,
+            "seq": 2,
+            "time_ns": 1796414209825789587,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 11,
+            "seq": 3,
+            "time_ns": 1796414210834820449,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 12,
+            "seq": 2,
+            "time_ns": 1796414210843288007,
+            "event": "attempt",
+            "detail": "4"
+          },
+          {
+            "id": 13,
+            "seq": 2,
+            "time_ns": 1796414210854828238,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 14,
+            "seq": 4,
+            "time_ns": 1796414212863533927,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 15,
+            "seq": 2,
+            "time_ns": 1796414212872713481,
+            "event": "attempt",
+            "detail": "5"
+          },
+          {
+            "id": 16,
+            "seq": 2,
+            "time_ns": 1796414212881678744,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 17,
+            "seq": 2,
+            "time_ns": 1796414216890752609,
+            "event": "attempt",
+            "detail": "6"
+          },
+          {
+            "id": 18,
+            "seq": 2,
+            "time_ns": 1796414216899581894,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 19,
+            "seq": 2,
+            "time_ns": 1796414221908322196,
+            "event": "attempt",
+            "detail": "7"
+          },
+          {
+            "id": 20,
+            "seq": 2,
+            "time_ns": 1796414221916961945,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 21,
+            "seq": 2,
+            "time_ns": 1796414224891125197,
+            "event": "attempt",
+            "detail": "8"
+          },
+          {
+            "id": 22,
+            "seq": 2,
+            "time_ns": 1796414224900837462,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          }
+        ]
+      },
+      "workerContainers": [
+        "812e1a276958b640932292d75d21886213ca27de0cbe9a727e38decea0f82634",
+        "18118d9c3899e7bec673c82564abcb5ae4b5890bbf2d91c092429c4e95c10399"
+      ],
+      "independentMissing": {
+        "baselines": [
+          0
+        ],
+        "versions": [
+          1
+        ],
+        "startMonoNs": 28694136623916,
+        "endMonoNs": 28694137409867,
+        "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      },
+      "minimumMissingDelayNs": [
+        16571321273,
+        15520925484,
+        14502862135
+      ],
+      "ephemeralClientsRunning": 0,
+      "delayedRequest": {
+        "atNs": 1796414237143114673,
+        "monotonicNs": 28705793061821,
+        "mode": "late-response",
+        "seq": 2,
+        "path": "/versions/2",
+        "bodyBytes": 549,
+        "sentBytes": 549,
+        "requestSha256": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+        "applicationReadResponse": false
+      },
+      "beforeReplay": {
+        "baselines": [
+          0
+        ],
+        "versions": [
+          1,
+          2
+        ],
+        "startMonoNs": 28706327000133,
+        "endMonoNs": 28706327671491,
+        "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      },
+      "beforeLateResponse": {
+        "observedNs": 1796414239047909374,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+        },
+        "pending": 0,
+        "settled": 4,
+        "oldestPendingObservedAgeNs": 0,
+        "latestAcknowledgedByItem": {
+          "login": 3,
+          "travel": 1
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "dfcff88037529b4473fd60ea",
+            "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "first_seen_ns": 1796414207243006307,
+            "tries": 1,
+            "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "settled_ns": 1796414207329252715
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "24cb71476be17e1da8f2a0a9",
+            "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "first_seen_ns": 1796414208943402579,
+            "tries": 12,
+            "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "receipt_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "settled_ns": 1796414238273846108
+          },
+          {
+            "seq": 3,
+            "item": "login",
+            "version": 3,
+            "op": "1b734bd42b458949b70636f2",
+            "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "first_seen_ns": 1796414210834759684,
+            "tries": 1,
+            "intended_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "receipt_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "settled_ns": 1796414238323308980
+          },
+          {
+            "seq": 4,
+            "item": "travel",
+            "version": 1,
+            "op": "150e48a323cc02b92d1208bc",
+            "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "first_seen_ns": 1796414212863471123,
+            "tries": 1,
+            "intended_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "receipt_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "settled_ns": 1796414238380763544
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414207243126805,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414207259061684,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414207329322296,
+            "event": "settled",
+            "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414208943469653,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414208969846018,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414209012692649,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414209288191784,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414209298744418,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 9,
+            "seq": 2,
+            "time_ns": 1796414209816774765,
+            "event": "attempt",
+            "detail": "3"
+          },
+          {
+            "id": 10,
+            "seq": 2,
+            "time_ns": 1796414209825789587,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 11,
+            "seq": 3,
+            "time_ns": 1796414210834820449,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 12,
+            "seq": 2,
+            "time_ns": 1796414210843288007,
+            "event": "attempt",
+            "detail": "4"
+          },
+          {
+            "id": 13,
+            "seq": 2,
+            "time_ns": 1796414210854828238,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 14,
+            "seq": 4,
+            "time_ns": 1796414212863533927,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 15,
+            "seq": 2,
+            "time_ns": 1796414212872713481,
+            "event": "attempt",
+            "detail": "5"
+          },
+          {
+            "id": 16,
+            "seq": 2,
+            "time_ns": 1796414212881678744,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 17,
+            "seq": 2,
+            "time_ns": 1796414216890752609,
+            "event": "attempt",
+            "detail": "6"
+          },
+          {
+            "id": 18,
+            "seq": 2,
+            "time_ns": 1796414216899581894,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 19,
+            "seq": 2,
+            "time_ns": 1796414221908322196,
+            "event": "attempt",
+            "detail": "7"
+          },
+          {
+            "id": 20,
+            "seq": 2,
+            "time_ns": 1796414221916961945,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 21,
+            "seq": 2,
+            "time_ns": 1796414224891125197,
+            "event": "attempt",
+            "detail": "8"
+          },
+          {
+            "id": 22,
+            "seq": 2,
+            "time_ns": 1796414224900837462,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 23,
+            "seq": 2,
+            "time_ns": 1796414229910908425,
+            "event": "attempt",
+            "detail": "9"
+          },
+          {
+            "id": 24,
+            "seq": 2,
+            "time_ns": 1796414229920072235,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 25,
+            "seq": 2,
+            "time_ns": 1796414234929139751,
+            "event": "attempt",
+            "detail": "10"
+          },
+          {
+            "id": 26,
+            "seq": 2,
+            "time_ns": 1796414234938586602,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 27,
+            "seq": 2,
+            "time_ns": 1796414237114279419,
+            "event": "attempt",
+            "detail": "11"
+          },
+          {
+            "id": 28,
+            "seq": 2,
+            "time_ns": 1796414238232396745,
+            "event": "attempt",
+            "detail": "12"
+          },
+          {
+            "id": 29,
+            "seq": 2,
+            "time_ns": 1796414238273910557,
+            "event": "settled",
+            "detail": "200 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+          },
+          {
+            "id": 30,
+            "seq": 2,
+            "time_ns": 1796414238273933913,
+            "event": "recovered",
+            "detail": null
+          },
+          {
+            "id": 31,
+            "seq": 3,
+            "time_ns": 1796414238282922358,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 32,
+            "seq": 3,
+            "time_ns": 1796414238323359796,
+            "event": "settled",
+            "detail": "201 abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32"
+          },
+          {
+            "id": 33,
+            "seq": 4,
+            "time_ns": 1796414238331554423,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 34,
+            "seq": 4,
+            "time_ns": 1796414238380812533,
+            "event": "settled",
+            "detail": "201 ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f"
+          }
+        ]
+      },
+      "afterLateResponse": {
+        "observedNs": 1796414239785199125,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+        },
+        "pending": 0,
+        "settled": 4,
+        "oldestPendingObservedAgeNs": 0,
+        "latestAcknowledgedByItem": {
+          "login": 3,
+          "travel": 1
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "dfcff88037529b4473fd60ea",
+            "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "first_seen_ns": 1796414207243006307,
+            "tries": 1,
+            "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "settled_ns": 1796414207329252715
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "24cb71476be17e1da8f2a0a9",
+            "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "first_seen_ns": 1796414208943402579,
+            "tries": 12,
+            "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "receipt_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "settled_ns": 1796414238273846108
+          },
+          {
+            "seq": 3,
+            "item": "login",
+            "version": 3,
+            "op": "1b734bd42b458949b70636f2",
+            "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "first_seen_ns": 1796414210834759684,
+            "tries": 1,
+            "intended_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "receipt_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "settled_ns": 1796414238323308980
+          },
+          {
+            "seq": 4,
+            "item": "travel",
+            "version": 1,
+            "op": "150e48a323cc02b92d1208bc",
+            "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "first_seen_ns": 1796414212863471123,
+            "tries": 1,
+            "intended_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "receipt_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "settled_ns": 1796414238380763544
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414207243126805,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414207259061684,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414207329322296,
+            "event": "settled",
+            "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414208943469653,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414208969846018,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414209012692649,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414209288191784,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414209298744418,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 9,
+            "seq": 2,
+            "time_ns": 1796414209816774765,
+            "event": "attempt",
+            "detail": "3"
+          },
+          {
+            "id": 10,
+            "seq": 2,
+            "time_ns": 1796414209825789587,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 11,
+            "seq": 3,
+            "time_ns": 1796414210834820449,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 12,
+            "seq": 2,
+            "time_ns": 1796414210843288007,
+            "event": "attempt",
+            "detail": "4"
+          },
+          {
+            "id": 13,
+            "seq": 2,
+            "time_ns": 1796414210854828238,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 14,
+            "seq": 4,
+            "time_ns": 1796414212863533927,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 15,
+            "seq": 2,
+            "time_ns": 1796414212872713481,
+            "event": "attempt",
+            "detail": "5"
+          },
+          {
+            "id": 16,
+            "seq": 2,
+            "time_ns": 1796414212881678744,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 17,
+            "seq": 2,
+            "time_ns": 1796414216890752609,
+            "event": "attempt",
+            "detail": "6"
+          },
+          {
+            "id": 18,
+            "seq": 2,
+            "time_ns": 1796414216899581894,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 19,
+            "seq": 2,
+            "time_ns": 1796414221908322196,
+            "event": "attempt",
+            "detail": "7"
+          },
+          {
+            "id": 20,
+            "seq": 2,
+            "time_ns": 1796414221916961945,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 21,
+            "seq": 2,
+            "time_ns": 1796414224891125197,
+            "event": "attempt",
+            "detail": "8"
+          },
+          {
+            "id": 22,
+            "seq": 2,
+            "time_ns": 1796414224900837462,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 23,
+            "seq": 2,
+            "time_ns": 1796414229910908425,
+            "event": "attempt",
+            "detail": "9"
+          },
+          {
+            "id": 24,
+            "seq": 2,
+            "time_ns": 1796414229920072235,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 25,
+            "seq": 2,
+            "time_ns": 1796414234929139751,
+            "event": "attempt",
+            "detail": "10"
+          },
+          {
+            "id": 26,
+            "seq": 2,
+            "time_ns": 1796414234938586602,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 27,
+            "seq": 2,
+            "time_ns": 1796414237114279419,
+            "event": "attempt",
+            "detail": "11"
+          },
+          {
+            "id": 28,
+            "seq": 2,
+            "time_ns": 1796414238232396745,
+            "event": "attempt",
+            "detail": "12"
+          },
+          {
+            "id": 29,
+            "seq": 2,
+            "time_ns": 1796414238273910557,
+            "event": "settled",
+            "detail": "200 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+          },
+          {
+            "id": 30,
+            "seq": 2,
+            "time_ns": 1796414238273933913,
+            "event": "recovered",
+            "detail": null
+          },
+          {
+            "id": 31,
+            "seq": 3,
+            "time_ns": 1796414238282922358,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 32,
+            "seq": 3,
+            "time_ns": 1796414238323359796,
+            "event": "settled",
+            "detail": "201 abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32"
+          },
+          {
+            "id": 33,
+            "seq": 4,
+            "time_ns": 1796414238331554423,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 34,
+            "seq": 4,
+            "time_ns": 1796414238380812533,
+            "event": "settled",
+            "detail": "201 ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f"
+          },
+          {
+            "id": 35,
+            "seq": 2,
+            "time_ns": 1796414239348455985,
+            "event": "duplicate-ack",
+            "detail": "201 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+          }
+        ]
+      },
+      "reconciled": {
+        "source": [
+          {
+            "source_id": "5c1a2d6992955ed56868764375069070",
+            "baseline_through_seq": 0,
+            "seq": 1,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "vault_result": "vault-d08a28a691fe",
+            "item_id": "login",
+            "version": 1,
+            "device": "local-web-owner",
+            "operation_id": "dfcff88037529b4473fd60ea",
+            "expected_version": null,
+            "ciphertext_sha256": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2"
+          },
+          {
+            "source_id": "5c1a2d6992955ed56868764375069070",
+            "baseline_through_seq": 0,
+            "seq": 2,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "vault_result": "vault-d08a28a691fe",
+            "item_id": "login",
+            "version": 2,
+            "device": "local-web-owner",
+            "operation_id": "24cb71476be17e1da8f2a0a9",
+            "expected_version": 1,
+            "ciphertext_sha256": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187"
+          },
+          {
+            "source_id": "5c1a2d6992955ed56868764375069070",
+            "baseline_through_seq": 0,
+            "seq": 3,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "vault_result": "vault-d08a28a691fe",
+            "item_id": "login",
+            "version": 3,
+            "device": "local-web-owner",
+            "operation_id": "1b734bd42b458949b70636f2",
+            "expected_version": 2,
+            "ciphertext_sha256": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307"
+          },
+          {
+            "source_id": "5c1a2d6992955ed56868764375069070",
+            "baseline_through_seq": 0,
+            "seq": 4,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "vault_result": "vault-d08a28a691fe",
+            "item_id": "travel",
+            "version": 1,
+            "device": "local-web-owner",
+            "operation_id": "150e48a323cc02b92d1208bc",
+            "expected_version": null,
+            "ciphertext_sha256": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106"
+          }
+        ],
+        "destinationRead": {
+          "signer": "7118aa1403640ad4cd0aac4ff3e52bf74e285e85a23fa2a108851cde4c99cde0",
+          "versions": {
+            "1": {
+              "sha256": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+              "operation": "dfcff88037529b4473fd60ea",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "login",
+                  "revision": 1,
+                  "sha256": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                  "size": 497
+                }
+              ]
+            },
+            "2": {
+              "sha256": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+              "operation": "24cb71476be17e1da8f2a0a9",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "login",
+                  "revision": 2,
+                  "sha256": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                  "size": 497
+                }
+              ]
+            },
+            "3": {
+              "sha256": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+              "operation": "1b734bd42b458949b70636f2",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "login",
+                  "revision": 3,
+                  "sha256": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                  "size": 497
+                }
+              ]
+            },
+            "4": {
+              "sha256": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+              "operation": "150e48a323cc02b92d1208bc",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "travel",
+                  "revision": 1,
+                  "sha256": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                  "size": 497
+                }
+              ]
+            }
+          },
+          "baselines": {
+            "0": {
+              "sha256": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7",
+              "versions": []
+            }
+          }
+        },
+        "progress": {
+          "observedNs": 1796414241845715506,
+          "initialBaseline": {
+            "cut": 0,
+            "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+          },
+          "pending": 0,
+          "settled": 4,
+          "oldestPendingObservedAgeNs": 0,
+          "latestAcknowledgedByItem": {
+            "login": 3,
+            "travel": 1
+          },
+          "jobs": [
+            {
+              "seq": 1,
+              "item": "login",
+              "version": 1,
+              "op": "dfcff88037529b4473fd60ea",
+              "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+              "precommit_utc": "2026-12-04T19:56:47.180Z",
+              "first_seen_ns": 1796414207243006307,
+              "tries": 1,
+              "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+              "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+              "settled_ns": 1796414207329252715
+            },
+            {
+              "seq": 2,
+              "item": "login",
+              "version": 2,
+              "op": "24cb71476be17e1da8f2a0a9",
+              "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+              "precommit_utc": "2026-12-04T19:56:48.902Z",
+              "first_seen_ns": 1796414208943402579,
+              "tries": 12,
+              "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+              "receipt_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+              "settled_ns": 1796414238273846108
+            },
+            {
+              "seq": 3,
+              "item": "login",
+              "version": 3,
+              "op": "1b734bd42b458949b70636f2",
+              "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+              "precommit_utc": "2026-12-04T19:56:49.954Z",
+              "first_seen_ns": 1796414210834759684,
+              "tries": 1,
+              "intended_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+              "receipt_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+              "settled_ns": 1796414238323308980
+            },
+            {
+              "seq": 4,
+              "item": "travel",
+              "version": 1,
+              "op": "150e48a323cc02b92d1208bc",
+              "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+              "precommit_utc": "2026-12-04T19:56:50.973Z",
+              "first_seen_ns": 1796414212863471123,
+              "tries": 1,
+              "intended_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+              "receipt_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+              "settled_ns": 1796414238380763544
+            }
+          ],
+          "events": [
+            {
+              "id": 1,
+              "seq": 1,
+              "time_ns": 1796414207243126805,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 2,
+              "seq": 1,
+              "time_ns": 1796414207259061684,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 3,
+              "seq": 1,
+              "time_ns": 1796414207329322296,
+              "event": "settled",
+              "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+            },
+            {
+              "id": 4,
+              "seq": 2,
+              "time_ns": 1796414208943469653,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 5,
+              "seq": 2,
+              "time_ns": 1796414208969846018,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 6,
+              "seq": 2,
+              "time_ns": 1796414209012692649,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 7,
+              "seq": 2,
+              "time_ns": 1796414209288191784,
+              "event": "attempt",
+              "detail": "2"
+            },
+            {
+              "id": 8,
+              "seq": 2,
+              "time_ns": 1796414209298744418,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 9,
+              "seq": 2,
+              "time_ns": 1796414209816774765,
+              "event": "attempt",
+              "detail": "3"
+            },
+            {
+              "id": 10,
+              "seq": 2,
+              "time_ns": 1796414209825789587,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 11,
+              "seq": 3,
+              "time_ns": 1796414210834820449,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 12,
+              "seq": 2,
+              "time_ns": 1796414210843288007,
+              "event": "attempt",
+              "detail": "4"
+            },
+            {
+              "id": 13,
+              "seq": 2,
+              "time_ns": 1796414210854828238,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 14,
+              "seq": 4,
+              "time_ns": 1796414212863533927,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 15,
+              "seq": 2,
+              "time_ns": 1796414212872713481,
+              "event": "attempt",
+              "detail": "5"
+            },
+            {
+              "id": 16,
+              "seq": 2,
+              "time_ns": 1796414212881678744,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 17,
+              "seq": 2,
+              "time_ns": 1796414216890752609,
+              "event": "attempt",
+              "detail": "6"
+            },
+            {
+              "id": 18,
+              "seq": 2,
+              "time_ns": 1796414216899581894,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 19,
+              "seq": 2,
+              "time_ns": 1796414221908322196,
+              "event": "attempt",
+              "detail": "7"
+            },
+            {
+              "id": 20,
+              "seq": 2,
+              "time_ns": 1796414221916961945,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 21,
+              "seq": 2,
+              "time_ns": 1796414224891125197,
+              "event": "attempt",
+              "detail": "8"
+            },
+            {
+              "id": 22,
+              "seq": 2,
+              "time_ns": 1796414224900837462,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 23,
+              "seq": 2,
+              "time_ns": 1796414229910908425,
+              "event": "attempt",
+              "detail": "9"
+            },
+            {
+              "id": 24,
+              "seq": 2,
+              "time_ns": 1796414229920072235,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 25,
+              "seq": 2,
+              "time_ns": 1796414234929139751,
+              "event": "attempt",
+              "detail": "10"
+            },
+            {
+              "id": 26,
+              "seq": 2,
+              "time_ns": 1796414234938586602,
+              "event": "retry",
+              "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+            },
+            {
+              "id": 27,
+              "seq": 2,
+              "time_ns": 1796414237114279419,
+              "event": "attempt",
+              "detail": "11"
+            },
+            {
+              "id": 28,
+              "seq": 2,
+              "time_ns": 1796414238232396745,
+              "event": "attempt",
+              "detail": "12"
+            },
+            {
+              "id": 29,
+              "seq": 2,
+              "time_ns": 1796414238273910557,
+              "event": "settled",
+              "detail": "200 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+            },
+            {
+              "id": 30,
+              "seq": 2,
+              "time_ns": 1796414238273933913,
+              "event": "recovered",
+              "detail": null
+            },
+            {
+              "id": 31,
+              "seq": 3,
+              "time_ns": 1796414238282922358,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 32,
+              "seq": 3,
+              "time_ns": 1796414238323359796,
+              "event": "settled",
+              "detail": "201 abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32"
+            },
+            {
+              "id": 33,
+              "seq": 4,
+              "time_ns": 1796414238331554423,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 34,
+              "seq": 4,
+              "time_ns": 1796414238380812533,
+              "event": "settled",
+              "detail": "201 ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f"
+            },
+            {
+              "id": 35,
+              "seq": 2,
+              "time_ns": 1796414239348455985,
+              "event": "duplicate-ack",
+              "detail": "201 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+            }
+          ]
+        }
+      }
+    },
+    "crashes": [
+      {
+        "mode": "half-object",
+        "commit": {
+          "id": "faults",
+          "version": 1,
+          "operationId": "4051aeb7eee4023b8dfacc39",
+          "ciphertextSha256": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+          "commitLoMonoNs": 28711620383269,
+          "commitHiMonoNs": 28711631981683,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "boundary": {
+          "atNs": 1796414243057950798,
+          "monotonicNs": 28711707898741,
+          "mode": "half-object",
+          "seq": 5,
+          "path": "/objects/91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+          "bodyBytes": 65564,
+          "sentBytes": 32782,
+          "requestSha256": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+          "applicationReadResponse": false
+        },
+        "beforeCatalog": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "startMonoNs": 28712326577871,
+          "endMonoNs": 28712327262606,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "preKill": {
+          "seq": 5,
+          "item": "faults",
+          "version": 1,
+          "op": "4051aeb7eee4023b8dfacc39",
+          "item_sha": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+          "precommit_utc": "2026-12-04T19:57:22.970Z",
+          "first_seen_ns": 1796414243001883313,
+          "tries": 1,
+          "intended_sha": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+          "receipt_sha": null,
+          "settled_ns": null
+        },
+        "beforeDurableReceipt": null,
+        "killedUtc": "2026-12-04T19:57:24.383974+00:00",
+        "processExit": 137,
+        "restartedUtc": "2026-12-04T19:57:25.405178+00:00",
+        "settled": {
+          "seq": 5,
+          "item": "faults",
+          "version": 1,
+          "op": "4051aeb7eee4023b8dfacc39",
+          "item_sha": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+          "precommit_utc": "2026-12-04T19:57:22.970Z",
+          "first_seen_ns": 1796414243001883313,
+          "tries": 2,
+          "intended_sha": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+          "receipt_sha": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+          "settled_ns": 1796414245735164956
+        },
+        "settleEvent": {
+          "id": 39,
+          "seq": 5,
+          "time_ns": 1796414245735230132,
+          "event": "settled",
+          "detail": "201 2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e"
+        },
+        "readBack": {
+          "sha256": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+          "operation": "4051aeb7eee4023b8dfacc39",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "faults",
+              "revision": 1,
+              "sha256": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+              "size": 65564
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+              "size": 497
+            }
+          ]
+        },
+        "catalogAfter": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMonoNs": 28715318716394,
+          "endMonoNs": 28715319383631,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        }
+      },
+      {
+        "mode": "drop-response",
+        "commit": {
+          "id": "faults",
+          "version": 2,
+          "operationId": "ae63e4a0930c40740db334ba",
+          "ciphertextSha256": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+          "commitLoMonoNs": 28716484358732,
+          "commitHiMonoNs": 28716495763775,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "boundary": {
+          "atNs": 1796414247990850010,
+          "monotonicNs": 28716640794523,
+          "mode": "drop-response",
+          "seq": 6,
+          "path": "/versions/6",
+          "bodyBytes": 551,
+          "sentBytes": 551,
+          "requestSha256": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+          "applicationReadResponse": false
+        },
+        "beforeCatalog": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "startMonoNs": 28717130098938,
+          "endMonoNs": 28717130747889,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "preKill": {
+          "seq": 6,
+          "item": "faults",
+          "version": 2,
+          "op": "ae63e4a0930c40740db334ba",
+          "item_sha": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+          "precommit_utc": "2026-12-04T19:57:27.834Z",
+          "first_seen_ns": 1796414247951627203,
+          "tries": 1,
+          "intended_sha": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+          "receipt_sha": null,
+          "settled_ns": null
+        },
+        "beforeDurableReceipt": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+        "killedUtc": "2026-12-04T19:57:29.643941+00:00",
+        "processExit": 137,
+        "restartedUtc": "2026-12-04T19:57:30.325338+00:00",
+        "settled": {
+          "seq": 6,
+          "item": "faults",
+          "version": 2,
+          "op": "ae63e4a0930c40740db334ba",
+          "item_sha": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+          "precommit_utc": "2026-12-04T19:57:27.834Z",
+          "first_seen_ns": 1796414247951627203,
+          "tries": 2,
+          "intended_sha": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+          "receipt_sha": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+          "settled_ns": 1796414250660087372
+        },
+        "settleEvent": {
+          "id": 43,
+          "seq": 6,
+          "time_ns": 1796414250660151015,
+          "event": "settled",
+          "detail": "200 6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da"
+        },
+        "readBack": {
+          "sha256": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+          "operation": "ae63e4a0930c40740db334ba",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "faults",
+              "revision": 2,
+              "sha256": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+              "size": 65564
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+              "size": 497
+            }
+          ]
+        },
+        "catalogAfter": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "startMonoNs": 28720141130538,
+          "endMonoNs": 28720141851454,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        }
+      },
+      {
+        "mode": "before-settlement",
+        "commit": {
+          "id": "faults",
+          "version": 3,
+          "operationId": "213136287b9514b2afa7d580",
+          "ciphertextSha256": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+          "commitLoMonoNs": 28721213260827,
+          "commitHiMonoNs": 28721224531768,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "boundary": {
+          "atNs": 1796414252728062345,
+          "monotonicNs": 28721378009310,
+          "mode": "before-settlement",
+          "seq": 7,
+          "signedReceiptVerified": true,
+          "sha256": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+          "httpStatus": 201
+        },
+        "beforeCatalog": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "startMonoNs": 28721882574596,
+          "endMonoNs": 28721883213581,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        },
+        "preKill": {
+          "seq": 7,
+          "item": "faults",
+          "version": 3,
+          "op": "213136287b9514b2afa7d580",
+          "item_sha": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+          "precommit_utc": "2026-12-04T19:57:32.563Z",
+          "first_seen_ns": 1796414252674281788,
+          "tries": 1,
+          "intended_sha": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+          "receipt_sha": null,
+          "settled_ns": null
+        },
+        "beforeDurableReceipt": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+        "killedUtc": "2026-12-04T19:57:34.550758+00:00",
+        "processExit": 137,
+        "restartedUtc": "2026-12-04T19:57:35.372558+00:00",
+        "settled": {
+          "seq": 7,
+          "item": "faults",
+          "version": 3,
+          "op": "213136287b9514b2afa7d580",
+          "item_sha": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+          "precommit_utc": "2026-12-04T19:57:32.563Z",
+          "first_seen_ns": 1796414252674281788,
+          "tries": 2,
+          "intended_sha": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+          "receipt_sha": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+          "settled_ns": 1796414255726980562
+        },
+        "settleEvent": {
+          "id": 47,
+          "seq": 7,
+          "time_ns": 1796414255727042731,
+          "event": "settled",
+          "detail": "200 d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5"
+        },
+        "readBack": {
+          "sha256": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+          "operation": "213136287b9514b2afa7d580",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "faults",
+              "revision": 3,
+              "sha256": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+              "size": 65564
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+              "size": 497
+            }
+          ]
+        },
+        "catalogAfter": {
+          "baselines": [
+            0
+          ],
+          "versions": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "startMonoNs": 28725217517124,
+          "endMonoNs": 28725218197069,
+          "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+        }
+      }
+    ],
+    "final": {
+      "source": [
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 1,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:56:47.180Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "login",
+          "version": 1,
+          "device": "local-web-owner",
+          "operation_id": "dfcff88037529b4473fd60ea",
+          "expected_version": null,
+          "ciphertext_sha256": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 2,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:56:48.902Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "login",
+          "version": 2,
+          "device": "local-web-owner",
+          "operation_id": "24cb71476be17e1da8f2a0a9",
+          "expected_version": 1,
+          "ciphertext_sha256": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 3,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:56:49.954Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "login",
+          "version": 3,
+          "device": "local-web-owner",
+          "operation_id": "1b734bd42b458949b70636f2",
+          "expected_version": 2,
+          "ciphertext_sha256": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 4,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:56:50.973Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "travel",
+          "version": 1,
+          "device": "local-web-owner",
+          "operation_id": "150e48a323cc02b92d1208bc",
+          "expected_version": null,
+          "ciphertext_sha256": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 5,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:57:22.970Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "faults",
+          "version": 1,
+          "device": "local-web-owner",
+          "operation_id": "4051aeb7eee4023b8dfacc39",
+          "expected_version": null,
+          "ciphertext_sha256": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 6,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:57:27.834Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "faults",
+          "version": 2,
+          "device": "local-web-owner",
+          "operation_id": "ae63e4a0930c40740db334ba",
+          "expected_version": 1,
+          "ciphertext_sha256": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882"
+        },
+        {
+          "source_id": "5c1a2d6992955ed56868764375069070",
+          "baseline_through_seq": 0,
+          "seq": 7,
+          "origin": "incremental",
+          "precommit_utc": "2026-12-04T19:57:32.563Z",
+          "vault_result": "vault-d08a28a691fe",
+          "item_id": "faults",
+          "version": 3,
+          "device": "local-web-owner",
+          "operation_id": "213136287b9514b2afa7d580",
+          "expected_version": 2,
+          "ciphertext_sha256": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13"
+        }
+      ],
+      "destinationRead": {
+        "signer": "7118aa1403640ad4cd0aac4ff3e52bf74e285e85a23fa2a108851cde4c99cde0",
+        "versions": {
+          "1": {
+            "sha256": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "operation": "dfcff88037529b4473fd60ea",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "login",
+                "revision": 1,
+                "sha256": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "2": {
+            "sha256": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "operation": "24cb71476be17e1da8f2a0a9",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "login",
+                "revision": 2,
+                "sha256": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "3": {
+            "sha256": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "operation": "1b734bd42b458949b70636f2",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "login",
+                "revision": 3,
+                "sha256": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "4": {
+            "sha256": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "operation": "150e48a323cc02b92d1208bc",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "travel",
+                "revision": 1,
+                "sha256": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "5": {
+            "sha256": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+            "operation": "4051aeb7eee4023b8dfacc39",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "faults",
+                "revision": 1,
+                "sha256": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "6": {
+            "sha256": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+            "operation": "ae63e4a0930c40740db334ba",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "faults",
+                "revision": 2,
+                "sha256": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          },
+          "7": {
+            "sha256": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+            "operation": "213136287b9514b2afa7d580",
+            "objects": [
+              {
+                "kind": "item",
+                "name": "faults",
+                "revision": 3,
+                "sha256": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+                "size": 65564
+              },
+              {
+                "kind": "keywrap",
+                "name": "owner-slot",
+                "revision": 1,
+                "sha256": "7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9",
+                "size": 497
+              }
+            ]
+          }
+        },
+        "baselines": {
+          "0": {
+            "sha256": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7",
+            "versions": []
+          }
+        }
+      },
+      "progress": {
+        "observedNs": 1796414258501046370,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "faa2f989a8f27038678e5bb7b520d217d9f45b435ce7e22e01a5f71156677cb7"
+        },
+        "pending": 0,
+        "settled": 7,
+        "oldestPendingObservedAgeNs": 0,
+        "latestAcknowledgedByItem": {
+          "login": 3,
+          "travel": 1,
+          "faults": 3
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "dfcff88037529b4473fd60ea",
+            "item_sha": "a1bc2e42c9818bef69b436ff1cfe23edf0f52ae79836da675838a6fdf77a57a2",
+            "precommit_utc": "2026-12-04T19:56:47.180Z",
+            "first_seen_ns": 1796414207243006307,
+            "tries": 1,
+            "intended_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "receipt_sha": "f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154",
+            "settled_ns": 1796414207329252715
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "24cb71476be17e1da8f2a0a9",
+            "item_sha": "8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "precommit_utc": "2026-12-04T19:56:48.902Z",
+            "first_seen_ns": 1796414208943402579,
+            "tries": 12,
+            "intended_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "receipt_sha": "fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e",
+            "settled_ns": 1796414238273846108
+          },
+          {
+            "seq": 3,
+            "item": "login",
+            "version": 3,
+            "op": "1b734bd42b458949b70636f2",
+            "item_sha": "cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "precommit_utc": "2026-12-04T19:56:49.954Z",
+            "first_seen_ns": 1796414210834759684,
+            "tries": 1,
+            "intended_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "receipt_sha": "abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32",
+            "settled_ns": 1796414238323308980
+          },
+          {
+            "seq": 4,
+            "item": "travel",
+            "version": 1,
+            "op": "150e48a323cc02b92d1208bc",
+            "item_sha": "3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "precommit_utc": "2026-12-04T19:56:50.973Z",
+            "first_seen_ns": 1796414212863471123,
+            "tries": 1,
+            "intended_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "receipt_sha": "ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f",
+            "settled_ns": 1796414238380763544
+          },
+          {
+            "seq": 5,
+            "item": "faults",
+            "version": 1,
+            "op": "4051aeb7eee4023b8dfacc39",
+            "item_sha": "91055f23153cfc0e940ff876f8fca49c87ccd63057010deb5354b2a7fe6eaa3a",
+            "precommit_utc": "2026-12-04T19:57:22.970Z",
+            "first_seen_ns": 1796414243001883313,
+            "tries": 2,
+            "intended_sha": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+            "receipt_sha": "2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e",
+            "settled_ns": 1796414245735164956
+          },
+          {
+            "seq": 6,
+            "item": "faults",
+            "version": 2,
+            "op": "ae63e4a0930c40740db334ba",
+            "item_sha": "4a7f04fa647466f2a1ba3ae8f21f44b77401abbea20a2579c577de8f59a4e882",
+            "precommit_utc": "2026-12-04T19:57:27.834Z",
+            "first_seen_ns": 1796414247951627203,
+            "tries": 2,
+            "intended_sha": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+            "receipt_sha": "6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da",
+            "settled_ns": 1796414250660087372
+          },
+          {
+            "seq": 7,
+            "item": "faults",
+            "version": 3,
+            "op": "213136287b9514b2afa7d580",
+            "item_sha": "5d3820009e2cbead50e34ab8e16d4f76754654488613ec3775a19905b1e0ab13",
+            "precommit_utc": "2026-12-04T19:57:32.563Z",
+            "first_seen_ns": 1796414252674281788,
+            "tries": 2,
+            "intended_sha": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+            "receipt_sha": "d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5",
+            "settled_ns": 1796414255726980562
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414207243126805,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414207259061684,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414207329322296,
+            "event": "settled",
+            "detail": "201 f79765eab135a155da11eb4824ff284a389e193e344372ae2a643bc2c70fa154"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414208943469653,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414208969846018,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414209012692649,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414209288191784,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414209298744418,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 9,
+            "seq": 2,
+            "time_ns": 1796414209816774765,
+            "event": "attempt",
+            "detail": "3"
+          },
+          {
+            "id": 10,
+            "seq": 2,
+            "time_ns": 1796414209825789587,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 11,
+            "seq": 3,
+            "time_ns": 1796414210834820449,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 12,
+            "seq": 2,
+            "time_ns": 1796414210843288007,
+            "event": "attempt",
+            "detail": "4"
+          },
+          {
+            "id": 13,
+            "seq": 2,
+            "time_ns": 1796414210854828238,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 14,
+            "seq": 4,
+            "time_ns": 1796414212863533927,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 15,
+            "seq": 2,
+            "time_ns": 1796414212872713481,
+            "event": "attempt",
+            "detail": "5"
+          },
+          {
+            "id": 16,
+            "seq": 2,
+            "time_ns": 1796414212881678744,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 17,
+            "seq": 2,
+            "time_ns": 1796414216890752609,
+            "event": "attempt",
+            "detail": "6"
+          },
+          {
+            "id": 18,
+            "seq": 2,
+            "time_ns": 1796414216899581894,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 19,
+            "seq": 2,
+            "time_ns": 1796414221908322196,
+            "event": "attempt",
+            "detail": "7"
+          },
+          {
+            "id": 20,
+            "seq": 2,
+            "time_ns": 1796414221916961945,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 21,
+            "seq": 2,
+            "time_ns": 1796414224891125197,
+            "event": "attempt",
+            "detail": "8"
+          },
+          {
+            "id": 22,
+            "seq": 2,
+            "time_ns": 1796414224900837462,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 23,
+            "seq": 2,
+            "time_ns": 1796414229910908425,
+            "event": "attempt",
+            "detail": "9"
+          },
+          {
+            "id": 24,
+            "seq": 2,
+            "time_ns": 1796414229920072235,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 25,
+            "seq": 2,
+            "time_ns": 1796414234929139751,
+            "event": "attempt",
+            "detail": "10"
+          },
+          {
+            "id": 26,
+            "seq": 2,
+            "time_ns": 1796414234938586602,
+            "event": "retry",
+            "detail": "FileNotFoundError: [Errno 2] No such file or directory"
+          },
+          {
+            "id": 27,
+            "seq": 2,
+            "time_ns": 1796414237114279419,
+            "event": "attempt",
+            "detail": "11"
+          },
+          {
+            "id": 28,
+            "seq": 2,
+            "time_ns": 1796414238232396745,
+            "event": "attempt",
+            "detail": "12"
+          },
+          {
+            "id": 29,
+            "seq": 2,
+            "time_ns": 1796414238273910557,
+            "event": "settled",
+            "detail": "200 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+          },
+          {
+            "id": 30,
+            "seq": 2,
+            "time_ns": 1796414238273933913,
+            "event": "recovered",
+            "detail": null
+          },
+          {
+            "id": 31,
+            "seq": 3,
+            "time_ns": 1796414238282922358,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 32,
+            "seq": 3,
+            "time_ns": 1796414238323359796,
+            "event": "settled",
+            "detail": "201 abcb6d638761d6d3e9abb36878065d9331154f18258904e5d90145a7f43f6c32"
+          },
+          {
+            "id": 33,
+            "seq": 4,
+            "time_ns": 1796414238331554423,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 34,
+            "seq": 4,
+            "time_ns": 1796414238380812533,
+            "event": "settled",
+            "detail": "201 ad4105800ddcf599c5281b7d89dd8d81be9fba64c4f7783d95cac5a30cf8490f"
+          },
+          {
+            "id": 35,
+            "seq": 2,
+            "time_ns": 1796414239348455985,
+            "event": "duplicate-ack",
+            "detail": "201 fd18f85334e91530803b4a0e1df8e9993b94dc18185f48c470da7653020e661e"
+          },
+          {
+            "id": 36,
+            "seq": 5,
+            "time_ns": 1796414243001962852,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 37,
+            "seq": 5,
+            "time_ns": 1796414243010563224,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 38,
+            "seq": 5,
+            "time_ns": 1796414245687468342,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 39,
+            "seq": 5,
+            "time_ns": 1796414245735230132,
+            "event": "settled",
+            "detail": "201 2b1e793969992ede9ca1b9e1f274663027c1d6326781050c57c9836f2587c80e"
+          },
+          {
+            "id": 40,
+            "seq": 6,
+            "time_ns": 1796414247951701003,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 41,
+            "seq": 6,
+            "time_ns": 1796414247960154261,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 42,
+            "seq": 6,
+            "time_ns": 1796414250620799770,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 43,
+            "seq": 6,
+            "time_ns": 1796414250660151015,
+            "event": "settled",
+            "detail": "200 6dc2cdda6df1efe8f28f04b71a5ed67912cf684524c510965a8e47bd16da84da"
+          },
+          {
+            "id": 44,
+            "seq": 7,
+            "time_ns": 1796414252674356133,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 45,
+            "seq": 7,
+            "time_ns": 1796414252687022360,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 46,
+            "seq": 7,
+            "time_ns": 1796414255686610277,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 47,
+            "seq": 7,
+            "time_ns": 1796414255727042731,
+            "event": "settled",
+            "detail": "200 d8c1ad083c41b55a0b021523a1aea546cfd8c867743a320b56854570e9f93db5"
+          }
+        ]
+      }
+    }
+  },
+  "boundedCapacity": {
+    "project": "kgsp0407-61afaf7332e7",
+    "topology": {
+      "worker": {
+        "container": "6a6b9d6050be7dd9069273d43efef3cd689ae5951d2977210074311b9d4350f2",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {},
+        "mounts": [
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/source",
+            "rw": false,
+            "volume": "kgsp0407-61afaf7332e7-source"
+          },
+          {
+            "path": "/progress",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_progress"
+          },
+          {
+            "path": "/role",
+            "rw": false,
+            "volume": "kgsp0407-61afaf7332e7_writer"
+          },
+          {
+            "path": "/control",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_control"
+          },
+          {
+            "path": "/worker",
+            "rw": false,
+            "volume": null
+          }
+        ]
+      },
+      "reader": {
+        "container": "0540a86a4b35ccb18edc8c9621f60f73cc2a67768e2ddafd0c72e1947760e20a",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {
+          "/tmp": ""
+        },
+        "mounts": [
+          {
+            "path": "/role",
+            "rw": false,
+            "volume": "kgsp0407-61afaf7332e7_reader"
+          },
+          {
+            "path": "/progress",
+            "rw": false,
+            "volume": "kgsp0407-61afaf7332e7_progress"
+          },
+          {
+            "path": "/worker",
+            "rw": false,
+            "volume": null
+          },
+          {
+            "path": "/control",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_control"
+          },
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          }
+        ]
+      },
+      "destination": {
+        "container": "801e5e340528a7555eb1e562aedd3f6cb202fbd5571b41381f6af886875b5f95",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "ports": {},
+        "tmpfs": {
+          "/archive/objects": "size=4194304,mode=0700",
+          "/tmp": ""
+        },
+        "mounts": [
+          {
+            "path": "/archive",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_archive"
+          },
+          {
+            "path": "/authority",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_authority"
+          },
+          {
+            "path": "/writer",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_writer"
+          },
+          {
+            "path": "/reader",
+            "rw": true,
+            "volume": "kgsp0407-61afaf7332e7_reader"
+          },
+          {
+            "path": "/opt/backup",
+            "rw": false,
+            "volume": null
+          }
+        ]
+      }
+    },
+    "first": {
+      "id": "login",
+      "version": 1,
+      "operationId": "48fc0b2e212921972270bb0c",
+      "ciphertextSha256": "40c72a653adb375fdcac4c46362ef29c0acb89a03e63fe76878b116a39dcebbd",
+      "commitLoMonoNs": 28743343827264,
+      "commitHiMonoNs": 28743356093264,
+      "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    "capacity": {
+      "reservedCapacity": {
+        "before": 4120576,
+        "after": 0
+      },
+      "verifiedWriteErrno": 28,
+      "commit": {
+        "id": "login",
+        "version": 2,
+        "operationId": "e07cd2bdede0393b855c2c45",
+        "ciphertextSha256": "2c4d51f1b332e22cc4b56ab8d6508f099be94c600038aa011d376233062f131b",
+        "commitLoMonoNs": 28745172606020,
+        "commitHiMonoNs": 28745183439917,
+        "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      },
+      "whenFull": {
+        "observedNs": 1796414277149968204,
+        "initialBaseline": {
+          "cut": 0,
+          "receipt_sha": "4a5a50a4f538459d74db8907b448169948d889c5b6466a93a18b44f854da3fbc"
+        },
+        "pending": 1,
+        "settled": 1,
+        "oldestPendingObservedAgeNs": 566759344,
+        "latestAcknowledgedByItem": {
+          "login": 1
+        },
+        "jobs": [
+          {
+            "seq": 1,
+            "item": "login",
+            "version": 1,
+            "op": "48fc0b2e212921972270bb0c",
+            "item_sha": "40c72a653adb375fdcac4c46362ef29c0acb89a03e63fe76878b116a39dcebbd",
+            "precommit_utc": "2026-12-04T19:57:54.694Z",
+            "first_seen_ns": 1796414274708271835,
+            "tries": 1,
+            "intended_sha": "1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb",
+            "receipt_sha": "1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb",
+            "settled_ns": 1796414274755614391
+          },
+          {
+            "seq": 2,
+            "item": "login",
+            "version": 2,
+            "op": "e07cd2bdede0393b855c2c45",
+            "item_sha": "2c4d51f1b332e22cc4b56ab8d6508f099be94c600038aa011d376233062f131b",
+            "precommit_utc": "2026-12-04T19:57:56.522Z",
+            "first_seen_ns": 1796414276583208860,
+            "tries": 2,
+            "intended_sha": "2bd1bf094893513675aeb2e0e7aeefd22969b173366d2fe2fdd39e7afc67ab8d",
+            "receipt_sha": null,
+            "settled_ns": null
+          }
+        ],
+        "events": [
+          {
+            "id": 1,
+            "seq": 1,
+            "time_ns": 1796414274708375347,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 2,
+            "seq": 1,
+            "time_ns": 1796414274720661135,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 3,
+            "seq": 1,
+            "time_ns": 1796414274755678678,
+            "event": "settled",
+            "detail": "201 1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb"
+          },
+          {
+            "id": 4,
+            "seq": 2,
+            "time_ns": 1796414276583273471,
+            "event": "pending",
+            "detail": null
+          },
+          {
+            "id": 5,
+            "seq": 2,
+            "time_ns": 1796414276599818050,
+            "event": "attempt",
+            "detail": "1"
+          },
+          {
+            "id": 6,
+            "seq": 2,
+            "time_ns": 1796414276636078748,
+            "event": "retry",
+            "detail": "RuntimeError: destination HTTP 503"
+          },
+          {
+            "id": 7,
+            "seq": 2,
+            "time_ns": 1796414276925844770,
+            "event": "attempt",
+            "detail": "2"
+          },
+          {
+            "id": 8,
+            "seq": 2,
+            "time_ns": 1796414276935584554,
+            "event": "retry",
+            "detail": "RuntimeError: destination HTTP 503"
+          }
+        ]
+      },
+      "whenFullCatalog": {
+        "baselines": [
+          0
+        ],
+        "versions": [
+          1
+        ],
+        "startMonoNs": 28746379653407,
+        "endMonoNs": 28746380691666,
+        "bootID": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      },
+      "releasedBytes": 4120576,
+      "reconciled": {
+        "source": [
+          {
+            "source_id": "a7d04166f539255fe471095a3bf98b0a",
+            "baseline_through_seq": 0,
+            "seq": 1,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:57:54.694Z",
+            "vault_result": "vault-7cd60fae114e",
+            "item_id": "login",
+            "version": 1,
+            "device": "local-web-owner",
+            "operation_id": "48fc0b2e212921972270bb0c",
+            "expected_version": null,
+            "ciphertext_sha256": "40c72a653adb375fdcac4c46362ef29c0acb89a03e63fe76878b116a39dcebbd"
+          },
+          {
+            "source_id": "a7d04166f539255fe471095a3bf98b0a",
+            "baseline_through_seq": 0,
+            "seq": 2,
+            "origin": "incremental",
+            "precommit_utc": "2026-12-04T19:57:56.522Z",
+            "vault_result": "vault-7cd60fae114e",
+            "item_id": "login",
+            "version": 2,
+            "device": "local-web-owner",
+            "operation_id": "e07cd2bdede0393b855c2c45",
+            "expected_version": 1,
+            "ciphertext_sha256": "2c4d51f1b332e22cc4b56ab8d6508f099be94c600038aa011d376233062f131b"
+          }
+        ],
+        "destinationRead": {
+          "signer": "5623e7c4fc24dbfb278919065320c648a7e2c5318974f3600fffc8ed68bd0f45",
+          "versions": {
+            "1": {
+              "sha256": "1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb",
+              "operation": "48fc0b2e212921972270bb0c",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "login",
+                  "revision": 1,
+                  "sha256": "40c72a653adb375fdcac4c46362ef29c0acb89a03e63fe76878b116a39dcebbd",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "8e24e0f8641b031390e282b59a7c669b059e56784a55cca2c3071b2e98e522c9",
+                  "size": 497
+                }
+              ]
+            },
+            "2": {
+              "sha256": "2bd1bf094893513675aeb2e0e7aeefd22969b173366d2fe2fdd39e7afc67ab8d",
+              "operation": "e07cd2bdede0393b855c2c45",
+              "objects": [
+                {
+                  "kind": "item",
+                  "name": "login",
+                  "revision": 2,
+                  "sha256": "2c4d51f1b332e22cc4b56ab8d6508f099be94c600038aa011d376233062f131b",
+                  "size": 65564
+                },
+                {
+                  "kind": "keywrap",
+                  "name": "owner-slot",
+                  "revision": 1,
+                  "sha256": "8e24e0f8641b031390e282b59a7c669b059e56784a55cca2c3071b2e98e522c9",
+                  "size": 497
+                }
+              ]
+            }
+          },
+          "baselines": {
+            "0": {
+              "sha256": "4a5a50a4f538459d74db8907b448169948d889c5b6466a93a18b44f854da3fbc",
+              "versions": []
+            }
+          }
+        },
+        "progress": {
+          "observedNs": 1796414280871741769,
+          "initialBaseline": {
+            "cut": 0,
+            "receipt_sha": "4a5a50a4f538459d74db8907b448169948d889c5b6466a93a18b44f854da3fbc"
+          },
+          "pending": 0,
+          "settled": 2,
+          "oldestPendingObservedAgeNs": 0,
+          "latestAcknowledgedByItem": {
+            "login": 2
+          },
+          "jobs": [
+            {
+              "seq": 1,
+              "item": "login",
+              "version": 1,
+              "op": "48fc0b2e212921972270bb0c",
+              "item_sha": "40c72a653adb375fdcac4c46362ef29c0acb89a03e63fe76878b116a39dcebbd",
+              "precommit_utc": "2026-12-04T19:57:54.694Z",
+              "first_seen_ns": 1796414274708271835,
+              "tries": 1,
+              "intended_sha": "1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb",
+              "receipt_sha": "1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb",
+              "settled_ns": 1796414274755614391
+            },
+            {
+              "seq": 2,
+              "item": "login",
+              "version": 2,
+              "op": "e07cd2bdede0393b855c2c45",
+              "item_sha": "2c4d51f1b332e22cc4b56ab8d6508f099be94c600038aa011d376233062f131b",
+              "precommit_utc": "2026-12-04T19:57:56.522Z",
+              "first_seen_ns": 1796414276583208860,
+              "tries": 4,
+              "intended_sha": "2bd1bf094893513675aeb2e0e7aeefd22969b173366d2fe2fdd39e7afc67ab8d",
+              "receipt_sha": "2bd1bf094893513675aeb2e0e7aeefd22969b173366d2fe2fdd39e7afc67ab8d",
+              "settled_ns": 1796414278488638383
+            }
+          ],
+          "events": [
+            {
+              "id": 1,
+              "seq": 1,
+              "time_ns": 1796414274708375347,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 2,
+              "seq": 1,
+              "time_ns": 1796414274720661135,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 3,
+              "seq": 1,
+              "time_ns": 1796414274755678678,
+              "event": "settled",
+              "detail": "201 1635997fa39b15df9806c9445bcd59eab46fb0ce3e2ffacb1acd0325acff68cb"
+            },
+            {
+              "id": 4,
+              "seq": 2,
+              "time_ns": 1796414276583273471,
+              "event": "pending",
+              "detail": null
+            },
+            {
+              "id": 5,
+              "seq": 2,
+              "time_ns": 1796414276599818050,
+              "event": "attempt",
+              "detail": "1"
+            },
+            {
+              "id": 6,
+              "seq": 2,
+              "time_ns": 1796414276636078748,
+              "event": "retry",
+              "detail": "RuntimeError: destination HTTP 503"
+            },
+            {
+              "id": 7,
+              "seq": 2,
+              "time_ns": 1796414276925844770,
+              "event": "attempt",
+              "detail": "2"
+            },
+            {
+              "id": 8,
+              "seq": 2,
+              "time_ns": 1796414276935584554,
+              "event": "retry",
+              "detail": "RuntimeError: destination HTTP 503"
+            },
+            {
+              "id": 9,
+              "seq": 2,
+              "time_ns": 1796414277444668537,
+              "event": "attempt",
+              "detail": "3"
+            },
+            {
+              "id": 10,
+              "seq": 2,
+              "time_ns": 1796414277455326721,
+              "event": "retry",
+              "detail": "RuntimeError: destination HTTP 503"
+            },
+            {
+              "id": 11,
+              "seq": 2,
+              "time_ns": 1796414278466014761,
+              "event": "attempt",
+              "detail": "4"
+            },
+            {
+              "id": 12,
+              "seq": 2,
+              "time_ns": 1796414278488702030,
+              "event": "settled",
+              "detail": "201 2bd1bf094893513675aeb2e0e7aeefd22969b173366d2fe2fdd39e7afc67ab8d"
+            },
+            {
+              "id": 13,
+              "seq": 2,
+              "time_ns": 1796414278488714008,
+              "event": "recovered",
+              "detail": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "outageTiming": {
+    "inputs": {
+      "schema": "kagishiro/backup-timing/1",
+      "runId": "kgsp0407-24b2ef2ac7eb",
+      "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "target": "kgsp0407-24b2ef2ac7eb/destination",
+      "clocks": {
+        "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "calibrationId": "same-boot-and-clock-at-both-probes",
+          "referenceMinusLocalNs": 0,
+          "maxErrorNs": 1,
+          "sampleIntervalNs": 1
+        }
+      },
+      "durableLedger": [
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "group": "fault",
+          "durableCommit": {
+            "id": "source-commit-24cb71476be17e1da8f2a0a9",
+            "basis": "commit-bracket",
+            "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+            "loNs": 28677552645534,
+            "hiNs": 28677565302643
+          },
+          "requiredMaterials": [
+            "version-manifest-2",
+            "item-8dcdf508f371aa3fa30e608f6c772af5f67c7104d62c696ccf8a96de04945187",
+            "keywrap-7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9"
+          ]
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            3,
+            "1b734bd42b458949b70636f2"
+          ],
+          "group": "fault",
+          "durableCommit": {
+            "id": "source-commit-1b734bd42b458949b70636f2",
+            "basis": "commit-bracket",
+            "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+            "loNs": 28678604550744,
+            "hiNs": 28678615698432
+          },
+          "requiredMaterials": [
+            "version-manifest-3",
+            "item-cce149d3582e8e8f77798cb2ac278a0cb3deb87b01e830a1c9ace03e2c8ba307",
+            "keywrap-7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9"
+          ]
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "travel",
+            1,
+            "150e48a323cc02b92d1208bc"
+          ],
+          "group": "fault",
+          "durableCommit": {
+            "id": "source-commit-150e48a323cc02b92d1208bc",
+            "basis": "commit-bracket",
+            "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+            "loNs": 28679622760890,
+            "hiNs": 28679633761781
+          },
+          "requiredMaterials": [
+            "version-manifest-4",
+            "item-3245272a748dbe0a0aeb022145e7c63f01e68d740663a635af10f6241da0c106",
+            "keywrap-7c1ece8fd4dcd22643e88e6f2cb0f27a5582f86575c8e4315785d98a3f2918e9"
+          ]
+        }
+      ],
+      "destinationObservations": [
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "independentReader": true,
+          "missing": {
+            "material": "version-manifest-2",
+            "observed": {
+              "id": "offline-catalog-2",
+              "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "loNs": 28694136623916,
+              "hiNs": 28694137409867
+            }
+          }
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            3,
+            "1b734bd42b458949b70636f2"
+          ],
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "independentReader": true,
+          "missing": {
+            "material": "version-manifest-3",
+            "observed": {
+              "id": "offline-catalog-3",
+              "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "loNs": 28694136623916,
+              "hiNs": 28694137409867
+            }
+          }
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "travel",
+            1,
+            "150e48a323cc02b92d1208bc"
+          ],
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "independentReader": true,
+          "missing": {
+            "material": "version-manifest-4",
+            "observed": {
+              "id": "offline-catalog-4",
+              "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "loNs": 28694136623916,
+              "hiNs": 28694137409867
+            }
+          }
+        }
+      ],
+      "isolatedRestores": [],
+      "attempts": [
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 2
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 3
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 4
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 5
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 6
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 7
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 8
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 9
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 10
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 11
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "outcome": "replay",
+          "attempt": 12
+        }
+      ]
+    },
+    "judgements": {
+      "schema": "kagishiro/backup-timing/1",
+      "runId": "kgsp0407-24b2ef2ac7eb",
+      "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "clocks": {
+        "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "calibrationId": "same-boot-and-clock-at-both-probes",
+          "referenceMinusLocalNs": 0,
+          "maxErrorNs": 1,
+          "sampleIntervalNs": 1
+        }
+      },
+      "thresholdNs": 5000000000,
+      "rows": [
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ],
+          "group": "fault",
+          "status": "fail",
+          "reasons": [
+            "missing-or-invalid-complete-time",
+            "missing-correlated-isolated-restore",
+            "confirmed-missing-after-deadline"
+          ],
+          "commitId": "source-commit-24cb71476be17e1da8f2a0a9",
+          "t0BoundsNs": [
+            28677552645533,
+            28677565302644
+          ],
+          "destinationId": null,
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "manifest": null,
+          "missingObservationId": "offline-catalog-2",
+          "t1BoundsNs": null,
+          "delayBoundsNs": null,
+          "restoreId": null,
+          "isolationId": null,
+          "restoreElapsedNs": null,
+          "fixedVersionRestored": false,
+          "ackObservation": null,
+          "retries": [
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 2
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 3
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 4
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 5
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 6
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 7
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 8
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 9
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 10
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 11
+            },
+            {
+              "key": [
+                "5c1a2d6992955ed56868764375069070",
+                "vault-d08a28a691fe",
+                "login",
+                2,
+                "24cb71476be17e1da8f2a0a9"
+              ],
+              "outcome": "replay",
+              "attempt": 12
+            }
+          ]
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            3,
+            "1b734bd42b458949b70636f2"
+          ],
+          "group": "fault",
+          "status": "fail",
+          "reasons": [
+            "missing-or-invalid-complete-time",
+            "missing-correlated-isolated-restore",
+            "confirmed-missing-after-deadline"
+          ],
+          "commitId": "source-commit-1b734bd42b458949b70636f2",
+          "t0BoundsNs": [
+            28678604550743,
+            28678615698433
+          ],
+          "destinationId": null,
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "manifest": null,
+          "missingObservationId": "offline-catalog-3",
+          "t1BoundsNs": null,
+          "delayBoundsNs": null,
+          "restoreId": null,
+          "isolationId": null,
+          "restoreElapsedNs": null,
+          "fixedVersionRestored": false,
+          "ackObservation": null,
+          "retries": []
+        },
+        {
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "travel",
+            1,
+            "150e48a323cc02b92d1208bc"
+          ],
+          "group": "fault",
+          "status": "fail",
+          "reasons": [
+            "missing-or-invalid-complete-time",
+            "missing-correlated-isolated-restore",
+            "confirmed-missing-after-deadline"
+          ],
+          "commitId": "source-commit-150e48a323cc02b92d1208bc",
+          "t0BoundsNs": [
+            28679622760889,
+            28679633761782
+          ],
+          "destinationId": null,
+          "target": "kgsp0407-24b2ef2ac7eb/destination",
+          "manifest": null,
+          "missingObservationId": "offline-catalog-4",
+          "t1BoundsNs": null,
+          "delayBoundsNs": null,
+          "restoreId": null,
+          "isolationId": null,
+          "restoreElapsedNs": null,
+          "fixedVersionRestored": false,
+          "ackObservation": null,
+          "retries": []
+        }
+      ],
+      "uncommitted": [],
+      "inventoryDiagnostics": [
+        {
+          "issue": "missing-restore-row",
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            2,
+            "24cb71476be17e1da8f2a0a9"
+          ]
+        },
+        {
+          "issue": "missing-restore-row",
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "login",
+            3,
+            "1b734bd42b458949b70636f2"
+          ]
+        },
+        {
+          "issue": "missing-restore-row",
+          "key": [
+            "5c1a2d6992955ed56868764375069070",
+            "vault-d08a28a691fe",
+            "travel",
+            1,
+            "150e48a323cc02b92d1208bc"
+          ]
+        }
+      ],
+      "groups": {
+        "normal": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "insufficient": 0,
+          "boundedVersions": 0,
+          "maxObservedUpperNs": null,
+          "slowestBoundedVersions": []
+        },
+        "fault": {
+          "total": 3,
+          "pass": 0,
+          "fail": 3,
+          "insufficient": 0,
+          "boundedVersions": 0,
+          "maxObservedUpperNs": null,
+          "slowestBoundedVersions": []
+        }
+      }
+    }
+  },
+  "finishedUtc": "2026-12-04T19:58:12.380403+00:00",
+  "sourceSha256LF": {
+    "core/infra/local/backup-worker/verify.py": "a012d0bf253a4270c42fbd917d96f707120a3918d9eee5b4264c92d882d50c6c",
+    "core/infra/local/backup-worker/worker.py": "d9bfbc4ec899988b39f3601dff1bf2bd7aad7d2060c49e484bb789e47c79242b",
+    "core/infra/local/backup-worker/acceptance/clock.py": "9755b7043a161ccf22b00fd2fb6e69f0cb517601e154b2be95c170381dccad9d",
+    "core/infra/local/backup-worker/acceptance/source.py": "2be71a4b4a57bfb040a6f6b2bf0a270bd2fd719f860b39246870cbe433309ee7",
+    "core/infra/local/backup-worker/acceptance/watch.py": "c17ed4fb27ea99b79498e4f545c131e8c8ba9d9ac0eef81146f91d9e8904796a",
+    "core/infra/local/backup-worker/compose.yaml": "219a2f1930652d9876c8e846253eb960d57a4cad4b38fe434be1937cb58c01b5",
+    "core/infra/local/backup-worker/acceptance/capacity.yaml": "c3a1faa772aa78af2349c6e34973f7a6368affab6fd8dd10e72c5207737bfc13",
+    "core/infra/local/backup-worker/acceptance/compose.yaml": "a9187c96d23febfe2d6b98077ea2e23d45d53d07cb0d71e9dcb6e7a15e1f742f",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/infra/local/backup-destination/api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13",
+    "core/infra/local/backup-destination/reader.py": "b0b0c985036443f21bace3f54d75a5348986942d87202fc6a850c29da569baa1",
+    "core/server/items/store.py": "b3653f551e53c0f816006dc717b1fc655e7167dd14c1a4ba7a443ff7870d8c78",
+    "tools/backup-timing/judge.py": "dcb331caccc0e03bd5c2be598dbca4eaab72d6150d231a45b3082bc4909dbdf8"
+  },
+  "checks": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

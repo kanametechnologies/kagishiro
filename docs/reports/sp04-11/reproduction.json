@@ -1,0 +1,2307 @@
+{
+  "story": "SP04-11",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "startedUtc": "2026-12-04T20:31:59.831990+00:00",
+  "finishedUtc": "2026-12-04T20:34:11.574701+00:00",
+  "oracleBeforeFirstWrite": [
+    {
+      "fields": {
+        "title": "03ee9a65e78c59d0cc424785900b3a28295585de7037be6c4e0323d4875944c6",
+        "username": "1c166dc45a9630ca86bf698c617d9a6fcc7f05d89038a430ceda564552db0b4c",
+        "password": "d3d16dff02ee58c7f8acba42df1f63695be940bd71c99cfbcf00305c17bbcf85",
+        "site": "3d35ccfa6684abb9dcd972d0969f50896ceee2a7df46b284200ff586f0019120"
+      },
+      "attachments": [
+        {
+          "name": "fixture-file",
+          "length": 157,
+          "sha256": "07fa3dc6bb9c5b58b97e1176ace611dd2d5da06b75e9bc0a9714ffbec26fdc01"
+        }
+      ]
+    },
+    {
+      "fields": {
+        "title": "d811af023ce21f71a92acf34f08ea66e7c4893f90f42a8a7072fb9208740c068",
+        "username": "8c70bcdf430ba994fcf1aefc07682ce1e2131f8f9f0f8b56850406ce8d5682c3",
+        "password": "62e48430c22efaa26c2bd3ed3769597ffd89bc4c37a743bca57c1b03fbac4420",
+        "site": "db4ea701ff2a0e7344b09ee2103bd2127926dca0b82ba61b8ce4e9cd4ab87b7e"
+      },
+      "attachments": []
+    },
+    {
+      "fields": {
+        "title": "63ecf0c5cfea112b99bf1f17a8a015ecd017c844c00bf063bdd078c0581558af",
+        "username": "89c3000790e46d89b85da2eaf72740ac19d1db33427adf3f24e83c5abe26a79d",
+        "password": "c68acf589d45b3ef43402cc927024764b84720bdeb1fc4b7e80d7d6db5879373",
+        "site": "3a8c96b77fa0ccbea2a13b744551447aba276d2f8e1a6a0447faf6d24c258e58"
+      },
+      "attachments": []
+    },
+    {
+      "fields": {
+        "title": "14c76a5fe5d21bed8c80703eddb16051a93adad8985b8b4324777de9e3a5fff0",
+        "username": "367fcd00164bfca444f144aa1b059778c7daa7eb8f4d58bca56a15f7888f47bf",
+        "password": "39775c757d4d90b01d1b0342b0b7fdde9d462c0469d9a40cf321a290dcc18eac",
+        "site": "c67a976be8fdc7fa3eda17f4c25dfc9e0b911575d71cd29389af026f8c4be9b5"
+      },
+      "attachments": [
+        {
+          "name": "fixture-file",
+          "length": 314,
+          "sha256": "64684ac878cdf9ca7eaaad30881f526feb41656e6a9f2bebd035358fc79e9a68"
+        }
+      ]
+    },
+    {
+      "fields": {
+        "title": "c7466c3fd0b7abb7b2e6db0fae5cd3fa8d4a2c0840c53f2069c2d2247f7a918b",
+        "username": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "password": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "site": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "attachments": [
+        {
+          "name": "d06-fixture-tombstone",
+          "length": 40,
+          "sha256": "4dbcfbecd392d2d600b89cdc1a2858c0c47494b509ae0ddff717c574bf58f1d2"
+        }
+      ]
+    },
+    {
+      "fields": {
+        "title": "d17f3495e521d11dd02a2227696e82e3cde763b41c0ac6bbbe4bbe9bf5cee01d",
+        "username": "3a46caaacf5a7cb6bc8c05566feff7dd2644953a7b61bb08f5e1e7615d431349",
+        "password": "80899fb6167e17b3e9e44bbebf5cb7be2ea43e7d0f82f14951b453cfdc5a9dd1",
+        "site": "b766e344d992972cc38e6a772b8a78f9dd7dc59d64db81a4280b8f210c0d5cea"
+      },
+      "attachments": []
+    }
+  ],
+  "oracleDigest": "41ed03958361724d72de27e22d23723603393998955f2163b73414cedfb7b560",
+  "expectedAtUtc": "2026-12-04T20:32:03.809444+00:00",
+  "project": "kg-dr-f16cec91aac2d1",
+  "sourceProject": "kg-evt-670333571a00f8",
+  "scope": {
+    "source": "a1b840b121000178696fc9f4cf08d3d8",
+    "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7"
+  },
+  "sourceLedger": [
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 1,
+        "item": "P1",
+        "version": 1,
+        "operation": "60c0be37aae5ca833a512329",
+        "previous": null,
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P1",
+            "revision": 1,
+            "size": 231,
+            "sha256": "17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-file",
+            "revision": 1,
+            "size": 185,
+            "sha256": "d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76"
+          }
+        ]
+      },
+      "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+      "t0": [
+        30810636755245,
+        30811183651676
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 2,
+        "item": "P2",
+        "version": 1,
+        "operation": "3c2d4988b3f12ac9004f4c0f",
+        "previous": null,
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P2",
+            "revision": 1,
+            "size": 231,
+            "sha256": "acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          }
+        ]
+      },
+      "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+      "t0": [
+        30812721349688,
+        30813210064242
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 3,
+        "item": "P3",
+        "version": 1,
+        "operation": "7df93950c8011f1c4bcf014f",
+        "previous": null,
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P3",
+            "revision": 1,
+            "size": 231,
+            "sha256": "ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          }
+        ]
+      },
+      "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+      "t0": [
+        30814682654442,
+        30815260511932
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 4,
+        "item": "P1",
+        "version": 2,
+        "operation": "9b39bd9fd706b30f264af38f",
+        "previous": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P1",
+            "revision": 2,
+            "size": 231,
+            "sha256": "5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          },
+          {
+            "kind": "attachment",
+            "name": "fixture-file",
+            "revision": 2,
+            "size": 342,
+            "sha256": "f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5"
+          }
+        ]
+      },
+      "receipt": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+      "t0": [
+        30818985270695,
+        30819454479286
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 5,
+        "item": "P2",
+        "version": 2,
+        "operation": "709591a3aeca12e4e9c7cfc7",
+        "previous": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P2",
+            "revision": 2,
+            "size": 176,
+            "sha256": "9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          },
+          {
+            "kind": "attachment",
+            "name": "d06-fixture-tombstone",
+            "revision": 2,
+            "size": 68,
+            "sha256": "29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68"
+          }
+        ]
+      },
+      "receipt": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+      "t0": [
+        30821061005872,
+        30821591721156
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    {
+      "manifest": {
+        "schema": "kagishiro-backup-version-v1",
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "seq": 6,
+        "item": "P3",
+        "version": 2,
+        "operation": "cdffa9d99aaeec7f318ef562",
+        "previous": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "P3",
+            "revision": 2,
+            "size": 231,
+            "sha256": "cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337"
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "size": 515,
+            "sha256": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a"
+          }
+        ]
+      },
+      "receipt": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+      "t0": [
+        30825273824818,
+        30825801484821
+      ],
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    }
+  ],
+  "captures": {
+    "S0": {
+      "state": {
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+        "cut": 3,
+        "baseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+        "entries": [
+          {
+            "seq": 1,
+            "item": "P1",
+            "version": 1,
+            "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+            "deleted": false
+          },
+          {
+            "seq": 2,
+            "item": "P2",
+            "version": 1,
+            "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+            "deleted": false
+          },
+          {
+            "seq": 3,
+            "item": "P3",
+            "version": 1,
+            "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+            "deleted": false
+          }
+        ]
+      },
+      "signer": "626cd916f682bb06219f55104524aec50bba44ccf3dd863bc79a778d8b19a015",
+      "start": 30816851152443,
+      "end": 30816860677270,
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "deviceSaved": {
+        "timeNs": 30817406040214
+      },
+      "checkpointWrite": {
+        "start": 30817938740926,
+        "end": 30817950969733
+      },
+      "checkpointRead": {
+        "start": 30818430460233,
+        "end": 30818433824830,
+        "state": {
+          "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+          "baseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+          "cut": 3,
+          "entries": [
+            {
+              "deleted": false,
+              "item": "P1",
+              "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+              "seq": 1,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P2",
+              "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+              "seq": 2,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P3",
+              "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+              "seq": 3,
+              "version": 1
+            }
+          ],
+          "source": "a1b840b121000178696fc9f4cf08d3d8",
+          "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7"
+        },
+        "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      }
+    },
+    "S1": {
+      "state": {
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+        "cut": 5,
+        "baseline": "de86ccc7e2a1f4c1db259ba6ca5f7ff2da90e366525bf370cf7e5a78ee9e063b",
+        "entries": [
+          {
+            "seq": 1,
+            "item": "P1",
+            "version": 1,
+            "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+            "deleted": false
+          },
+          {
+            "seq": 2,
+            "item": "P2",
+            "version": 1,
+            "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+            "deleted": false
+          },
+          {
+            "seq": 3,
+            "item": "P3",
+            "version": 1,
+            "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+            "deleted": false
+          },
+          {
+            "seq": 4,
+            "item": "P1",
+            "version": 2,
+            "receipt": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+            "deleted": false
+          },
+          {
+            "seq": 5,
+            "item": "P2",
+            "version": 2,
+            "receipt": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+            "deleted": true
+          }
+        ]
+      },
+      "signer": "626cd916f682bb06219f55104524aec50bba44ccf3dd863bc79a778d8b19a015",
+      "start": 30823141870922,
+      "end": 30823155222759,
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "deviceSaved": {
+        "timeNs": 30823703928919
+      },
+      "checkpointWrite": {
+        "start": 30824245443635,
+        "end": 30824257539120
+      },
+      "checkpointRead": {
+        "start": 30824743257569,
+        "end": 30824746693732,
+        "state": {
+          "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+          "baseline": "de86ccc7e2a1f4c1db259ba6ca5f7ff2da90e366525bf370cf7e5a78ee9e063b",
+          "cut": 5,
+          "entries": [
+            {
+              "deleted": false,
+              "item": "P1",
+              "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+              "seq": 1,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P2",
+              "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+              "seq": 2,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P3",
+              "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+              "seq": 3,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P1",
+              "receipt": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+              "seq": 4,
+              "version": 2
+            },
+            {
+              "deleted": true,
+              "item": "P2",
+              "receipt": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+              "seq": 5,
+              "version": 2
+            }
+          ],
+          "source": "a1b840b121000178696fc9f4cf08d3d8",
+          "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7"
+        },
+        "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      }
+    },
+    "L": {
+      "state": {
+        "source": "a1b840b121000178696fc9f4cf08d3d8",
+        "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+        "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+        "cut": 6,
+        "baseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+        "entries": [
+          {
+            "seq": 1,
+            "item": "P1",
+            "version": 1,
+            "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+            "deleted": false
+          },
+          {
+            "seq": 2,
+            "item": "P2",
+            "version": 1,
+            "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+            "deleted": false
+          },
+          {
+            "seq": 3,
+            "item": "P3",
+            "version": 1,
+            "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+            "deleted": false
+          },
+          {
+            "seq": 4,
+            "item": "P1",
+            "version": 2,
+            "receipt": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+            "deleted": false
+          },
+          {
+            "seq": 5,
+            "item": "P2",
+            "version": 2,
+            "receipt": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+            "deleted": true
+          },
+          {
+            "seq": 6,
+            "item": "P3",
+            "version": 2,
+            "receipt": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+            "deleted": false
+          }
+        ]
+      },
+      "signer": "626cd916f682bb06219f55104524aec50bba44ccf3dd863bc79a778d8b19a015",
+      "start": 30827861859103,
+      "end": 30827883104823,
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "checkpointWrite": {
+        "start": 30831622540276,
+        "end": 30831639906713
+      },
+      "checkpointRead": {
+        "start": 30832151698799,
+        "end": 30832155641617,
+        "state": {
+          "archiveSigner": "e45ad0fbb429ed10503eae832e154379b49f0c644b074e56a16d4ba9f44ccf6e",
+          "baseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+          "cut": 6,
+          "entries": [
+            {
+              "deleted": false,
+              "item": "P1",
+              "receipt": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+              "seq": 1,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P2",
+              "receipt": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+              "seq": 2,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P3",
+              "receipt": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+              "seq": 3,
+              "version": 1
+            },
+            {
+              "deleted": false,
+              "item": "P1",
+              "receipt": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+              "seq": 4,
+              "version": 2
+            },
+            {
+              "deleted": true,
+              "item": "P2",
+              "receipt": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+              "seq": 5,
+              "version": 2
+            },
+            {
+              "deleted": false,
+              "item": "P3",
+              "receipt": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+              "seq": 6,
+              "version": 2
+            }
+          ],
+          "source": "a1b840b121000178696fc9f4cf08d3d8",
+          "vault": "4e0ec443-cc8e-4d95-9438-7025e83899c7"
+        },
+        "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+      }
+    }
+  },
+  "checkpointPublic": "5193f29fbd1e4ca33d39d4fbbb8111dfd8822a9380109feedc3d293a9c27797e",
+  "atomicCheckpointPublication": {
+    "completeTempBytes": 822,
+    "finalVisibleBeforeLink": false,
+    "finalVisibleAfterInterruption": false,
+    "conflictStatus": 409,
+    "sameContentReplay": true,
+    "previousBytesPreserved": true,
+    "publishedSha256": "1b93090a149daa8daff772ce0a7f575351eb5587b40ea43a84611f0ab1d9d7d7",
+    "independentVerifiedThrough": 3
+  },
+  "archiveSigner": "626cd916f682bb06219f55104524aec50bba44ccf3dd863bc79a778d8b19a015",
+  "authorizationSignerSha256": "a965eb9bff8c971b0ff98f54f87d2205e7fc02e26074c8782de1f7fded9802ea",
+  "isolation": {
+    "sourceContainers": 0,
+    "sourceVolumeMountedByRunningContainers": 0,
+    "sourceVolumeFilesBefore": {
+      "web.sqlite": "f3339f413f183266eb02f7daa1f535b0ed6e792214a49283f57632d96ba1863b"
+    },
+    "portableExportAtUtc": "2026-12-04T20:33:10.453340+00:00",
+    "topology": {
+      "destination": {
+        "container": "3bcf10fde34b7df1bc9b72547a3c4afe87d953636a6d89069b1e3cb5d9aa163f",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "mounts": [
+          {
+            "target": "/writer",
+            "readWrite": true,
+            "name": "kg-dr-f16cec91aac2d1_writer"
+          },
+          {
+            "target": "/reader",
+            "readWrite": true,
+            "name": "kg-dr-f16cec91aac2d1_reader"
+          },
+          {
+            "target": "/opt/backup",
+            "readWrite": false,
+            "name": "bind"
+          },
+          {
+            "target": "/archive",
+            "readWrite": true,
+            "name": "kg-dr-f16cec91aac2d1_archive"
+          },
+          {
+            "target": "/authority",
+            "readWrite": true,
+            "name": "kg-dr-f16cec91aac2d1_authority"
+          }
+        ]
+      },
+      "reader": {
+        "container": "0c27fa608b6a0bc874f4218c900f5ed531aca522453937a9597ffd811cdc7af5",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "none",
+        "mounts": [
+          {
+            "target": "/opt/backup",
+            "readWrite": false,
+            "name": "bind"
+          },
+          {
+            "target": "/role",
+            "readWrite": false,
+            "name": "kg-dr-f16cec91aac2d1_reader"
+          },
+          {
+            "target": "/history",
+            "readWrite": false,
+            "name": "bind"
+          }
+        ]
+      },
+      "verifier": {
+        "container": "e603fb2e50f6dd37151207ed573175ca61ed9e4e8b199e48bb44bff29c360d33",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "kg-dr-f16cec91aac2d1_recovery",
+        "mounts": [
+          {
+            "target": "/service",
+            "readWrite": false,
+            "name": "bind"
+          },
+          {
+            "target": "/identity",
+            "readWrite": false,
+            "name": "bind"
+          },
+          {
+            "target": "/authorization",
+            "readWrite": false,
+            "name": "bind"
+          }
+        ]
+      },
+      "pages": {
+        "container": "02a8870f9866e56ada0bbc51b6a6a019cb9d31fed082dd5dc64a24be9cf5b3ce",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "network": "kg-dr-f16cec91aac2d1_recovery",
+        "mounts": [
+          {
+            "target": "/web",
+            "readWrite": false,
+            "name": "bind"
+          }
+        ]
+      }
+    },
+    "sourceVolumeFilesAfter": {
+      "web.sqlite": "f3339f413f183266eb02f7daa1f535b0ed6e792214a49283f57632d96ba1863b"
+    },
+    "destinationFilesBefore": {
+      "scope.json": "d332718653e3595126edc8b2a456ca741e869ac0fac4879037dc2cea5ae2e945",
+      "objects/acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799": "acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+      "objects/d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76": "d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+      "objects/f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5": "f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+      "objects/cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337": "cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337",
+      "objects/5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189": "5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+      "objects/17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d": "17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+      "objects/29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68": "29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+      "objects/b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+      "objects/ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20": "ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+      "objects/9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27": "9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+      "versions/5.json": "9bb7cace6b6b07af9d753771f7459b46ac637604c75adeeb2adb33c3698f5b23",
+      "versions/4.json": "decbcb0f46f0616d5beb6b58bd55edc4b4afe37e8fce3a172432b1c157851633",
+      "versions/2.json": "96fbff9bca778f08a3b36463d4cfb05bd30ba4574c0eaa41cd890b6a66746501",
+      "versions/3.json": "1dab216f39d9f4bba223ba71b179b6178065ed32baafdc381e4152ef012e2db3",
+      "versions/1.json": "84a99013fbb4edf7fd69eb3dbfbdfebe8f19308041d2f55695201a2b6660f49f",
+      "versions/6.json": "01e4fad754ce1d21357c0089850a855bca06793ce73fc138c4c2169852f03e74",
+      "baselines/5.json": "74e656ffd82c41055d69583a8380586e6130720fd0e0699a2384b4d2609158cf",
+      "baselines/3.json": "8ec8638720dc87d40c2d81d276955d3a50317cdcfeec0cbb23e89bd49cb7fb9c",
+      "baselines/1.json": "12db1fba4834b8f99c2d6a9f24df41d2c2ade784a09528ec9fc65169e1501e03",
+      "baselines/6.json": "7271dbedd8df833daeb667d57b1aa1beca654e0fc88292e77fcb54f3e0a56a38"
+    },
+    "destinationFilesAfter": {
+      "scope.json": "d332718653e3595126edc8b2a456ca741e869ac0fac4879037dc2cea5ae2e945",
+      "objects/acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799": "acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+      "objects/d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76": "d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+      "objects/f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5": "f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+      "objects/cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337": "cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337",
+      "objects/5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189": "5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+      "objects/17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d": "17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+      "objects/29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68": "29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+      "objects/b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a": "b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+      "objects/ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20": "ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+      "objects/9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27": "9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+      "versions/5.json": "9bb7cace6b6b07af9d753771f7459b46ac637604c75adeeb2adb33c3698f5b23",
+      "versions/4.json": "decbcb0f46f0616d5beb6b58bd55edc4b4afe37e8fce3a172432b1c157851633",
+      "versions/2.json": "96fbff9bca778f08a3b36463d4cfb05bd30ba4574c0eaa41cd890b6a66746501",
+      "versions/3.json": "1dab216f39d9f4bba223ba71b179b6178065ed32baafdc381e4152ef012e2db3",
+      "versions/1.json": "84a99013fbb4edf7fd69eb3dbfbdfebe8f19308041d2f55695201a2b6660f49f",
+      "versions/6.json": "01e4fad754ce1d21357c0089850a855bca06793ce73fc138c4c2169852f03e74",
+      "baselines/5.json": "74e656ffd82c41055d69583a8380586e6130720fd0e0699a2384b4d2609158cf",
+      "baselines/3.json": "8ec8638720dc87d40c2d81d276955d3a50317cdcfeec0cbb23e89bd49cb7fb9c",
+      "baselines/1.json": "12db1fba4834b8f99c2d6a9f24df41d2c2ade784a09528ec9fc65169e1501e03",
+      "baselines/6.json": "7271dbedd8df833daeb667d57b1aa1beca654e0fc88292e77fcb54f3e0a56a38"
+    }
+  },
+  "readOnlyRestores": {
+    "S0": {
+      "P1": {
+        "item": "P1",
+        "seq": 1,
+        "version": 1,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v1",
+        "restoreNs": 2718000000,
+        "attachments": [
+          {
+            "name": "fixture-file",
+            "length": 157,
+            "sha256": "07fa3dc6bb9c5b58b97e1176ace611dd2d5da06b75e9bc0a9714ffbec26fdc01"
+          }
+        ],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "03ee9a65e78c59d0cc424785900b3a28295585de7037be6c4e0323d4875944c6",
+          "site": "3d35ccfa6684abb9dcd972d0969f50896ceee2a7df46b284200ff586f0019120",
+          "username": "1c166dc45a9630ca86bf698c617d9a6fcc7f05d89038a430ceda564552db0b4c",
+          "password": "d3d16dff02ee58c7f8acba42df1f63695be940bd71c99cfbcf00305c17bbcf85"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5"
+      },
+      "P2": {
+        "item": "P2",
+        "seq": 2,
+        "version": 1,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v1",
+        "restoreNs": 2828000000,
+        "attachments": [],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "d811af023ce21f71a92acf34f08ea66e7c4893f90f42a8a7072fb9208740c068",
+          "site": "db4ea701ff2a0e7344b09ee2103bd2127926dca0b82ba61b8ce4e9cd4ab87b7e",
+          "username": "8c70bcdf430ba994fcf1aefc07682ce1e2131f8f9f0f8b56850406ce8d5682c3",
+          "password": "62e48430c22efaa26c2bd3ed3769597ffd89bc4c37a743bca57c1b03fbac4420"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98"
+      },
+      "P3": {
+        "item": "P3",
+        "seq": 3,
+        "version": 1,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v1",
+        "restoreNs": 2891000000,
+        "attachments": [],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "63ecf0c5cfea112b99bf1f17a8a015ecd017c844c00bf063bdd078c0581558af",
+          "site": "3a8c96b77fa0ccbea2a13b744551447aba276d2f8e1a6a0447faf6d24c258e58",
+          "username": "89c3000790e46d89b85da2eaf72740ac19d1db33427adf3f24e83c5abe26a79d",
+          "password": "c68acf589d45b3ef43402cc927024764b84720bdeb1fc4b7e80d7d6db5879373"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551"
+      }
+    },
+    "S1": {
+      "P1": {
+        "item": "P1",
+        "seq": 4,
+        "version": 2,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v2",
+        "restoreNs": 2828000000,
+        "attachments": [
+          {
+            "name": "fixture-file",
+            "length": 314,
+            "sha256": "64684ac878cdf9ca7eaaad30881f526feb41656e6a9f2bebd035358fc79e9a68"
+          }
+        ],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "14c76a5fe5d21bed8c80703eddb16051a93adad8985b8b4324777de9e3a5fff0",
+          "site": "c67a976be8fdc7fa3eda17f4c25dfc9e0b911575d71cd29389af026f8c4be9b5",
+          "username": "367fcd00164bfca444f144aa1b059778c7daa7eb8f4d58bca56a15f7888f47bf",
+          "password": "39775c757d4d90b01d1b0342b0b7fdde9d462c0469d9a40cf321a290dcc18eac"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee"
+      },
+      "P2": {
+        "item": "P2",
+        "seq": 5,
+        "version": 2,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v2",
+        "restoreNs": 2781000000,
+        "attachments": [
+          {
+            "name": "d06-fixture-tombstone",
+            "length": 40,
+            "sha256": "4dbcfbecd392d2d600b89cdc1a2858c0c47494b509ae0ddff717c574bf58f1d2"
+          }
+        ],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 1,
+        "fieldHashes": {
+          "title": "c7466c3fd0b7abb7b2e6db0fae5cd3fa8d4a2c0840c53f2069c2d2247f7a918b",
+          "site": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "username": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "password": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": true,
+        "manifest": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b"
+      },
+      "P3": {
+        "item": "P3",
+        "seq": 3,
+        "version": 1,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v1",
+        "restoreNs": 2765000000,
+        "attachments": [],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "63ecf0c5cfea112b99bf1f17a8a015ecd017c844c00bf063bdd078c0581558af",
+          "site": "3a8c96b77fa0ccbea2a13b744551447aba276d2f8e1a6a0447faf6d24c258e58",
+          "username": "89c3000790e46d89b85da2eaf72740ac19d1db33427adf3f24e83c5abe26a79d",
+          "password": "c68acf589d45b3ef43402cc927024764b84720bdeb1fc4b7e80d7d6db5879373"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551"
+      }
+    },
+    "L": {
+      "P1": {
+        "item": "P1",
+        "seq": 4,
+        "version": 2,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v2",
+        "restoreNs": 2766000000,
+        "attachments": [
+          {
+            "name": "fixture-file",
+            "length": 314,
+            "sha256": "64684ac878cdf9ca7eaaad30881f526feb41656e6a9f2bebd035358fc79e9a68"
+          }
+        ],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "14c76a5fe5d21bed8c80703eddb16051a93adad8985b8b4324777de9e3a5fff0",
+          "site": "c67a976be8fdc7fa3eda17f4c25dfc9e0b911575d71cd29389af026f8c4be9b5",
+          "username": "367fcd00164bfca444f144aa1b059778c7daa7eb8f4d58bca56a15f7888f47bf",
+          "password": "39775c757d4d90b01d1b0342b0b7fdde9d462c0469d9a40cf321a290dcc18eac"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee"
+      },
+      "P2": {
+        "item": "P2",
+        "seq": 5,
+        "version": 2,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v2",
+        "restoreNs": 2781000000,
+        "attachments": [
+          {
+            "name": "d06-fixture-tombstone",
+            "length": 40,
+            "sha256": "4dbcfbecd392d2d600b89cdc1a2858c0c47494b509ae0ddff717c574bf58f1d2"
+          }
+        ],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 1,
+        "fieldHashes": {
+          "title": "c7466c3fd0b7abb7b2e6db0fae5cd3fa8d4a2c0840c53f2069c2d2247f7a918b",
+          "site": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "username": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "password": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": true,
+        "manifest": "63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b"
+      },
+      "P3": {
+        "item": "P3",
+        "seq": 6,
+        "version": 2,
+        "selection": "native-directory",
+        "status": "已唯讀開啟 v2",
+        "restoreNs": 2766000000,
+        "attachments": [],
+        "visible": true,
+        "masterCleared": true,
+        "fieldsDelivered": 4,
+        "fieldHashes": {
+          "title": "d17f3495e521d11dd02a2227696e82e3cde763b41c0ac6bbbe4bbe9bf5cee01d",
+          "site": "b766e344d992972cc38e6a772b8a78f9dd7dc59d64db81a4280b8f210c0d5cea",
+          "username": "3a46caaacf5a7cb6bc8c05566feff7dd2644953a7b61bb08f5e1e7615d431349",
+          "password": "80899fb6167e17b3e9e44bbebf5cb7be2ea43e7d0f82f14951b453cfdc5a9dd1"
+        },
+        "afterClose": {
+          "fields": 0,
+          "attachments": 0,
+          "visible": false,
+          "selectedFiles": 0
+        },
+        "deleted": false,
+        "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264"
+      }
+    }
+  },
+  "beforeOpeningViews": {
+    "S0": {
+      "preview": {
+        "candidate": "A",
+        "selection": "S0",
+        "reference": "S1",
+        "referenceValidation": "retained-device-state",
+        "selectedCut": 3,
+        "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+        "contentIntegrity": "complete",
+        "referenceCut": 5,
+        "selectedCoveredThrough": 3,
+        "relation": "selected-precedes-reference",
+        "currentClaim": false,
+        "message": "拒絕將已知舊版當作目前版本",
+        "authorization": true,
+        "explicitHistoricalChoice": false,
+        "checkpointRequired": false,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": false,
+        "knownOmittedChanges": [
+          {
+            "item": "P1",
+            "version": 2,
+            "deleted": false
+          },
+          {
+            "item": "P2",
+            "version": 2,
+            "deleted": true
+          }
+        ],
+        "knownTombstones": [
+          "P2"
+        ]
+      },
+      "explicitChoice": {
+        "candidate": "A",
+        "selection": "S0",
+        "reference": "S1",
+        "referenceValidation": "retained-device-state",
+        "selectedCut": 3,
+        "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+        "contentIntegrity": "complete",
+        "referenceCut": 5,
+        "selectedCoveredThrough": 3,
+        "relation": "selected-precedes-reference",
+        "currentClaim": false,
+        "message": "拒絕將已知舊版當作目前版本",
+        "authorization": true,
+        "explicitHistoricalChoice": true,
+        "checkpointRequired": false,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": true,
+        "knownOmittedChanges": [
+          {
+            "item": "P1",
+            "version": 2,
+            "deleted": false
+          },
+          {
+            "item": "P2",
+            "version": 2,
+            "deleted": true
+          }
+        ],
+        "knownTombstones": [
+          "P2"
+        ]
+      }
+    },
+    "S1": {
+      "preview": {
+        "candidate": "B",
+        "selection": "S1",
+        "reference": "S1",
+        "referenceValidation": "verified",
+        "selectedCut": 5,
+        "selectedBaseline": "de86ccc7e2a1f4c1db259ba6ca5f7ff2da90e366525bf370cf7e5a78ee9e063b",
+        "contentIntegrity": "complete",
+        "referenceCut": 5,
+        "selectedCoveredThrough": 5,
+        "relation": "matches-reference",
+        "currentClaim": false,
+        "message": "無法確認最新",
+        "authorization": true,
+        "explicitHistoricalChoice": false,
+        "checkpointRequired": false,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": false,
+        "knownOmittedChanges": [],
+        "knownTombstones": [
+          "P2"
+        ]
+      },
+      "explicitChoice": {
+        "candidate": "B",
+        "selection": "S1",
+        "reference": "S1",
+        "referenceValidation": "verified",
+        "selectedCut": 5,
+        "selectedBaseline": "de86ccc7e2a1f4c1db259ba6ca5f7ff2da90e366525bf370cf7e5a78ee9e063b",
+        "contentIntegrity": "complete",
+        "referenceCut": 5,
+        "selectedCoveredThrough": 5,
+        "relation": "matches-reference",
+        "currentClaim": false,
+        "message": "無法確認最新",
+        "authorization": true,
+        "explicitHistoricalChoice": true,
+        "checkpointRequired": false,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": true,
+        "knownOmittedChanges": [],
+        "knownTombstones": [
+          "P2"
+        ]
+      }
+    },
+    "L": {
+      "preview": {
+        "candidate": "B",
+        "selection": "L",
+        "reference": "L",
+        "referenceValidation": "verified",
+        "selectedCut": 6,
+        "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+        "contentIntegrity": "complete",
+        "referenceCut": 6,
+        "selectedCoveredThrough": 6,
+        "relation": "matches-reference",
+        "currentClaim": false,
+        "message": "無法確認最新",
+        "authorization": true,
+        "explicitHistoricalChoice": false,
+        "checkpointRequired": true,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": false,
+        "knownOmittedChanges": [],
+        "knownTombstones": [
+          "P2"
+        ]
+      },
+      "explicitChoice": {
+        "candidate": "B",
+        "selection": "L",
+        "reference": "L",
+        "referenceValidation": "verified",
+        "selectedCut": 6,
+        "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+        "contentIntegrity": "complete",
+        "referenceCut": 6,
+        "selectedCoveredThrough": 6,
+        "relation": "matches-reference",
+        "currentClaim": false,
+        "message": "無法確認最新",
+        "authorization": true,
+        "explicitHistoricalChoice": true,
+        "checkpointRequired": true,
+        "formatMaterialsComplete": true,
+        "readOnlyDelivery": true,
+        "knownOmittedChanges": [],
+        "knownTombstones": [
+          "P2"
+        ]
+      }
+    }
+  },
+  "revokedS0Read": {
+    "item": "P2",
+    "version": 1,
+    "seq": 2,
+    "selection": "native-directory",
+    "status": "拒絕：device-revoked",
+    "restoreNs": 62000000,
+    "attachments": [],
+    "visible": false,
+    "masterCleared": true,
+    "fieldsDelivered": 0,
+    "afterClose": {
+      "fields": 0,
+      "attachments": 0,
+      "visible": false,
+      "selectedFiles": 0
+    }
+  },
+  "comparison": [
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "S1",
+      "referenceValidation": "retained-device-state",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": true,
+      "explicitHistoricalChoice": false,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": false,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "S0",
+      "referenceValidation": "retained-device-state",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 3,
+      "selectedCoveredThrough": 3,
+      "relation": "matches-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": false,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": false,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "absent",
+      "referenceValidation": "missing",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": null,
+      "selectedCoveredThrough": null,
+      "relation": "no-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": false,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": false,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "S1",
+      "referenceValidation": "retained-device-state",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "absent",
+      "referenceValidation": "missing",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": null,
+      "selectedCoveredThrough": null,
+      "relation": "no-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "A",
+      "selection": "S0",
+      "reference": "S1",
+      "referenceValidation": "retained-device-state",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": false,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": false,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "revokedS0Read",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "B",
+      "selection": "S0",
+      "reference": "S1",
+      "referenceValidation": "verified",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": 30824746693732,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "B",
+      "selection": "S1",
+      "reference": "S1",
+      "referenceValidation": "verified",
+      "selectedCut": 5,
+      "selectedBaseline": "de86ccc7e2a1f4c1db259ba6ca5f7ff2da90e366525bf370cf7e5a78ee9e063b",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 5,
+      "relation": "matches-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/S1",
+      "backupVerifiedByNs": 30823155222759,
+      "checkpointVerifiedByNs": 30824746693732,
+      "contentEvidence": "readOnlyRestores/S1"
+    },
+    {
+      "candidate": "B",
+      "selection": "L",
+      "reference": "S1",
+      "referenceValidation": "verified",
+      "selectedCut": 6,
+      "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+      "contentIntegrity": "complete",
+      "referenceCut": 5,
+      "selectedCoveredThrough": 5,
+      "relation": "selected-extends-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/L",
+      "backupVerifiedByNs": 30827883104823,
+      "checkpointVerifiedByNs": 30824746693732,
+      "contentEvidence": "readOnlyRestores/L"
+    },
+    {
+      "candidate": "B",
+      "selection": "S0",
+      "reference": "L",
+      "referenceValidation": "verified",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 6,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        },
+        {
+          "item": "P3",
+          "version": 2,
+          "deleted": false
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/S0",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": 30832155641617,
+      "contentEvidence": "readOnlyRestores/S0"
+    },
+    {
+      "candidate": "B",
+      "selection": "L",
+      "reference": "L",
+      "referenceValidation": "verified",
+      "selectedCut": 6,
+      "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+      "contentIntegrity": "complete",
+      "referenceCut": 6,
+      "selectedCoveredThrough": 6,
+      "relation": "matches-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "readOnlyRestores/L",
+      "backupVerifiedByNs": 30827883104823,
+      "checkpointVerifiedByNs": 30832155641617,
+      "contentEvidence": "readOnlyRestores/L"
+    },
+    {
+      "candidate": "B",
+      "selection": "L",
+      "reference": "S0",
+      "referenceValidation": "verified",
+      "selectedCut": 6,
+      "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+      "contentIntegrity": "complete",
+      "referenceCut": 3,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-extends-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/L",
+      "backupVerifiedByNs": 30827883104823,
+      "checkpointVerifiedByNs": 30818433824830,
+      "contentEvidence": "readOnlyRestores/L"
+    },
+    {
+      "candidate": "B",
+      "selection": "L",
+      "reference": "absent",
+      "referenceValidation": "missing",
+      "selectedCut": 6,
+      "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+      "contentIntegrity": "complete",
+      "referenceCut": null,
+      "selectedCoveredThrough": null,
+      "relation": "no-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/L",
+      "backupVerifiedByNs": 30827883104823,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/L"
+    },
+    {
+      "candidate": "B",
+      "selection": "L",
+      "reference": "foreign",
+      "referenceValidation": "wrong-scope",
+      "selectedCut": 6,
+      "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+      "contentIntegrity": "complete",
+      "referenceCut": null,
+      "selectedCoveredThrough": null,
+      "relation": "no-reference",
+      "currentClaim": false,
+      "message": "無法確認最新",
+      "authorization": true,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": true,
+      "knownOmittedChanges": [],
+      "knownTombstones": [],
+      "authorizationEvidence": "readOnlyRestores/L",
+      "backupVerifiedByNs": 30827883104823,
+      "checkpointVerifiedByNs": null,
+      "contentEvidence": "readOnlyRestores/L"
+    },
+    {
+      "candidate": "B",
+      "selection": "S0",
+      "reference": "L",
+      "referenceValidation": "verified",
+      "selectedCut": 3,
+      "selectedBaseline": "dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+      "contentIntegrity": "complete",
+      "referenceCut": 6,
+      "selectedCoveredThrough": 3,
+      "relation": "selected-precedes-reference",
+      "currentClaim": false,
+      "message": "拒絕將已知舊版當作目前版本",
+      "authorization": false,
+      "explicitHistoricalChoice": true,
+      "checkpointRequired": false,
+      "formatMaterialsComplete": true,
+      "readOnlyDelivery": false,
+      "knownOmittedChanges": [
+        {
+          "item": "P1",
+          "version": 2,
+          "deleted": false
+        },
+        {
+          "item": "P2",
+          "version": 2,
+          "deleted": true
+        },
+        {
+          "item": "P3",
+          "version": 2,
+          "deleted": false
+        }
+      ],
+      "knownTombstones": [
+        "P2"
+      ],
+      "authorizationEvidence": "revokedS0Read",
+      "backupVerifiedByNs": 30816860677270,
+      "checkpointVerifiedByNs": 30832155641617,
+      "contentEvidence": "readOnlyRestores/S0"
+    }
+  ],
+  "timing": {
+    "missingBeforePublication": {
+      "start": 30826851822296,
+      "end": 30826852486940,
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083"
+    },
+    "checkpointMissingAfterDeadline": {
+      "start": 30831101578066,
+      "end": 30831101689162,
+      "boot": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+      "requiredFormatGate": {
+        "selectedCut": 6,
+        "selectedBaseline": "a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+        "contentIntegrity": "complete",
+        "referenceCut": null,
+        "selectedCoveredThrough": null,
+        "relation": "no-reference",
+        "currentClaim": false,
+        "message": "無法確認最新",
+        "authorization": true,
+        "explicitHistoricalChoice": true,
+        "checkpointRequired": true,
+        "formatMaterialsComplete": false,
+        "readOnlyDelivery": false,
+        "knownOmittedChanges": [],
+        "knownTombstones": []
+      }
+    },
+    "formats": {
+      "history-only": {
+        "input": {
+          "schema": "kagishiro/backup-timing/1",
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "runId": "kg-dr-f16cec91aac2d1-history-only",
+          "target": "kg-dr-f16cec91aac2d1/destination",
+          "clocks": {
+            "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+              "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "calibrationId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "sampleIntervalNs": 1,
+              "referenceMinusLocalNs": 0,
+              "maxErrorNs": 1
+            }
+          },
+          "durableLedger": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "group": "normal",
+              "requiredMaterials": [
+                "baseline-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                "baseline-dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+                "version-65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+                "item-17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+                "keywrap-b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+                "attachment-d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+                "version-908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+                "item-acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+                "version-7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+                "item-ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+                "version-dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+                "item-5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+                "attachment-f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+                "version-63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+                "item-9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+                "attachment-29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+                "version-9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                "item-cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337"
+              ],
+              "durableCommit": {
+                "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                "id": "original-web-commit",
+                "loNs": 30825273824818,
+                "hiNs": 30825801484821,
+                "basis": "commit-bracket"
+              },
+              "expectedContentSha256": "9e8221e6e5b2360afcd79474a0e2fe511f254f8d8bf17955a3badc7526a27243"
+            }
+          ],
+          "destinationObservations": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "independentReader": true,
+              "missing": {
+                "material": "baseline-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                "observed": {
+                  "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                  "id": "independent-missing-history-only",
+                  "loNs": 30826851822296,
+                  "hiNs": 30826852486940
+                }
+              },
+              "complete": {
+                "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                "materials": [
+                  "baseline-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                  "baseline-dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+                  "version-65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+                  "item-17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+                  "keywrap-b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+                  "attachment-d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+                  "version-908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+                  "item-acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+                  "version-7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+                  "item-ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+                  "version-dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+                  "item-5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+                  "attachment-f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+                  "version-63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+                  "item-9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+                  "attachment-29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+                  "version-9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                  "item-cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337"
+                ],
+                "basis": "last-missing-to-first-complete",
+                "observed": {
+                  "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                  "id": "reader-complete-history-only",
+                  "loNs": 30826851822296,
+                  "hiNs": 30827883104823
+                }
+              }
+            }
+          ],
+          "isolatedRestores": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "actualKey": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "isolated": true,
+              "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+              "result": "read",
+              "id": "browser-L-P3",
+              "isolationId": "disconnected-web-source",
+              "elapsedNs": 2766000000,
+              "contentSha256": "9e8221e6e5b2360afcd79474a0e2fe511f254f8d8bf17955a3badc7526a27243"
+            }
+          ],
+          "attempts": []
+        },
+        "result": {
+          "schema": "kagishiro/backup-timing/1",
+          "runId": "kg-dr-f16cec91aac2d1-history-only",
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "clocks": {
+            "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+              "calibrationId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "maxErrorNs": 1,
+              "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "referenceMinusLocalNs": 0,
+              "sampleIntervalNs": 1
+            }
+          },
+          "thresholdNs": 5000000000,
+          "rows": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "group": "normal",
+              "status": "pass",
+              "reasons": [],
+              "commitId": "original-web-commit",
+              "t0BoundsNs": [
+                30825273824817,
+                30825801484822
+              ],
+              "destinationId": "reader-complete-history-only",
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+              "missingObservationId": "independent-missing-history-only",
+              "t1BoundsNs": [
+                30826851822295,
+                30827883104824
+              ],
+              "delayBoundsNs": [
+                1050337473,
+                2609280007
+              ],
+              "restoreId": "browser-L-P3",
+              "isolationId": "disconnected-web-source",
+              "restoreElapsedNs": 2766000000,
+              "fixedVersionRestored": true,
+              "ackObservation": null,
+              "retries": []
+            }
+          ],
+          "uncommitted": [],
+          "inventoryDiagnostics": [],
+          "groups": {
+            "normal": {
+              "total": 1,
+              "pass": 1,
+              "fail": 0,
+              "insufficient": 0,
+              "boundedVersions": 1,
+              "maxObservedUpperNs": 2609280007,
+              "slowestBoundedVersions": [
+                [
+                  "a1b840b121000178696fc9f4cf08d3d8",
+                  "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                  "P3",
+                  2,
+                  "cdffa9d99aaeec7f318ef562"
+                ]
+              ]
+            },
+            "fault": {
+              "total": 0,
+              "pass": 0,
+              "fail": 0,
+              "insufficient": 0,
+              "boundedVersions": 0,
+              "maxObservedUpperNs": null,
+              "slowestBoundedVersions": []
+            }
+          }
+        }
+      },
+      "required": {
+        "input": {
+          "schema": "kagishiro/backup-timing/1",
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "runId": "kg-dr-f16cec91aac2d1-required",
+          "target": "kg-dr-f16cec91aac2d1/destination",
+          "clocks": {
+            "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+              "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "calibrationId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "sampleIntervalNs": 1,
+              "referenceMinusLocalNs": 0,
+              "maxErrorNs": 1
+            }
+          },
+          "durableLedger": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "group": "fault",
+              "requiredMaterials": [
+                "baseline-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                "baseline-dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+                "version-65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+                "item-17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+                "keywrap-b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+                "attachment-d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+                "version-908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+                "item-acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+                "version-7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+                "item-ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+                "version-dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+                "item-5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+                "attachment-f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+                "version-63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+                "item-9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+                "attachment-29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+                "version-9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                "item-cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337",
+                "checkpoint-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93"
+              ],
+              "durableCommit": {
+                "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                "id": "original-web-commit",
+                "loNs": 30825273824818,
+                "hiNs": 30825801484821,
+                "basis": "commit-bracket"
+              },
+              "expectedContentSha256": "9e8221e6e5b2360afcd79474a0e2fe511f254f8d8bf17955a3badc7526a27243"
+            }
+          ],
+          "destinationObservations": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "independentReader": true,
+              "missing": {
+                "material": "checkpoint-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                "observed": {
+                  "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                  "id": "independent-missing-required",
+                  "loNs": 30831101578066,
+                  "hiNs": 30831101689162
+                }
+              },
+              "complete": {
+                "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                "materials": [
+                  "baseline-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93",
+                  "baseline-dac1ec7f500c03c46594b374c0ff5396a1101ef58dd828564d124954fee82fd4",
+                  "version-65e5b337e40c592173400a484a8b2dd6dda223385d3422e08441617c73ae61b5",
+                  "item-17e99d8d28bc0fbefd3f54372e235820b46415eb013d69ab647f398dc827dc4d",
+                  "keywrap-b2ac1bccc35c113bc4388966b317650d70748469bacd4c8aa16c2d7d4cffbd0a",
+                  "attachment-d04437c774574a73fea3e8cfb7ce75c0dacad6c2fcd55a6235ac353664195a76",
+                  "version-908ff09c866b4b936613e9d3c0f3532e0eebab7e4c5f943d8748aca0943d1f98",
+                  "item-acce70fa50a1d9e6228d5141b100e5412c9bfa005560437cc7d85cd9fc4c9799",
+                  "version-7ba3f1a96920811e13550948368a5f72268fd0c944d2c9af10d1fe2a3fba5551",
+                  "item-ed0a44748f30cd5fd93f64139ce5415d1a8314302c62104a3689c9a78d3c4e20",
+                  "version-dfac2c690ffbcb62d09aa93efca934e15142b950c22c2e091fcf1562f99051ee",
+                  "item-5b03ca62106be4c0924efc4b6c63416e8198594a26f14a06e49b65cd85d93189",
+                  "attachment-f1757d731cbeeca3870cdc4210637bf7c02eb59c346af38d9b65bd8cf5c00ad5",
+                  "version-63a5826f3a63838a82a42b1479351028c4a1d7444944bb2d9cd663a1640aca8b",
+                  "item-9e4b3b262f9922aa81060f5c9b1c8b30a609905fc6892b96223983b82b21fb27",
+                  "attachment-29846bbb7ebc9c5d0ccde96dfbc3375b47dc516e9c27b8896e3cb01fc0167d68",
+                  "version-9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+                  "item-cab12e9ea8a7a5df6f52bc2af83f70c7b9433d30fbf5753a69951fa4a26f9337",
+                  "checkpoint-a5c2e152908176e0d3a1ec01ac0533e6dd0a6dd9ebd1f6ee8c8bb5fe1769de93"
+                ],
+                "basis": "last-missing-to-first-complete",
+                "observed": {
+                  "clock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+                  "id": "reader-complete-required",
+                  "loNs": 30831101578066,
+                  "hiNs": 30832155641617
+                }
+              }
+            }
+          ],
+          "isolatedRestores": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "actualKey": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "isolated": true,
+              "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+              "result": "read",
+              "id": "browser-L-P3",
+              "isolationId": "disconnected-web-source",
+              "elapsedNs": 2766000000,
+              "contentSha256": "9e8221e6e5b2360afcd79474a0e2fe511f254f8d8bf17955a3badc7526a27243"
+            }
+          ],
+          "attempts": []
+        },
+        "result": {
+          "schema": "kagishiro/backup-timing/1",
+          "runId": "kg-dr-f16cec91aac2d1-required",
+          "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+          "clocks": {
+            "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083": {
+              "calibrationId": "416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "maxErrorNs": 1,
+              "referenceClock": "linux-monotonic-416f6507-223a-4f19-9f3b-a3f839cc6083",
+              "referenceMinusLocalNs": 0,
+              "sampleIntervalNs": 1
+            }
+          },
+          "thresholdNs": 5000000000,
+          "rows": [
+            {
+              "key": [
+                "a1b840b121000178696fc9f4cf08d3d8",
+                "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                "P3",
+                2,
+                "cdffa9d99aaeec7f318ef562"
+              ],
+              "group": "fault",
+              "status": "fail",
+              "reasons": [
+                "confirmed-missing-after-deadline",
+                "confirmed-late"
+              ],
+              "commitId": "original-web-commit",
+              "t0BoundsNs": [
+                30825273824817,
+                30825801484822
+              ],
+              "destinationId": "reader-complete-required",
+              "target": "kg-dr-f16cec91aac2d1/destination",
+              "manifest": "9a68420ccda44fdabec40380dbf67b9ec2134e8248c84f43f39204bd8f51f264",
+              "missingObservationId": "independent-missing-required",
+              "t1BoundsNs": [
+                30831101578065,
+                30832155641618
+              ],
+              "delayBoundsNs": [
+                5300093243,
+                6881816801
+              ],
+              "restoreId": "browser-L-P3",
+              "isolationId": "disconnected-web-source",
+              "restoreElapsedNs": 2766000000,
+              "fixedVersionRestored": true,
+              "ackObservation": null,
+              "retries": []
+            }
+          ],
+          "uncommitted": [],
+          "inventoryDiagnostics": [],
+          "groups": {
+            "normal": {
+              "total": 0,
+              "pass": 0,
+              "fail": 0,
+              "insufficient": 0,
+              "boundedVersions": 0,
+              "maxObservedUpperNs": null,
+              "slowestBoundedVersions": []
+            },
+            "fault": {
+              "total": 1,
+              "pass": 0,
+              "fail": 1,
+              "insufficient": 0,
+              "boundedVersions": 1,
+              "maxObservedUpperNs": 6881816801,
+              "slowestBoundedVersions": [
+                [
+                  "a1b840b121000178696fc9f4cf08d3d8",
+                  "4e0ec443-cc8e-4d95-9438-7025e83899c7",
+                  "P3",
+                  2,
+                  "cdffa9d99aaeec7f318ef562"
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "referenceTopology": {
+    "publisher": {
+      "network": "none",
+      "container": "ece55b1b586565f0b9579b2189c25067898819fe41de1fcbc51076b14d70d1e6",
+      "mounts": [
+        [
+          "/opt/backup",
+          false,
+          "bind"
+        ],
+        [
+          "/history",
+          false,
+          "bind"
+        ],
+        [
+          "/reference",
+          true,
+          "kg-dr-f16cec91aac2d1_checkpoints"
+        ],
+        [
+          "/private",
+          true,
+          "kg-dr-f16cec91aac2d1_publisher-private"
+        ]
+      ]
+    },
+    "device": {
+      "network": "none",
+      "container": "92626a0c6b3996ef29b7f22866af95060bb853515d4fdf69b6a4a0eb339be89b",
+      "mounts": [
+        [
+          "/opt/backup",
+          false,
+          "bind"
+        ],
+        [
+          "/history",
+          false,
+          "bind"
+        ],
+        [
+          "/device",
+          true,
+          "kg-dr-f16cec91aac2d1_devices"
+        ]
+      ]
+    },
+    "compare": {
+      "network": "none",
+      "container": "74a9135ab1e90a0d00042a7c31a26482fff4db361de708587181c7d9e73b4276",
+      "mounts": [
+        [
+          "/device",
+          false,
+          "kg-dr-f16cec91aac2d1_devices"
+        ],
+        [
+          "/portable",
+          false,
+          "bind"
+        ],
+        [
+          "/timing",
+          false,
+          "bind"
+        ],
+        [
+          "/opt/backup",
+          false,
+          "bind"
+        ],
+        [
+          "/history",
+          false,
+          "bind"
+        ],
+        [
+          "/reference",
+          false,
+          "kg-dr-f16cec91aac2d1_checkpoints"
+        ]
+      ]
+    },
+    "audit": {
+      "network": "none",
+      "container": "27fb7a867256f9997cb7ea61dea98869352efc0bd0b713485e127f94342f6594",
+      "mounts": [
+        [
+          "/audit",
+          false,
+          "kg-dr-f16cec91aac2d1_archive"
+        ],
+        [
+          "/opt/backup",
+          false,
+          "bind"
+        ],
+        [
+          "/history",
+          false,
+          "bind"
+        ]
+      ]
+    }
+  },
+  "sourceSha256LF": {
+    "tools/backup-history/verify.py": "0831d9e6690c58b8ba2b1947b532a17ad24151f9dd85ff9771338284a4173923",
+    "tools/backup-history/history.py": "801f11b8fbc2e72781bb9e111ebe9035164ff805569f1972e70bcd646537f0cb",
+    "tools/backup-history/probe.py": "49b3b52c1bb95da292c7c49d5ad05b601d7ce6e8d1249921c93abb9683a8b8be",
+    "tools/backup-history/seed.js": "d210c718061cf95d2e48437d06dd9073729ebbcb221f3b7f58df6155dad99757",
+    "tools/backup-restore/verify.py": "a1dc42a01c443ed755da0efb8587574854c24eec0383a51c3b65262125d325dc",
+    "tools/backup-restore/browser.py": "c7eb81186f277d02208c452633519fc49da47d7dd3a205169569167bfd2bc70b",
+    "clients/disaster-restore/archive.js": "76902ed7b6e335aca27cc4704c91f6adfe2432017ae4e93a212292b4e2ceb4b0",
+    "clients/disaster-restore/restore.js": "f8fb0930441f2b670769e4b553e04d40cc62a1566c844a471af27e3f6aeff9b0",
+    "core/infra/local/disaster-reader/verifier.py": "ed8271bfed03596793f00a72ae091714ff29e7e4243296e3667a98dec9b22da7",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/infra/local/backup-destination/reader.py": "b0b0c985036443f21bace3f54d75a5348986942d87202fc6a850c29da569baa1",
+    "tools/backup-timing/judge.py": "dcb331caccc0e03bd5c2be598dbca4eaab72d6150d231a45b3082bc4909dbdf8",
+    "clients/shared/vault-editor/keys.js": "8b27179a0445fab9613e547556c9adc3c4a3d2178cc47b70d842c2a20a6fc550",
+    "clients/local-web/login.js": "2fd03f227c171702a97a5750a2adcc24d41a265dac8f2c9f1299a9b6bb85847e"
+  },
+  "projectVolumesAfterCleanup": 0,
+  "checks": {
+    "AC01": "pass",
+    "AC02": "pass"
+  }
+}

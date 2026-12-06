@@ -4,7 +4,7 @@
 
 ## 還要決定什麼，何時需要答案
 
-Sprint 04 的第一個交付已排為 Rancher Desktop 本地試用版。Owner 可用 Chrome 或 Firefox 建立、修改、拉取一筆登入項目，並在容器重建後確認資料仍在。Owner 已接受首批四張 Story 共 14 SP，四份交付報告均已於 2026-12-05 接受。SP04-INT1 AC01 的獨立人工見證待驗。後續異構備份與獨立逐版還原沿用本頁 Sprint 04 路線圖。[看板與四張 Story Card](./sprint-04-stories.md)
+Sprint 04 的第一個交付為 Rancher Desktop 本地試用版。Owner 可用 Chrome 或 Firefox 建立、修改、拉取一筆登入項目，並在容器重建後確認資料仍在。Owner 已接受首批四張 Story 共 14 SP，四份交付報告均已於 2026-12-05 接受。SP04-INT1 AC01 的獨立人工見證待驗。第二批異構備份、自動補傳、逐版還原與可信歷史比較共 30 SP，Owner 已接受第二批九份報告，含 [INT2 整合驗收](./reports/sp04-int2/README.md)。Sprint 04 兩批共 13 張卡、44 SP，於 2026-12-06 結案。[首批看板](./sprint-04-stories.md) · [第二批計畫與 Story Card](./sprint-04-backup-restore-stories.md)
 
 | 優先與決策人 | 待分析或待提供的輸入 | 最遲使用時點與證據不足的處理 |
 | --- | --- | --- |

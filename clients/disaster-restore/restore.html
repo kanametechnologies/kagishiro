@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>Kagishiro 災時唯讀還原</title></head>
+<body><main><h1>從備份讀取指定版本</h1>
+<form id="access" autocomplete="off">
+<p><label>備份資料夾 <input type="file" id="archive" webkitdirectory required></label></p>
+<p><label>Item ID <input id="item" required></label></p>
+<p><label>Item 版本 <input id="version" type="number" min="1" required></label>
+<label>來源序號 <input id="seq" type="number" min="1" required></label></p>
+<p><label>Master Password <input type="password" id="master" required></label></p>
+<button id="open" type="submit">驗證並唯讀開啟</button></form>
+<p id="status" role="status">鎖定</p>
+<section id="details" hidden><h2>指定版本的內容</h2><dl>
+<dt>標題</dt><dd id="title"></dd><dt>網址</dt><dd id="site"></dd><dt>使用者名稱</dt><dd id="username"></dd>
+<dt>密碼</dt><dd id="password"></dd></dl><div id="attachments"></div></section>
+<button type="button" id="close" hidden>關閉並清除內容</button>
+</main><script src="./scrypt.js"></script><script type="module" src="./restore.js"></script></body></html>

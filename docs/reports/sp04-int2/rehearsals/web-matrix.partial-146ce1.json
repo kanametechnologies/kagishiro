@@ -1,0 +1,1711 @@
+{
+  "format": "web",
+  "project": "kg-dr-7a85bada99378a",
+  "sourceProject": "kg-evt-0f3b8794e5f8ca",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "mode": "matrix",
+  "startedUtc": "2026-12-06T04:22:58.425553+00:00",
+  "sourcesSha256LF": {
+    "clients/disaster-restore/archive.js": "76902ed7b6e335aca27cc4704c91f6adfe2432017ae4e93a212292b4e2ceb4b0",
+    "clients/disaster-restore/package.py": "67924bb78101979c938ac919fc91f7572024fd9fdbb643572ffda183255872c3",
+    "clients/disaster-restore/restore.html": "eed60fb50af012b2ca195ca1da83de158f4a9c2b0bda83bbdea52607989c5655",
+    "clients/disaster-restore/restore.js": "f8fb0930441f2b670769e4b553e04d40cc62a1566c844a471af27e3f6aeff9b0",
+    "clients/local-web/app.js": "ebc752e2e3bfaf3f21792fb3ca17fe861d28b96a48d3ec0569b3dcf91e84b0a5",
+    "clients/local-web/endpoint.js": "6e80ca99954b2bb8e5a957a3daf98e4fc2007485ec4705af70fd496bc18a00d6",
+    "clients/local-web/index.html": "835564d8a220e2fd2c36cee47c599236771808c7dd3b784a576201cf31a33a07",
+    "clients/local-web/login.js": "2fd03f227c171702a97a5750a2adcc24d41a265dac8f2c9f1299a9b6bb85847e",
+    "clients/local-web/style.css": "8f0c54898dc2c1f64f7c974ed818e264a1920f0b5a348301b31294cc7ee658e6",
+    "clients/shared/vault-editor/api.js": "a37679457460883e3d26f24cca6894296e50633efc71624d017f614637c4d829",
+    "clients/shared/vault-editor/background.js": "7e820176de15a06e797b07e0f55a9853879f7db5075eb6976ea4a1256deefdf5",
+    "clients/shared/vault-editor/build.py": "38466c453ada96443c7390c56e7eef77653d12cdce4bdd4cb852117d484d77b4",
+    "clients/shared/vault-editor/connect.js": "3089dc24bc02918278886de8d17c2ff46cafb79c00556257d28c6513dbed17a2",
+    "clients/shared/vault-editor/contract.mjs": "ff036c3e30e771e4ac315338f512c6e6c75961f46fa7419cd5c45a26d628ec4d",
+    "clients/shared/vault-editor/editor.css": "2748eafbe169425e7188fcd35b7d58327a5a5a89d8cf1e6e0b5419ed71d5df64",
+    "clients/shared/vault-editor/editor.js": "e0d2ae81ba317f47eefafedb35bc6e1a32da97a34edbdcc36ca004eb2d54152f",
+    "clients/shared/vault-editor/index.html": "4367ec6b619df8dbb644671d6041160a15cbfb65db3b450869bd616bf9c4ccc6",
+    "clients/shared/vault-editor/keys.js": "8b27179a0445fab9613e547556c9adc3c4a3d2178cc47b70d842c2a20a6fc550",
+    "clients/shared/vault-editor/profile.js": "9061310cb78f04ae4933c0dc64c83935dc70ac32cb796602634c6e489fe64b5d",
+    "clients/shared/vault-editor/serve-contract.mjs": "5da776cd910775a984593f768fe19142b2c0a903b467ea4da7c3e39fea813e5d",
+    "clients/shared/vault-editor/ui-test.mjs": "a2c2a118e93191834da40f62e7023ec7eb0d5d55016fe96885c174eefbb65787",
+    "clients/shared/vault-editor/verify.mjs": "73652ecc8f6ceba02dcd3c9729c952ba12717c2c704707be7654765c232b3ffd",
+    "core/infra/local/backup-destination/api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13",
+    "core/infra/local/backup-destination/compose.yaml": "509f2253e2d57a74cf0baede0279ba797f50238ee51ff7f539e68ba965c2fd33",
+    "core/infra/local/backup-destination/fixture.py": "9720caad7a6a335decb37db027423b0c00e66b7cb475b07541f181e7bb33374e",
+    "core/infra/local/backup-destination/reader.py": "b0b0c985036443f21bace3f54d75a5348986942d87202fc6a850c29da569baa1",
+    "core/infra/local/backup-destination/snapshot.py": "d274b3e0f33ab70c6c69017004db4de4daa020147f9fbcf01704fc9d2e856e91",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/infra/local/backup-destination/verify.py": "d9fd197c74f719d2bed47dc2b78ae162c8a967016f4a6f974d07cceede39bd21",
+    "core/infra/local/backup-worker/acceptance/capacity.yaml": "c3a1faa772aa78af2349c6e34973f7a6368affab6fd8dd10e72c5207737bfc13",
+    "core/infra/local/backup-worker/acceptance/clock.py": "9755b7043a161ccf22b00fd2fb6e69f0cb517601e154b2be95c170381dccad9d",
+    "core/infra/local/backup-worker/acceptance/compose.yaml": "a9187c96d23febfe2d6b98077ea2e23d45d53d07cb0d71e9dcb6e7a15e1f742f",
+    "core/infra/local/backup-worker/acceptance/source.py": "2be71a4b4a57bfb040a6f6b2bf0a270bd2fd719f860b39246870cbe433309ee7",
+    "core/infra/local/backup-worker/acceptance/watch.py": "b86c9c990c63643e0f13c7decd522f15b4b0e6bc0d11ef2c5d285833219ad751",
+    "core/infra/local/backup-worker/compose.yaml": "219a2f1930652d9876c8e846253eb960d57a4cad4b38fe434be1937cb58c01b5",
+    "core/infra/local/backup-worker/verify.py": "a012d0bf253a4270c42fbd917d96f707120a3918d9eee5b4264c92d882d50c6c",
+    "core/infra/local/backup-worker/worker.py": "c2fbd57db485a622001c9e06bea344e6d591d77a895579899c6c7f7d58f5fc1a",
+    "core/infra/local/disaster-reader/verifier.py": "ed8271bfed03596793f00a72ae091714ff29e7e4243296e3667a98dec9b22da7",
+    "core/infra/local/rancher/backup-status.yaml": "bc6876c8a23f47e2e288e1c255665667a53aed9e1b1cf9209eec44896bdc0035",
+    "core/infra/local/rancher/build_image.py": "7f4c2f26b6c148100561e440436ec98e6647a4f9c6ed01417059b78d27bad533",
+    "core/infra/local/rancher/compose.yaml": "c3db50ef549fd6fae2d8468e877cd2a3b632113b8ab817ae7a1f307dfcedc65f",
+    "core/infra/local/rancher/edge.py": "e03a1db5f7f4901621d94ca0b9b499c632422da276e66f06497852efaf44d427",
+    "core/infra/local/rancher/runtime.py": "69f50c4f68f7ee5d75d0524ae3f92c372bc50831361cfeea2f84869876c828b6",
+    "core/infra/local/rancher/trial.py": "48e3758531cf268e068ceebcffefa52a96327a051ad342e077d0ebbfe863db40",
+    "core/infra/local/rancher/trial.yaml": "88c3a4a77ad5d36af432cc1574639794f5297bd4e61d467f81973630ea07521f",
+    "core/infra/local/rancher/verify.py": "686aab94b43ed4c1bdf1d75099a8ed9dec43e842324a075976c132524ada8015",
+    "core/infra/local/web-demo/backup-status.yaml": "c76846d7d501f76de9dd017fc38891febae1eeb462979f4719d2595dd482075c",
+    "core/infra/local/web-demo/compose.yaml": "16a20568f25f4dbff977075e8a5a5bcd7a4edd634df1b44caf1e3012755509e4",
+    "core/infra/local/web-demo/server.py": "4dd9b7eeca7b8007aa1895b683fb8750dc3867ac0c70d0624e20c003c0663146",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/server/items/store.py": "d0d06b0794f1f7d3a4413d88f701ec05fc2a25a3799e9a52655f23e0fc85c4f6",
+    "core/server/items/verify.py": "303d5190a1a8f4334d2a6b8983c4d28e24c92cb436fd6e67e3671a70c3a79d09",
+    "tools/backup-events/browser.mjs": "fc779d3f0a6d591f904975f7505fc013a363f1029dbc630d22ff5a6b6983ebbf",
+    "tools/backup-events/fixture/sitecustomize.py": "c09d9c3aaaca64c6869f5574458c203c0c36565ba607185a23b10d475e35a764",
+    "tools/backup-events/verify.py": "18a48e06ed22d813aa78c8a5a47fc91372c08462711795b7ee448b91ea609b0c",
+    "tools/backup-integration/page.js": "24546142f5efd542a1a73c163a713e74354b0a92fcb63bfa7f86f0ca76a99a1c",
+    "tools/backup-integration/probe.py": "dd5710546308d168d96642939a4c14c48de84b4ca466b274fe81577b455fb689",
+    "tools/backup-integration/trial.py": "f8af73d79eb122e30de636d47b3bf18c294cf363e438b603b4b90ac79f3f876d",
+    "tools/backup-restore/browser.py": "d9762e75a47893f257525219b6c39237d873d8aebb99974716f25cb33feb4dd9",
+    "tools/backup-restore/pipe.mjs": "63b4b83bd52dfd4f5558ce063bc820826a9531018ecf3b207154ead03e3ea5a3",
+    "tools/backup-restore/verify.py": "a1dc42a01c443ed755da0efb8587574854c24eec0383a51c3b65262125d325dc"
+  },
+  "composeSha256": "d54557d26439f8ff527deadbc708e1dd7decad49f1582806dc28c578c2831fa7",
+  "rancherOS": "Rancher Desktop WSL Distribution 29.1.3",
+  "scope": {
+    "source": "5a18e9baf659ac2b79b3ac687bb22cac",
+    "vault": "52b35533-d6cd-46e1-96c2-a1f7ab37c81f"
+  },
+  "browser": "Chrome/158.0.8127.108",
+  "pinsBeforeWrites": {
+    "archiveSigner": "5b2323eb2fb974fc9b453139de359e355ec2d410de2395f66f4f028e3cfd6229",
+    "baseline": "c3de266c4dde710aacc24f47a700a2f8b858a560c00f673c7503b6208aa2837f",
+    "verifierSigner": "4c8850db7375bfe5c0bae0ccd227863ed181a29b1a190a57370c1c42e45e7ec9",
+    "ownerSpki": "a72358e042f2519bd6724e2f36887ab90139b9afcc7371625ca41e5c631c1e1e",
+    "time": "2026-12-06T04:23:45.473052+00:00"
+  },
+  "incomplete": true,
+  "errorType": "RuntimeError",
+  "completedWrites": [
+    {
+      "item": "b93e57dd-520f-423f-a0a2-3c93cde5e8f6",
+      "version": 1,
+      "operation": "7c10867e-9796-4227-8405-f10d886f4425",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "b93e57dd-520f-423f-a0a2-3c93cde5e8f6",
+        "version": 1,
+        "operationId": "7c10867e-9796-4227-8405-f10d886f4425",
+        "ciphertextSha256": "b188aefec227189daf14613965b339d094a34088d77f58d1e541d6b5b816bf12"
+      },
+      "expected": {
+        "fields": {
+          "title": "afe714e29284d9e545c6bfbb2d36af4e54f89135abe12aabbab0d739c6598cc0",
+          "username": "8996b4ebf51f3620f763e85abf8162dd2199a83a36dffa692ac77812fa099f13",
+          "password": "72171e397751208bd554981ea5043cb6918d1c0abaaba69e6152ca92aaf790d5",
+          "site": "6d3d3857dc9d4630eeaf0362ada181665f4e0a731f661ea63d9d1ada41a2ed0e"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 680340597702,
+        "readyNs": 680355180803,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1547000000,
+      "selectionToWriteReplyNs": 1625000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "afe714e29284d9e545c6bfbb2d36af4e54f89135abe12aabbab0d739c6598cc0",
+        "username": "8996b4ebf51f3620f763e85abf8162dd2199a83a36dffa692ac77812fa099f13",
+        "password": "72171e397751208bd554981ea5043cb6918d1c0abaaba69e6152ca92aaf790d5",
+        "site": "6d3d3857dc9d4630eeaf0362ada181665f4e0a731f661ea63d9d1ada41a2ed0e"
+      }
+    },
+    {
+      "item": "b93e57dd-520f-423f-a0a2-3c93cde5e8f6",
+      "version": 2,
+      "operation": "34642209-e9fe-455f-8fef-09172a3686e5",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "b93e57dd-520f-423f-a0a2-3c93cde5e8f6",
+        "version": 2,
+        "operationId": "34642209-e9fe-455f-8fef-09172a3686e5",
+        "ciphertextSha256": "5e40f8b3fe5d3fd50f620315ebc0dade61242427ec12a2586408369a3339e2a6"
+      },
+      "expected": {
+        "fields": {
+          "title": "e929ccf02c7aeb98b4bcc818009bd9a7b2b068bb88d54acbb042e0eaf89e48d9",
+          "username": "ef2bd08e9a0d301c4e28e2df52412f14476b46baa0a33cb5e19173f8d74f5dce",
+          "password": "b218e370327533c9fae44daf55f170019346b83a597af24324d7208b38ce9094",
+          "site": "e54af11072da7845edd8b2abf7f3fe5242a003639d028a8d380b89f97bfc7307"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 683303539728,
+        "readyNs": 683355106745,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1796000000,
+      "selectionToWriteReplyNs": 1859000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "e929ccf02c7aeb98b4bcc818009bd9a7b2b068bb88d54acbb042e0eaf89e48d9",
+        "username": "ef2bd08e9a0d301c4e28e2df52412f14476b46baa0a33cb5e19173f8d74f5dce",
+        "password": "b218e370327533c9fae44daf55f170019346b83a597af24324d7208b38ce9094",
+        "site": "e54af11072da7845edd8b2abf7f3fe5242a003639d028a8d380b89f97bfc7307"
+      }
+    },
+    {
+      "item": "a2150b3e-a7d7-4c69-8f18-f7bac1cde12a",
+      "version": 1,
+      "operation": "b636c955-a2fe-4499-871d-0c1f65f2d3bb",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "a2150b3e-a7d7-4c69-8f18-f7bac1cde12a",
+        "version": 1,
+        "operationId": "b636c955-a2fe-4499-871d-0c1f65f2d3bb",
+        "ciphertextSha256": "65750278bbe99d768623e4bd937bef6ff82921662fe84d3b98e5696924fda2c8"
+      },
+      "expected": {
+        "fields": {
+          "title": "f7ff34818ec2d198a70c93b6b071bec01ae662bba53e1fb96bd867a842e7c438",
+          "username": "858bd9d7fd274c41e9fb1759889f6004bbb49faf21ae82717653440bb7db4984",
+          "password": "347b85b2f2be8c19a24d4922b4555144533b472c92041563d28bf29313b1cdc3",
+          "site": "3e2a113a667bf34537844e525088a2bde6f13376b02a9e6cbc48855d150c0aa4"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 686781174198,
+        "readyNs": 686869343943,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 2390000000,
+      "selectionToWriteReplyNs": 2500000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "f7ff34818ec2d198a70c93b6b071bec01ae662bba53e1fb96bd867a842e7c438",
+        "username": "858bd9d7fd274c41e9fb1759889f6004bbb49faf21ae82717653440bb7db4984",
+        "password": "347b85b2f2be8c19a24d4922b4555144533b472c92041563d28bf29313b1cdc3",
+        "site": "3e2a113a667bf34537844e525088a2bde6f13376b02a9e6cbc48855d150c0aa4"
+      }
+    },
+    {
+      "item": "a2150b3e-a7d7-4c69-8f18-f7bac1cde12a",
+      "version": 2,
+      "operation": "ae8572f3-7a68-4c05-b70e-a9e4a6b34957",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "a2150b3e-a7d7-4c69-8f18-f7bac1cde12a",
+        "version": 2,
+        "operationId": "ae8572f3-7a68-4c05-b70e-a9e4a6b34957",
+        "ciphertextSha256": "5cc90fd46637f2d3dd53f5f72afea7d55f02c6dffa4a590fbbe6ac590bc6c789"
+      },
+      "expected": {
+        "fields": {
+          "title": "f3b1871b9566cd2831df765172e47a3c899f834fbc61fc350acf68a6e3033990",
+          "username": "260aadfe6108e3643e9e00e3391ce65fd96e4331c12b1b1918cfffac0482dec7",
+          "password": "57879236a266ad1df9e7122826372a584aa34d9d2da36c5f9f8da6f6c1554b60",
+          "site": "144da183f83ae7c3db117913bf17356b70d015afc094c9ca022c0384b31113e0"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 689855142442,
+        "readyNs": 689933621260,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 1813000000,
+      "selectionToWriteReplyNs": 1875000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "f3b1871b9566cd2831df765172e47a3c899f834fbc61fc350acf68a6e3033990",
+        "username": "260aadfe6108e3643e9e00e3391ce65fd96e4331c12b1b1918cfffac0482dec7",
+        "password": "57879236a266ad1df9e7122826372a584aa34d9d2da36c5f9f8da6f6c1554b60",
+        "site": "144da183f83ae7c3db117913bf17356b70d015afc094c9ca022c0384b31113e0"
+      }
+    },
+    {
+      "item": "ecfb46f0-8ecb-4efa-93d2-c4a1be74c04a",
+      "version": 1,
+      "operation": "47d52f15-3602-4678-9aba-31df9645c4b8",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "ecfb46f0-8ecb-4efa-93d2-c4a1be74c04a",
+        "version": 1,
+        "operationId": "47d52f15-3602-4678-9aba-31df9645c4b8",
+        "ciphertextSha256": "d118f1d9364dd9e7469295b2a09f1d39573f7723a9ec8729c91e072bc1d6e92b"
+      },
+      "expected": {
+        "fields": {
+          "title": "28126d98a041d9314930892a19905d276b9f3d46e2f3c36f03258a5aa5f1215e",
+          "username": "d3e4914cfb1cf34adbaeb8757f1d5c81399559789aca53bf1f81bf24f85f3106",
+          "password": "1c964085994e8085ae92799f0a3e9da92744e23b700ff7d7953ed3f64570c6db",
+          "site": "17919c51490acffd097a76b76dbd77df4252a57afcde97b9073a202e43638e24"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "abf569a5b56e36b123d26018053f7aec82c7684fac3029f9ce5d6084c6fb1bb1"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 692658065312,
+        "readyNs": 692694270614,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 1547000000,
+      "selectionToWriteReplyNs": 1593000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "28126d98a041d9314930892a19905d276b9f3d46e2f3c36f03258a5aa5f1215e",
+        "username": "d3e4914cfb1cf34adbaeb8757f1d5c81399559789aca53bf1f81bf24f85f3106",
+        "password": "1c964085994e8085ae92799f0a3e9da92744e23b700ff7d7953ed3f64570c6db",
+        "site": "17919c51490acffd097a76b76dbd77df4252a57afcde97b9073a202e43638e24"
+      }
+    },
+    {
+      "item": "ecfb46f0-8ecb-4efa-93d2-c4a1be74c04a",
+      "version": 2,
+      "operation": "b2f54db6-6d5c-4174-8377-1377b5ea4a22",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "ecfb46f0-8ecb-4efa-93d2-c4a1be74c04a",
+        "version": 2,
+        "operationId": "b2f54db6-6d5c-4174-8377-1377b5ea4a22",
+        "ciphertextSha256": "190063cb0addbeb8fb32567848786d01b72b587450c84225f561ce85a950d2b2"
+      },
+      "expected": {
+        "fields": {
+          "title": "a89f12fb6379391f178c16ad9297f61fedaf8a2380f51e6c149d4dc87e80faa8",
+          "username": "9e721c14dfc65392957b167deca160c5bdb1ada4aea03fe2f1b17737e4fff285",
+          "password": "b4dc2ca53c8b557d1754f1b25f2b85c88d7c1e0c876a5968b17c815a0cc869aa",
+          "site": "9f0df86c116d86756b1485379ef74cf3c43a302be0e75a325baa4749f924558d"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "d4af91ba1bbc9d02453eb5998398de735cb849d28bb0b1a07f0da105921b0530"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 695853094189,
+        "readyNs": 695967529561,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 2406000000,
+      "selectionToWriteReplyNs": 2531000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "a89f12fb6379391f178c16ad9297f61fedaf8a2380f51e6c149d4dc87e80faa8",
+        "username": "9e721c14dfc65392957b167deca160c5bdb1ada4aea03fe2f1b17737e4fff285",
+        "password": "b4dc2ca53c8b557d1754f1b25f2b85c88d7c1e0c876a5968b17c815a0cc869aa",
+        "site": "9f0df86c116d86756b1485379ef74cf3c43a302be0e75a325baa4749f924558d"
+      }
+    },
+    {
+      "item": "fd576842-cef5-444d-ae5d-bb8235469831",
+      "version": 1,
+      "operation": "c3fac296-5d2f-473e-bad3-9ea49f011e11",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "fd576842-cef5-444d-ae5d-bb8235469831",
+        "version": 1,
+        "operationId": "c3fac296-5d2f-473e-bad3-9ea49f011e11",
+        "ciphertextSha256": "e26fef3c449c1ac7f50a44cda3a80abe3aca5b2447ecdff501a9df1f2aa9312a"
+      },
+      "expected": {
+        "fields": {
+          "title": "579f84d6054b31d80f8c53edcb93961fd17cc14d69ec69b6d8e34c1312dc834b",
+          "username": "4292f5b9379b02cf4a005f94307ca5f47ec6c6e87174354f95ac7f09f2aadeb4",
+          "password": "d61f23db6b6ec635f5b96be909046619bb028bd098dc154a0a5be68808c74cbf",
+          "site": "02aae37069f462d3ced34207941c82739be8e072789df01a97b2df02d628b4c6"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "414cbe0a7273ec33c6377069c754b5cd7a9d9b33111594c654387324deba4352"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 699051183212,
+        "readyNs": 699213298445,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 2485000000,
+      "selectionToWriteReplyNs": 2563000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "579f84d6054b31d80f8c53edcb93961fd17cc14d69ec69b6d8e34c1312dc834b",
+        "username": "4292f5b9379b02cf4a005f94307ca5f47ec6c6e87174354f95ac7f09f2aadeb4",
+        "password": "d61f23db6b6ec635f5b96be909046619bb028bd098dc154a0a5be68808c74cbf",
+        "site": "02aae37069f462d3ced34207941c82739be8e072789df01a97b2df02d628b4c6"
+      }
+    },
+    {
+      "item": "fd576842-cef5-444d-ae5d-bb8235469831",
+      "version": 2,
+      "operation": "85e85251-a6ef-41f1-8d6c-a897ee0aa822",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "fd576842-cef5-444d-ae5d-bb8235469831",
+        "version": 2,
+        "operationId": "85e85251-a6ef-41f1-8d6c-a897ee0aa822",
+        "ciphertextSha256": "063db2c729f2d479ce99ee80321f93feb2e66e62c529d3f6db70fe1e34a66f0a"
+      },
+      "expected": {
+        "fields": {
+          "title": "2c30f1ee00899a9958b40e6366a19044eb06edbf315f04f933e8a49e8574e848",
+          "username": "fbc9abbc64b79edfe73655e39436e0e77015cf3f1dbb7072181d825b94df57c7",
+          "password": "3308e4c37d6f54aacbf650e1a74e416275a799139419ff3d54edec5119302999",
+          "site": "a56be2f9c9feffd660e77efd00311dae63c59e61713e18995d0d102a9abace6c"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "6ddd97bfddca1f14e58b149a14140d97ad9812cc2805349f797ad288ebee3f77"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 702224231187,
+        "readyNs": 702327674184,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 1844000000,
+      "selectionToWriteReplyNs": 1906000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "2c30f1ee00899a9958b40e6366a19044eb06edbf315f04f933e8a49e8574e848",
+        "username": "fbc9abbc64b79edfe73655e39436e0e77015cf3f1dbb7072181d825b94df57c7",
+        "password": "3308e4c37d6f54aacbf650e1a74e416275a799139419ff3d54edec5119302999",
+        "site": "a56be2f9c9feffd660e77efd00311dae63c59e61713e18995d0d102a9abace6c"
+      }
+    },
+    {
+      "item": "93516017-f625-4d8c-9a25-d5aaa5000a93",
+      "version": 1,
+      "operation": "bf095091-f555-4659-aca3-1075dd826a34",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "93516017-f625-4d8c-9a25-d5aaa5000a93",
+        "version": 1,
+        "operationId": "bf095091-f555-4659-aca3-1075dd826a34",
+        "ciphertextSha256": "856d95c18997db429ee6001e2314e2e2376ab65c4d76a1f1f17a8c3cd15ec776"
+      },
+      "expected": {
+        "fields": {
+          "title": "5627b69fb9fa94e72366c8abf0e967f50115a2821582564238fba1dad30e50eb",
+          "username": "543cc48f8e33b47a3b2a12a5233c312f472d17684d7975ab1e8eef9f00f3de14",
+          "password": "8cdbd2ad0db3d6060aa3617e794114e9968923f4c325248c094ce5d58ddf3520",
+          "site": "a71cdf3548d38a3a9898207f9164378a0f220f8a5aaeee645a92661f4ebec266"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "9935a3ddd0062133059774e3367209362ce5e5e593c45da55c2307c9dca71e0f"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 705304831478,
+        "readyNs": 705496088364,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2110000000,
+      "selectionToWriteReplyNs": 2172000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "5627b69fb9fa94e72366c8abf0e967f50115a2821582564238fba1dad30e50eb",
+        "username": "543cc48f8e33b47a3b2a12a5233c312f472d17684d7975ab1e8eef9f00f3de14",
+        "password": "8cdbd2ad0db3d6060aa3617e794114e9968923f4c325248c094ce5d58ddf3520",
+        "site": "a71cdf3548d38a3a9898207f9164378a0f220f8a5aaeee645a92661f4ebec266"
+      }
+    },
+    {
+      "item": "93516017-f625-4d8c-9a25-d5aaa5000a93",
+      "version": 2,
+      "operation": "62f7e2ce-6b51-4bb7-8fe2-5b45ca28195f",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "93516017-f625-4d8c-9a25-d5aaa5000a93",
+        "version": 2,
+        "operationId": "62f7e2ce-6b51-4bb7-8fe2-5b45ca28195f",
+        "ciphertextSha256": "959ef090359aef0fc71c17a0037f60806c324b6a295809f72e5696ecfc41a1dd"
+      },
+      "expected": {
+        "fields": {
+          "title": "419b5890130b66f3a009db254770f996531650ae3ffc7fec15de0536fc8fada4",
+          "username": "8571935920cb003f32881c43d338f344367c570bda2c5a1b9a81aa551c6db1c3",
+          "password": "b4df49ff63d529e8c987d754b25c7169ffef8cbb9458536c2ba8afc29b6a6616",
+          "site": "8276c6a0437672f33d0c1e5a7fe077b3727cc4f2cff276b6324a394f28d44745"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "53496f9ed7350d0591884a84a6fe3d422bc8b768685fb27ae08fefb7bc176bf1"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 709314561992,
+        "readyNs": 709572166799,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2875000000,
+      "selectionToWriteReplyNs": 2922000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "419b5890130b66f3a009db254770f996531650ae3ffc7fec15de0536fc8fada4",
+        "username": "8571935920cb003f32881c43d338f344367c570bda2c5a1b9a81aa551c6db1c3",
+        "password": "b4df49ff63d529e8c987d754b25c7169ffef8cbb9458536c2ba8afc29b6a6616",
+        "site": "8276c6a0437672f33d0c1e5a7fe077b3727cc4f2cff276b6324a394f28d44745"
+      }
+    },
+    {
+      "item": "4d841e7a-cea6-42da-b44a-aa7f5a83ccca",
+      "version": 1,
+      "operation": "ecacd9bc-04c6-4441-8603-cf2fd6209af2",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "4d841e7a-cea6-42da-b44a-aa7f5a83ccca",
+        "version": 1,
+        "operationId": "ecacd9bc-04c6-4441-8603-cf2fd6209af2",
+        "ciphertextSha256": "c83f47d5a1d29ea3bf370538b08794edb60bb93bbaae83e718d0da6ee794ff88"
+      },
+      "expected": {
+        "fields": {
+          "title": "58586c2deaef8329a25a6045cdb8c1109d244a6ccf6e52a7de0940a7f399d780",
+          "username": "8aefe0f4b2e725b02f38e4658bcd8a1c2d9182dbebfd88293b4847990464692d",
+          "password": "817ca2f85912b8b248506f4f8f73487f0bb857449cdedb40fd2b52b16f6d9975",
+          "site": "e0da7a539589be208cbee9473ff1aeae186903e3c600ecf95f965de87bbba14b"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "0983e53c7b8ff1616b856ce73169d49e951e9f08ff42a8e42a855c46a0fdf897"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 713755031190,
+        "readyNs": 714415907726,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 3703000000,
+      "selectionToWriteReplyNs": 3765000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "58586c2deaef8329a25a6045cdb8c1109d244a6ccf6e52a7de0940a7f399d780",
+        "username": "8aefe0f4b2e725b02f38e4658bcd8a1c2d9182dbebfd88293b4847990464692d",
+        "password": "817ca2f85912b8b248506f4f8f73487f0bb857449cdedb40fd2b52b16f6d9975",
+        "site": "e0da7a539589be208cbee9473ff1aeae186903e3c600ecf95f965de87bbba14b"
+      }
+    },
+    {
+      "item": "4d841e7a-cea6-42da-b44a-aa7f5a83ccca",
+      "version": 2,
+      "operation": "50b526e3-07d8-4fe1-8415-a27a31bd8bf9",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "4d841e7a-cea6-42da-b44a-aa7f5a83ccca",
+        "version": 2,
+        "operationId": "50b526e3-07d8-4fe1-8415-a27a31bd8bf9",
+        "ciphertextSha256": "302e17c9532f50321563da6d591b01ddf1d271117b849d31eb0b38d0eac83b72"
+      },
+      "expected": {
+        "fields": {
+          "title": "4bdde78e017d7493057ce2bcecf3c685b8bd1c68aecd48ef631791114840b56e",
+          "username": "5fca1e2976ff59d7f13bbb73edfb6d510bac3c2e51924d054359c4b0e4c4d195",
+          "password": "e373f40b658ad6e82665cb30587509717e95814c96d0e5b421c79d50575083ab",
+          "site": "a95be4e0673e8e7e2959e7838fd5b155b989a7080ec6cb75caee0ee9931b62ea"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "13b52d09fa029ee5729405e81204acaa4f1655b1ab2ba666f3d7901c0ffb26c0"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 719788773580,
+        "readyNs": 720529568737,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 5078000000,
+      "selectionToWriteReplyNs": 5140000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 1,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "4bdde78e017d7493057ce2bcecf3c685b8bd1c68aecd48ef631791114840b56e",
+        "username": "5fca1e2976ff59d7f13bbb73edfb6d510bac3c2e51924d054359c4b0e4c4d195",
+        "password": "e373f40b658ad6e82665cb30587509717e95814c96d0e5b421c79d50575083ab",
+        "site": "a95be4e0673e8e7e2959e7838fd5b155b989a7080ec6cb75caee0ee9931b62ea"
+      }
+    },
+    {
+      "item": "a407b52d-b69a-4763-9854-4a2a77aa979b",
+      "version": 1,
+      "operation": "c5247fca-0ab7-45e7-9f90-c9d6e161fd8b",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "a407b52d-b69a-4763-9854-4a2a77aa979b",
+        "version": 1,
+        "operationId": "c5247fca-0ab7-45e7-9f90-c9d6e161fd8b",
+        "ciphertextSha256": "eec4022258743f1b1a44ca98cb929da804d16a6a0b0f9a23724d5089fbfd5153"
+      },
+      "expected": {
+        "fields": {
+          "title": "5ddd29055c23f5f1ba0c9c80493a4f27ad934b2d94016ab86e9f04d7085381f1",
+          "username": "9f4cc5cb595bf8f0e0109931526d754b291557b7224fed11ac8d0d1d4d15e682",
+          "password": "fb63a213bfac9d3a6a417fe014c47fa5a8b75a712d290ebb1d6eef9462f03ab8",
+          "site": "105e3012426d006ab81cac0574a812e09efb13226b4cceb5811d269f4160a230"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 723196609086,
+        "readyNs": 723230121530,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1719000000,
+      "selectionToWriteReplyNs": 1797000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "5ddd29055c23f5f1ba0c9c80493a4f27ad934b2d94016ab86e9f04d7085381f1",
+        "username": "9f4cc5cb595bf8f0e0109931526d754b291557b7224fed11ac8d0d1d4d15e682",
+        "password": "fb63a213bfac9d3a6a417fe014c47fa5a8b75a712d290ebb1d6eef9462f03ab8",
+        "site": "105e3012426d006ab81cac0574a812e09efb13226b4cceb5811d269f4160a230"
+      }
+    },
+    {
+      "item": "a407b52d-b69a-4763-9854-4a2a77aa979b",
+      "version": 2,
+      "operation": "cd9cf28c-3731-437f-afca-7461a64e1c59",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "a407b52d-b69a-4763-9854-4a2a77aa979b",
+        "version": 2,
+        "operationId": "cd9cf28c-3731-437f-afca-7461a64e1c59",
+        "ciphertextSha256": "d99eb9d5d6df5322cea1dc11b2ad7620ad80164953132ee4a38d6fcb879356d5"
+      },
+      "expected": {
+        "fields": {
+          "title": "22534527d4bfd6a2ed5da74d5f63ca658a311f86d5d5da0a5d363dea1bcf1153",
+          "username": "368222c8577c08cac83ca6d7e90a3c2cb4dfc920fcc8763e3551fda9f6f10087",
+          "password": "d484a910d1c2d685a61c342f30a53b3b2398e793fe50f0e785a0ae77bd0a684c",
+          "site": "18b8a4ae38e05403727c1b9b4f2d6dc3e276096f422132a05033c3467863860a"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 725889546084,
+        "readyNs": 725930865097,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1485000000,
+      "selectionToWriteReplyNs": 1547000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "22534527d4bfd6a2ed5da74d5f63ca658a311f86d5d5da0a5d363dea1bcf1153",
+        "username": "368222c8577c08cac83ca6d7e90a3c2cb4dfc920fcc8763e3551fda9f6f10087",
+        "password": "d484a910d1c2d685a61c342f30a53b3b2398e793fe50f0e785a0ae77bd0a684c",
+        "site": "18b8a4ae38e05403727c1b9b4f2d6dc3e276096f422132a05033c3467863860a"
+      }
+    },
+    {
+      "item": "43cd4b51-61da-4ac3-b5a7-790712cc4f54",
+      "version": 1,
+      "operation": "90b2168e-1dde-4025-8c51-b6bf90327603",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "43cd4b51-61da-4ac3-b5a7-790712cc4f54",
+        "version": 1,
+        "operationId": "90b2168e-1dde-4025-8c51-b6bf90327603",
+        "ciphertextSha256": "d068c4b2c8a12fe6f21d6568635035b140e9193ded07d844b14db5cf2c4f5df6"
+      },
+      "expected": {
+        "fields": {
+          "title": "56e59dc53c6014911495a5027a83b9b696f7806f9adad06e2d326a406f5125c2",
+          "username": "ccee71f6f944b22b66639f96ed8ec203523030da246985adfd3438bf5beccec4",
+          "password": "01b2654f0a6d3f07f0bc3bb999f431ab860d30f6c2c43194e5533b3b7079ffcb",
+          "site": "ef17cadf620334d1a13663b397e24a3f1ba20ea305aa36abcb76ae3e10dcb633"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 728189153837,
+        "readyNs": 728220785350,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 1844000000,
+      "selectionToWriteReplyNs": 1906000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "56e59dc53c6014911495a5027a83b9b696f7806f9adad06e2d326a406f5125c2",
+        "username": "ccee71f6f944b22b66639f96ed8ec203523030da246985adfd3438bf5beccec4",
+        "password": "01b2654f0a6d3f07f0bc3bb999f431ab860d30f6c2c43194e5533b3b7079ffcb",
+        "site": "ef17cadf620334d1a13663b397e24a3f1ba20ea305aa36abcb76ae3e10dcb633"
+      }
+    },
+    {
+      "item": "43cd4b51-61da-4ac3-b5a7-790712cc4f54",
+      "version": 2,
+      "operation": "4288630a-e78c-45f6-8d1d-3b872361f2e8",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "43cd4b51-61da-4ac3-b5a7-790712cc4f54",
+        "version": 2,
+        "operationId": "4288630a-e78c-45f6-8d1d-3b872361f2e8",
+        "ciphertextSha256": "3daf198e5cb1270404d7dbdef5c1f849896d6c5960da2743ddeeea4f0f71b4a6"
+      },
+      "expected": {
+        "fields": {
+          "title": "e7e1c4959e9e099b8f38ea97eb1e98c849b4587b576c75a9739603519bb84fa1",
+          "username": "a3390ba4130ac35b368c49f50e6bdcc1d1ff06da3ee144177db7f0baae4a9821",
+          "password": "7e8ac4e1dbac6d3d8eb9cf5fbf07a51569c92142e757e1a0f128510c941ee464",
+          "site": "6ae071bd1f325f91d9501253abc1fd050d663dead77fab5e4fed7ff59e67fcfe"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 731130982084,
+        "readyNs": 731190741519,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 1781000000,
+      "selectionToWriteReplyNs": 1844000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "e7e1c4959e9e099b8f38ea97eb1e98c849b4587b576c75a9739603519bb84fa1",
+        "username": "a3390ba4130ac35b368c49f50e6bdcc1d1ff06da3ee144177db7f0baae4a9821",
+        "password": "7e8ac4e1dbac6d3d8eb9cf5fbf07a51569c92142e757e1a0f128510c941ee464",
+        "site": "6ae071bd1f325f91d9501253abc1fd050d663dead77fab5e4fed7ff59e67fcfe"
+      }
+    },
+    {
+      "item": "b356b8d8-1ff6-4cf8-be42-c121a3a29cb9",
+      "version": 1,
+      "operation": "3eafd0d5-b158-4645-9063-e269087abd87",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "b356b8d8-1ff6-4cf8-be42-c121a3a29cb9",
+        "version": 1,
+        "operationId": "3eafd0d5-b158-4645-9063-e269087abd87",
+        "ciphertextSha256": "cf6b782067b3b427f2cedfb0d0aa7d4679d9c24434eee30f8cc6b3ac4e8ed83c"
+      },
+      "expected": {
+        "fields": {
+          "title": "f648b8596172b838f4f908a1ac83f2e7001adcc53819cc5e2808e29889164e3d",
+          "username": "748535ebb80eb87a1ca50b8d757a054d1952d4ff6665f1e5c3865fb05ceb6805",
+          "password": "77124b21c13558e8ef34cd97c74fc3d2ab246c43c91e81330e5196f49401d52c",
+          "site": "cbe30e3447dbad74d0abc3b3eb09869fb6a071dad3245e3851ccb607d47d7282"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "7531181c0c23268f2ea318f1649f010e0d761f0253bce22fd32e8a3adbdc8909"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 734049884751,
+        "readyNs": 734145507976,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 1843000000,
+      "selectionToWriteReplyNs": 1906000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "f648b8596172b838f4f908a1ac83f2e7001adcc53819cc5e2808e29889164e3d",
+        "username": "748535ebb80eb87a1ca50b8d757a054d1952d4ff6665f1e5c3865fb05ceb6805",
+        "password": "77124b21c13558e8ef34cd97c74fc3d2ab246c43c91e81330e5196f49401d52c",
+        "site": "cbe30e3447dbad74d0abc3b3eb09869fb6a071dad3245e3851ccb607d47d7282"
+      }
+    },
+    {
+      "item": "b356b8d8-1ff6-4cf8-be42-c121a3a29cb9",
+      "version": 2,
+      "operation": "6ed774b0-bec1-4440-94cf-17f3697fda4c",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "b356b8d8-1ff6-4cf8-be42-c121a3a29cb9",
+        "version": 2,
+        "operationId": "6ed774b0-bec1-4440-94cf-17f3697fda4c",
+        "ciphertextSha256": "fc95d97eaf83ee11e7d55c2955356a69e4c338876aabb96d088670f69618d017"
+      },
+      "expected": {
+        "fields": {
+          "title": "f7b639b655eca1cf1d63dcaf6b11e3e63e4c7ff3e5819f9f2d0de0fdd2df1199",
+          "username": "680c45b7c80142ff164a2666ebbb2cfa23ae108ad55be310935b88efc45e4b3f",
+          "password": "d4d67bc9b1b9f88bc761bc0fe4c6a383310e204f689a22b75878fc2e7445f18f",
+          "site": "95a9478c88ff05e8912ba95fd9d95560d264c925c0ac5d89afdf0946b8272570"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "15ed5c2ed8c01855d67209126a71803133b488158297d0a0b4098ae2a6a2186b"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 737191661093,
+        "readyNs": 737233863176,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 1844000000,
+      "selectionToWriteReplyNs": 1922000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "f7b639b655eca1cf1d63dcaf6b11e3e63e4c7ff3e5819f9f2d0de0fdd2df1199",
+        "username": "680c45b7c80142ff164a2666ebbb2cfa23ae108ad55be310935b88efc45e4b3f",
+        "password": "d4d67bc9b1b9f88bc761bc0fe4c6a383310e204f689a22b75878fc2e7445f18f",
+        "site": "95a9478c88ff05e8912ba95fd9d95560d264c925c0ac5d89afdf0946b8272570"
+      }
+    },
+    {
+      "item": "20a8d446-4c6d-4a08-9fbc-ed26e69c3a4f",
+      "version": 1,
+      "operation": "ffa6b0e0-584f-49bc-9fc5-3f90e89b5a0d",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "20a8d446-4c6d-4a08-9fbc-ed26e69c3a4f",
+        "version": 1,
+        "operationId": "ffa6b0e0-584f-49bc-9fc5-3f90e89b5a0d",
+        "ciphertextSha256": "f75f56bd65f5fe7b8fb20e1bbc2801f0706b66c6658fe8fa636ed6b18aa58d38"
+      },
+      "expected": {
+        "fields": {
+          "title": "53ea120159657c53a7f64f8395904303e48958ad17649dd83caeb7bc592cd8e8",
+          "username": "5767ad7a2bfcf852cd324a16c1465828f0928311da63525f4604b0f4d00554ca",
+          "password": "11bb99a4e86f5777e155db35a08fa89c77fa4f875851d96b4f7c3b3ad6b5e75d",
+          "site": "92d4519758d850b480c0f26590bdb83730b04665eea0c74581bf4293cc9e5bd0"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "e2607a5ae979f295cf20e977f51b891995a1d61eda919c756b2347359c91675e"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 740204524816,
+        "readyNs": 740374348121,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 2000000000,
+      "selectionToWriteReplyNs": 2109000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "53ea120159657c53a7f64f8395904303e48958ad17649dd83caeb7bc592cd8e8",
+        "username": "5767ad7a2bfcf852cd324a16c1465828f0928311da63525f4604b0f4d00554ca",
+        "password": "11bb99a4e86f5777e155db35a08fa89c77fa4f875851d96b4f7c3b3ad6b5e75d",
+        "site": "92d4519758d850b480c0f26590bdb83730b04665eea0c74581bf4293cc9e5bd0"
+      }
+    },
+    {
+      "item": "20a8d446-4c6d-4a08-9fbc-ed26e69c3a4f",
+      "version": 2,
+      "operation": "257fbd3d-f9f9-4fa4-a4ba-d5cd0a46c902",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "20a8d446-4c6d-4a08-9fbc-ed26e69c3a4f",
+        "version": 2,
+        "operationId": "257fbd3d-f9f9-4fa4-a4ba-d5cd0a46c902",
+        "ciphertextSha256": "eddfb461b9840f855ede7a673cdb8663734ed9b21e5cf52ea4564b85f74b28b9"
+      },
+      "expected": {
+        "fields": {
+          "title": "32beff509ca9a0d924a2af416f9e7fb881d3badd57c9a7b9f0dbf3489cba2fa9",
+          "username": "d2dcdec6c4f95d5dc2d7b492c3feae7b1cd3a88a00598efb25121aace20626a5",
+          "password": "11f96f9481dfa182ed7d212da1bfcb9eb2be8e97ecb9bcfeac73ad89f910083f",
+          "site": "cf7aecb62e0d8b70d79133a15d29d6e707689c6c5826dc64b864a37b0cdbb819"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "138f7ded00819485b0219378ad9f9f9faf88b4b6dbc7b2df80cfab8e1b2a70db"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 743674754056,
+        "readyNs": 743788469360,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 2172000000,
+      "selectionToWriteReplyNs": 2235000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "32beff509ca9a0d924a2af416f9e7fb881d3badd57c9a7b9f0dbf3489cba2fa9",
+        "username": "d2dcdec6c4f95d5dc2d7b492c3feae7b1cd3a88a00598efb25121aace20626a5",
+        "password": "11f96f9481dfa182ed7d212da1bfcb9eb2be8e97ecb9bcfeac73ad89f910083f",
+        "site": "cf7aecb62e0d8b70d79133a15d29d6e707689c6c5826dc64b864a37b0cdbb819"
+      }
+    },
+    {
+      "item": "feb893e6-7210-42ab-8e11-1539d1b1f108",
+      "version": 1,
+      "operation": "a8a6e81a-0e36-427f-b5fb-8b189f1ecaef",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "feb893e6-7210-42ab-8e11-1539d1b1f108",
+        "version": 1,
+        "operationId": "a8a6e81a-0e36-427f-b5fb-8b189f1ecaef",
+        "ciphertextSha256": "56fef6890f7dd6395ffa9b32c1ae6997613082cede11be5c97399115c98bcf85"
+      },
+      "expected": {
+        "fields": {
+          "title": "92070bd998d2757351e2838d5e6b773f7fdb659469af89c6d4a8e65aaafbc833",
+          "username": "4db8c1d74ee984c03fa30314a9414bddb305d26ad1e1e4dba8ce62c43e0b50c1",
+          "password": "b73c5c82498cbdf01df4ce6e81c03786a45a7b226451453fa9d1ce4f8f1fd2f7",
+          "site": "b6da5a4cb1230e5731fee20f06e712a32812a8bd09dd3b81307b6649afb03a62"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "3bf1ef9a893ce2209ac61ec29e3a671c8e7e044006f3c7fe93814f84f4363db4"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 746622681466,
+        "readyNs": 746843172789,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2266000000,
+      "selectionToWriteReplyNs": 2328000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "92070bd998d2757351e2838d5e6b773f7fdb659469af89c6d4a8e65aaafbc833",
+        "username": "4db8c1d74ee984c03fa30314a9414bddb305d26ad1e1e4dba8ce62c43e0b50c1",
+        "password": "b73c5c82498cbdf01df4ce6e81c03786a45a7b226451453fa9d1ce4f8f1fd2f7",
+        "site": "b6da5a4cb1230e5731fee20f06e712a32812a8bd09dd3b81307b6649afb03a62"
+      }
+    },
+    {
+      "item": "feb893e6-7210-42ab-8e11-1539d1b1f108",
+      "version": 2,
+      "operation": "469d81b7-8ab6-40f3-a8e9-8d11be8687c8",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "feb893e6-7210-42ab-8e11-1539d1b1f108",
+        "version": 2,
+        "operationId": "469d81b7-8ab6-40f3-a8e9-8d11be8687c8",
+        "ciphertextSha256": "46b2f900bfa0fa9eaeb4975e6e8f25cb36b8c259ee947b811762b50941caf8bc"
+      },
+      "expected": {
+        "fields": {
+          "title": "7ad1e418667e22f1d66f6d5e3f8da4c7f56613799796dbf516a6e02acb458de1",
+          "username": "78b080eced5b950dfec0ef49a4098d1d89077968ab324f798eb8f302a276dc18",
+          "password": "aa890da0b9c3a50c0a3bdefebe184b732bcdd12a5d8e86a8c0c103def17d1195",
+          "site": "f5de78498b5db0f89e89bf75bea0ee0f7e32f85d5a582e249fe32f04b65c1cae"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "6fa8f03c480d5ef0db8716e15c2c4d70e5ccc9a4a49116df01adee4ee607b11a"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 750212897213,
+        "readyNs": 750485508497,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2547000000,
+      "selectionToWriteReplyNs": 2610000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "7ad1e418667e22f1d66f6d5e3f8da4c7f56613799796dbf516a6e02acb458de1",
+        "username": "78b080eced5b950dfec0ef49a4098d1d89077968ab324f798eb8f302a276dc18",
+        "password": "aa890da0b9c3a50c0a3bdefebe184b732bcdd12a5d8e86a8c0c103def17d1195",
+        "site": "f5de78498b5db0f89e89bf75bea0ee0f7e32f85d5a582e249fe32f04b65c1cae"
+      }
+    },
+    {
+      "item": "d6f7421d-d069-446f-b48b-7a279833e555",
+      "version": 1,
+      "operation": "78257600-1970-4e52-8281-0b608f86630b",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "d6f7421d-d069-446f-b48b-7a279833e555",
+        "version": 1,
+        "operationId": "78257600-1970-4e52-8281-0b608f86630b",
+        "ciphertextSha256": "06e7331763132b97e1c9cacab2d1ffa01347f6b00ec31ddb4f91fd14f3744e1b"
+      },
+      "expected": {
+        "fields": {
+          "title": "1256a8d76cc3e267d3b2bf3b41538b00e9d3072bd7a381021bf9313f7ac56cba",
+          "username": "c69055b7b6facabe7e449a35759ab1fc9a5b909755f184ea770f26fa75427647",
+          "password": "0cfa760c2dff29850753515d0ab211db4c57ad774313a843c5d81ed67907eda6",
+          "site": "1e444de080e1392b0e3bd29258aaa3b9ec225b0c59e0fd9dc76124243a25ece6"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "ce318c5e4d884fc50e7ada1ac39fc9c47c6b2e0804ba21451c26a9f5aee84c1a"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 754395806366,
+        "readyNs": 755108206624,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 4250000000,
+      "selectionToWriteReplyNs": 4328000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "1256a8d76cc3e267d3b2bf3b41538b00e9d3072bd7a381021bf9313f7ac56cba",
+        "username": "c69055b7b6facabe7e449a35759ab1fc9a5b909755f184ea770f26fa75427647",
+        "password": "0cfa760c2dff29850753515d0ab211db4c57ad774313a843c5d81ed67907eda6",
+        "site": "1e444de080e1392b0e3bd29258aaa3b9ec225b0c59e0fd9dc76124243a25ece6"
+      }
+    },
+    {
+      "item": "d6f7421d-d069-446f-b48b-7a279833e555",
+      "version": 2,
+      "operation": "cfcb127f-c460-49cf-9f9d-930965cfbb61",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "d6f7421d-d069-446f-b48b-7a279833e555",
+        "version": 2,
+        "operationId": "cfcb127f-c460-49cf-9f9d-930965cfbb61",
+        "ciphertextSha256": "67d8dd2bb0ed2ba67c1479b596273f70e2a3ee64cee37479e5ec67d2d9c12eec"
+      },
+      "expected": {
+        "fields": {
+          "title": "9f8436139467caceac3bd77d9a23dced1d5427ceb275259514d98a7bacf49c9e",
+          "username": "934b82833a98688baf489e3d40134d0835cc99cd70df5a5e5f092565cdff5c40",
+          "password": "db436ba9c474a88429138bb9a905e51f4104153ba0f7745b1638bf8e3331c602",
+          "site": "1511de0913af6397d8d3ca5c708dcca0e8b0c945fcadb7d321cf11b0c0a42209"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "ef2ca02733d86f0f2152b1de3420c728c4a37c7741d19e74073f393612f73632"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 759498000310,
+        "readyNs": 760181391419,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 3828000000,
+      "selectionToWriteReplyNs": 3890000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 2,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "9f8436139467caceac3bd77d9a23dced1d5427ceb275259514d98a7bacf49c9e",
+        "username": "934b82833a98688baf489e3d40134d0835cc99cd70df5a5e5f092565cdff5c40",
+        "password": "db436ba9c474a88429138bb9a905e51f4104153ba0f7745b1638bf8e3331c602",
+        "site": "1511de0913af6397d8d3ca5c708dcca0e8b0c945fcadb7d321cf11b0c0a42209"
+      }
+    },
+    {
+      "item": "4b2b5569-274a-4221-bdb9-99d280b3dad0",
+      "version": 1,
+      "operation": "dcdf9f6d-ba52-4593-a350-b3b28aafadf5",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "4b2b5569-274a-4221-bdb9-99d280b3dad0",
+        "version": 1,
+        "operationId": "dcdf9f6d-ba52-4593-a350-b3b28aafadf5",
+        "ciphertextSha256": "cb1f55d79edfd16fede640ae5b25f7509595614734091753dae5641185693072"
+      },
+      "expected": {
+        "fields": {
+          "title": "80ace7c3febdd940c069a3054a7bbf9240b66bc12cb124aa4bc7b8b1f2cab646",
+          "username": "e362e04a6ab94f6bffde639e1e3d24e84a8554e070f770e13e1baacd57482b79",
+          "password": "de70622070796c640b715bd1981df335e629512f8ad7a5dd26fa0cb4123b9598",
+          "site": "8413e6f1cd4883405ee8048b8e00c4b55a4f57d21307639c7c8e1c28e2d3418c"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 762820700408,
+        "readyNs": 762834340416,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1454000000,
+      "selectionToWriteReplyNs": 1516000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "80ace7c3febdd940c069a3054a7bbf9240b66bc12cb124aa4bc7b8b1f2cab646",
+        "username": "e362e04a6ab94f6bffde639e1e3d24e84a8554e070f770e13e1baacd57482b79",
+        "password": "de70622070796c640b715bd1981df335e629512f8ad7a5dd26fa0cb4123b9598",
+        "site": "8413e6f1cd4883405ee8048b8e00c4b55a4f57d21307639c7c8e1c28e2d3418c"
+      }
+    },
+    {
+      "item": "4b2b5569-274a-4221-bdb9-99d280b3dad0",
+      "version": 2,
+      "operation": "d9e14606-cb33-44d2-a20f-3c7ac19bfe0a",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "4b2b5569-274a-4221-bdb9-99d280b3dad0",
+        "version": 2,
+        "operationId": "d9e14606-cb33-44d2-a20f-3c7ac19bfe0a",
+        "ciphertextSha256": "312931de709d69e53b7d419ebc2b0af25d868948e04b306453f828a7bb2eb4a1"
+      },
+      "expected": {
+        "fields": {
+          "title": "db4212e75ae9957204b69c2e1b828a5fcba489111653a8d5fa8a1038f4fed176",
+          "username": "06944a02443eff83c7b474537984a3ecac541132ba9596e1b22addacd8cf36db",
+          "password": "814f7dc0ef376028e2f8f19e01dfc8f9bdfe6a78801684bd168b58584a2da632",
+          "site": "3673150fe2204b6ef834ac4f0a5cb7fc8b3526ed140c065959d71f515815123e"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 765282960290,
+        "readyNs": 765296659995,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1360000000,
+      "selectionToWriteReplyNs": 1422000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "db4212e75ae9957204b69c2e1b828a5fcba489111653a8d5fa8a1038f4fed176",
+        "username": "06944a02443eff83c7b474537984a3ecac541132ba9596e1b22addacd8cf36db",
+        "password": "814f7dc0ef376028e2f8f19e01dfc8f9bdfe6a78801684bd168b58584a2da632",
+        "site": "3673150fe2204b6ef834ac4f0a5cb7fc8b3526ed140c065959d71f515815123e"
+      }
+    },
+    {
+      "item": "3aeebf7f-d6dc-42e2-a118-00343fd2baee",
+      "version": 1,
+      "operation": "d0528cc7-8dd4-4bcc-9bf9-8054dc38b6bc",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "3aeebf7f-d6dc-42e2-a118-00343fd2baee",
+        "version": 1,
+        "operationId": "d0528cc7-8dd4-4bcc-9bf9-8054dc38b6bc",
+        "ciphertextSha256": "c0e62bba6202a40070a1066b44725db7d39fed2ac4240a693735ee023463c577"
+      },
+      "expected": {
+        "fields": {
+          "title": "82abe3fdd7420b4f14789e8741da35e85ad8f22f273aff263bcaa7b6001bec83",
+          "username": "db3184d3da17c1882f377afc8320c3c8ef68ce2d013bb723d5512da192be81f6",
+          "password": "05d12763d107f10f3e912babe4bffaa3e1156838b87614a96ea0a08e3b971de7",
+          "site": "d8132690f6b9df399e143eb8ca83887b029f4d51ee8a686dc8d4b8555e43d188"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 767476654957,
+        "readyNs": 767511134517,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 1547000000,
+      "selectionToWriteReplyNs": 1610000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "82abe3fdd7420b4f14789e8741da35e85ad8f22f273aff263bcaa7b6001bec83",
+        "username": "db3184d3da17c1882f377afc8320c3c8ef68ce2d013bb723d5512da192be81f6",
+        "password": "05d12763d107f10f3e912babe4bffaa3e1156838b87614a96ea0a08e3b971de7",
+        "site": "d8132690f6b9df399e143eb8ca83887b029f4d51ee8a686dc8d4b8555e43d188"
+      }
+    },
+    {
+      "item": "3aeebf7f-d6dc-42e2-a118-00343fd2baee",
+      "version": 2,
+      "operation": "76b7329a-edf2-484e-b17f-410d6603821a",
+      "size": 0,
+      "group": "normal",
+      "receipt": {
+        "id": "3aeebf7f-d6dc-42e2-a118-00343fd2baee",
+        "version": 2,
+        "operationId": "76b7329a-edf2-484e-b17f-410d6603821a",
+        "ciphertextSha256": "98924004872bb731d9063a36faf70c78c12e07bccf4d933e00295f0a8af33f5f"
+      },
+      "expected": {
+        "fields": {
+          "title": "c1bede483047ac8d82e187f8acd63934b4d7f66b48e7c4b48d0cab2e8cbe9a36",
+          "username": "3d7325f9548015ef833a7cedfaaa49f1f8f2c885c3926495d2b848e1be8ad864",
+          "password": "3f67508c1428d60b9f015c6db6303c214a17f23022cea2605c9bbf5e49268a16",
+          "site": "983ad1219fce1d499201eb528e505ee2ebbc725b7188a9c418ba9fee04740f63"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 770017826543,
+        "readyNs": 770053868554,
+        "bytes": 28
+      },
+      "selectionToSaveReadyNs": 1390000000,
+      "selectionToWriteReplyNs": 1453000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "c1bede483047ac8d82e187f8acd63934b4d7f66b48e7c4b48d0cab2e8cbe9a36",
+        "username": "3d7325f9548015ef833a7cedfaaa49f1f8f2c885c3926495d2b848e1be8ad864",
+        "password": "3f67508c1428d60b9f015c6db6303c214a17f23022cea2605c9bbf5e49268a16",
+        "site": "983ad1219fce1d499201eb528e505ee2ebbc725b7188a9c418ba9fee04740f63"
+      }
+    },
+    {
+      "item": "43b6f81f-cfdc-43a6-9e73-9175d123e17b",
+      "version": 1,
+      "operation": "bd229dda-79a4-4586-9201-e8c7ab1f4b1a",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "43b6f81f-cfdc-43a6-9e73-9175d123e17b",
+        "version": 1,
+        "operationId": "bd229dda-79a4-4586-9201-e8c7ab1f4b1a",
+        "ciphertextSha256": "c631660853ac611cf9b7dff13a7d8b647a227d8723c823d46134fec2bef1f644"
+      },
+      "expected": {
+        "fields": {
+          "title": "a36f618cc26e1043dc3d412522959654219b921c6409f3f7da916b1f354d087a",
+          "username": "fea1407c350783e26ab4cf5c90dc1d524accb62d0d63044082922810e3bc5817",
+          "password": "a62dc9181781976f2ecc39de973bc82ce551b3668b4465c29e2310c625faf723",
+          "site": "8582bb14c471d76794c913c28f6ab2d1ce33dc200c54dd7d3efdb7edd8c20dd2"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "efa78e61598c2a35d1326b85eefef82e9c0265a064e474eb31c73c2a4d9d2ab4"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 772132784679,
+        "readyNs": 772180448323,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 1563000000,
+      "selectionToWriteReplyNs": 1625000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "a36f618cc26e1043dc3d412522959654219b921c6409f3f7da916b1f354d087a",
+        "username": "fea1407c350783e26ab4cf5c90dc1d524accb62d0d63044082922810e3bc5817",
+        "password": "a62dc9181781976f2ecc39de973bc82ce551b3668b4465c29e2310c625faf723",
+        "site": "8582bb14c471d76794c913c28f6ab2d1ce33dc200c54dd7d3efdb7edd8c20dd2"
+      }
+    },
+    {
+      "item": "43b6f81f-cfdc-43a6-9e73-9175d123e17b",
+      "version": 2,
+      "operation": "8ce1f653-4ce8-45fc-bfee-65e9d1f31e8a",
+      "size": 1048576,
+      "group": "normal",
+      "receipt": {
+        "id": "43b6f81f-cfdc-43a6-9e73-9175d123e17b",
+        "version": 2,
+        "operationId": "8ce1f653-4ce8-45fc-bfee-65e9d1f31e8a",
+        "ciphertextSha256": "7feeb3262f59162da970604fbd0e723041f3d9e0ea7a8fa222b6abe7f636e2ed"
+      },
+      "expected": {
+        "fields": {
+          "title": "e8974187604b01b2e67e3b789b8a774f21407fe06777a84ec185c7aebda03e85",
+          "username": "6e37599002d9e94e2d9836e5255d2f45933fd47a4f9ce02380c4d18d6fd7d485",
+          "password": "72b1f4bde1322d4cc7ad07a779d7450364359fe9b1ddc7785d50b74326e735fc",
+          "site": "7c19275f483f206aed8698816437eb6340fc71e694efc5cff1b10696b0066874"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 1048576,
+            "sha256": "b22e83b2f9c45b7f86c9a4f2e184ebf0ee51bf7d6928c534fa4c8dc3b986db9b"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 774867730298,
+        "readyNs": 774905843256,
+        "bytes": 1048604
+      },
+      "selectionToSaveReadyNs": 1594000000,
+      "selectionToWriteReplyNs": 1656000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "e8974187604b01b2e67e3b789b8a774f21407fe06777a84ec185c7aebda03e85",
+        "username": "6e37599002d9e94e2d9836e5255d2f45933fd47a4f9ce02380c4d18d6fd7d485",
+        "password": "72b1f4bde1322d4cc7ad07a779d7450364359fe9b1ddc7785d50b74326e735fc",
+        "site": "7c19275f483f206aed8698816437eb6340fc71e694efc5cff1b10696b0066874"
+      }
+    },
+    {
+      "item": "ff41d63f-9a5d-4031-a1a7-91372f2b75db",
+      "version": 1,
+      "operation": "ace3b4f2-5550-44f9-8937-2d1528466422",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "ff41d63f-9a5d-4031-a1a7-91372f2b75db",
+        "version": 1,
+        "operationId": "ace3b4f2-5550-44f9-8937-2d1528466422",
+        "ciphertextSha256": "066b89d392ba130a16bfa7cdec294a41adb8bc43f9d8b9f7bd2403a2da6bf055"
+      },
+      "expected": {
+        "fields": {
+          "title": "76e472cb07cfc02646c793a41db63db3c619fa9615e926482e2a6647c4c85321",
+          "username": "eb4f6730e00bb4fc18b0331bc14252b5d8f5df397cc95aef5bd422a11132ad51",
+          "password": "93525eaae96200449d0bfe25d5cb204bf7ff46b8d4c2761b3c8c2dc0f106fefa",
+          "site": "c54a99a58e37c5156d449e3f389a0a79c43ec3c223c3ba01122cfe3a6faf144a"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "2b1327a09247b9ace79a0475d8d9c26af70956cc8b2b814ddc51b77c1a8978d2"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 776966132618,
+        "readyNs": 777055651753,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 1828000000,
+      "selectionToWriteReplyNs": 1891000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "76e472cb07cfc02646c793a41db63db3c619fa9615e926482e2a6647c4c85321",
+        "username": "eb4f6730e00bb4fc18b0331bc14252b5d8f5df397cc95aef5bd422a11132ad51",
+        "password": "93525eaae96200449d0bfe25d5cb204bf7ff46b8d4c2761b3c8c2dc0f106fefa",
+        "site": "c54a99a58e37c5156d449e3f389a0a79c43ec3c223c3ba01122cfe3a6faf144a"
+      }
+    },
+    {
+      "item": "ff41d63f-9a5d-4031-a1a7-91372f2b75db",
+      "version": 2,
+      "operation": "fcdde49e-a7f6-4d38-9678-a58adc4922f2",
+      "size": 10485760,
+      "group": "normal",
+      "receipt": {
+        "id": "ff41d63f-9a5d-4031-a1a7-91372f2b75db",
+        "version": 2,
+        "operationId": "fcdde49e-a7f6-4d38-9678-a58adc4922f2",
+        "ciphertextSha256": "aa1f36eb363be96cbaecc4e62fe97461750e7f73ca5e13397dadf145a1f4a0a4"
+      },
+      "expected": {
+        "fields": {
+          "title": "6244511874e3877e0c216ddb9d462d73a9a1b9eed8f48ab76cc9f36cbd78b9b2",
+          "username": "7f327a18a1f98f196128239e0e0b6616455d49132527037352451cfdfdb260bc",
+          "password": "75c4334ef2440d81cd58f5e74dd6dc453a80a8c27a239e1e9e5d3b898c8c9fd8",
+          "site": "afc02cf6a4baaadd21b4ae6c5c169ebc06f5bc5720df57afcb06d6d24b30c9c2"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 10485760,
+            "sha256": "5d8ac826c967e9133f7354e33678a5b1290555945c7de15d44e577f62d887f81"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 780041016135,
+        "readyNs": 780134775475,
+        "bytes": 10485788
+      },
+      "selectionToSaveReadyNs": 1907000000,
+      "selectionToWriteReplyNs": 1985000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "6244511874e3877e0c216ddb9d462d73a9a1b9eed8f48ab76cc9f36cbd78b9b2",
+        "username": "7f327a18a1f98f196128239e0e0b6616455d49132527037352451cfdfdb260bc",
+        "password": "75c4334ef2440d81cd58f5e74dd6dc453a80a8c27a239e1e9e5d3b898c8c9fd8",
+        "site": "afc02cf6a4baaadd21b4ae6c5c169ebc06f5bc5720df57afcb06d6d24b30c9c2"
+      }
+    },
+    {
+      "item": "422a938e-3d5b-4d4e-a740-31f255aff164",
+      "version": 1,
+      "operation": "d355810e-c3c6-4956-a4ac-83e5bd70421c",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "422a938e-3d5b-4d4e-a740-31f255aff164",
+        "version": 1,
+        "operationId": "d355810e-c3c6-4956-a4ac-83e5bd70421c",
+        "ciphertextSha256": "9af054f7d52db291a42f70bab752c25b77dd5003a0405af578dd238fad227299"
+      },
+      "expected": {
+        "fields": {
+          "title": "a02853f5b75f367ed78986c793e6853de69d1bca7478f2ec08dc84ac2a779d2a",
+          "username": "0950ea8546c4d5f6f11882b697cdb93eff1e278f32c4359591c6a3245664412b",
+          "password": "1a08fc39ad0636221ea1d3fda3fdcf8bbe24907bf6665ecb69cb15e625e166e5",
+          "site": "58992edb9cfde5af1cd77955cfa5a2d737b7602f559ba43d573d71a8fb6a0117"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "e46bc5514c493229a2b3fdb764159ed8953623ede7f9025ce4fe26be101e731f"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 783096406515,
+        "readyNs": 783275859560,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2016000000,
+      "selectionToWriteReplyNs": 2078000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "a02853f5b75f367ed78986c793e6853de69d1bca7478f2ec08dc84ac2a779d2a",
+        "username": "0950ea8546c4d5f6f11882b697cdb93eff1e278f32c4359591c6a3245664412b",
+        "password": "1a08fc39ad0636221ea1d3fda3fdcf8bbe24907bf6665ecb69cb15e625e166e5",
+        "site": "58992edb9cfde5af1cd77955cfa5a2d737b7602f559ba43d573d71a8fb6a0117"
+      }
+    },
+    {
+      "item": "422a938e-3d5b-4d4e-a740-31f255aff164",
+      "version": 2,
+      "operation": "fda3d812-5059-45a8-b8af-3d44186f19f9",
+      "size": 26214400,
+      "group": "normal",
+      "receipt": {
+        "id": "422a938e-3d5b-4d4e-a740-31f255aff164",
+        "version": 2,
+        "operationId": "fda3d812-5059-45a8-b8af-3d44186f19f9",
+        "ciphertextSha256": "ef954f0e81ef9bbcb403d5120f334961878fd52f4f5326e09e17b1095d8c15e0"
+      },
+      "expected": {
+        "fields": {
+          "title": "c2573098d26fa29d35c63fbeba6fcd72a7ad5b2a9aadc0e42ede889aeb495486",
+          "username": "c5d5de16c981f191903e3857265d42e481d5c61fc96615511c5e801b1b170b81",
+          "password": "e0a21a6a87c305c3b2ca98ea7458b7f20360a5fbcc3fab6d4f724df44570ca0d",
+          "site": "1a3f57351671222ec098524a4b824b8a543565321cbafce6f3e23e481e96f464"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 26214400,
+            "sha256": "d90a9edb9e382f9fd235b0b45d3966612a16b5c4cf4bc5d809e9b6876737fa11"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 786327212363,
+        "readyNs": 786516841624,
+        "bytes": 26214428
+      },
+      "selectionToSaveReadyNs": 2125000000,
+      "selectionToWriteReplyNs": 2188000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "c2573098d26fa29d35c63fbeba6fcd72a7ad5b2a9aadc0e42ede889aeb495486",
+        "username": "c5d5de16c981f191903e3857265d42e481d5c61fc96615511c5e801b1b170b81",
+        "password": "e0a21a6a87c305c3b2ca98ea7458b7f20360a5fbcc3fab6d4f724df44570ca0d",
+        "site": "1a3f57351671222ec098524a4b824b8a543565321cbafce6f3e23e481e96f464"
+      }
+    },
+    {
+      "item": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+      "version": 1,
+      "operation": "061a8631-ce1f-4f7c-b70a-619a5f7b5817",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+        "version": 1,
+        "operationId": "061a8631-ce1f-4f7c-b70a-619a5f7b5817",
+        "ciphertextSha256": "24643dddaaea72b2902c0458dbff7b4d2467c9873de8653ac3c2b27464f96e5e"
+      },
+      "expected": {
+        "fields": {
+          "title": "4db46c03aab0efaa6164ca52aa2a46a287e15cff54b147974e85751dc753e03a",
+          "username": "6adf63453e042b66be5bd122c4469b5635bc7d7f8ee90be3d7f6206b9cb584f6",
+          "password": "d239a15b9711b8d66c5ff6a4ea662912c17506787941829949824161ec10ea4a",
+          "site": "6fd445a4dd10950d355050cd35e1326dea2932be149dfb99c73cda4cf79959d0"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "d465fba28f337b575b21f7053cc33246b06eea3dd27df8f7c9a13a1b4fe66a88"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 790628349182,
+        "readyNs": 791254844010,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 3844000000,
+      "selectionToWriteReplyNs": 3922000000,
+      "primary": "已保存至本機主庫 · v1",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v1",
+      "sourceReadFieldHashes": {
+        "title": "4db46c03aab0efaa6164ca52aa2a46a287e15cff54b147974e85751dc753e03a",
+        "username": "6adf63453e042b66be5bd122c4469b5635bc7d7f8ee90be3d7f6206b9cb584f6",
+        "password": "d239a15b9711b8d66c5ff6a4ea662912c17506787941829949824161ec10ea4a",
+        "site": "6fd445a4dd10950d355050cd35e1326dea2932be149dfb99c73cda4cf79959d0"
+      }
+    },
+    {
+      "item": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+      "version": 2,
+      "operation": "2eafd406-a8e0-49ac-a5bb-914e97cd5e9d",
+      "size": 104857600,
+      "group": "normal",
+      "receipt": {
+        "id": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+        "version": 2,
+        "operationId": "2eafd406-a8e0-49ac-a5bb-914e97cd5e9d",
+        "ciphertextSha256": "2f69677b5da61ff2be1e3c0fa14dc484a44ad727f15bf1c2247b1465f6f6c1a6"
+      },
+      "expected": {
+        "fields": {
+          "title": "f5c6411b1906d89b9fdebc87a402f217a7f17c31de47455dbea1a81f83cac424",
+          "username": "7afaf964719d23f07d0217a8f874415eb8632fd95423d74edf16b678a7cdb79d",
+          "password": "bdf84b5e25bc5dc4d4328526280250b236cae173ccd317df6c8b6c95aab9f3f4",
+          "site": "e02eebe2898b6ce35da1143382dfdcc20f62d29f9b2cd378d4bbb2366bd85453"
+        },
+        "attachments": [
+          {
+            "name": "file",
+            "length": 104857600,
+            "sha256": "615df1b3e874269b716864514a73b22e7280a7b68b75a90e3760b6109f8ab5e1"
+          }
+        ]
+      },
+      "upload": {
+        "startNs": 795527119416,
+        "readyNs": 796133980316,
+        "bytes": 104857628
+      },
+      "selectionToSaveReadyNs": 3750000000,
+      "selectionToWriteReplyNs": 3813000000,
+      "primary": "已保存至本機主庫 · v2",
+      "matrixRound": 3,
+      "backupUI": "已備份 · 可還原 v2",
+      "sourceReadFieldHashes": {
+        "title": "f5c6411b1906d89b9fdebc87a402f217a7f17c31de47455dbea1a81f83cac424",
+        "username": "7afaf964719d23f07d0217a8f874415eb8632fd95423d74edf16b678a7cdb79d",
+        "password": "bdf84b5e25bc5dc4d4328526280250b236cae173ccd317df6c8b6c95aab9f3f4",
+        "site": "e02eebe2898b6ce35da1143382dfdcc20f62d29f9b2cd378d4bbb2366bd85453"
+      }
+    },
+    {
+      "item": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+      "version": 3,
+      "operation": "46f400c0-dde1-4c6f-bd39-ac535ee9104b",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+        "version": 3,
+        "operationId": "46f400c0-dde1-4c6f-bd39-ac535ee9104b",
+        "ciphertextSha256": "100d978753d7d4f9ba3303c0b89c1d44c52d85089475b2ace1ebe9526b919ca1"
+      },
+      "expected": {
+        "fields": {
+          "title": "dca04c438b50caef21751d3107f0fdf5e9e4b923d319f8bf021706487eeedf64",
+          "username": "c8e1750fd569ae0b6a353b39ab8e79ab6e4cd7588aa6944ffe018e0751541d31",
+          "password": "282edc1e8b6e82bc9d3c7f5b1f28fb90bcae11f5eba6a1a84456610d69dea039",
+          "site": "f725d283eb0c90c173f823f56c4338e5286ba394e18a6b2f992b6ec699f53ea4"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 798760924134,
+        "readyNs": 798781535928,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1406000000,
+      "selectionToWriteReplyNs": 1469000000,
+      "primary": "已保存至本機主庫 · v3",
+      "backupUI": "已備份 · 可還原 v3",
+      "sourceReadFieldHashes": {
+        "title": "dca04c438b50caef21751d3107f0fdf5e9e4b923d319f8bf021706487eeedf64",
+        "username": "c8e1750fd569ae0b6a353b39ab8e79ab6e4cd7588aa6944ffe018e0751541d31",
+        "password": "282edc1e8b6e82bc9d3c7f5b1f28fb90bcae11f5eba6a1a84456610d69dea039",
+        "site": "f725d283eb0c90c173f823f56c4338e5286ba394e18a6b2f992b6ec699f53ea4"
+      }
+    },
+    {
+      "item": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+      "version": 4,
+      "operation": "b82f953d-3108-4179-8847-61fb43b63c31",
+      "size": null,
+      "group": "normal",
+      "receipt": {
+        "id": "6ae7f5be-1a89-4283-a98f-8250c23bcd54",
+        "version": 4,
+        "operationId": "b82f953d-3108-4179-8847-61fb43b63c31",
+        "ciphertextSha256": "83fdcdeb4d4b2ad1650af0067bd8cd230ecab37c591fa63eaa1d15787b42ea45"
+      },
+      "expected": {
+        "fields": {
+          "title": "4878aba537814d3579de33561aa29b0a5e9974859c55570d66dc146e3734ae43",
+          "username": "67efe69522cca9f7050d22c9daf85922ded7015f808d0ef68eb22a41e6147043",
+          "password": "868646f279bdb7dfc2edc0fe9ef07b1cc5d6a71de5bdf89e496539eb284a32f7",
+          "site": "a92a382706071dc9534e4578697985eb2a9917232bee78b73b5ff95950f72f97"
+        },
+        "attachments": []
+      },
+      "upload": {
+        "startNs": 800901911000,
+        "readyNs": 800955974379,
+        "bytes": 0
+      },
+      "selectionToSaveReadyNs": 1609000000,
+      "selectionToWriteReplyNs": 1672000000,
+      "primary": "已保存至本機主庫 · v4",
+      "backupUI": "已備份 · 可還原 v4",
+      "sourceReadFieldHashes": {
+        "title": "4878aba537814d3579de33561aa29b0a5e9974859c55570d66dc146e3734ae43",
+        "username": "67efe69522cca9f7050d22c9daf85922ded7015f808d0ef68eb22a41e6147043",
+        "password": "868646f279bdb7dfc2edc0fe9ef07b1cc5d6a71de5bdf89e496539eb284a32f7",
+        "site": "a92a382706071dc9534e4578697985eb2a9917232bee78b73b5ff95950f72f97"
+      }
+    }
+  ]
+}

@@ -11,7 +11,7 @@ import runtime as rt
 from protocol import Denial, check, proof_public, thumbprint
 from enrollment import Refusal
 sys.path.insert(0, str(rt.HERE.parents[3]))
-from core.server.items.entrypoint import ITEM_PATH, ItemAuthority, ItemHandler
+from core.server.items.entrypoint import BACKUP_PATH, ITEM_PATH, RECEIPT_PATH, ItemAuthority, ItemHandler
 from core.server.items.store import ApiError, ItemStore, Mutation
 
 FORM = rt.PORTAL_FORM.replace("<button>", '<label>擴充頁顯示的設備指紋 <input name="device" required></label><button>')
@@ -112,7 +112,9 @@ class Handler(rt.Handler):
                     body = self.payload()
                     app.observe(marker,"issuer",self.path,body,self.headers.keys())
                     return self.send(200,app.authority.exchange(rt.ORIGIN,body["grant"],self.headers.get("DPoP")))
-                match = ITEM_PATH.fullmatch(self.path)
+                lookup = RECEIPT_PATH.fullmatch(self.path) if self.command == "GET" else None
+                backup = BACKUP_PATH.fullmatch(self.path) if self.command == "GET" else None
+                match = lookup or backup or ITEM_PATH.fullmatch(self.path)
                 check(match and self.command in ("GET","PUT"),"unknown-route")
                 marker = self.headers.get("X-Lab-Run","")
                 check(re.fullmatch(r"[a-zA-Z0-9_-]{1,80}",marker),"operation-id")
@@ -121,7 +123,8 @@ class Handler(rt.Handler):
                 app.observe(marker,"gateway",self.command+" "+self.path,body,self.headers.keys())
                 mutation = Mutation.parse(body) if self.command=="PUT" else None
                 app.observe(marker,"item-store",self.command+" "+self.path,body)
-                result = app.items.apply(match[1],mutation,check_auth)
+                result = app.items.apply(match[1],mutation,check_auth,operation=lookup[2] if lookup else None,
+                                         backup=bool(backup))
                 app.receipts.append({"op":marker,"method":self.command,"status":200,
                                      **{k:v for k,v in result.items() if k!="ciphertext"}})
                 self.send(200,result)

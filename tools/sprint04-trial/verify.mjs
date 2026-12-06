@@ -47,6 +47,8 @@ function instrument(markers,target=window) {
   };
   target.fetch=async function(url,options) {
     const headers=new Headers(options.headers), route=new URL(url).pathname;
+    // INT1 counts owner item reads/writes. SP04-09 polls a separately authenticated status endpoint.
+    if (options.method === 'GET' && /^\/items\/[A-Za-z0-9_-]+\/backup$/.test(route)) return original(url,options);
     if(route.startsWith('/items/') && !mutation) lastToken=headers.get('Authorization')?.slice(5);
     if(mutation==='session') headers.delete('Authorization');
     if(mutation==='proof') headers.delete('DPoP');
@@ -191,7 +193,8 @@ try {
   await peer.unlock(master,await login());
   await peer.click('pull');await peer.wait('primary','已從主庫拉取');
   await peer.enter({password:v3.password});await peer.click('save');await peer.wait('version','v3');
-  await ui.enter({password:stale});await ui.click('save');await ui.wait('primary','儲存失敗：版本衝突，請重新拉取');
+  await ui.enter({password:stale});await ui.click('save');
+  await until(async()=>['儲存失敗：版本衝突，請重新拉取','未儲存 · 前版衝突，請重新拉取'].includes(await ui.text('primary')),'stale predecessor rejected');
   report.conflictUi=await ui.text('primary');await pull('winner v3',v3);
   const peerTraffic=await peer.read('doc.defaultView.intEvidence()');
   assert(peerTraffic.events.every(e=>e.markerHits===0 && e.rawKeyEncodingHits===0));
