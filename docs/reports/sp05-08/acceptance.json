@@ -1,0 +1,768 @@
+{
+  "story": "SP05-08",
+  "upstreamGate": "preflight.gate.json",
+  "gateSha256": "f81ea12b707294eda934f79c3e9253343aa3ed8feb6dee66df4585b882996cbd",
+  "sourceHead": "46b860e8ac54a8c74e64fd63e7794d740a34ef96",
+  "sourceSha256LF": {
+    "core/enrollment/inflight/acceptance.py": "72b7470f2092dc0f8c5c30b4395156c4ba8a3d60725f847e1c8811d7f1a56d42",
+    "core/enrollment/inflight/service.py": "e9b5549a653c12ba9a2b5ffe34ba98b6a8393484f2ffb1a08ed462041c3a6b58",
+    "core/enrollment/inflight/acceptance.yaml": "c34efc04830fbfa82fd21f7e2a6286ebc076944265391fa2a2cae4b949c68513",
+    "core/enrollment/inflight/compose.yaml": "ea5a7023650bfe5b4176f6e6f10ba5504ae84525d22622036b7b01bcc29244ef",
+    "tools/inflight/build.py": "af76bca0ecfb847fe3b82f35a7a29e2296e2284c9aed8b1c62872bda0ef7d7e6",
+    "tools/inflight/disaster.py": "3c73cca629aae7963b7e80e6697b60c37adde9016fdf784ead35de7095ee353c",
+    "tools/inflight/verify.py": "0e9085a37d67337e9dd82de4e22056dcfcd1ef748f7e12a505ad31acadac9cf8",
+    "tools/inflight/browser.mjs": "50d9a3b9008649e16947948061db87dfe44cfde62927f5047b9e3e5828891058",
+    "core/enrollment/device-admin/directory.py": "6f6de50fcbee3d725e71e0a87b1ccc67bde55a7cee0844849f7d69848ee9f358",
+    "core/enrollment/pair-request/pair_approval.py": "634e3b5b9234d05404e9622735b943df1be1206448f27159b5614dbfab0d7ca9",
+    "core/enrollment/pair-delivery/delivery.py": "3ffe1c8636df2f4551e90e3c13a3714d3053ea2edadd9f1b0139b6578d5872b8",
+    "clients/shared/pair-delivery/delivery.js": "9602255a0e6ac5e42847d86eaaaba26a85ec8efce41163397b36854f41cb9538",
+    "clients/shared/vault-editor/editor.js": "cc52f7e61dee6c37b996b7837b0a58b19a82f0c8706af114e30f7c04c3f4a057",
+    "clients/shared/vault-editor/api.js": "97dde698e3a23b28430db9a4b7e2652cfe2ecf27e3b7cbafb48a2c6d9cb19c18",
+    "clients/shared/lifecycle/browser.mjs": "d677dc694207a29c2a94ab8a6f0fda662da563cbe042ad7f1c47494fa4635411",
+    "clients/shared/vault-editor/build.py": "beeff2ebd50f50b59f9e6e9ea09a7dd5fec120ec47f6d8695372a2fd8dbad4fe",
+    "clients/shared/vault-editor/keys.js": "6d7acef70daedcdaeb8fb4c5182dfbb961d916a154faaae13af9b10e5aebfa8e",
+    "clients/shared/vault-editor/profile.js": "a0de1a83157f06e2cf3bf436822aa130759d0cd0a774c54861fa673dd8ea9b75",
+    "clients/shared/pair-request/pair.js": "1e6ca8b163f468de5df246ce486b24cbee9a48a6f8f5ce4a0beb1bb632c2ee2d",
+    "tools/pair-delivery/browser.mjs": "4dc4a2f49087e657db98b69ae66388a81949306a5fd4120fee2935ac15691814",
+    "tools/pair-delivery/build.py": "dfe0ce06ca7dfc3694a4fed9095e739d037cbfeab6164d355800c575a94aef89",
+    "tools/pair-request/build.py": "359d84f99ca27b78177bcf9e4505d49c1e009869140d84c2f1eca57d90d5dd5b",
+    "clients/disaster-restore/restore.js": "f8fb0930441f2b670769e4b553e04d40cc62a1566c844a471af27e3f6aeff9b0",
+    "clients/disaster-restore/archive.js": "76902ed7b6e335aca27cc4704c91f6adfe2432017ae4e93a212292b4e2ceb4b0",
+    "tools/backup-restore/verify.py": "a1dc42a01c443ed755da0efb8587574854c24eec0383a51c3b65262125d325dc",
+    "tools/backup-restore/browser.py": "d9762e75a47893f257525219b6c39237d873d8aebb99974716f25cb33feb4dd9",
+    "core/server/items/store.py": "0d604d3991b709b968cfb8ccb74225ea4ec6ec7137f557e4438ec2b1901575d6",
+    "core/infra/local/disaster-reader/verifier.py": "ee247705ce36ac852ad869c2d13c507c801a656baa4a5b8a247e380ea414f044"
+  },
+  "online": {
+    "project": "kg-inflight-7fce4f71f41f",
+    "engine": "Rancher Desktop WSL Distribution",
+    "os": "Windows-11-10.0.26100-SP0",
+    "origin": "https://127.0.0.1:53269",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "started": "2026-12-06T15:14:04.715580+00:00",
+    "topology": {
+      "gateway": {
+        "container": "5d9657f4bf49bc237e0bb56c39dce24ed5407f529853465f94de837b8d32242e",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "kg-inflight-7fce4f71f41f_default",
+        "bindings": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "53269"
+            }
+          ]
+        },
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-inflight-7fce4f71f41f_edge",
+            "path": "/edge",
+            "writable": false
+          }
+        ]
+      },
+      "backend": {
+        "container": "7ad2752e9c9676a0fd9212c1a70f3ed69acf6bf6d3012d8ad327a6200a8b1825",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "none",
+        "bindings": {},
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-inflight-7fce4f71f41f_sms",
+            "path": "/sms",
+            "writable": true
+          },
+          {
+            "name": "kg-inflight-7fce4f71f41f_vault",
+            "path": "/data",
+            "writable": true
+          },
+          {
+            "name": "kg-inflight-7fce4f71f41f_email",
+            "path": "/email",
+            "writable": true
+          },
+          {
+            "name": "kg-inflight-7fce4f71f41f_edge",
+            "path": "/edge",
+            "writable": true
+          }
+        ]
+      }
+    },
+    "scope": {
+      "owner": "owner-fixture",
+      "deployment": "local-e69c3e84e38d070c3d339299",
+      "vault": "vault-fixture",
+      "purpose": "add-device",
+      "contactGeneration": 1,
+      "targetDeployment": "local-e69c3e84e38d070c3d339299",
+      "snapshot": ""
+    },
+    "browserBuild": "211b28ad8ce7d9fcce3b744a2ac2d476364dae2872ac7f9be33a92a622141598",
+    "browsers": {
+      "owner": {
+        "device": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+        "browser": "Chrome/158.0.8127.108",
+        "origin": "chrome-extension://adogbkhhgebgnphggekmkloefdmnheep"
+      },
+      "recipient": {
+        "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+        "browser": "Chrome/158.0.8127.108",
+        "origin": "chrome-extension://adogbkhhgebgnphggekmkloefdmnheep"
+      },
+      "control": {
+        "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+        "browser": "Chrome/158.0.8127.108",
+        "origin": "chrome-extension://adogbkhhgebgnphggekmkloefdmnheep"
+      },
+      "secondCandidate": {
+        "device": "9KMhVak1a0DN8Ms7P4DhBtc1fvTo957IH5iecXig4es",
+        "browser": "Chrome/158.0.8127.108",
+        "origin": "chrome-extension://adogbkhhgebgnphggekmkloefdmnheep"
+      }
+    },
+    "expectedPasswordHashes": [
+      "9dd30d6e21f98b79828bedcffc4af89bc74ac82b3fc6be8a2269248908c05db1",
+      "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3",
+      "4522d7a488810c7e6a952ec2e57c8cd4abc56777f01bd13db8ea7e25de51797b"
+    ],
+    "beforeR": {
+      "write": {
+        "status": 200,
+        "version": 2,
+        "operation": "f9c485bf-1098-4678-b156-f81cb55ddb11",
+        "contentBytes": 0,
+        "storeDigest": "463da07802a5ade60c522d3027cec6d4d63412c0ae46cbe59c749f075f5ad37a"
+      },
+      "sameReceiptAfterDuplicate": true,
+      "fullRead": {
+        "status": 200,
+        "version": 2,
+        "contentBytes": 393,
+        "storeDigest": "463da07802a5ade60c522d3027cec6d4d63412c0ae46cbe59c749f075f5ad37a"
+      },
+      "parts": [
+        {
+          "status": 200,
+          "version": 2,
+          "index": 0,
+          "contentBytes": 128,
+          "fullSize": 393
+        },
+        {
+          "status": 200,
+          "version": 2,
+          "index": 1,
+          "contentBytes": 128,
+          "fullSize": 393
+        },
+        {
+          "status": 200,
+          "version": 2,
+          "index": 2,
+          "contentBytes": 128,
+          "fullSize": 393
+        },
+        {
+          "status": 200,
+          "version": 2,
+          "index": 3,
+          "contentBytes": 9,
+          "fullSize": 393
+        }
+      ],
+      "joined": {
+        "bytes": 393,
+        "sha": "463da07802a5ade60c522d3027cec6d4d63412c0ae46cbe59c749f075f5ad37a"
+      }
+    },
+    "item": "bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc",
+    "r": {
+      "position": 13,
+      "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+      "route": "directory",
+      "kind": "revoked",
+      "detail": "51bafb25-c5b5-4160-965e-424c2a036f4b",
+      "revision": 3,
+      "observed": "2026-12-06T15:19:12.229725+00:00"
+    },
+    "receipt": {
+      "op": "33df5727-0d00-4b3a-90d9-1cddc4b291d8",
+      "actor": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+      "action": "revoke",
+      "target": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+      "name": "",
+      "event_id": "51bafb25-c5b5-4160-965e-424c2a036f4b",
+      "sequence": 3
+    },
+    "crossing": {
+      "firstPart": {
+        "status": 200,
+        "version": 2,
+        "index": 0,
+        "contentBytes": 128,
+        "fullSize": 393
+      },
+      "pausedBeforeR": {
+        "claim": {
+          "inside": true,
+          "operations": [
+            "pair"
+          ]
+        },
+        "read": {
+          "inside": true,
+          "operations": [
+            "3a9fe726-e7ed-4f2e-b53f-57e8f30a6384"
+          ]
+        },
+        "segment": {
+          "inside": true,
+          "operations": [
+            "e1eee662-6a43-4f13-90e6-614990797bcc"
+          ]
+        },
+        "write": {
+          "inside": true,
+          "operations": [
+            "04c9ec77-4362-4b39-8d67-835cb8eb2751"
+          ]
+        }
+      },
+      "cross-full": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      },
+      "cross-part": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      },
+      "cross-write": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      }
+    },
+    "afterR": {
+      "full": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      },
+      "part": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      },
+      "write": {
+        "status": 403,
+        "reason": "device-revoked",
+        "contentBytes": 0
+      }
+    },
+    "pairing": {
+      "B": {
+        "request": "A2PETX45WMLECCNG24EHRMF42B",
+        "approval": "58ade6352c1cdb02bd81525494dd2063",
+        "signing": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+        "recipient": "Qu0vPw9MKlbAwODf53F0rpdskbzcgpPjOyVD9B2vLYg"
+      },
+      "completedBeforeR": {
+        "request": "U5DKCGLPMSFBWMLZW57MMNWT36",
+        "approval": "b817b3782b6c974144f8426fe1c70380",
+        "signing": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+        "recipient": "veDskxQAmmuFhaPStFXOB4p0nHPdUoqrwPa_8liq8WI"
+      },
+      "CResult": {
+        "state": "completed",
+        "event": "bb57c22ffdb4aeeb1ff08bf08153dabf"
+      },
+      "CIndependentRead": {
+        "item": "bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc",
+        "version": "v2",
+        "fields": {
+          "title": "0ba0f969fd7a96d2ecb4ac2854b071b7d78314318667d8b6a52d27fe568d12c7",
+          "site": "c01d0cc3a204cec698c299c0573725614b4754b5bff6892004439fbc01b4c557",
+          "username": "0e4ed4fcd2d4d9e6bb7eae19b16412fb00f6e06d3113b291fe77189e56b2bb5f",
+          "password": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3"
+        }
+      },
+      "pendingAtR": {
+        "request": "4GUMY7ZG3ROKGWBJPEBDWYUC2D",
+        "approval": "6a4f499a40df130bcbc4764a7873bab3",
+        "signing": "9KMhVak1a0DN8Ms7P4DhBtc1fvTo957IH5iecXig4es",
+        "recipient": "7NnAi71z6WjngAH24Yytk9yUxZN7BxOQD1RAqYQZV5o"
+      },
+      "legacyFetch": {
+        "error": "Error",
+        "detail": "staged-receipt-required"
+      },
+      "claimAfterR": {
+        "error": "approval-unavailable"
+      }
+    },
+    "offline": {
+      "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+      "r": {
+        "op": "f0391a0e-90d5-4e8d-8c02-6bf40d661019",
+        "actor": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+        "action": "revoke",
+        "target": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+        "name": "",
+        "event_id": "66fca8b9-70c7-4177-aacf-956623aa78bd",
+        "sequence": 4
+      },
+      "beforeDisconnect": {
+        "displayed": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3",
+        "savedFileSha": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3",
+        "old": {
+          "item": "bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc",
+          "version": 2,
+          "sha": "463da07802a5ade60c522d3027cec6d4d63412c0ae46cbe59c749f075f5ad37a"
+        }
+      },
+      "pendingEdit": {
+        "status": "離線 · 變更僅在本頁等待重新驗證",
+        "putsSent": 0
+      },
+      "offlineAfterRevoke": {
+        "online": false,
+        "visibleSha": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3",
+        "savedFileSha": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3",
+        "oldVersion": 2,
+        "oldPasswordSha": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3"
+      },
+      "reconnected": {
+        "state": "已撤銷 · Vault 已鎖定",
+        "workspaceHidden": true,
+        "visibleFields": 0,
+        "puts": 0,
+        "savedFileSha": "5b75699fa5c6b3891f278598ade1c9af9c82dc2acc411235cb08f84ae2724ea3"
+      }
+    },
+    "state": {
+      "order": [
+        {
+          "position": 1,
+          "device": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "route": "vault-write",
+          "kind": "version-commit",
+          "detail": "[\"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\",1,\"9c3afd60-7d11-4f63-8e09-b447eea70013\"]",
+          "revision": 0,
+          "observed": "2026-12-06T15:15:21.276999+00:00"
+        },
+        {
+          "position": 2,
+          "device": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "route": "pair-approval",
+          "kind": "recipient-registered",
+          "detail": "A2PETX45WMLECCNG24EHRMF42B",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:26.255753+00:00"
+        },
+        {
+          "position": 3,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "pair-approval",
+          "kind": "key-packet-sent",
+          "detail": "A2PETX45WMLECCNG24EHRMF42B",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:26.297962+00:00"
+        },
+        {
+          "position": 4,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-write",
+          "kind": "version-commit",
+          "detail": "[\"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\",2,\"f9c485bf-1098-4678-b156-f81cb55ddb11\"]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.506905+00:00"
+        },
+        {
+          "position": 5,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "read-sent",
+          "detail": "[\"b45b2a0e-6b1c-4422-a3ef-f112ed1ab035\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, null]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.596726+00:00"
+        },
+        {
+          "position": 6,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "segment-sent",
+          "detail": "[\"a4a885d5-e753-476c-a806-95fad4b3b2b7\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, 0]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.638043+00:00"
+        },
+        {
+          "position": 7,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "segment-sent",
+          "detail": "[\"175332cb-6c4e-48b4-aa4b-a368de079d90\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, 1]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.671709+00:00"
+        },
+        {
+          "position": 8,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "segment-sent",
+          "detail": "[\"abad641e-19da-407a-807d-a5eb9e141ee6\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, 2]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.715824+00:00"
+        },
+        {
+          "position": 9,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "segment-sent",
+          "detail": "[\"b9779768-38d6-4c53-8979-719247bc818e\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, 3]",
+          "revision": 1,
+          "observed": "2026-12-06T15:16:59.750503+00:00"
+        },
+        {
+          "position": 10,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "pair-approval",
+          "kind": "recipient-registered",
+          "detail": "U5DKCGLPMSFBWMLZW57MMNWT36",
+          "revision": 2,
+          "observed": "2026-12-06T15:17:51.978628+00:00"
+        },
+        {
+          "position": 11,
+          "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+          "route": "pair-approval",
+          "kind": "key-packet-sent",
+          "detail": "U5DKCGLPMSFBWMLZW57MMNWT36",
+          "revision": 2,
+          "observed": "2026-12-06T15:17:52.021885+00:00"
+        },
+        {
+          "position": 12,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "vault-read",
+          "kind": "segment-sent",
+          "detail": "[\"ed5ce4c7-5c35-4a9e-b832-eec6e9597fbf\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, 0]",
+          "revision": 2,
+          "observed": "2026-12-06T15:19:01.393183+00:00"
+        },
+        {
+          "position": 13,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "route": "directory",
+          "kind": "revoked",
+          "detail": "51bafb25-c5b5-4160-965e-424c2a036f4b",
+          "revision": 3,
+          "observed": "2026-12-06T15:19:12.229725+00:00"
+        },
+        {
+          "position": 14,
+          "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+          "route": "vault-read",
+          "kind": "read-sent",
+          "detail": "[\"53e0f024-005d-4700-b7da-43f4dea7e069\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, null]",
+          "revision": 3,
+          "observed": "2026-12-06T15:19:30.540087+00:00"
+        },
+        {
+          "position": 15,
+          "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+          "route": "vault-read",
+          "kind": "read-sent",
+          "detail": "[\"4a38c005-a43c-4638-9eae-841f21074c47\", \"bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc\", 2, null]",
+          "revision": 3,
+          "observed": "2026-12-06T15:19:30.648101+00:00"
+        },
+        {
+          "position": 16,
+          "device": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+          "route": "directory",
+          "kind": "revoked",
+          "detail": "66fca8b9-70c7-4177-aacf-956623aa78bd",
+          "revision": 4,
+          "observed": "2026-12-06T15:19:30.951368+00:00"
+        }
+      ],
+      "devices": [
+        {
+          "id": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "state": "active"
+        },
+        {
+          "id": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "state": "revoked"
+        },
+        {
+          "id": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw",
+          "state": "revoked"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event_id": "e8306335cd9e696a082bf58f3745c502",
+          "kind": "paired",
+          "actor": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "target": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o"
+        },
+        {
+          "seq": 2,
+          "event_id": "bb57c22ffdb4aeeb1ff08bf08153dabf",
+          "kind": "paired",
+          "actor": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "target": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw"
+        },
+        {
+          "seq": 3,
+          "event_id": "51bafb25-c5b5-4160-965e-424c2a036f4b",
+          "kind": "revoked",
+          "actor": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "target": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o"
+        },
+        {
+          "seq": 4,
+          "event_id": "66fca8b9-70c7-4177-aacf-956623aa78bd",
+          "kind": "revoked",
+          "actor": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "target": "SrBDD7tsXN369hgsC-HGqLQK-vD82HNXiWe8LecAQlw"
+        }
+      ],
+      "versions": [
+        {
+          "item_id": "bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc",
+          "version": 1,
+          "device": "ws2c-uMF8cJOcqrAIB79Lp6XB5nQC5Gz8Okwei8DLzA",
+          "operation_id": "9c3afd60-7d11-4f63-8e09-b447eea70013",
+          "sha256": "f7e7866a0b7dbb6556d619dea15566c009f86e129e03fd028f3f5ad789e6780a"
+        },
+        {
+          "item_id": "bd8f89de-66c4-4e71-bc0a-dc0c7a1ea1dc",
+          "version": 2,
+          "device": "WUpM5zvVBB_7xYMe5ru4eth1cPPF8C3zhVBM2IAyJ4o",
+          "operation_id": "f9c485bf-1098-4678-b156-f81cb55ddb11",
+          "sha256": "463da07802a5ade60c522d3027cec6d4d63412c0ae46cbe59c749f075f5ad37a"
+        }
+      ],
+      "completed": [
+        {
+          "request": "A2PETX45WMLECCNG24EHRMF42B",
+          "event": "e8306335cd9e696a082bf58f3745c502"
+        },
+        {
+          "request": "U5DKCGLPMSFBWMLZW57MMNWT36",
+          "event": "bb57c22ffdb4aeeb1ff08bf08153dabf"
+        }
+      ]
+    },
+    "cleaned": true,
+    "finished": "2026-12-06T15:19:46.837507+00:00"
+  },
+  "disaster": {
+    "project": "kg-dr-f92ac1d1e00bc9",
+    "sourceProject": "kg-evt-4c46aebe65d5ee",
+    "device": "DpbyrSzarME099cLOZ801ogxytXBJbz9RlzkrpcRRVs",
+    "target": {
+      "item": "7ac3baa4-b778-4a80-997d-0e78fd4adbe6",
+      "version": 3,
+      "seq": 3
+    },
+    "archiveBaseline": "48bb33320b355c5ee025533dc2f19b73727a5d5abb8943b83c43dbac33d12950",
+    "archiveVersionDigests": [
+      "8443fc8402425143bb88456c43aa7bfa61d57115b5a2ff03199f9639b5556ca0",
+      "14bef809b1e144d0f1e08e5950fe6a992ab4d9a104b17f15d70fade6c7c58d86",
+      "20c631d28bf845482114c9d53f3748551c0b4a0d9c27e0d3fadcde91355eef79"
+    ],
+    "snapshotRevision": 1,
+    "snapshotExpiresUnixMs": 1796571034238,
+    "r": {
+      "position": 1,
+      "device": "DpbyrSzarME099cLOZ801ogxytXBJbz9RlzkrpcRRVs",
+      "route": "directory",
+      "kind": "revoked",
+      "detail": "855d2228-39d0-4087-8d71-73c0f64206f3",
+      "revision": 2,
+      "observed": "2026-12-06T15:21:13.260336+00:00"
+    },
+    "currentRevision": 2,
+    "validRead": {
+      "item": "7ac3baa4-b778-4a80-997d-0e78fd4adbe6",
+      "version": 3,
+      "seq": 3,
+      "selection": "native-directory",
+      "status": "已唯讀開啟 v3",
+      "restoreNs": 3343000000,
+      "attachments": [
+        {
+          "name": "attachment-01",
+          "length": 828,
+          "sha256": "9c5b354486b89bc520a2709ba71d4c020a051efc620a9f4ca500d2844a85f94f"
+        }
+      ],
+      "visible": true,
+      "masterCleared": true,
+      "fieldsDelivered": 4,
+      "fieldHashes": {
+        "title": "84e8c9369ea7f2173528ca546f6b6f8447062777bd193e6be1518d047b2062c1",
+        "site": "a5ef1b0cfeba910d9357e084697b2c3e1e5a7fc9bd27a908ce4556d6abcb96a4",
+        "username": "25e66d33d7bf32fd5d7c46b906e629f62c0b127f6606fd7ebcfe35df234cfcf6",
+        "password": "c40c02f9408dddc34fdacc21236082b508c5c9e43e88533f156461a6f7ae79a7"
+      },
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    "staleRead": {
+      "item": "7ac3baa4-b778-4a80-997d-0e78fd4adbe6",
+      "version": 3,
+      "seq": 3,
+      "selection": "native-directory",
+      "status": "拒絕：stale-authorization",
+      "restoreNs": 63000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    "revokedRead": {
+      "item": "7ac3baa4-b778-4a80-997d-0e78fd4adbe6",
+      "version": 3,
+      "seq": 3,
+      "selection": "native-directory",
+      "status": "拒絕：device-revoked",
+      "restoreNs": 47000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    "unknownRead": {
+      "item": "7ac3baa4-b778-4a80-997d-0e78fd4adbe6",
+      "version": 3,
+      "seq": 3,
+      "selection": "native-directory",
+      "status": "拒絕：authorization-unknown",
+      "restoreNs": 47000000,
+      "attachments": [],
+      "visible": false,
+      "masterCleared": true,
+      "fieldsDelivered": 0,
+      "afterClose": {
+        "fields": 0,
+        "attachments": 0,
+        "visible": false,
+        "selectedFiles": 0
+      }
+    },
+    "isolation": {
+      "sourceContainers": 0,
+      "sourceVolumeMountedByRunningContainers": 0,
+      "sourceVolumeFilesBefore": {
+        "identity.json": "1cbd6cb4d19a112cf2b088976bd19a0609f5780b7c228dfff24b39fa1412e9fb",
+        "enrollment.sqlite": "0d73803274fd7683bcaf4d53b53e57e851cf3d67b1f52c7a636c835780e50dd4"
+      },
+      "portableExportAtUtc": "2026-12-06T15:21:08.156356+00:00",
+      "topology": {
+        "destination": {
+          "container": "1f7ac5781ad344f9b41b79dc93e07bf7e5d6be7372a0f44794afc670b614e97f",
+          "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+          "network": "none",
+          "mounts": [
+            {
+              "target": "/archive",
+              "readWrite": true,
+              "name": "kg-dr-f92ac1d1e00bc9_archive"
+            },
+            {
+              "target": "/authority",
+              "readWrite": true,
+              "name": "kg-dr-f92ac1d1e00bc9_authority"
+            },
+            {
+              "target": "/writer",
+              "readWrite": true,
+              "name": "kg-dr-f92ac1d1e00bc9_writer"
+            },
+            {
+              "target": "/reader",
+              "readWrite": true,
+              "name": "kg-dr-f92ac1d1e00bc9_reader"
+            },
+            {
+              "target": "/opt/backup",
+              "readWrite": false,
+              "name": "bind"
+            }
+          ]
+        },
+        "reader": {
+          "container": "3bdf6129f3044fee720caee96f26a196305df9d9fdb3c08eef3266ba93ec080d",
+          "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+          "network": "none",
+          "mounts": [
+            {
+              "target": "/role",
+              "readWrite": false,
+              "name": "kg-dr-f92ac1d1e00bc9_reader"
+            },
+            {
+              "target": "/opt/backup",
+              "readWrite": false,
+              "name": "bind"
+            }
+          ]
+        },
+        "verifier": {
+          "container": "02d50301b87cc4b2890ccd9cf6b2f5ef7bc45329f5295e846e469ec6e89b0428",
+          "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+          "network": "kg-dr-f92ac1d1e00bc9_recovery",
+          "mounts": [
+            {
+              "target": "/identity",
+              "readWrite": false,
+              "name": "bind"
+            },
+            {
+              "target": "/authorization",
+              "readWrite": false,
+              "name": "bind"
+            },
+            {
+              "target": "/freshness",
+              "readWrite": false,
+              "name": "kg-dr-f92ac1d1e00bc9_inflight-independent-authority"
+            },
+            {
+              "target": "/service",
+              "readWrite": false,
+              "name": "bind"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

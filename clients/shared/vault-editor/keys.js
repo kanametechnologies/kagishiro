@@ -73,6 +73,44 @@ export function unlockVault(password, profile) {
     newHkdf(await open(profile.ownerMaterial, salt, scope, profile.wrapped)));
 }
 
+// Only the verifier is registered with the deployment. The private signing key
+// has its own local, Master Password protected wrapper, separate from the Vault key.
+export async function createPolicyKey(password, profile) {
+  const pair = await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);
+  const bytes = new Uint8Array(await crypto.subtle.exportKey('pkcs8',pair.privateKey));
+  try {
+    const jwk = await crypto.subtle.exportKey('jwk',pair.publicKey);
+    const wrapped = await withPassword(password,profile,salt =>
+      seal(profile.ownerMaterial,salt,context(profile,'policy-proof','device',1),bytes));
+    return {publicKey:{crv:jwk.crv,kty:jwk.kty,x:jwk.x,y:jwk.y},wrapped};
+  } finally { bytes.fill(0); }
+}
+
+export async function signPolicyChange(password, profile, challenge) {
+  const bytes = await withPassword(password,profile,salt =>
+    open(profile.ownerMaterial,salt,context(profile,'policy-proof','device',1),profile.policyKey.wrapped));
+  try {
+    const privateKey = await crypto.subtle.importKey('pkcs8',bytes,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);
+    return b64(await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},privateKey,wire(challenge)));
+  } finally { bytes.fill(0); }
+}
+
+// Each paired profile wraps the original Vault key under fresh device-local protection.
+export function protectForPairing(password, profile, protect) {
+  return withPassword(password, profile, async (salt, scope) => {
+    const raw = await open(profile.ownerMaterial, salt, scope, profile.wrapped);
+    try { return await protect(raw); } finally { raw.fill(0); }
+  });
+}
+
+export async function pairedProfile(password, binding, device, raw) {
+  if (raw.byteLength !== 32) throw Error('invalid-vault-key');
+  const profile = {...binding, device, ownerMaterial: await newHkdf(random(32))};
+  profile.wrapped = await withPassword(password, profile, (salt, scope) =>
+    seal(profile.ownerMaterial, salt, scope, raw));
+  return profile;
+}
+
 export async function encryptItem(profile, key, id, revision, fields) {
   const data = wire(['login', fields.title, fields.username, fields.password, fields.site]);
   try {

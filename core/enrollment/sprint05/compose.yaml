@@ -1,0 +1,68 @@
+x-local: &local
+  image: ${KAGISHIRO_LOCAL_IMAGE:?}
+  pull_policy: never
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: [/tmp]
+x-scope: &scope
+  SOURCE_ID: ${SOURCE_ID:-before-enrollment}
+  VAULT_ID: ${VAULT_ID:-before-enrollment}
+  CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+
+services:
+  backend:
+    command: [/usr/bin/python3, -B, /integrated/integrated.py]
+    environment:
+      DEVICE_DIRECTORY: /registry
+      KAGISHIRO_DAILY_ACCEPTANCE: "1"
+    volumes:
+      - ../../../enrollment/sprint05:/integrated:ro
+      - ../../../auth/live-session:/live:ro
+      - registry:/registry
+      - dr-observations:/observations:ro
+  destination:
+    <<: *local
+    environment: *scope
+    command: [/usr/bin/python3, -B, /backup/store.py]
+    volumes:
+      - ../backup-destination:/backup:ro
+      - archive:/archive
+      - archive-keys:/authority
+      - archive-writer:/writer
+      - archive-reader:/reader
+  worker:
+    <<: *local
+    command: [/usr/bin/python3, -Bu, /worker/worker.py]
+    environment:
+      <<: *scope
+      SOURCE_DB: /source/enrollment.sqlite
+      PYTHONPATH: /backup
+    volumes:
+      - ../backup-worker:/worker:ro
+      - ../backup-destination:/backup:ro
+      - vault:/source:ro
+      - archive-writer:/role:ro
+      - progress:/progress
+  restore:
+    <<: *local
+    command: [/usr/bin/python3, -B, /integrated/reader.py]
+    environment:
+      <<: *scope
+      PUBLIC_ORIGIN: https://127.0.0.1:${KAGISHIRO_LOCAL_PORT}
+    volumes:
+      - ../../../enrollment/sprint05:/integrated:ro
+      - ../../../enrollment/device-admin:/registry-code:ro
+      - ../backup-destination:/backup:ro
+      - registry:/freshness:ro
+      - archive-reader:/role:ro
+      - dr-observations:/observations
+volumes:
+  registry: {}
+  dr-observations: {}
+  archive: {}
+  archive-keys: {}
+  archive-writer: {}
+  archive-reader: {}
+  progress: {}

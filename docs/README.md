@@ -6,6 +6,8 @@ Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼
 
 | 文件 | 閱讀重點 |
 | --- | --- |
+| [設備管理 Portal 的平台 SSO 與重置備忘錄](./memos/device-management-portal-sso-and-reset.md) | 必要、非緊急。涵蓋 AWS、VPS、本地登入及兩種重置操作，待前後端可整合後實作。 |
+| [Sprint 05 結案看板與 Story Card](./sprint-05-stories.md) | Owner 已接受全部九份 Story 報告。[SP05-INT 整合驗收](./reports/sp05-int/README.md)兩輪均確認同一撤銷事件的五條路徑生效。[SP05-03 AC01](./reports/sp05-03/README.md) 的實體開機與休眠／喚醒證據繼續列待驗。 |
 | [Sprint 04 結案功能清單](./sprint-04-implementation-checklist.md) | 可在本機操作的功能、F01–F28 與 S01–S08 的實作證據，以及仍缺的產品流程與驗收環境 |
 | [本機網頁測試平台與啟停指引](../core/infra/local/web-demo/README.md) | 直接用一般瀏覽器設定 Master Password、查看、新增與修改登入項目，資料保存於專屬的本機加密測試庫 |
 | [Project Context v0.2](./project-context-v0.2.md) | 原始專案背景、安全原則與部署範圍 |

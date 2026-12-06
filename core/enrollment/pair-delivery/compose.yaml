@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/delivery/delivery.py"]
+    volumes:
+      - ${DELIVERY_SOURCE:?}:/delivery:ro

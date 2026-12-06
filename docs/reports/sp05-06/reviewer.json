@@ -1,0 +1,485 @@
+{
+  "story": "SP05-06",
+  "project": "kg-delivery-4ec67576559d",
+  "startUtc": "2026-12-06T14:40:45.781539+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "os": "Windows-11-10.0.26100-SP0",
+  "origin": "https://127.0.0.1:52564",
+  "engine": "29.1.3",
+  "compose": "5.0.1",
+  "extensionSha256": "f868a0ce0009a462b52a7758dee656b0eb38ad7a225672c0570903ca312a168b",
+  "topology": {
+    "gateway": {
+      "container": "0962d193e114154e231d0bd87a54a2c08d0b6d374705cc680f2b31c5e8519121",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kg-delivery-4ec67576559d_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "52564"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-delivery-4ec67576559d_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "63480e9f0a031dc621c995e33a6758a66fd6385cef6f3e7538efbf112135330a",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-delivery-4ec67576559d_email",
+          "path": "/email",
+          "writable": true
+        },
+        {
+          "name": "kg-delivery-4ec67576559d_edge",
+          "path": "/edge",
+          "writable": true
+        },
+        {
+          "name": "kg-delivery-4ec67576559d_sms",
+          "path": "/sms",
+          "writable": true
+        },
+        {
+          "name": "kg-delivery-4ec67576559d_vault",
+          "path": "/data",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "scope": {
+    "owner": "owner-fixture",
+    "deployment": "local-241c8524be0437f37e089058",
+    "vault": "vault-fixture",
+    "purpose": "add-device",
+    "contactGeneration": 1,
+    "targetDeployment": "local-241c8524be0437f37e089058",
+    "snapshot": ""
+  },
+  "browsers": {
+    "owner": {
+      "device": "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+      "browser": "Chrome/158.0.8127.108",
+      "origin": "chrome-extension://ffehnippkbbblchibednjnjejhdelgnh"
+    },
+    "recipient": {
+      "device": "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+      "browser": "Chrome/158.0.8127.108",
+      "origin": "chrome-extension://ffehnippkbbblchibednjnjejhdelgnh"
+    },
+    "control": {
+      "device": "OyMG7aM2h0R63p__I7vXzC520Ji10OGqg-WnkqBPlfY",
+      "browser": "Chrome/158.0.8127.108",
+      "origin": "chrome-extension://ffehnippkbbblchibednjnjejhdelgnh"
+    }
+  },
+  "sessionA": {
+    "device": "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+    "sidHash": "aeb5e665b9e0279901ec539034be3192f44d96bb48f01863f1b378055bdace7f",
+    "vault": "vault-fixture"
+  },
+  "expectedBeforeFirstWrite": {
+    "utc": "2026-12-06T14:41:08.594686+00:00",
+    "v1": {
+      "title": "674833da512a65152c30a4e93a9dbb5f137636e639381d4cdb47f40550a7fac0",
+      "site": "77ddb819a516ef4357021cf17d3160c7146577547bf84ce5c981b3594d792b7b",
+      "username": "439a9bb81e20219999e760b4f1aa960ada02dfcc4c17929c3e0644652d6e0152",
+      "password": "0ef7ff16a9675bd8c0a96f9205c9a43cb380215ce074e9689e03a5caae551c5f"
+    },
+    "v2": {
+      "title": "6383193f834f7bef337c75011784abbe3e7e7c3483b5f44f64dae78644080cd0",
+      "site": "e191bff387a2470608b3332f121510b9c415c6a5dc1a4ba9f698c02446e8c830",
+      "username": "e7f1a0018c9272eec3e7b3090e7c171e6a1428fd6c2b9ed8f5721636c5da5d02",
+      "password": "726a8237c069ade3fa2e92741f084fa200533b72f04307a508dc18675831fce5"
+    }
+  },
+  "expectedFileSha256": "3d935d277cfc9ded07077d2d19c9370c562dec24a033912319dfd182dd6e585b",
+  "keys": {
+    "A": {
+      "signing": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "xCKJ5nAmUP7QI-f2FMDqsgj8Dbbin_zTdSl0qlD5MRU",
+          "y": "NGob7rMx0vNJ8nQsEAUiakNlUaznsJ_GC2zKzP6rsXU"
+        },
+        "jkt": "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+        "extractable": false
+      },
+      "recipient": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "ktCn-7WFlXIcbqPw3G4cXNGRUPQpH2YhKKRpIt3CkpA",
+          "y": "Je0AxwTHKP1sGjy6--xpU4RhGJ5akPB_mADIZ6l_awc"
+        },
+        "jkt": "AGNwzR8AH1wHMEM2ZNPaw7fqc0U4gaxA9dsJZhippik",
+        "extractable": false
+      }
+    },
+    "B": {
+      "signing": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "QXnP8jp6EpuLQMkiBmoQ2GuYux99mQnlBPQ6skhEUhY",
+          "y": "ZaiwCXSDTQuzogl4NSR3GTgdkRHtIsZz8qTUMscmNEg"
+        },
+        "jkt": "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+        "extractable": false
+      },
+      "recipient": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "ib8XoqwxeDvQGJT-Fgl9680N8mvJZkL-mYZfI2TWVHU",
+          "y": "2EoBJOVikC8Ne0ht-KFbkZH4khl-ymncYyiJ1URn9uw"
+        },
+        "jkt": "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+        "extractable": false
+      }
+    },
+    "C": {
+      "signing": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "CVgh1RdIWsbAOWIQ8p1A6_KHuVZdqKQQk8tRP3lX-PM",
+          "y": "qKKXEqclHvNK-LMJ7zCiGjSE83b1Kcsun-D09VZoaCM"
+        },
+        "jkt": "OyMG7aM2h0R63p__I7vXzC520Ji10OGqg-WnkqBPlfY",
+        "extractable": false
+      },
+      "recipient": {
+        "jwk": {
+          "crv": "P-256",
+          "kty": "EC",
+          "x": "YtrL__wjrvfASEmIl5kNPkyzk6ZcDRxNAdqYKczsXzI",
+          "y": "u4_8xHYhAwA2mV57ljaLGZrXWn4U021F-a87EuCnC9s"
+        },
+        "jkt": "VRQr0T1XeNtajaXuWqJO9PqRNHOOmNQUayJlh0__Tbg",
+        "extractable": false
+      }
+    }
+  },
+  "approvalB": {
+    "owner": "owner-fixture",
+    "deployment": "local-241c8524be0437f37e089058",
+    "vault": "vault-fixture",
+    "purpose": "add-device",
+    "request": "HDECPBSIRJGJJVFYM4CWIFAPTN",
+    "signing": "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+    "recipient": "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+    "approval": "d7b47b81c2e785b4322dbac58627fc77"
+  },
+  "localApprovalCheck": {
+    "reason": "wrong-approved-context",
+    "reviewedRecipient": "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+    "proposedRecipient": "VRQr0T1XeNtajaXuWqJO9PqRNHOOmNQUayJlh0__Tbg",
+    "offersBeforeNormalDelivery": 0,
+    "signedRequest": "HDECPBSIRJGJJVFYM4CWIFAPTN"
+  },
+  "interruptBeforeCompletion": {
+    "before": {
+      "offers": [
+        [
+          "HDECPBSIRJGJJVFYM4CWIFAPTN",
+          "d7b47b81c2e785b4322dbac58627fc77"
+        ]
+      ],
+      "consumptions": [],
+      "registrations": [],
+      "deviceEvents": [],
+      "versions": [
+        [
+          "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+          1,
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "10cd32c7-145f-459d-8557-8ce9902f2fca",
+          "984b90ae8a90250d875863e07ded88d8411f4730afb4dfe60c259380a3338805"
+        ]
+      ],
+      "directory": [
+        [
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "Owner 的電腦",
+          "active"
+        ]
+      ]
+    },
+    "candidateRestarted": true
+  },
+  "samePacket": {
+    "B": {
+      "ciphertextDigest": "b4561a49d53a303c46653ef22389b28dbcad952f6921f168d1b88c7e58106208",
+      "context": [
+        "kagishiro-device-delivery",
+        1,
+        "owner-fixture",
+        "local-241c8524be0437f37e089058",
+        "vault-fixture",
+        "add-device",
+        "HDECPBSIRJGJJVFYM4CWIFAPTN",
+        "d7b47b81c2e785b4322dbac58627fc77",
+        "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+        "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+        "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+        1796568163
+      ]
+    },
+    "C": {
+      "ciphertextDigest": "b4561a49d53a303c46653ef22389b28dbcad952f6921f168d1b88c7e58106208",
+      "aeadResult": "OperationError",
+      "usable": false
+    }
+  },
+  "rebind": {
+    "reason": "delivery-binding",
+    "state": {
+      "offers": [
+        [
+          "HDECPBSIRJGJJVFYM4CWIFAPTN",
+          "d7b47b81c2e785b4322dbac58627fc77"
+        ]
+      ],
+      "consumptions": [],
+      "registrations": [],
+      "deviceEvents": [],
+      "versions": [
+        [
+          "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+          1,
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "10cd32c7-145f-459d-8557-8ce9902f2fca",
+          "984b90ae8a90250d875863e07ded88d8411f4730afb4dfe60c259380a3338805"
+        ]
+      ],
+      "directory": [
+        [
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "Owner 的電腦",
+          "active"
+        ]
+      ]
+    }
+  },
+  "registerOnly": {
+    "status": 200,
+    "version": 1,
+    "sha": "984b90ae8a90250d875863e07ded88d8411f4730afb4dfe60c259380a3338805",
+    "aeadResult": "OperationError",
+    "usable": false
+  },
+  "lostAcknowledgement": {
+    "lost": {
+      "error": "Failed to fetch"
+    },
+    "retry": {
+      "event": "0148cf0266225417396ec3ac01e1f82d",
+      "state": "completed"
+    },
+    "committed": {
+      "offers": [
+        [
+          "HDECPBSIRJGJJVFYM4CWIFAPTN",
+          "d7b47b81c2e785b4322dbac58627fc77"
+        ]
+      ],
+      "consumptions": [
+        [
+          "HDECPBSIRJGJJVFYM4CWIFAPTN",
+          "0148cf0266225417396ec3ac01e1f82d",
+          1796568106599692778
+        ]
+      ],
+      "registrations": [
+        [
+          "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+          "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+          "HDECPBSIRJGJJVFYM4CWIFAPTN",
+          1
+        ]
+      ],
+      "deviceEvents": [
+        [
+          "0148cf0266225417396ec3ac01e1f82d",
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s"
+        ]
+      ],
+      "versions": [
+        [
+          "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+          1,
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "10cd32c7-145f-459d-8557-8ce9902f2fca",
+          "984b90ae8a90250d875863e07ded88d8411f4730afb4dfe60c259380a3338805"
+        ]
+      ],
+      "directory": [
+        [
+          "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+          "Owner 的電腦",
+          "active"
+        ],
+        [
+          "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+          "旅行筆電",
+          "active"
+        ]
+      ]
+    },
+    "duplicateRowsAfterRetry": 0
+  },
+  "sessionB": {
+    "device": "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+    "sidHash": "8e52bc192d3525b1a6f975a7771ab0ea58b57ab33a14e4982727219125d68479",
+    "vault": "vault-fixture"
+  },
+  "recipientV1": {
+    "item": "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+    "version": "v1",
+    "fields": {
+      "title": "674833da512a65152c30a4e93a9dbb5f137636e639381d4cdb47f40550a7fac0",
+      "site": "77ddb819a516ef4357021cf17d3160c7146577547bf84ce5c981b3594d792b7b",
+      "username": "439a9bb81e20219999e760b4f1aa960ada02dfcc4c17929c3e0644652d6e0152",
+      "password": "0ef7ff16a9675bd8c0a96f9205c9a43cb380215ce074e9689e03a5caae551c5f"
+    }
+  },
+  "ownerV2": {
+    "item": "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+    "version": "v2",
+    "fields": {
+      "title": "6383193f834f7bef337c75011784abbe3e7e7c3483b5f44f64dae78644080cd0",
+      "site": "e191bff387a2470608b3332f121510b9c415c6a5dc1a4ba9f698c02446e8c830",
+      "username": "e7f1a0018c9272eec3e7b3090e7c171e6a1428fd6c2b9ed8f5721636c5da5d02",
+      "password": "726a8237c069ade3fa2e92741f084fa200533b72f04307a508dc18675831fce5"
+    }
+  },
+  "withdrawal": {
+    "binding": {
+      "owner": "owner-fixture",
+      "deployment": "local-241c8524be0437f37e089058",
+      "vault": "vault-fixture",
+      "purpose": "add-device",
+      "request": "S4U2CYLH7ABDGXG4WCYC5MFP6I",
+      "signing": "OyMG7aM2h0R63p__I7vXzC520Ji10OGqg-WnkqBPlfY",
+      "recipient": "VRQr0T1XeNtajaXuWqJO9PqRNHOOmNQUayJlh0__Tbg",
+      "approval": "0d43a987450e149565c3dfb090e4d128"
+    },
+    "reason": "approval-unavailable"
+  },
+  "expiry": {
+    "binding": {
+      "owner": "owner-fixture",
+      "deployment": "local-241c8524be0437f37e089058",
+      "vault": "vault-fixture",
+      "purpose": "add-device",
+      "request": "MCT77Z2ZPLUKU2IKHAGGJOGGTB",
+      "signing": "OyMG7aM2h0R63p__I7vXzC520Ji10OGqg-WnkqBPlfY",
+      "recipient": "VRQr0T1XeNtajaXuWqJO9PqRNHOOmNQUayJlh0__Tbg",
+      "approval": "956680149b06001f90442e4f056646aa"
+    },
+    "reason": "approval-unavailable"
+  },
+  "finalState": {
+    "offers": [
+      [
+        "HDECPBSIRJGJJVFYM4CWIFAPTN",
+        "d7b47b81c2e785b4322dbac58627fc77"
+      ],
+      [
+        "S4U2CYLH7ABDGXG4WCYC5MFP6I",
+        "0d43a987450e149565c3dfb090e4d128"
+      ],
+      [
+        "MCT77Z2ZPLUKU2IKHAGGJOGGTB",
+        "956680149b06001f90442e4f056646aa"
+      ]
+    ],
+    "consumptions": [
+      [
+        "HDECPBSIRJGJJVFYM4CWIFAPTN",
+        "0148cf0266225417396ec3ac01e1f82d",
+        1796568106599692778
+      ]
+    ],
+    "registrations": [
+      [
+        "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+        "QosQbd3cHw4PNQAKLXxHlTbAD2dfe6ochMUflnH6ids",
+        "HDECPBSIRJGJJVFYM4CWIFAPTN",
+        1
+      ]
+    ],
+    "deviceEvents": [
+      [
+        "0148cf0266225417396ec3ac01e1f82d",
+        "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+        "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s"
+      ]
+    ],
+    "versions": [
+      [
+        "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+        1,
+        "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+        "10cd32c7-145f-459d-8557-8ce9902f2fca",
+        "984b90ae8a90250d875863e07ded88d8411f4730afb4dfe60c259380a3338805"
+      ],
+      [
+        "80f88aae-5d72-4e3f-9a93-2bfc2e31a164",
+        2,
+        "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+        "3661845a-255f-4bad-9b0d-1047d2cf4660",
+        "b7ac10f32331b21f7556c997a07ceda2fa7f332676efa1f586b0a08c5d68c648"
+      ]
+    ],
+    "directory": [
+      [
+        "rrj5c_NDxs2yBkAVEFp1WdGn1JGid4cgrfz9S6GY_SQ",
+        "Owner 的電腦",
+        "active"
+      ],
+      [
+        "156l3nlfM8YZ_fL9lnLCY4ViZQnJ2S5htKh8Y1nog0s",
+        "旅行筆電",
+        "active"
+      ]
+    ]
+  },
+  "secretMarkerHitsInEvidence": 0,
+  "sourceHead": "46b860e8ac54a8c74e64fd63e7794d740a34ef96",
+  "sourceSha256LF": {
+    "core/enrollment/pair-delivery/acceptance.py": "dcefa394214808d4e7fe79c5ef47faf7461040a787c4988f37f57c8d51abb6e7",
+    "core/enrollment/pair-delivery/delivery.py": "90724318e10dc0d65467669c04cadf11e0f8f3fd66c33251aadf6213aa90e6d1",
+    "core/enrollment/pair-delivery/acceptance.yaml": "35892d4f13077f04dc2a33ff7012935bbd446cc95e345f7a3831882d74c6db60",
+    "core/enrollment/pair-delivery/compose.yaml": "9216bbb23dacb9dcdfb9c1ab79cbda9d067c94dfc905f9bca092a4fac4bd2641",
+    "tools/pair-delivery/build.py": "dfe0ce06ca7dfc3694a4fed9095e739d037cbfeab6164d355800c575a94aef89",
+    "tools/pair-delivery/verify.py": "2d6419b91c3935361cb69229de7f9710f079a1a62a0efab8ef3999a7019b2598",
+    "tools/pair-delivery/browser.mjs": "882bd1d2d66e6245f353980e6a99324209f31d78d2426928821870031a85114f",
+    "clients/shared/pair-delivery/delivery.js": "cc5843eac33e3c0304aabaafd67abc977515bfb2dcde3856fa046c142313707c",
+    "clients/shared/pair-delivery/section.html": "55a4c16ad67e49a795ee53669574f5390d5785b38324cf54dae4feb81f1841ec",
+    "core/enrollment/pair-request/pair_approval.py": "4a88434b2417920b2885072935b5eb1cafbcee647cd81133a39d8e109fa6d706",
+    "core/enrollment/pair-request/server.py": "0a704c9b465efd76f53c8ee6f421f5d2db981504daa80ed7f8d754b88188fd91",
+    "clients/shared/pair-request/pair.js": "1e6ca8b163f468de5df246ce486b24cbee9a48a6f8f5ce4a0beb1bb632c2ee2d",
+    "core/server/items/store.py": "06280c71859e057f8edd1a3dd9b2a6c8098f0d79776a31e570406e1cd0f0359e",
+    "core/infra/local/rancher/trial.py": "38cc4125b9f23e4ab7f0945bdc5b2108ce0e84b75d3306dbe18e4d7ed990bf34",
+    "clients/shared/vault-editor/keys.js": "6d7acef70daedcdaeb8fb4c5182dfbb961d916a154faaae13af9b10e5aebfa8e"
+  },
+  "cleaned": true,
+  "endUtc": "2026-12-06T14:42:37.338740+00:00"
+}

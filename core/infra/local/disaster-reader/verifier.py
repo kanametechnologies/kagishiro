@@ -3,6 +3,7 @@ import base64
 import json
 import re
 import secrets
+import sqlite3
 import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
@@ -41,8 +42,24 @@ class Authority:
             policy = json.loads(POLICY.read_bytes())
             check(policy['key'] == self.config['ownerSpki'] and policy['validUntil'] > time.time()*1000,
                   'authorization-unknown')
+            if 'directoryDevice' in self.config:
+                # Independent authority, never reconstructed from the portable archive or its roster.
+                db = sqlite3.connect('file:/freshness/devices.sqlite?mode=ro',uri=True,timeout=1)
+                try:
+                    db.execute('BEGIN')
+                    online=db.execute('SELECT live FROM authority_availability WHERE singleton=1').fetchone()
+                    check(online==(1,), 'authorization-unknown')
+                    head,=db.execute('SELECT COALESCE(MAX(seq),0) FROM events').fetchone()
+                    check(policy['source']==self.config['source'] and policy['vault']==self.config['vault'],
+                          'authorization-unknown')
+                    check(type(policy['revision']) is int and policy['revision']==head, 'stale-authorization')
+                    state=db.execute('SELECT state FROM devices WHERE id=?',(self.config['directoryDevice'],)).fetchone()
+                    check(state is not None,'authorization-unknown')
+                    check(state[0]=='active','device-revoked' if state[0]=='revoked' else 'authorization-unknown')
+                finally:
+                    db.close()
             check(policy['status'] == 'active','device-revoked' if policy['status']=='revoked' else 'authorization-unknown')
-        except (OSError, KeyError, ValueError):
+        except (OSError, KeyError, ValueError,sqlite3.Error):
             raise Refused('authorization-unknown') from None
 
     def put(self, value):

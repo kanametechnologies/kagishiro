@@ -79,12 +79,17 @@ async function chromium(proc, extension, webUrl) {
     try {
       const s = await api.call('Target.attachToTarget',{targetId:t.targetId,flatten:true});
       return await interact(async expression => (await api.call('Runtime.evaluate',
-        {expression,returnByValue:true},s.sessionId)).result.value);
+        {expression,returnByValue:true,awaitPromise:true},s.sessionId)).result.value,
+        async () => (await api.call('Page.captureScreenshot',{},s.sessionId)).data);
     } finally { await api.call('Target.closeTarget',{targetId:t.targetId}); }
   }
   const screenshot = async () => (await api.call('Page.captureScreenshot',{},sessionId)).data;
+  async function setOffline(offline) {
+    await api.call('Network.enable',{},sessionId);
+    return api.call('Network.emulateNetworkConditions',{offline,latency:0,downloadThroughput:-1,uploadThroughput:-1},sessionId);
+  }
   return { id, origin, targetId, version: product, screenshot, install: webUrl ? 'extensions disabled' : existing ? 'existing extension' : 'Extensions.loadUnpacked',
-    evaluate, backgrounds, formPage, close: () => api.call('Browser.close') };
+    evaluate, backgrounds, formPage, setOffline, close: () => api.call('Browser.close') };
 }
 
 async function firefox(proc, extension, diagnostics) {
@@ -106,11 +111,17 @@ async function firefox(proc, extension, diagnostics) {
     const { contexts } = await api.call('browsingContext.getTree', {maxDepth: 0});
     return contexts.find(x => /^moz-extension:\/\/[a-z0-9-]+\/index\.html$/i.test(x.url));
   }, 'Firefox extension tab');
+  function unpack(value) {
+    if (value.type==='object') return Object.fromEntries(value.value.map(([key,entry])=>[key,unpack(entry)]));
+    if (value.type==='array') return value.value.map(unpack);
+    if (value.type==='null') return null;
+    return value.value;
+  }
   const evaluate = async expression => {
-    const result = await api.call('script.evaluate', {expression: 'JSON.stringify((' + expression + '))',
-      target: {context: tab.context}, awaitPromise: true});
-    if (result.type === 'exception') throw new Error(result.exceptionDetails.text);
-    return result.result.type === 'undefined' ? undefined : JSON.parse(result.result.value);
+    const result = await api.call('script.evaluate', {expression, target:{context:tab.context},
+      awaitPromise:true,serializationOptions:{maxObjectDepth:20}});
+    if (result.type==='exception') throw Error(result.exceptionDetails.text);
+    return unpack(result.result);
   };
   // This enumerates existing windows from the options page, without sending the background a message.
   const backgrounds = () => evaluate(`browser.extension.getViews().filter(view => view.location.pathname === '/_generated_background_page.html')
@@ -120,7 +131,8 @@ async function firefox(proc, extension, diagnostics) {
     try {
       await api.call('browsingContext.navigate',{context,url,wait:'complete'});
       return await interact(async expression => (await api.call('script.evaluate',
-        {target:{context},expression,awaitPromise:true})).result?.value);
+        {target:{context},expression,awaitPromise:true})).result?.value,
+        async () => (await api.call('browsingContext.captureScreenshot',{context})).data);
     } finally { await api.call('browsingContext.close',{context}); }
   }
   return { id, origin: tab.url.slice(0, -'/index.html'.length), targetId: tab.context, formPage,
@@ -148,6 +160,8 @@ export async function open(args, profile) {
   const flags = isFirefox ? ['--headless', '--no-remote', '--profile', profile, '--remote-debugging-port', '0']
     : ['--headless=new', '--remote-debugging-pipe', '--enable-unsafe-extension-debugging', '--disable-background-networking',
        '--disable-sync', '--no-first-run', '--no-default-browser-check', '--user-data-dir=' + profile, 'about:blank'];
+  if (isFirefox && args.foregroundTiming) flags.unshift('--width','1640','--height','1180');
+  if (!isFirefox && args.foregroundTiming) flags.unshift('--window-size=1640,1180','--disable-background-timer-throttling','--disable-renderer-backgrounding','--disable-backgrounding-occluded-windows');
   if (!isFirefox && args.pinnedSpki) flags.unshift('--ignore-certificate-errors-spki-list='+args.pinnedSpki);
   if (args.webUrl) flags.unshift('--disable-extensions');
   const proc = spawn(args.binary, flags, {windowsHide: true, stdio: isFirefox ? ['ignore','ignore','pipe'] : ['ignore','ignore','pipe','pipe','pipe'],

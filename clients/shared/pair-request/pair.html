@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>設備配對</title>
+<link href="editor.css" rel="stylesheet"></head><body><main><h1>設備配對</h1>
+<p id="deployment"></p><p id="identity"></p>
+<label>原 Master Password <input id="master" type="password" autocomplete="off"></label>
+<label>既有設備設定驗證時的 Portal 連線碼 <input id="connection" type="password" autocomplete="off"></label>
+<button id="register">為目前 Vault 設定加機驗證</button><button id="list">檢視待批准設備</button><button id="start">驗證主密碼並發送兩份驗證碼</button>
+<label>本機設備名稱 <input id="pair-name" maxlength="64" value="瀏覽器"></label>
+<label>本次請求 <input id="request" autocomplete="off"></label>
+<label>簡訊驗證碼 <input id="sms" type="password" autocomplete="off"></label><button id="check-sms">確認簡訊</button>
+<label>Email 驗證碼 <input id="email" type="password" autocomplete="off"></label><button id="check-email">確認 Email</button>
+<button id="complete">送交舊設備批准</button><button id="status">查詢待批准結果</button><button id="cancel">取消</button>
+<section><h2>兩台設備核對</h2>
+<button id="candidate-details">在新設備顯示核對資訊</button><button id="owner-review">在舊設備解鎖並檢視請求</button>
+<p id="pair-state" role="status"></p><pre id="pair-details"></pre>
+<label>輸入新設備顯示的核對碼 <input id="observed-code" autocomplete="off" spellcheck="false"></label>
+<button id="owner-approve" disabled>批准此設備</button><button id="owner-reject" disabled>拒絕此設備</button>
+</section>
+<p id="out" role="status"></p></main><script src="scrypt.js"></script><script src="wasm_exec.js"></script><script type="module" src="pair.js"></script></body></html>

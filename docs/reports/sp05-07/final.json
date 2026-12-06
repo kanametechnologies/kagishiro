@@ -1,0 +1,1201 @@
+{
+  "story": "SP05-07",
+  "started": "2026-12-06T15:09:21.895345+00:00",
+  "project": "kg-live-8d7d490f9c85",
+  "head": "46b860e8ac54a8c74e64fd63e7794d740a34ef96",
+  "sourceSha256LF": {
+    "core/auth/live-session/acceptance.py": "1baf9596bfeeef22b843d9c0f69cd700646b636a1a81b38758dcf4d3be01736a",
+    "core/auth/live-session/session.py": "460be2c26fa0d74e3b9f64bce6d875964428a9a18ce828e31fa5420ea18aa64f",
+    "core/auth/live-session/acceptance.yaml": "c3e2bd7eb8bf4ec10dde0a7b5a9cd9fa149e9750e2a2f82a62bf9136e88b867e",
+    "core/auth/live-session/compose.yaml": "8b99988588dfb0fd713ffc5d1e3a60184097e543290eed40ffdc093a53b7a3d5",
+    "tools/live-session/verify.py": "01cc91a44b87674fe89b0de644c160c58615e825c1dcaeae21e7012f3088d72c",
+    "clients/shared/live-session/session.js": "a380491b24653b6bad6d986e7a1ad844b100572759a2cf5fe96d4c37b77f60f9",
+    "core/server/items/store.py": "0d604d3991b709b968cfb8ccb74225ea4ec6ec7137f557e4438ec2b1901575d6",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/enrollment/pair-request/pair_approval.py": "634e3b5b9234d05404e9622735b943df1be1206448f27159b5614dbfab0d7ca9",
+    "core/enrollment/device-admin/directory.py": "6f6de50fcbee3d725e71e0a87b1ccc67bde55a7cee0844849f7d69848ee9f358",
+    "core/enrollment/device-admin/portal.py": "d43daa1f7828e0afc3f3b4180af5224cf864214cfb177ad151aaca337b2d6313",
+    "core/enrollment/device-admin/portal.js": "7e581ddd4fd750df4040800e84ca6699c989ca697de2a471c3e56251fd0c731c",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "core/infra/local/rancher/runtime.py": "90190fcbff2cee1d24ceba1c93df769a69c7909cb7696e5eabf7f8aaf43fec37"
+  },
+  "os": "Windows-11-10.0.26100-SP0",
+  "engine": "Rancher Desktop WSL Distribution",
+  "engineVersion": "29.1.3",
+  "composeVersion": "5.0.1",
+  "origin": "https://127.0.0.1:61665",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "cases": {},
+  "observations": [
+    {
+      "label": "a-seed",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:37.808908+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 1,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-list-valid",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:37.818659+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 1,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-read-valid",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:37.851122+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 1,
+      "approval": 0,
+      "digest": "694888877ddc37df593db6e23efdac5125b0990351112a89bae73e40431d0729"
+    },
+    {
+      "label": "b-write-valid",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:37.950247+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 2,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-read-renewed",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:37.976986+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 2,
+      "approval": 0,
+      "digest": "177b39d5ac32e0605dd1a0f201ebb7e7dc00e71c6bb2093a321cbc669b3d8ee1"
+    },
+    {
+      "label": "b-approve-valid",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:38.078674+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 1,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-list",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.553586+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-read",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.577946+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-write",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.602445+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-approve",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.624603+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-list",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.647554+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-read",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.674956+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-write",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.701846+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-approve",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:41.726080+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "a-after-write",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:42.383208+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 3,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "a-after-read",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:42.395938+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 3,
+      "approval": 0,
+      "digest": "d57842c8eb30fb09d6afc90ab9562bbb0aa9c456c8b603a599c620f146f52df7"
+    },
+    {
+      "label": "id-only-get",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:45.816218+00:00",
+      "status": 403,
+      "error": "token-type",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "id-only-put",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:45.825908+00:00",
+      "status": 403,
+      "error": "token-type",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-A-list",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:49.719069+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-A-read",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:49.725418+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-A-write",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:49.733167+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-A-approve",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:49.741580+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-B-list",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:49.759166+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-B-read",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:49.766518+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-B-write",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:49.771736+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "pause-B-approve",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:49.778479+00:00",
+      "status": 503,
+      "error": "authority-unavailable",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "restored-a",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:09:52.605449+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 3,
+      "approval": 0,
+      "digest": "d57842c8eb30fb09d6afc90ab9562bbb0aa9c456c8b603a599c620f146f52df7"
+    },
+    {
+      "label": "restored-b",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "returned": "2026-12-06T15:09:52.653773+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "restart-a-write",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:10:09.963732+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 4,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "restart-a-read",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "returned": "2026-12-06T15:10:09.977371+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 4,
+      "approval": 0,
+      "digest": "4179c2280fb5e94dcfa12e73936768e95e5421717cfacceca069f7f37f718e5c"
+    }
+  ],
+  "topology": {
+    "gateway": {
+      "container": "0880be6821d592abdd2da51f517f8df597fd045eb16df39b4a2f7b9cd6e71618",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kg-live-8d7d490f9c85_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "61665"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-live-8d7d490f9c85_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "89d2b005e48179d763e978b54bae80ee80b63b91222d49c02cbd9eaedca07480",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-live-8d7d490f9c85_edge",
+          "path": "/edge",
+          "writable": true
+        },
+        {
+          "name": "kg-live-8d7d490f9c85_vault",
+          "path": "/data",
+          "writable": true
+        },
+        {
+          "name": "kg-live-8d7d490f9c85_notifications",
+          "path": "/notifications",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "chrome": "Chrome/158.0.8127.108",
+  "devices": {
+    "A": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+    "B": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+    "extractable": [
+      false,
+      false
+    ]
+  },
+  "sessions": {
+    "A": {
+      "accessAlias": "rj7Fz869x6pMm6W_0PcY34z06kBGloKJ6BQkPIoT1cI",
+      "refreshAlias": "7yQe-ZOhbe334jBXxIv37CzM9YNULvlZqAtCaM80xbU",
+      "sessionAlias": "1RdR_K4bvEhtLZyOJq7dqPWY6q14_CiuEf6clRaYSyY",
+      "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "expires": 1796569955
+    },
+    "B-active": {
+      "accessAlias": "GDric79qKjnj19I8bcLdGh8RC85RTGoqssYLGv1BpiY",
+      "refreshAlias": "5P_PaXdLTDv1do0THPtL1gi8oTmiGuRyuEVapbk5MNo",
+      "sessionAlias": "6LmCR85Y-F4NFfksKkPrDJsn7lsM5NGCJ51KU1-R1Vo",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "expires": 1796569956
+    },
+    "B-idle": {
+      "accessAlias": "G6YBWV1acPj7dDaYw2Bs8ZrgLE0SL3QuvuY_pIvAfME",
+      "refreshAlias": "VA7fmBizJHNF2OCHIgt5gtZ_byWBMvgxM-cVjjh3rxo",
+      "sessionAlias": "7OuaMinHPrj9YGiejLFUNMwY8dp16TXS67yEDMvHA8I",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "expires": 1796569957
+    },
+    "B-loss-control": {
+      "accessAlias": "j9gWNgKp-Ungx3MNrND-LDELTvPsc5CfJLe54YPjsOk",
+      "refreshAlias": "HNwQg6cCHEj3MHiAYn8UIdAqAmawR_NDuoxEVPqURhc",
+      "sessionAlias": "EabgmooB_NqmAKR2mz8oX6372Y5vLrSZsjABNT7FAbg",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "expires": 1796569957
+    }
+  },
+  "renewed": {
+    "status": 200,
+    "data": {
+      "accessAlias": "SPJUc6uI-rV7N9ib-73tyn3u8QUqfIrmt1-elYndZzY",
+      "refreshAlias": "WmuSVJVvrj7q4tVrcL8f45ZelmnIIX9hTp-lKGc3jWE",
+      "sessionAlias": "6LmCR85Y-F4NFfksKkPrDJsn7lsM5NGCJ51KU1-R1Vo",
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "expires": 1796569957
+    }
+  },
+  "lostBeforeR": {
+    "position": 12,
+    "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+    "route": "refresh",
+    "kind": "issued",
+    "detail": "b-lost-before",
+    "revision": 1,
+    "observed": "2026-12-06T15:09:39.322938+00:00"
+  },
+  "ownerConfirmedAt": "2026-12-06T15:09:40.802726+00:00",
+  "uiCommitted": {
+    "at": "2026-12-06T15:09:40.860986+00:00",
+    "rows": [
+      {
+        "id": "66719b2f-5335-4fef-9d0d-0de8e9e77367",
+        "cells": [
+          "1",
+          "配對完成設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 66719b2f-5335-4fef-9d0d-0de8e9e77367",
+          "2026-12-06\n15:09:34.747249",
+          "已送達",
+          "—"
+        ]
+      },
+      {
+        "id": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+        "cells": [
+          "2",
+          "撤銷權威已提交設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+          "2026-12-06\n15:09:40.814699",
+          "待通知",
+          "等待各路徑確認 0/5讀取 Vault · 待確認寫入 Vault · 待確認續期會話 · 待確認批准設備 · 待確認災時唯讀 · 待確認"
+        ]
+      }
+    ],
+    "screenshot": "final-committed.png"
+  },
+  "revocation": {
+    "event": {
+      "seq": 2,
+      "event_id": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+      "kind": "revoked",
+      "actor": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "target": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "occurred": "2026-12-06T15:09:40.814699+00:00",
+      "delivery": "delivered",
+      "paths": {
+        "vault-read": null,
+        "vault-write": null,
+        "session-renewal": null,
+        "pair-approval": null,
+        "disaster-read": null
+      },
+      "allConfirmed": false
+    },
+    "order": {
+      "position": 13,
+      "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+      "route": "directory",
+      "kind": "revoked",
+      "detail": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:40.814699+00:00"
+    }
+  },
+  "preIssuedRefresh": {
+    "status": 403,
+    "data": {
+      "error": "device-revoked"
+    }
+  },
+  "twoTabs": [
+    {
+      "status": 403,
+      "data": {
+        "error": "device-revoked"
+      }
+    },
+    {
+      "status": 403,
+      "data": {
+        "error": "device-revoked"
+      }
+    }
+  ],
+  "lostBeforeRetry": {
+    "status": 403,
+    "data": {
+      "error": "invalid-refresh"
+    }
+  },
+  "lostAfterRetry": {
+    "status": 403,
+    "data": {
+      "error": "device-revoked"
+    }
+  },
+  "freshId": {
+    "status": 200,
+    "data": {
+      "idAlias": "Azl6kogUxvpcO1eFY01uPylljJ7HTDjT9VXPaf84kUk"
+    }
+  },
+  "relogin": {
+    "status": 403,
+    "data": {
+      "error": "device-revoked"
+    }
+  },
+  "uiOnline": {
+    "at": "2026-12-06T15:09:45.939867+00:00",
+    "rows": [
+      {
+        "id": "66719b2f-5335-4fef-9d0d-0de8e9e77367",
+        "cells": [
+          "1",
+          "配對完成設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 66719b2f-5335-4fef-9d0d-0de8e9e77367",
+          "2026-12-06\n15:09:34.747249",
+          "已送達",
+          "—"
+        ]
+      },
+      {
+        "id": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+        "cells": [
+          "2",
+          "撤銷權威已提交設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+          "2026-12-06\n15:09:40.814699",
+          "已送達",
+          "等待各路徑確認 4/5讀取 Vault · 已確認寫入 Vault · 已確認續期會話 · 已確認批准設備 · 已確認災時唯讀 · 待確認"
+        ]
+      }
+    ],
+    "screenshot": "final-online.png"
+  },
+  "gatewayBeforePause": {
+    "gatewayActive": [
+      "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A"
+    ],
+    "dailySessions": {
+      "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A": 3,
+      "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY": 1
+    }
+  },
+  "pausedRefresh": {
+    "A": {
+      "status": 503,
+      "data": {
+        "error": "authority-unavailable"
+      }
+    },
+    "B": {
+      "status": 503,
+      "data": {
+        "error": "authority-unavailable"
+      }
+    }
+  },
+  "gatewayDuringPause": {
+    "gatewayActive": [
+      "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+      "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A"
+    ],
+    "dailySessions": {
+      "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A": 3,
+      "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY": 1
+    }
+  },
+  "portalRefusedWhilePaused": 403,
+  "restarted": [
+    "89d2b005e48179d763e978b54bae80ee80b63b91222d49c02cbd9eaedca07480",
+    "bc80843f886e47daa2cefc95aee1d4c4ea6ab4aabb3e6608d03b94ec4cfc1a38"
+  ],
+  "revokedLoginAfterRestart": {
+    "status": 403,
+    "data": {
+      "error": "device-revoked"
+    }
+  },
+  "uiAfterRestart": {
+    "at": "2026-12-06T15:10:10.924046+00:00",
+    "rows": [
+      {
+        "id": "66719b2f-5335-4fef-9d0d-0de8e9e77367",
+        "cells": [
+          "1",
+          "配對完成設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 66719b2f-5335-4fef-9d0d-0de8e9e77367",
+          "2026-12-06\n15:09:34.747249",
+          "已送達",
+          "—"
+        ]
+      },
+      {
+        "id": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+        "cells": [
+          "2",
+          "撤銷權威已提交設備 Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A事件 11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+          "2026-12-06\n15:09:40.814699",
+          "已送達",
+          "等待各路徑確認 4/5讀取 Vault · 已確認寫入 Vault · 已確認續期會話 · 已確認批准設備 · 已確認災時唯讀 · 待確認"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "order": [
+      {
+        "position": 1,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "open",
+        "kind": "issued",
+        "detail": "A-open",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:35.614092+00:00"
+      },
+      {
+        "position": 2,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "open",
+        "kind": "issued",
+        "detail": "B-active-open",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:36.431882+00:00"
+      },
+      {
+        "position": 3,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "open",
+        "kind": "issued",
+        "detail": "B-idle-open",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.145572+00:00"
+      },
+      {
+        "position": 4,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "open",
+        "kind": "issued",
+        "detail": "B-loss-control-open",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.750213+00:00"
+      },
+      {
+        "position": 5,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "write",
+        "kind": "committed",
+        "detail": "a-seed",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.766377+00:00"
+      },
+      {
+        "position": 6,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "list",
+        "kind": "delivered",
+        "detail": "b-list-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.817827+00:00"
+      },
+      {
+        "position": 7,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "b-read-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.847793+00:00"
+      },
+      {
+        "position": 8,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "write",
+        "kind": "committed",
+        "detail": "b-write-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.885590+00:00"
+      },
+      {
+        "position": 9,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "issued",
+        "detail": "b-refresh-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.957605+00:00"
+      },
+      {
+        "position": 10,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "b-read-renewed",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.974406+00:00"
+      },
+      {
+        "position": 11,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "approve",
+        "kind": "approved",
+        "detail": "b-approve-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:38.034679+00:00"
+      },
+      {
+        "position": 12,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "issued",
+        "detail": "b-lost-before",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:39.322938+00:00"
+      },
+      {
+        "position": 13,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "directory",
+        "kind": "revoked",
+        "detail": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:40.814699+00:00"
+      },
+      {
+        "position": 14,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "list",
+        "kind": "denied",
+        "detail": "revoked-active-list",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.538143+00:00"
+      },
+      {
+        "position": 15,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "denied",
+        "detail": "revoked-active-read",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.561745+00:00"
+      },
+      {
+        "position": 16,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "write",
+        "kind": "denied",
+        "detail": "revoked-active-write",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.586737+00:00"
+      },
+      {
+        "position": 17,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "approve",
+        "kind": "denied",
+        "detail": "revoked-active-approve",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.609910+00:00"
+      },
+      {
+        "position": 18,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "list",
+        "kind": "denied",
+        "detail": "revoked-idle-list",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.632671+00:00"
+      },
+      {
+        "position": 19,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "denied",
+        "detail": "revoked-idle-read",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.656098+00:00"
+      },
+      {
+        "position": 20,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "write",
+        "kind": "denied",
+        "detail": "revoked-idle-write",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.685657+00:00"
+      },
+      {
+        "position": 21,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "approve",
+        "kind": "denied",
+        "detail": "revoked-idle-approve",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.709897+00:00"
+      },
+      {
+        "position": 22,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "write",
+        "kind": "committed",
+        "detail": "a-after-write",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:42.339311+00:00"
+      },
+      {
+        "position": 23,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "a-after-read",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:42.393754+00:00"
+      },
+      {
+        "position": 24,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "revoked-refresh",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:43.640969+00:00"
+      },
+      {
+        "position": 25,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "two-tabs-idle",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:44.283362+00:00"
+      },
+      {
+        "position": 26,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "two-tabs-active",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:44.305527+00:00"
+      },
+      {
+        "position": 27,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "lost-after",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:44.939138+00:00"
+      },
+      {
+        "position": 28,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "retry-post-r-loss",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:45.011317+00:00"
+      },
+      {
+        "position": 29,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "restored-a",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:52.603079+00:00"
+      },
+      {
+        "position": 30,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "denied",
+        "detail": "restored-b",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:52.636005+00:00"
+      },
+      {
+        "position": 31,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "open",
+        "kind": "issued",
+        "detail": "restart-A-open",
+        "revision": 2,
+        "observed": "2026-12-06T15:10:09.264628+00:00"
+      },
+      {
+        "position": 32,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "write",
+        "kind": "committed",
+        "detail": "restart-a-write",
+        "revision": 2,
+        "observed": "2026-12-06T15:10:09.921584+00:00"
+      },
+      {
+        "position": 33,
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "restart-a-read",
+        "revision": 2,
+        "observed": "2026-12-06T15:10:09.972064+00:00"
+      }
+    ],
+    "directory": {
+      "devices": [
+        {
+          "id": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+          "name": "Owner 的電腦",
+          "kind": "Chrome",
+          "registered": "2026-12-06T15:09:34.747063+00:00",
+          "last_used": "2026-12-06T15:10:10.878231+00:00",
+          "state": "active",
+          "current": true
+        },
+        {
+          "id": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+          "name": "旅行筆電",
+          "kind": "Firefox",
+          "registered": "2026-12-06T15:09:34.747063+00:00",
+          "last_used": "2026-12-06T15:09:34.747063+00:00",
+          "state": "revoked",
+          "current": false
+        },
+        {
+          "id": "L1J5BRxELNAqWT7OKZlt1wyuWMVksxYCLYpY_Q-_5w0",
+          "name": "旅行筆電",
+          "kind": "Firefox",
+          "registered": null,
+          "last_used": null,
+          "state": "pending",
+          "current": false
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "event_id": "66719b2f-5335-4fef-9d0d-0de8e9e77367",
+          "kind": "paired",
+          "actor": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+          "target": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+          "occurred": "2026-12-06T15:09:34.747249+00:00",
+          "delivery": "delivered"
+        },
+        {
+          "seq": 2,
+          "event_id": "11406ee3-fc35-4c3b-91c0-ee9858b8fde6",
+          "kind": "revoked",
+          "actor": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+          "target": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+          "occurred": "2026-12-06T15:09:40.814699+00:00",
+          "delivery": "delivered",
+          "paths": {
+            "vault-read": "2026-12-06T15:09:41.561889+00:00",
+            "vault-write": "2026-12-06T15:09:41.586835+00:00",
+            "session-renewal": "2026-12-06T15:09:43.641076+00:00",
+            "pair-approval": "2026-12-06T15:09:41.610009+00:00",
+            "disaster-read": null
+          },
+          "allConfirmed": false
+        }
+      ]
+    },
+    "idp": [
+      {
+        "device": "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "result": "mfa-verified",
+        "time": "2026-12-06T15:10:09.253078+00:00"
+      },
+      {
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "result": "mfa-verified",
+        "time": "2026-12-06T15:10:09.902275+00:00"
+      }
+    ]
+  },
+  "effects": {
+    "versions": [
+      [
+        1,
+        "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "5bf5a85fed924ef48bc5c72c6861bb25",
+        "694888877ddc37df593db6e23efdac5125b0990351112a89bae73e40431d0729"
+      ],
+      [
+        2,
+        "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "0234ec38004d43208a4aea59bbda72fb",
+        "177b39d5ac32e0605dd1a0f201ebb7e7dc00e71c6bb2093a321cbc669b3d8ee1"
+      ],
+      [
+        3,
+        "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "8df613f389194494b30841736cad381c",
+        "d57842c8eb30fb09d6afc90ab9562bbb0aa9c456c8b603a599c620f146f52df7"
+      ],
+      [
+        4,
+        "J8UtPn4sEwQVWGAvXbepPNj0Kz3a-uNGUty8R39O7XY",
+        "23cc850b7b8d4f8ba93e483ba8adecdd",
+        "4179c2280fb5e94dcfa12e73936768e95e5421717cfacceca069f7f37f718e5c"
+      ]
+    ],
+    "approvals": [
+      [
+        "1dc9ff3cbd57f503a8cd4454465883",
+        "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A"
+      ]
+    ]
+  },
+  "pathTiming": {
+    "list": {
+      "lastAllowed": {
+        "position": 6,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "list",
+        "kind": "delivered",
+        "detail": "b-list-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.817827+00:00"
+      },
+      "firstRefused": {
+        "position": 14,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "list",
+        "kind": "denied",
+        "detail": "revoked-active-list",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.538143+00:00"
+      }
+    },
+    "read": {
+      "lastAllowed": {
+        "position": 10,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "delivered",
+        "detail": "b-read-renewed",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.974406+00:00"
+      },
+      "firstRefused": {
+        "position": 15,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "read",
+        "kind": "denied",
+        "detail": "revoked-active-read",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.561745+00:00"
+      }
+    },
+    "write": {
+      "lastAllowed": {
+        "position": 8,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "write",
+        "kind": "committed",
+        "detail": "b-write-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:37.885590+00:00"
+      },
+      "firstRefused": {
+        "position": 16,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "write",
+        "kind": "denied",
+        "detail": "revoked-active-write",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.586737+00:00"
+      }
+    },
+    "approve": {
+      "lastAllowed": {
+        "position": 11,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "approve",
+        "kind": "approved",
+        "detail": "b-approve-valid",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:38.034679+00:00"
+      },
+      "firstRefused": {
+        "position": 17,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "approve",
+        "kind": "denied",
+        "detail": "revoked-active-approve",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:41.609910+00:00"
+      }
+    },
+    "refresh": {
+      "lastAllowed": {
+        "position": 12,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "issued",
+        "detail": "b-lost-before",
+        "revision": 1,
+        "observed": "2026-12-06T15:09:39.322938+00:00"
+      },
+      "firstRefused": {
+        "position": 24,
+        "device": "Pyy_9L6x0xeclnSWF5pPHNrQUzOQCj3uBSLJHWRRg_A",
+        "route": "refresh",
+        "kind": "denied",
+        "detail": "revoked-refresh",
+        "revision": 2,
+        "observed": "2026-12-06T15:09:43.640969+00:00"
+      }
+    }
+  },
+  "cleaned": true,
+  "finished": "2026-12-06T15:10:15.583846+00:00"
+}

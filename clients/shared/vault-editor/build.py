@@ -12,7 +12,7 @@ base = runpy.run_path(str(SHARED / "browser-envelope-lab/build.py"))
 read = base["content"]
 
 
-def build(output, origin, contract, integrated=False):
+def build(output, origin, contract, integrated=False, daily_controls=False):
     url = urlsplit(origin)
     if (url.hostname != "127.0.0.1" or url.username or url.password or url.path or
             url.query or url.fragment or not url.port or
@@ -30,7 +30,13 @@ def build(output, origin, contract, integrated=False):
             raise ValueError("Unexpected local vendor file " + name)
         files[name] = data
     files["endpoint.js"] = ("export const origin = " + json.dumps(origin) + ";\nexport const integrated = "
-                            + json.dumps(integrated) + ";\n").encode()
+                            + json.dumps(integrated) + ";\nexport const dailyControls = "
+                            + json.dumps(daily_controls) + ";\n").encode()
+    if daily_controls:
+        controls = SHARED / "daily-controls"
+        for name in ("controls.js", "receiver.html", "receiver.js"):
+            files[name] = read(controls / name)
+        files["index.html"] = files["index.html"].replace(b"</section>", read(controls / "controls.html") + b"</section>")
     output.mkdir(parents=True, exist_ok=False)
     for target in ("chromium", "firefox"):
         manifest = {
@@ -41,7 +47,8 @@ def build(output, origin, contract, integrated=False):
             "host_permissions": [f"{url.scheme}://127.0.0.1/*"],
             "content_security_policy": {"extension_pages":
                 f"default-src 'self'; object-src 'none'; connect-src {origin}; "
-                "frame-src 'none'; form-action 'none'; base-uri 'none'"},
+                + (f"frame-src 'self' {origin}; " if daily_controls else "frame-src 'none'; ")
+                + "form-action 'none'; base-uri 'none'"},
         }
         if target == "firefox":
             settings = json.loads(read(SHARED.parent / "firefox-client/device-proof.gecko.json"))
@@ -63,7 +70,10 @@ if __name__ == "__main__":
     parser.add_argument("--origin", default="https://127.0.0.1:9443")
     parser.add_argument("--contract", action="store_true", help="permit a pinned HTTP loopback test double")
     parser.add_argument("--integrated", action="store_true", help="use the Rancher Portal and device-bound grant")
+    parser.add_argument("--daily-controls", action="store_true", help="enable the SP05 daily policy service and per-use controls")
     args = parser.parse_args()
     if args.integrated and args.contract:
         parser.error("integrated packages require HTTPS")
-    build(args.output, args.origin, args.contract,args.integrated)
+    if args.daily_controls and not args.integrated:
+        parser.error("daily controls require --integrated")
+    build(args.output, args.origin, args.contract,args.integrated,args.daily_controls)

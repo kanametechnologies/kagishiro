@@ -1,0 +1,16 @@
+    <section aria-label="本設備的日常驗證">
+      <p>本設備目前檔位 <strong id="daily-mode">待確認</strong></p>
+      <p id="daily-upgrade" hidden></p>
+      <label>新的檔位<select id="daily-next"><option value="per-use">每次使用密碼</option><option value="24h">每 24 小時</option><option value="boot">每次開機</option></select></label>
+      <button type="button" id="daily-change">變更本設備檔位</button>
+      <div><button type="button" id="daily-reveal">揭示密碼</button>
+        <button type="button" id="daily-copy">交付至本機複製收件端</button>
+        <button type="button" id="daily-fill">交付至本機填寫收件端</button></div>
+      <p id="daily-intent"></p>
+      <label id="daily-password-label" hidden>重新輸入 Master Password<input id="daily-password" type="password" autocomplete="off"></label>
+      <div id="daily-mfa" hidden><label>本次 Owner 碼<input id="daily-owner" type="password" autocomplete="off"></label>
+        <label>本次 MFA 碼<input id="daily-factor" type="password" autocomplete="off"></label></div>
+      <button type="button" id="daily-confirm" hidden>確認</button><button type="button" id="daily-cancel" hidden>取消</button>
+      <p id="daily-result" role="status"></p><output id="daily-visible"></output>
+      <iframe id="daily-receiver" title="本機交付測試收件端" src="receiver.html"></iframe>
+    </section>

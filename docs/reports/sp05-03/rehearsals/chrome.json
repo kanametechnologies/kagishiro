@@ -1,0 +1,2478 @@
+{
+  "story": "SP05-03",
+  "browser": "chrome",
+  "project": "kg-daily-97944ccf1d2cc3a4",
+  "origin": "https://127.0.0.1:19863",
+  "image": "kagishiro-sp04-local:ef40a320eef61e95",
+  "started": "2026-12-06T13:50:41.308Z",
+  "profiles": [
+    {
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "extension": "chrome-extension://nacffehmnkikjpncpjibobikbpjelicc",
+      "pid": 32844,
+      "version": "Chrome/158.0.8127.108",
+      "locked": true
+    },
+    {
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "extension": "chrome-extension://nacffehmnkikjpncpjibobikbpjelicc",
+      "pid": 30524,
+      "version": "Chrome/158.0.8127.108",
+      "locked": true
+    }
+  ],
+  "operations": [
+    {
+      "label": "initial-actual-v1",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "wrong-bound-item",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "unknown-fresh-one-read",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "unknown-repeat",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "unknown-fresh-one-write",
+      "version": 1,
+      "item": "85456c6a-6c31-428b-9d07-042117699ae1"
+    },
+    {
+      "label": "unknown-write-cannot-read",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "controlled-same-boot-first",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "controlled-same-boot-second",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "background-witness-policy",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "controlled-new-boot-old-session",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "controlled-new-boot-fresh",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-boot-requests-new-mfa",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "reopened-fresh-mfa-and-original-unlock",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "24h-86399",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-86400",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "daily-mfa-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-86401",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "daily-mfa-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86399",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86400",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "login-session-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86401",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "login-session-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-authorized-renew-check",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "24h-other-purpose-interactive-mfa",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "24h-local-wrapper-reopened",
+      "type": "secret",
+      "extractable": false
+    },
+    {
+      "label": "24h-same-deadline-after-extra-events",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "daily-mfa-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-expiry-renew-check",
+      "status": 403,
+      "result": {
+        "error": "session-or-mfa-required"
+      }
+    },
+    {
+      "label": "24h-new-session-after-expiry",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "per-use-authorized-renew-check",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "per-use-other-purpose-interactive-mfa",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "per-use-local-wrapper-reopened",
+      "type": "secret",
+      "extractable": false
+    },
+    {
+      "label": "per-use-same-deadline-after-extra-events",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "login-session-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-expiry-renew-check",
+      "status": 403,
+      "result": {
+        "error": "session-or-mfa-required"
+      }
+    },
+    {
+      "label": "per-use-new-session-after-expiry",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-authority-time",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "authoritative-time-unknown",
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-time-old-session-retired",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "time-restored-fresh-login",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "authority-clock-rollback",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "authoritative-time-unknown",
+      "clientHintsSent": false
+    },
+    {
+      "label": "early-logout",
+      "status": 200,
+      "result": {
+        "closed": true
+      }
+    },
+    {
+      "label": "old-session-after-early-logout",
+      "status": 403,
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "after-early-new-login",
+      "status": 200,
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    }
+  ],
+  "controls": [
+    {
+      "mode": "boot",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "mode": "boot",
+      "clock": 2000000000,
+      "bootEvidence": "controlled-cycle-A"
+    },
+    {
+      "bootEvidence": "controlled-cycle-B"
+    },
+    {
+      "bootEvidence": null
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086399
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086401
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086399
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086401
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000
+    },
+    {
+      "clock": 2000086390
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000
+    },
+    {
+      "clock": 2000086390
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000
+    },
+    {
+      "clock": null
+    },
+    {
+      "clock": 2000000001
+    },
+    {
+      "clock": 2000000000
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000060
+    }
+  ],
+  "mfa": [
+    {
+      "label": "initial-known-item",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "unknown-bound-get",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "unknown-bound-put",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "PUT"
+    },
+    {
+      "label": "controlled-boot-A",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "controlled-boot-B",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "reopened-without-mfa",
+      "verified": false,
+      "deviceMatched": false,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "reopened-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86399",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86400",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86401",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86399",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86400",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86401",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-before-extra-events",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-genuinely-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-before-extra-events",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-genuinely-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "missing-time-before",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "time-restored",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "early-logout-before",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "immediate-new-login-without-mfa",
+      "verified": false,
+      "deviceMatched": false,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "immediate-new-login-fresh-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    }
+  ],
+  "source": {
+    "core/auth/daily-policy/service.py": "306af20eff7e80b12d6d87a2d883c911db6dc71807ed70e4099c44e1f37403b7",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "core/auth/daily-policy/compose.yaml": "200dc7b89eafa64a6bedc535b058a2075e300b5fd784c3be314153b95369d8fe",
+    "tools/daily-policy/build.py": "4d20ade68b7116e112a1d176de19074a274128da19dc038946c2098f45b8ef94",
+    "tools/daily-policy/stack.py": "ddb53f47e29afc561e00954c7855554a0a035bd8381342f049d29eb4ffbbc533",
+    "tools/daily-policy/verify.mjs": "46f9d81e861623ac2f51fe148ccf4ef64563b85c59e056def3044f6153b107e1"
+  },
+  "environment": {
+    "deployment": "local-b54b7f4fcc99becf9dba1ba9",
+    "docker": "29.1.3",
+    "topology": {
+      "gateway": {
+        "container": "625c9f65968e8f4fcb15136950082006cd6a8d33e5dd0fc777d7a94f1f96fcc4",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "kg-daily-97944ccf1d2cc3a4_default",
+        "bindings": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "19863"
+            }
+          ]
+        },
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-daily-97944ccf1d2cc3a4_edge",
+            "path": "/edge",
+            "writable": false
+          }
+        ]
+      },
+      "backend": {
+        "container": "fd85f2d7c55e3e629da18bdf31391ad8e4d60816d37d5375b4f70eabe0640e0e",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "none",
+        "bindings": {},
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-daily-97944ccf1d2cc3a4_edge",
+            "path": "/edge",
+            "writable": true
+          },
+          {
+            "name": "kg-daily-97944ccf1d2cc3a4_vault",
+            "path": "/data",
+            "writable": true
+          }
+        ]
+      }
+    },
+    "os": "Windows 11 Pro",
+    "testClock": "private Rancher management socket, seconds",
+    "bootProvider": "no OS attestation in extension",
+    "hostBootUtc": "2026-12-06T10:25:15.5000000Z"
+  },
+  "item": "6c6388f7-3d76-45bd-8b52-8d78ed6a08ae",
+  "background": {
+    "first": "ae078381-af0b-430a-be21-e2f788cd66db",
+    "second": "d48ceea5-abe4-4c46-80bb-d6236fa66396",
+    "recreated": true,
+    "method": "runtime challenge before and after 75s idle"
+  },
+  "exit": {
+    "at": "2026-12-06T13:53:01.220Z",
+    "pid": 32844,
+    "code": 0,
+    "signal": null
+  },
+  "authority": [
+    {
+      "sequence": 1,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 1796565054,
+      "result": "verified"
+    },
+    {
+      "sequence": 2,
+      "event": "session-opened",
+      "session": "20d2dd51600deab33db4",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 1796565067,
+      "result": "verified"
+    },
+    {
+      "sequence": 3,
+      "event": "protected-operation",
+      "session": "20d2dd51600deab33db4",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 1796565067,
+      "result": "allow"
+    },
+    {
+      "sequence": 4,
+      "event": "protected-operation",
+      "session": "20d2dd51600deab33db4",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 1796565067,
+      "result": "allow"
+    },
+    {
+      "sequence": 5,
+      "event": "protected-operation",
+      "session": "20d2dd51600deab33db4",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 1796565067,
+      "result": "allow"
+    },
+    {
+      "sequence": 6,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 7,
+      "event": "session-opened",
+      "session": "ed69a9bd70e94d8fdd43",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 8,
+      "event": "protected-operation",
+      "session": "ed69a9bd70e94d8fdd43",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 9,
+      "event": "protected-operation",
+      "session": "ed69a9bd70e94d8fdd43",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 10,
+      "event": "protected-operation",
+      "session": "ed69a9bd70e94d8fdd43",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once"
+    },
+    {
+      "sequence": 11,
+      "event": "protected-operation",
+      "session": "ed69a9bd70e94d8fdd43",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 12,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 13,
+      "event": "session-opened",
+      "session": "e6b60308056a5dad2759",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 14,
+      "event": "protected-operation",
+      "session": "e6b60308056a5dad2759",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 15,
+      "event": "protected-operation",
+      "session": "e6b60308056a5dad2759",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once"
+    },
+    {
+      "sequence": 16,
+      "event": "protected-operation",
+      "session": "e6b60308056a5dad2759",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 17,
+      "event": "protected-operation",
+      "session": "e6b60308056a5dad2759",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 18,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 19,
+      "event": "session-opened",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 20,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 21,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 22,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 23,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 24,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 25,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 26,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 27,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 28,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 29,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 30,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 31,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 32,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 33,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 34,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 35,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 36,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 37,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 38,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 39,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 40,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 41,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 42,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 43,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 44,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 45,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 46,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 47,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 48,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 49,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 50,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 51,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 52,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 53,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 54,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 55,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 56,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 57,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 58,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 59,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 60,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 61,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 62,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 63,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 64,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 65,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 66,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 67,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 68,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 69,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 70,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 71,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 72,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 73,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 74,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 75,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 76,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 77,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 78,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 79,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 80,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 81,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 82,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 83,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 84,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 85,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 86,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 87,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 88,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 89,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 90,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 91,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 92,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 93,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 94,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 95,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 96,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 97,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 98,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 99,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 100,
+      "event": "protected-operation",
+      "session": "6a79115844b9eb7bdcab",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 101,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 102,
+      "event": "session-opened",
+      "session": "aa5b1b694984d4099074",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 103,
+      "event": "protected-operation",
+      "session": "aa5b1b694984d4099074",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 104,
+      "event": "protected-operation",
+      "session": "aa5b1b694984d4099074",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 105,
+      "event": "protected-operation",
+      "session": "aa5b1b694984d4099074",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 106,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 107,
+      "event": "session-opened",
+      "session": "17a3f74ac1a89fd00364",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 108,
+      "event": "protected-operation",
+      "session": "17a3f74ac1a89fd00364",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required"
+    },
+    {
+      "sequence": 109,
+      "event": "protected-operation",
+      "session": "17a3f74ac1a89fd00364",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once"
+    },
+    {
+      "sequence": 110,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 111,
+      "event": "session-opened",
+      "session": "9364b2799157f1742681",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 112,
+      "event": "protected-operation",
+      "session": "9364b2799157f1742681",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 113,
+      "event": "protected-operation",
+      "session": "9364b2799157f1742681",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow"
+    },
+    {
+      "sequence": 114,
+      "event": "protected-operation",
+      "session": "9364b2799157f1742681",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow"
+    },
+    {
+      "sequence": 115,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 116,
+      "event": "session-opened",
+      "session": "65b222b54134d5e2643e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 117,
+      "event": "protected-operation",
+      "session": "65b222b54134d5e2643e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 118,
+      "event": "protected-operation",
+      "session": "65b222b54134d5e2643e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "daily-mfa-expired"
+    },
+    {
+      "sequence": 119,
+      "event": "protected-operation",
+      "session": "65b222b54134d5e2643e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 120,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 121,
+      "event": "session-opened",
+      "session": "4c0a647c74deccfcaecf",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 122,
+      "event": "protected-operation",
+      "session": "4c0a647c74deccfcaecf",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 123,
+      "event": "protected-operation",
+      "session": "4c0a647c74deccfcaecf",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086401,
+      "result": "daily-mfa-expired"
+    },
+    {
+      "sequence": 124,
+      "event": "protected-operation",
+      "session": "4c0a647c74deccfcaecf",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086401,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 125,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 126,
+      "event": "session-opened",
+      "session": "06223b1300e0536d3cb1",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 127,
+      "event": "protected-operation",
+      "session": "06223b1300e0536d3cb1",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 128,
+      "event": "protected-operation",
+      "session": "06223b1300e0536d3cb1",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086399,
+      "result": "allow"
+    },
+    {
+      "sequence": 129,
+      "event": "protected-operation",
+      "session": "06223b1300e0536d3cb1",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086399,
+      "result": "allow"
+    },
+    {
+      "sequence": 130,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 131,
+      "event": "session-opened",
+      "session": "d5e4626beb0c5c3c8020",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 132,
+      "event": "protected-operation",
+      "session": "d5e4626beb0c5c3c8020",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 133,
+      "event": "protected-operation",
+      "session": "d5e4626beb0c5c3c8020",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "login-session-expired"
+    },
+    {
+      "sequence": 134,
+      "event": "protected-operation",
+      "session": "d5e4626beb0c5c3c8020",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 135,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 136,
+      "event": "session-opened",
+      "session": "0d3830e51b69a855767e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 137,
+      "event": "protected-operation",
+      "session": "0d3830e51b69a855767e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 138,
+      "event": "protected-operation",
+      "session": "0d3830e51b69a855767e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086401,
+      "result": "login-session-expired"
+    },
+    {
+      "sequence": 139,
+      "event": "protected-operation",
+      "session": "0d3830e51b69a855767e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086401,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 140,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 141,
+      "event": "session-opened",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 142,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 143,
+      "event": "/daily/renew-check",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 144,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 145,
+      "event": "/daily/step-up",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 146,
+      "event": "other-purpose-mfa",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "verified"
+    },
+    {
+      "sequence": 147,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 148,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 149,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 150,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 151,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 152,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 153,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 154,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 155,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "daily-mfa-expired"
+    },
+    {
+      "sequence": 156,
+      "event": "/daily/renew-check",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 157,
+      "event": "protected-operation",
+      "session": "e29945afa2ba18b12c5e",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 158,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "verified"
+    },
+    {
+      "sequence": 159,
+      "event": "session-opened",
+      "session": "3c878168bc4292f54330",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "verified"
+    },
+    {
+      "sequence": 160,
+      "event": "protected-operation",
+      "session": "3c878168bc4292f54330",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "allow"
+    },
+    {
+      "sequence": 161,
+      "event": "protected-operation",
+      "session": "3c878168bc4292f54330",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "allow"
+    },
+    {
+      "sequence": 162,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 163,
+      "event": "session-opened",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 164,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 165,
+      "event": "/daily/renew-check",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 166,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 167,
+      "event": "/daily/step-up",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 168,
+      "event": "other-purpose-mfa",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "verified"
+    },
+    {
+      "sequence": 169,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 170,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 171,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 172,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 173,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 174,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 175,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 176,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow"
+    },
+    {
+      "sequence": 177,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "login-session-expired"
+    },
+    {
+      "sequence": 178,
+      "event": "protected-operation",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 179,
+      "event": "/daily/renew-check",
+      "session": "bef37f4dabe69f52b6da",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 180,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "verified"
+    },
+    {
+      "sequence": 181,
+      "event": "session-opened",
+      "session": "a002bff79f69f73d392a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "verified"
+    },
+    {
+      "sequence": 182,
+      "event": "protected-operation",
+      "session": "a002bff79f69f73d392a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "allow"
+    },
+    {
+      "sequence": 183,
+      "event": "protected-operation",
+      "session": "a002bff79f69f73d392a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "allow"
+    },
+    {
+      "sequence": 184,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 185,
+      "event": "session-opened",
+      "session": "bdbf879013ee53ac1347",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified"
+    },
+    {
+      "sequence": 186,
+      "event": "protected-operation",
+      "session": "bdbf879013ee53ac1347",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow"
+    },
+    {
+      "sequence": 187,
+      "event": "protected-operation",
+      "session": "bdbf879013ee53ac1347",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": null,
+      "result": "authoritative-time-unknown"
+    },
+    {
+      "sequence": 188,
+      "event": "protected-operation",
+      "session": "bdbf879013ee53ac1347",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": null,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 189,
+      "event": "protected-operation",
+      "session": "bdbf879013ee53ac1347",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 190,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "verified"
+    },
+    {
+      "sequence": 191,
+      "event": "session-opened",
+      "session": "a8aaca3468cbb59c3f7c",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "verified"
+    },
+    {
+      "sequence": 192,
+      "event": "protected-operation",
+      "session": "a8aaca3468cbb59c3f7c",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "allow"
+    },
+    {
+      "sequence": 193,
+      "event": "protected-operation",
+      "session": "a8aaca3468cbb59c3f7c",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "allow"
+    },
+    {
+      "sequence": 194,
+      "event": "protected-operation",
+      "session": "a8aaca3468cbb59c3f7c",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "authoritative-time-unknown"
+    },
+    {
+      "sequence": 195,
+      "event": "protected-operation",
+      "session": "a8aaca3468cbb59c3f7c",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 196,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified"
+    },
+    {
+      "sequence": 197,
+      "event": "session-opened",
+      "session": "9ba793cb3ebd7fd1f07a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified"
+    },
+    {
+      "sequence": 198,
+      "event": "protected-operation",
+      "session": "9ba793cb3ebd7fd1f07a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow"
+    },
+    {
+      "sequence": 199,
+      "event": "logout",
+      "session": "9ba793cb3ebd7fd1f07a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "closed"
+    },
+    {
+      "sequence": 200,
+      "event": "protected-operation",
+      "session": "9ba793cb3ebd7fd1f07a",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "new-login-required"
+    },
+    {
+      "sequence": 201,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified"
+    },
+    {
+      "sequence": 202,
+      "event": "session-opened",
+      "session": "84046e13abb23405a450",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified"
+    },
+    {
+      "sequence": 203,
+      "event": "protected-operation",
+      "session": "84046e13abb23405a450",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow"
+    },
+    {
+      "sequence": 204,
+      "event": "protected-operation",
+      "session": "84046e13abb23405a450",
+      "device": "gWxo4PPrMeIKpVJWzK2MERu91-Y-7IDRaxtrLct6P2Q",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow"
+    }
+  ],
+  "factors": {
+    "successfulDaily": 20,
+    "rejectedDaily": 2,
+    "otherPurpose": 2,
+    "sessions": 20
+  },
+  "packageSha256": "1819fbe8e98f7fc3d8e55fdba5f328b4cd8a8339ed2bfaca956471cec5f3b7a0",
+  "limits": {
+    "physicalReboot": "not observed",
+    "sleepWake": "not observed",
+    "poweroffWallClock": "authority-gap simulation",
+    "background": "actual background instance changed",
+    "refresh": "policy eligibility only"
+  },
+  "cleanup": {
+    "removed": true
+  },
+  "finished": "2026-12-06T13:56:11.971Z"
+}

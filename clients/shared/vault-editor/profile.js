@@ -23,6 +23,20 @@ export const addProfile = p => transact('credentials', 'readwrite', s => {
   s.delete('pending-device');
   return added;
 });
+export async function installPolicyKey(key) {
+  const db = await ready;
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('credentials','readwrite'), store=tx.objectStore('credentials');
+    const get=store.get('primary');
+    let profile;
+    get.onsuccess=()=>{
+      profile=get.result;
+      if (!profile.policyKey) {profile.policyKey=key; store.put(profile,'primary');}
+    };
+    tx.oncomplete=()=>resolve(profile);
+    tx.onabort=()=>reject(tx.error);
+  });
+}
 export async function pendingDevice(generate) {
   const load = () => transact('credentials','readonly',s => s.get('pending-device'));
   const existing = await load();

@@ -1,0 +1,818 @@
+{
+  "story": "SP05-01",
+  "project": "kg-pair-12ca69cde755",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "timeStart": 1796565757.302734,
+  "cases": {
+    "normal-concurrent": {
+      "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+      "deliveries": [
+        1,
+        1
+      ],
+      "channels": [
+        "sms",
+        "email"
+      ],
+      "responses": [
+        {
+          "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+          "result": "18a71c6155c804cdb87958b295cef980",
+          "state": "pending"
+        },
+        {
+          "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+          "result": "18a71c6155c804cdb87958b295cef980",
+          "state": "pending"
+        },
+        {
+          "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+          "result": "18a71c6155c804cdb87958b295cef980",
+          "state": "pending"
+        },
+        {
+          "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+          "result": "18a71c6155c804cdb87958b295cef980",
+          "state": "pending"
+        }
+      ],
+      "actualDeniedRoutes": [
+        {
+          "kind": "pending-result",
+          "method": "GET",
+          "status": 403,
+          "reason": "invalid-signed-token",
+          "receivedCiphertext": false
+        },
+        {
+          "kind": "pending-result",
+          "method": "PUT",
+          "status": 403,
+          "reason": "invalid-signed-token",
+          "receivedCiphertext": false
+        },
+        {
+          "kind": "pending-result",
+          "material": false,
+          "reason": "invalid-signed-token"
+        },
+        {
+          "kind": "owner-token-other-key",
+          "method": "GET",
+          "status": 403,
+          "reason": "session-device-binding",
+          "receivedCiphertext": false
+        },
+        {
+          "kind": "owner-token-other-key",
+          "method": "PUT",
+          "status": 403,
+          "reason": "session-device-binding",
+          "receivedCiphertext": false
+        },
+        {
+          "kind": "owner-token-other-key",
+          "material": false,
+          "reason": "session-device-binding"
+        }
+      ],
+      "activeDevices": 1
+    },
+    "owner-list": {
+      "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+      "state": "pending",
+      "signing": "tnOspgJHLqaXmYPElJRuEwbGlDI4osFtg9Q9UzHPNoU",
+      "recipient": "Vs_BuW0ZU6fGHMeStIIrgdaAQZwr-xQa4XDLMyKSVbo"
+    },
+    "wrong-deployment": {
+      "decision": "proof-or-channel-refused",
+      "deliveryDelta": [
+        0,
+        0
+      ]
+    },
+    "wrong-password": {
+      "decision": "password-or-binding-refused",
+      "deliveryDelta": [
+        0,
+        0
+      ]
+    },
+    "sms-only": {
+      "request": "YM7TSUVKR75NP4467KATVJQXEG",
+      "decision": "both-channels-required"
+    },
+    "consumed": {
+      "request": "YM7TSUVKR75NP4467KATVJQXEG",
+      "decision": "channel-consumed"
+    },
+    "email-only": {
+      "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+      "decision": "both-channels-required"
+    },
+    "cross-request": {
+      "from": "2UIO63QVXYB25SD4TXCHANAEOU",
+      "to": "YM7TSUVKR75NP4467KATVJQXEG",
+      "decision": "proof-or-channel-refused"
+    },
+    "daily-MFA-only": {
+      "request": "YM7TSUVKR75NP4467KATVJQXEG",
+      "decision": "unexpected-token-hash"
+    },
+    "cancelled": {
+      "request": "YM7TSUVKR75NP4467KATVJQXEG",
+      "decision": "cancelled-or-expired"
+    },
+    "response-lost": {
+      "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+      "lost": {
+        "error": "Failed to fetch"
+      },
+      "retrieved": {
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "result": "43a2f19c1f51ea7d14dda089718813a2",
+        "state": "pending"
+      },
+      "retried": {
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "result": "43a2f19c1f51ea7d14dda089718813a2",
+        "state": "pending"
+      }
+    },
+    "recipient-outage": {
+      "request": "WH5BNUAK5LAMKO42OTEVJ52ZVF",
+      "dispatch": {
+        "error": "delivery-failed-start-again"
+      },
+      "resume": "cancelled-or-expired"
+    },
+    "expired": {
+      "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+      "decision": "cancelled-or-expired",
+      "clockAdvanceSeconds": 100,
+      "formerlyPending": "cancelled-or-expired"
+    }
+  },
+  "topology": {
+    "gateway": {
+      "container": "4cd7117b74b08d11321764f8b6c90eece6122659e75aaf1fb07c327d5532847d",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kg-pair-12ca69cde755_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "64867"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-pair-12ca69cde755_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "fa4af6ebd1aa554c46f41c6e3ed3efbb10226f8c2be737556df38454752ee4cf",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-pair-12ca69cde755_email",
+          "path": "/email",
+          "writable": true
+        },
+        {
+          "name": "kg-pair-12ca69cde755_sms",
+          "path": "/sms",
+          "writable": true
+        },
+        {
+          "name": "kg-pair-12ca69cde755_vault",
+          "path": "/data",
+          "writable": true
+        },
+        {
+          "name": "kg-pair-12ca69cde755_edge",
+          "path": "/edge",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "scope": {
+    "owner": "owner-fixture",
+    "deployment": "local-70a78a65a77e9fc58a8de88e",
+    "vault": "vault-fixture",
+    "purpose": "add-device",
+    "contactGeneration": 1,
+    "targetDeployment": "local-70a78a65a77e9fc58a8de88e",
+    "snapshot": ""
+  },
+  "trustedSpki": "b3CSD9Y65UXqeG6hN+tEJD+lkh5mqLTl2T8Zocxo7c4=",
+  "verifierPublicSha256": "202da3ff5cd343163443af7f9332c1a4a0e44bf63c4437a1ccdaa3b04ead9e9c",
+  "owner": {
+    "device": "jsdfx4BYYNE-GBuPLRO4qhqnz3lXmzs9xQa23bM2Vao",
+    "version": "Chrome/158.0.8127.108",
+    "extension": "chrome-extension://ijomhgcgaaciabdkhjiiiibgleefmbed"
+  },
+  "seed": {
+    "item": "82e83b57-b55a-4a74-9e3e-af6ce881be12",
+    "version": 1,
+    "matched": 4
+  },
+  "control": {
+    "ownerCanReadWrap": true
+  },
+  "candidate": {
+    "device": "tnOspgJHLqaXmYPElJRuEwbGlDI4osFtg9Q9UzHPNoU",
+    "version": "Chrome/158.0.8127.108"
+  },
+  "inboxesBeforeOutage": {
+    "sms": [
+      {
+        "channel": "sms",
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 1,
+        "timeNs": 1796565803097997053
+      },
+      {
+        "channel": "sms",
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 2,
+        "timeNs": 1796565813327841044
+      },
+      {
+        "channel": "sms",
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 3,
+        "timeNs": 1796565814494281643
+      },
+      {
+        "channel": "sms",
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 4,
+        "timeNs": 1796565815951153418
+      },
+      {
+        "channel": "sms",
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 5,
+        "timeNs": 1796565817994714985
+      }
+    ],
+    "email": [
+      {
+        "channel": "email",
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 1,
+        "timeNs": 1796565803112555443
+      },
+      {
+        "channel": "email",
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 2,
+        "timeNs": 1796565813342223351
+      },
+      {
+        "channel": "email",
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 3,
+        "timeNs": 1796565814507916836
+      },
+      {
+        "channel": "email",
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 4,
+        "timeNs": 1796565815965548002
+      },
+      {
+        "channel": "email",
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 5,
+        "timeNs": 1796565818008320507
+      }
+    ]
+  },
+  "authority": {
+    "events": [
+      {
+        "seq": 1,
+        "at_ns": 1796565802847398859,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "proof-start"
+      },
+      {
+        "seq": 2,
+        "at_ns": 1796565803125705521,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "both-dispatched"
+      },
+      {
+        "seq": 3,
+        "at_ns": 1796565804086395029,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "sms-confirmed"
+      },
+      {
+        "seq": 4,
+        "at_ns": 1796565804473600097,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "email-confirmed"
+      },
+      {
+        "seq": 5,
+        "at_ns": 1796565804593240337,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "pending-created"
+      },
+      {
+        "seq": 6,
+        "at_ns": 1796565804626312544,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "pending-retrieved"
+      },
+      {
+        "seq": 7,
+        "at_ns": 1796565804640640775,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "pending-retrieved"
+      },
+      {
+        "seq": 8,
+        "at_ns": 1796565804655345798,
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "event": "pending-retrieved"
+      },
+      {
+        "seq": 9,
+        "at_ns": 1796565812166340324,
+        "request": "WDEZEIQETU2OG5ZRL7NTPAPKNU",
+        "event": "proof-start"
+      },
+      {
+        "seq": 10,
+        "at_ns": 1796565813066898025,
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "event": "proof-start"
+      },
+      {
+        "seq": 11,
+        "at_ns": 1796565813355299594,
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "event": "both-dispatched"
+      },
+      {
+        "seq": 12,
+        "at_ns": 1796565813737520112,
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "event": "sms-confirmed"
+      },
+      {
+        "seq": 13,
+        "at_ns": 1796565814080148401,
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "event": "proof-start"
+      },
+      {
+        "seq": 14,
+        "at_ns": 1796565814521512615,
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "event": "both-dispatched"
+      },
+      {
+        "seq": 15,
+        "at_ns": 1796565814880407308,
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "event": "email-confirmed"
+      },
+      {
+        "seq": 16,
+        "at_ns": 1796565815217120293,
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "event": "cancelled"
+      },
+      {
+        "seq": 17,
+        "at_ns": 1796565815494784444,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "proof-start"
+      },
+      {
+        "seq": 18,
+        "at_ns": 1796565815979342253,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "both-dispatched"
+      },
+      {
+        "seq": 19,
+        "at_ns": 1796565816335811643,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "sms-confirmed"
+      },
+      {
+        "seq": 20,
+        "at_ns": 1796565816711905993,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "email-confirmed"
+      },
+      {
+        "seq": 21,
+        "at_ns": 1796565817141345035,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "pending-created"
+      },
+      {
+        "seq": 22,
+        "at_ns": 1796565817253241523,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "pending-retrieved"
+      },
+      {
+        "seq": 23,
+        "at_ns": 1796565817360375023,
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "event": "pending-retrieved"
+      },
+      {
+        "seq": 24,
+        "at_ns": 1796565817494119229,
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "event": "proof-start"
+      },
+      {
+        "seq": 25,
+        "at_ns": 1796565818022147800,
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "event": "both-dispatched"
+      },
+      {
+        "seq": 26,
+        "at_ns": 1796565818426368338,
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "event": "sms-confirmed"
+      },
+      {
+        "seq": 27,
+        "at_ns": 1796565818841652837,
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "event": "email-confirmed"
+      },
+      {
+        "seq": 28,
+        "at_ns": 1796565820877949667,
+        "request": "WH5BNUAK5LAMKO42OTEVJ52ZVF",
+        "event": "proof-start"
+      },
+      {
+        "seq": 29,
+        "at_ns": 1796565821322342200,
+        "request": "WH5BNUAK5LAMKO42OTEVJ52ZVF",
+        "event": "delivery-failed-start-again"
+      }
+    ],
+    "requests": [
+      {
+        "id": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "pending",
+        "sms": 1,
+        "email": 1,
+        "expires": 1796565892,
+        "result": "18a71c6155c804cdb87958b295cef980"
+      },
+      {
+        "id": "WDEZEIQETU2OG5ZRL7NTPAPKNU",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "proof",
+        "sms": 0,
+        "email": 0,
+        "expires": 1796565902,
+        "result": null
+      },
+      {
+        "id": "YM7TSUVKR75NP4467KATVJQXEG",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "cancelled",
+        "sms": 1,
+        "email": 0,
+        "expires": 1796565903,
+        "result": null
+      },
+      {
+        "id": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "channels",
+        "sms": 0,
+        "email": 1,
+        "expires": 1796565904,
+        "result": null
+      },
+      {
+        "id": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "pending",
+        "sms": 1,
+        "email": 1,
+        "expires": 1796565905,
+        "result": "43a2f19c1f51ea7d14dda089718813a2"
+      },
+      {
+        "id": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "channels",
+        "sms": 1,
+        "email": 1,
+        "expires": 1796565907,
+        "result": null
+      },
+      {
+        "id": "WH5BNUAK5LAMKO42OTEVJ52ZVF",
+        "keys": "38bb61ef247df2da92896b3a4c9ea9c2d08767c897117682ae3f942eda67e692",
+        "state": "cancelled",
+        "sms": 0,
+        "email": 0,
+        "expires": 1796565910,
+        "result": null
+      }
+    ],
+    "activeDevices": 1
+  },
+  "inboxes": {
+    "sms": [
+      {
+        "channel": "sms",
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 1,
+        "timeNs": 1796565803097997053
+      },
+      {
+        "channel": "sms",
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 2,
+        "timeNs": 1796565813327841044
+      },
+      {
+        "channel": "sms",
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 3,
+        "timeNs": 1796565814494281643
+      },
+      {
+        "channel": "sms",
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 4,
+        "timeNs": 1796565815951153418
+      },
+      {
+        "channel": "sms",
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 5,
+        "timeNs": 1796565817994714985
+      },
+      {
+        "channel": "sms",
+        "request": "WH5BNUAK5LAMKO42OTEVJ52ZVF",
+        "recipient": "sms-registered-fixture",
+        "event": "delivered",
+        "sequence": 6,
+        "timeNs": 1796565821308485468
+      }
+    ],
+    "email": [
+      {
+        "channel": "email",
+        "request": "LMWID2YAQUGFXZUXUHFW22PBEG",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 1,
+        "timeNs": 1796565803112555443
+      },
+      {
+        "channel": "email",
+        "request": "YM7TSUVKR75NP4467KATVJQXEG",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 2,
+        "timeNs": 1796565813342223351
+      },
+      {
+        "channel": "email",
+        "request": "2UIO63QVXYB25SD4TXCHANAEOU",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 3,
+        "timeNs": 1796565814507916836
+      },
+      {
+        "channel": "email",
+        "request": "MPTUR5YGNN34XJIM4BSGHGJSKJ",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 4,
+        "timeNs": 1796565815965548002
+      },
+      {
+        "channel": "email",
+        "request": "22YNWK3MSN4LKNAK7X3E6HJXBT",
+        "recipient": "email-registered-fixture",
+        "event": "delivered",
+        "sequence": 5,
+        "timeNs": 1796565818008320507
+      }
+    ]
+  },
+  "inboxRestart": "durable redacted Email delivery history identical before and after restart",
+  "finalOwnerRead": {
+    "item": "82e83b57-b55a-4a74-9e3e-af6ce881be12",
+    "version": "v1",
+    "matched": 4,
+    "device": "jsdfx4BYYNE-GBuPLRO4qhqnz3lXmzs9xQa23bM2Vao"
+  },
+  "scanSampleTypes": {
+    "proof": 37,
+    "ke3": 6,
+    "transactionMAC": 6,
+    "deviceSignature": 6,
+    "pairBinding": 6,
+    "issuedAccessToken": 3,
+    "masterPassword": 1,
+    "oneTimeCode": 8,
+    "publicPendingResult": 1
+  },
+  "firstEnrollment": {
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "device": "jsdfx4BYYNE-GBuPLRO4qhqnz3lXmzs9xQa23bM2Vao"
+  },
+  "vaultRows": [
+    [
+      "82e83b57-b55a-4a74-9e3e-af6ce881be12",
+      1,
+      "59772a93df5f079f66e4e6ba65d1b9d962127ab9c38877116dab3cf030953fd3"
+    ]
+  ],
+  "scan": {
+    "fileHits": {
+      "backend/enrollment.sqlite": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      },
+      "backend/identity.json": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      },
+      "backend/pair-verifier.json": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      },
+      "backend/pair.sqlite": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 1
+      },
+      "sms/delivery.sqlite": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      },
+      "email/delivery.sqlite": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      },
+      "runtime-logs": {
+        "proof": 0,
+        "ke3": 0,
+        "transactionMAC": 0,
+        "deviceSignature": 0,
+        "pairBinding": 0,
+        "issuedAccessToken": 0,
+        "masterPassword": 0,
+        "oneTimeCode": 0,
+        "publicPendingResult": 0
+      }
+    },
+    "protectedMarkerHits": 0,
+    "logHits": 0,
+    "publicControl": {
+      "lookupIdTriedAsCredential": true,
+      "usableReadsWritesWraps": 0,
+      "file": "backend/pair.sqlite",
+      "hits": 1
+    }
+  },
+  "nativeBuildSha256": "207544e75084e37b5046bef1cbb298a9d6a1ee056892026003b4146fe95ac763",
+  "browserWasmSha256": "183f5c0587287fc424f70896e7abdca5ac6928fac8d4944a19541fe6bb2ea09a",
+  "goModule": "github.com/bytemare/opaque v0.18.0",
+  "engine": "29.1.3",
+  "compose": "5.0.1",
+  "sourceSha256LF": {
+    "core/enrollment/pair-request/acceptance.py": "74ec8a62e9e1cadbef6e1f7bc8ca250529d1800c2c376843af126f40bc7c3ec6",
+    "core/enrollment/pair-request/inbox.py": "57e2cb4707136cf144b316b231f35c025ffceace573d24e66615599e571c24c8",
+    "core/enrollment/pair-request/scan.py": "6470c1db70190ac1e9de28cf0e03df3335cc23ea64dbca549d168e9bb0bb3077",
+    "core/enrollment/pair-request/server.py": "c17f9d042c4f9bab5d101d80bc5fa736e8adac17b5903e59d80aa3ed4e7f194f",
+    "core/enrollment/pair-request/acceptance.yaml": "39719c0761f00ee0964f8bf5cedf8bf19994ff6230990e9428c0830b7b2299c7",
+    "core/enrollment/pair-request/compose.yaml": "bb539701832b7752db73a13761cee0d45949020d3545aa4ca6e05802470d5460",
+    "tools/pair-request/browser.mjs": "a7c06496ac38c611df80ef617173e4d1d36507b0647db3a5562e6a78ca2612d7",
+    "tools/pair-request/build.py": "359d84f99ca27b78177bcf9e4505d49c1e009869140d84c2f1eca57d90d5dd5b",
+    "tools/pair-request/verify.py": "e0b68f0e0178ec8e92f652f2b73198e3c17da782d149a271c4b78aeca6bd6efc",
+    "core/recovery/proof-lab/proof.go": "c1de866cced9b23030af9806d12dce5f00e6d467a119baec21e4c155f3a4c6ea",
+    "core/recovery/proof-lab/notifications.go": "a6a1d1b4f8cfd3513b7878f50db5cc74915b826f9c9561b89389ff1478eb7601",
+    "core/recovery/proof-lab/pair_client.go": "81c1f901732a6a43be298df5f6e022da27ad49e46ba07358a87a68f4fd1b116b",
+    "core/recovery/proof-lab/pair_authority.go": "0dceb36e9a1f6a936810384e3a70fb154d26697f4e5d550134f282bba820c34b",
+    "core/recovery/proof-lab/go.mod": "03d7f6c3a8fd7d3a001b1f88fa6812164d2081cb88586909c7b29c93ca33118f",
+    "core/recovery/proof-lab/go.sum": "4b5a5c59f406d61fd92e22a10fea9dadde6fce4f6a30fc4ac63ce3b7c453146e",
+    "core/recovery/proof-lab/cmd/pair-authority/main.go": "beb8b52d91d5afdee87f4405451d646fa4df15a9f65be3ddaf01303e825f5295",
+    "core/recovery/proof-lab/cmd/pair-browser/main_js.go": "8dbdb2101e7f43aa3573740032a4d613d252b0857386140c27283af507256ba9",
+    "clients/shared/pair-request/pair.html": "ade1f6fd4e2e5b8b9e0ad426cb61f3cb94d6c3cf9ce6662d9a43ce99a3ada330",
+    "clients/shared/pair-request/pair.js": "3fb3fe06e6c3caa553be352462be64f74fdcb15fa3f76b91ce134959551c7f4f",
+    "core/infra/local/rancher/trial.py": "48e3758531cf268e068ceebcffefa52a96327a051ad342e077d0ebbfe863db40",
+    "core/infra/local/rancher/runtime.py": "69f50c4f68f7ee5d75d0524ae3f92c372bc50831361cfeea2f84869876c828b6",
+    "core/infra/local/rancher/compose.yaml": "c3db50ef549fd6fae2d8468e877cd2a3b632113b8ab817ae7a1f307dfcedc65f",
+    "core/infra/local/rancher/trial.yaml": "88c3a4a77ad5d36af432cc1574639794f5297bd4e61d467f81973630ea07521f",
+    "core/server/items/store.py": "d0d06b0794f1f7d3a4413d88f701ec05fc2a25a3799e9a52655f23e0fc85c4f6",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f"
+  },
+  "timeEnd": 1796565829.9779909,
+  "cleaned": true
+}

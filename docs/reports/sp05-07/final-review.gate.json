@@ -1,0 +1,533 @@
+{
+  "story": "SP05-07",
+  "project": "kg-live-53affb082856",
+  "recorded": "2026-12-06T15:09:45.004833+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "source": {
+    "core/auth/live-session/acceptance.py": "1baf9596bfeeef22b843d9c0f69cd700646b636a1a81b38758dcf4d3be01736a",
+    "core/auth/live-session/session.py": "460be2c26fa0d74e3b9f64bce6d875964428a9a18ce828e31fa5420ea18aa64f",
+    "core/auth/live-session/acceptance.yaml": "c3e2bd7eb8bf4ec10dde0a7b5a9cd9fa149e9750e2a2f82a62bf9136e88b867e",
+    "core/auth/live-session/compose.yaml": "8b99988588dfb0fd713ffc5d1e3a60184097e543290eed40ffdc093a53b7a3d5",
+    "tools/live-session/verify.py": "01cc91a44b87674fe89b0de644c160c58615e825c1dcaeae21e7012f3088d72c",
+    "clients/shared/live-session/session.js": "a380491b24653b6bad6d986e7a1ad844b100572759a2cf5fe96d4c37b77f60f9",
+    "core/server/items/store.py": "0d604d3991b709b968cfb8ccb74225ea4ec6ec7137f557e4438ec2b1901575d6",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/enrollment/pair-request/pair_approval.py": "634e3b5b9234d05404e9622735b943df1be1206448f27159b5614dbfab0d7ca9",
+    "core/enrollment/device-admin/directory.py": "6f6de50fcbee3d725e71e0a87b1ccc67bde55a7cee0844849f7d69848ee9f358",
+    "core/enrollment/device-admin/portal.py": "d43daa1f7828e0afc3f3b4180af5224cf864214cfb177ad151aaca337b2d6313",
+    "core/enrollment/device-admin/portal.js": "7e581ddd4fd750df4040800e84ca6699c989ca697de2a471c3e56251fd0c731c",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "core/infra/local/rancher/runtime.py": "90190fcbff2cee1d24ceba1c93df769a69c7909cb7696e5eabf7f8aaf43fec37"
+  },
+  "revocation": {
+    "event": {
+      "seq": 2,
+      "event_id": "2a7866d8-7f42-467c-ba99-164d712d6306",
+      "kind": "revoked",
+      "actor": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "target": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "occurred": "2026-12-06T15:09:43.223369+00:00",
+      "delivery": "delivered",
+      "paths": {
+        "vault-read": null,
+        "vault-write": null,
+        "session-renewal": null,
+        "pair-approval": null,
+        "disaster-read": null
+      },
+      "allConfirmed": false
+    },
+    "order": {
+      "position": 13,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "directory",
+      "kind": "revoked",
+      "detail": "2a7866d8-7f42-467c-ba99-164d712d6306",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:43.223369+00:00"
+    }
+  },
+  "sessions": {
+    "A": {
+      "accessAlias": "RmVFw49GGLYcHjWP-Jl0w8lDoV-5N7Yutm31bdoghmk",
+      "refreshAlias": "E87k5VLZbptw6vq9xoHCHskdPqLDk3wzZhVMgavTmrw",
+      "sessionAlias": "aur5TKVK0C-lSZTRZEZY-6s0EL0UXlTuAgDwu8WM2uE",
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "expires": 1796569958
+    },
+    "B-active": {
+      "accessAlias": "wsdCPLvkzVQ06hbbCf_pn4KahySJ1lMl9don-jCWYEs",
+      "refreshAlias": "hqrltfqWViCJCWXPv_IOgRhHcTP8-_DyS_2VvANPhhQ",
+      "sessionAlias": "DBXSjf-KUzDoyr8tUUrdfC-Xv0tH_7KNIczncNeRemo",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "expires": 1796569958
+    },
+    "B-idle": {
+      "accessAlias": "paQ9eBsXtWSBut_NdIyGn_zPyyOGCCe-qLFAO7VNQHs",
+      "refreshAlias": "8gWzk0MLOqGaLOoe0fq7bTsM7OguQBERnRfbNIf0Dm0",
+      "sessionAlias": "jMOL5gGZzMBZ-Pe8RbTNRg3va3kSmkTXerD4KrtarmE",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "expires": 1796569959
+    },
+    "B-loss-control": {
+      "accessAlias": "hEdfKIvd2CYfj2e-ZthcM62_fPYtJn6rsxpG4ptGntw",
+      "refreshAlias": "YqhRxyg7yFztH_771cPNEDV_e_LcyiA0n4UD-g0wtIY",
+      "sessionAlias": "03_Fqcanxtb1sU0167Q5olk4_7L4dLHOMgXiLhiPOvE",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "expires": 1796569960
+    }
+  },
+  "observations": [
+    {
+      "label": "a-seed",
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "returned": "2026-12-06T15:09:40.286868+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 1,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-list-valid",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:40.299973+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 1,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-read-valid",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:40.329855+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 1,
+      "approval": 0,
+      "digest": "c85311428add26c0f6c094477ccd5797d918d8728a0f31783dceeaac0f8b6ec1"
+    },
+    {
+      "label": "b-write-valid",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:40.398360+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 2,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "b-read-renewed",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:40.421960+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 2,
+      "approval": 0,
+      "digest": "c8999a3f19931b6e000e0a8157086ebe46b623a563e022b4840f49f19b235f52"
+    },
+    {
+      "label": "b-approve-valid",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:40.508958+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 1,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-list",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.001550+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-read",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.027073+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-write",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.053056+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-active-approve",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.081444+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-list",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.112473+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-read",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.135074+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-write",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.159660+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "revoked-idle-approve",
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "returned": "2026-12-06T15:09:44.183397+00:00",
+      "status": 403,
+      "error": "device-revoked",
+      "ciphertexts": 0,
+      "items": 0,
+      "version": null,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "a-after-write",
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "returned": "2026-12-06T15:09:44.987213+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 0,
+      "items": 0,
+      "version": 3,
+      "approval": 0,
+      "digest": null
+    },
+    {
+      "label": "a-after-read",
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "returned": "2026-12-06T15:09:45.004833+00:00",
+      "status": 200,
+      "error": null,
+      "ciphertexts": 1,
+      "items": 0,
+      "version": 3,
+      "approval": 0,
+      "digest": "0c30b25f6241c386254b39fef8d086a4aec5410466feb1c62e9191839fb3633f"
+    }
+  ],
+  "beforeEffects": {
+    "versions": [
+      [
+        1,
+        "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+        "c8d3836d849c49f1b2a80dea0b4b58a6",
+        "c85311428add26c0f6c094477ccd5797d918d8728a0f31783dceeaac0f8b6ec1"
+      ],
+      [
+        2,
+        "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+        "3d3fb310bd5b40ff9815ae21db5149f8",
+        "c8999a3f19931b6e000e0a8157086ebe46b623a563e022b4840f49f19b235f52"
+      ]
+    ],
+    "approvals": [
+      [
+        "2cbddaf1e7b1c0f624574ccce603e8",
+        "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg"
+      ]
+    ]
+  },
+  "afterEffects": {
+    "versions": [
+      [
+        1,
+        "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+        "c8d3836d849c49f1b2a80dea0b4b58a6",
+        "c85311428add26c0f6c094477ccd5797d918d8728a0f31783dceeaac0f8b6ec1"
+      ],
+      [
+        2,
+        "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+        "3d3fb310bd5b40ff9815ae21db5149f8",
+        "c8999a3f19931b6e000e0a8157086ebe46b623a563e022b4840f49f19b235f52"
+      ],
+      [
+        3,
+        "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+        "9c59eb0aa51f48438eb3898c01f1af0c",
+        "0c30b25f6241c386254b39fef8d086a4aec5410466feb1c62e9191839fb3633f"
+      ]
+    ],
+    "approvals": [
+      [
+        "2cbddaf1e7b1c0f624574ccce603e8",
+        "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg"
+      ]
+    ]
+  },
+  "order": [
+    {
+      "position": 1,
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "route": "open",
+      "kind": "issued",
+      "detail": "A-open",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:38.306756+00:00"
+    },
+    {
+      "position": 2,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "open",
+      "kind": "issued",
+      "detail": "B-active-open",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:38.939962+00:00"
+    },
+    {
+      "position": 3,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "open",
+      "kind": "issued",
+      "detail": "B-idle-open",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:39.564876+00:00"
+    },
+    {
+      "position": 4,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "open",
+      "kind": "issued",
+      "detail": "B-loss-control-open",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.227461+00:00"
+    },
+    {
+      "position": 5,
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "route": "write",
+      "kind": "committed",
+      "detail": "a-seed",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.243322+00:00"
+    },
+    {
+      "position": 6,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "list",
+      "kind": "delivered",
+      "detail": "b-list-valid",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.296760+00:00"
+    },
+    {
+      "position": 7,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "read",
+      "kind": "delivered",
+      "detail": "b-read-valid",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.327437+00:00"
+    },
+    {
+      "position": 8,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "write",
+      "kind": "committed",
+      "detail": "b-write-valid",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.356308+00:00"
+    },
+    {
+      "position": 9,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "refresh",
+      "kind": "issued",
+      "detail": "b-refresh-valid",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.404100+00:00"
+    },
+    {
+      "position": 10,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "read",
+      "kind": "delivered",
+      "detail": "b-read-renewed",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.419648+00:00"
+    },
+    {
+      "position": 11,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "approve",
+      "kind": "approved",
+      "detail": "b-approve-valid",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:40.467135+00:00"
+    },
+    {
+      "position": 12,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "refresh",
+      "kind": "issued",
+      "detail": "b-lost-before",
+      "revision": 1,
+      "observed": "2026-12-06T15:09:41.750633+00:00"
+    },
+    {
+      "position": 13,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "directory",
+      "kind": "revoked",
+      "detail": "2a7866d8-7f42-467c-ba99-164d712d6306",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:43.223369+00:00"
+    },
+    {
+      "position": 14,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "list",
+      "kind": "denied",
+      "detail": "revoked-active-list",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:43.983626+00:00"
+    },
+    {
+      "position": 15,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "read",
+      "kind": "denied",
+      "detail": "revoked-active-read",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.010336+00:00"
+    },
+    {
+      "position": 16,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "write",
+      "kind": "denied",
+      "detail": "revoked-active-write",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.037300+00:00"
+    },
+    {
+      "position": 17,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "approve",
+      "kind": "denied",
+      "detail": "revoked-active-approve",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.060443+00:00"
+    },
+    {
+      "position": 18,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "list",
+      "kind": "denied",
+      "detail": "revoked-idle-list",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.090537+00:00"
+    },
+    {
+      "position": 19,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "read",
+      "kind": "denied",
+      "detail": "revoked-idle-read",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.119298+00:00"
+    },
+    {
+      "position": 20,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "write",
+      "kind": "denied",
+      "detail": "revoked-idle-write",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.143524+00:00"
+    },
+    {
+      "position": 21,
+      "device": "7A0fmU1ATrvJfuvAEVHaS7MvkSvAicJ89Z_qEMPWHGg",
+      "route": "approve",
+      "kind": "denied",
+      "detail": "revoked-idle-approve",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.167131+00:00"
+    },
+    {
+      "position": 22,
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "route": "write",
+      "kind": "committed",
+      "detail": "a-after-write",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:44.789567+00:00"
+    },
+    {
+      "position": 23,
+      "device": "-Di2TFDZ7OWw0W6hEsj1aaBABPe-Xfau_Tg4WSIFnz4",
+      "route": "read",
+      "kind": "delivered",
+      "detail": "a-after-read",
+      "revision": 2,
+      "observed": "2026-12-06T15:09:45.000034+00:00"
+    }
+  ]
+}

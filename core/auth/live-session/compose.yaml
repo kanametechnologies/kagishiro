@@ -1,0 +1,8 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/live/session.py"]
+    volumes:
+      - ${KAGISHIRO_LIVE_SOURCE:?}:/live:ro
+      - ../../../auth/daily-policy:/daily:ro
+      - ../../../enrollment/pair-request:/pair:ro
+      - ../../../enrollment/device-admin:/app/core/enrollment/device-admin:ro

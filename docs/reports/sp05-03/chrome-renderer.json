@@ -1,0 +1,158 @@
+{
+  "story": "SP05-03",
+  "browser": "chrome",
+  "project": "kg-daily-12e4fc43e642428d",
+  "started": "2026-12-06T13:59:25.583Z",
+  "method": "actual extension: temporarily set Date.now and default Intl renderer timezone for one DPoP read, no client-time headers",
+  "rows": [
+    {
+      "phase": "near cutoff, Singapore",
+      "authoritySecondsSinceLogin": 86399,
+      "zone": "Asia/Singapore",
+      "localDisplay": "2026-12-06, 9:59 p.m.",
+      "clockDifferenceMs": -8,
+      "status": 200,
+      "reason": null,
+      "received": 1,
+      "version": 1
+    },
+    {
+      "phase": "near cutoff, Honolulu",
+      "authoritySecondsSinceLogin": 86399,
+      "zone": "Pacific/Honolulu",
+      "localDisplay": "2026-12-06, 3:59 a.m.",
+      "clockDifferenceMs": -8,
+      "status": 200,
+      "reason": null,
+      "received": 1,
+      "version": 1
+    },
+    {
+      "phase": "client clock 48h behind",
+      "authoritySecondsSinceLogin": 86400,
+      "zone": "Pacific/Honolulu",
+      "localDisplay": "2026-12-04, 3:59 a.m.",
+      "clockDifferenceMs": -172800006,
+      "status": 403,
+      "reason": "dpop-time",
+      "received": 0,
+      "version": null
+    },
+    {
+      "phase": "correct client clock, still Honolulu",
+      "authoritySecondsSinceLogin": 86400,
+      "zone": "Pacific/Honolulu",
+      "localDisplay": "2026-12-06, 3:59 a.m.",
+      "clockDifferenceMs": -11,
+      "status": 403,
+      "reason": "daily-mfa-expired",
+      "received": 0,
+      "version": null
+    },
+    {
+      "phase": "after deadline, Singapore",
+      "authoritySecondsSinceLogin": 86401,
+      "zone": "Asia/Singapore",
+      "localDisplay": "2026-12-06, 9:59 p.m.",
+      "clockDifferenceMs": -8,
+      "status": 403,
+      "reason": "new-login-required",
+      "received": 0,
+      "version": null
+    }
+  ],
+  "version": "Chrome/158.0.8127.108",
+  "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "authority": [
+    {
+      "sequence": 1,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 2,
+      "event": "session-opened",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 3,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "4ada7941-f462-4b14-9081-384d1a4ebf92"
+    },
+    {
+      "sequence": 4,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "56cabd79-b76f-43d6-b3fa-69f6fa3fe8a3"
+    },
+    {
+      "sequence": 5,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "1978f1a4-5dda-43f3-8b73-8e039d7fe703"
+    },
+    {
+      "sequence": 6,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "b3f41551-8dd5-4be9-806c-40da0f9db0bd"
+    },
+    {
+      "sequence": 7,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "daily-mfa-expired",
+      "operation": "38990fa2-cf8d-42fc-a4e0-baa33fc4d554"
+    },
+    {
+      "sequence": 8,
+      "event": "protected-operation",
+      "session": "4010a77d19225a150e51",
+      "device": "LRHZ12xLYc-x75FcX7u_gEGUp1dO9vHoXP317UiOv-I",
+      "mode": "24h",
+      "authorityTime": 2000086401,
+      "result": "new-login-required",
+      "operation": "4547de87-1203-4b19-b95c-ae6a005e74a2"
+    }
+  ],
+  "inputs": {
+    "core/auth/daily-policy/service.py": "306af20eff7e80b12d6d87a2d883c911db6dc71807ed70e4099c44e1f37403b7",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "tools/daily-policy/clock-browser.mjs": "86a97c1fd5cf8b26da05a258bdac45a30a3064cdaa96a11a7b89c01c073538c6"
+  },
+  "cleanup": {
+    "removed": true
+  },
+  "finished": "2026-12-06T14:00:18.272Z"
+}

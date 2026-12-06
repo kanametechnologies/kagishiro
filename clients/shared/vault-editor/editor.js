@@ -1,15 +1,18 @@
-import {origin,integrated} from './endpoint.js';
-import {loadProfile, addProfile, rememberId, itemIds,pendingDevice} from './profile.js';
+import {origin,integrated,dailyControls} from './endpoint.js';
+import {loadProfile, addProfile, rememberId, itemIds,pendingDevice,installPolicyKey} from './profile.js';
 import {generateDevice,publicIdentity} from './identity.js';
 import {portal} from './connect.js';
-import {initializeProfile, unlockVault, encryptItem, decryptItem, ciphertextHash} from './keys.js';
+import {initializeProfile, unlockVault, encryptItem, decryptItem, ciphertextHash,createPolicyKey,signPolicyChange} from './keys.js';
 import {requestItem} from './api.js';
 import {watchBackup, matchesReceipt, rememberOperation, previousOperation, forgetOperation, definiteRejection} from './backup-status.js';
 
 const el = id => document.getElementById(id);
+const recheckOnReconnect = document.documentElement.dataset.reconnect === 'lock';
 const fields = ['title', 'site', 'username', 'password'];
 const lockChannel = new BroadcastChannel('kagishiro-vault-lock');
 let profile, device, key, token, id, version, pending, busy = false, epoch = 0, inFlight;
+let loadedCiphertext;
+const daily = dailyControls ? (await import('./controls.js')).attach(() => ({profile,key,token,id,version,loadedCiphertext})) : null;
 const backup = watchBackup(el('backup'), async item => {
   const {status, data} = await requestItem(profile.device, token, item, undefined, AbortSignal.timeout(8000), 'backup');
   if (status !== 200) throw Error('unverified status');
@@ -31,12 +34,15 @@ function controls() {
   el('retry').disabled = busy;
   el('retry').textContent = pending?.allowRetry ? '重送原操作' : '確認上次儲存';
   el('save').disabled = busy || !!pending || (!!id && !version);
+  if (daily) el('password').required = !id;
   for (const name of fields) el(name).disabled = busy || !!pending || (!!id && !version);
   el('item-id').textContent = id || '—';
   el('version').textContent = version ? 'v' + version : '—';
 }
 
 function selectItem(next) {
+  daily?.clear();
+  loadedCiphertext = null;
   id = next || null; version = null; pending = null;
   el('items').value = id || '';
   showFields(); el('primary').textContent = id ? '請重新拉取' : '尚未儲存';
@@ -50,6 +56,8 @@ async function options() {
 }
 
 function lock() {
+  daily?.clear();
+  loadedCiphertext = null;
   epoch++;
   if (integrated) backup.stop();
   inFlight?.abort();
@@ -84,16 +92,20 @@ async function unlock(active, signal) {
   if (!profile) {
     if (connection && !connection.first) throw Error('original device profile required');
     const created = await initializeProfile(password,connection?.binding,device);
+    if (daily) created.policyKey = await createPolicyKey(password,created);
     if (!active()) return;
     await addProfile(created);
     profile = created;
   }
   unlocked ??= await unlockVault(password, profile);
-  const access = connection ? await connection.exchange(profile,unlocked) : credential;
+  const provePolicyLogin = daily ? challenge => signPolicyChange(password,profile,challenge) : null;
+  const access = connection ? await connection.exchange(profile,unlocked,provePolicyLogin) : credential;
+  if (daily && !profile.policyKey) profile = await installPolicyKey(await createPolicyKey(password,profile));
   if (!active()) return;
   const ids = await options();
   if (!active()) return;
   key = unlocked; token = access; selectItem(ids.at(-1));
+  if (daily) await daily.open();
   if (integrated) {
     const original = previousOperation(profile.vault);
     if (original) {
@@ -109,6 +121,12 @@ async function submit(active, signal) {
   const op = pending;
   if (!navigator.onLine) {
     if (op.attempted) throw Error('cannot verify');
+    if (recheckOnReconnect) {
+      op.notSent = true;
+      if (integrated) forgetOperation(profile.vault);
+      el('primary').textContent = '離線 · 變更僅在本頁等待重新驗證';
+      return;
+    }
     resolved(); el('primary').textContent = '未儲存 · 送出前已離線'; return;
   }
   const replay = op.attempted;
@@ -172,6 +190,11 @@ async function save(active, signal) {
   if (!key || pending) return;
   const item = id || crypto.randomUUID();
   const values = Object.fromEntries(fields.map(name => [name, el(name).value]));
+  if (daily && !values.password && id && version) {
+    const row = await requestItem(profile.device,token,id,undefined,signal);
+    if (!active() || row.status !== 200 || row.data.version !== version) throw Error('read current version first');
+    values.password = (await decryptItem(profile,key,id,version,row.data.ciphertext)).password;
+  }
   const ciphertext = await encryptItem(profile, key, item, (version ?? 0) + 1, values);
   if (!active()) return;
   await rememberId(item);
@@ -185,6 +208,7 @@ async function save(active, signal) {
   if (integrated) rememberOperation(profile.vault,pending);
   el('primary').textContent = '正在儲存';
   await submit(active, signal);
+  if (daily && active()) el('password').value = '';
 }
 
 async function pull(active, signal) {
@@ -204,6 +228,7 @@ async function pull(active, signal) {
     return;
   }
   pending = null; version = data.version; track();
+  if (daily) {values.password = ''; loadedCiphertext = data;}
   showFields(values); el('primary').textContent = '已從主庫拉取';
 }
 
@@ -215,6 +240,20 @@ el('endpoint').textContent = '本機端點 ' + origin;
 el('lock').onclick = () => { lock(); lockChannel.postMessage('lock'); };
 lockChannel.onmessage = event => { if (event.data === 'lock') lock(); };
 addEventListener('pagehide', lock);
+if (recheckOnReconnect) addEventListener('online', async () => {
+  if (!key || !token) return;
+  const oldDevice = device, oldToken = token, item = id;
+  // Clear decrypted fields and unsent edits synchronously before another UI
+  // action can run. A read-only membership query cannot retransmit the edit.
+  lock(); lockChannel.postMessage('lock');
+  const generation = epoch;
+  if (!item) return;
+  try {
+    const response = await requestItem(oldDevice, oldToken, item, undefined, AbortSignal.timeout(5000), 'membership');
+    if (epoch === generation && !key) el('state').textContent = response.status===403 && response.data.error==='device-revoked'
+      ? '已撤銷 · Vault 已鎖定' : '已鎖定 · 請重新驗證';
+  } catch { if (epoch === generation && !key) el('state').textContent = '無法核對設備 · Vault 已鎖定'; }
+});
 el('access').onsubmit = run(unlock, () => { el('state').textContent = '解鎖失敗，Vault 已鎖定'; });
 el('editor').onsubmit = run(save, uncertain);
 el('retry').onclick = run(verifyPending, uncertain);

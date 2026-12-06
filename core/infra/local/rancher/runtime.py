@@ -108,15 +108,19 @@ class PersistentStack(stack.Application):
               and time.time() < self.login_until, "owner-session-required")
         return self.portal.owner(self.manager.cookies.get(self.portal.cookie_name))
 
-    def login(self, body):
+    def authenticate_owner(self, body, manager):
         codes = self.codes
         self.codes = None
         check(codes and time.time() < codes["until"] and
               all(isinstance(body.get(k), str) and secrets.compare_digest(body[k], codes[k]) for k in ("ownerCode", "mfaCode")),
               "owner-or-mfa-refused")
-        stack.portal_client.login(self.manager, self.portal, self.issuer)
-        claims = self.portal.owner(self.manager.cookies[self.portal.cookie_name])
+        stack.portal_client.login(manager, self.portal, self.issuer)
+        claims = self.portal.owner(manager.cookies[self.portal.cookie_name])
         check("mfa" in claims["amr"], "mfa-required")
+        return claims
+
+    def login(self, body):
+        claims = self.authenticate_owner(body,self.manager)
         self.ticket, self.login_until = secrets.token_urlsafe(32), claims["exp"]
         identity = Identity(ISSUER, claims["sub"], stack.DEPLOYMENT, claims["auth_time"], claims["exp"], b"")
         self.identity = replace(identity, signature=self.receipt_issuer.sign(identity.message()))

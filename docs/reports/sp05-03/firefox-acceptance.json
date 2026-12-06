@@ -1,0 +1,2974 @@
+{
+  "story": "SP05-03",
+  "browser": "firefox",
+  "project": "kg-daily-9476117eb80885ff",
+  "origin": "https://127.0.0.1:19867",
+  "image": "kagishiro-sp04-local:ef40a320eef61e95",
+  "started": "2026-12-06T13:53:21.400Z",
+  "profiles": [
+    {
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "extension": "moz-extension://183b3b1c-d74f-4624-9b7c-1c0d2e45245e",
+      "pid": 32340,
+      "version": "160.0",
+      "locked": true
+    },
+    {
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "extension": "moz-extension://183b3b1c-d74f-4624-9b7c-1c0d2e45245e",
+      "pid": 50788,
+      "version": "160.0",
+      "locked": true
+    }
+  ],
+  "operations": [
+    {
+      "label": "initial-actual-v1",
+      "status": 200,
+      "operation": "0d4f5f2e-5b86-40da-a872-7acf2bb06d12",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "wrong-bound-item",
+      "status": 403,
+      "operation": "1d90a8b1-6800-4fae-8858-505152dbf321",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "unknown-fresh-one-read",
+      "status": 200,
+      "operation": "7ad989aa-3146-432d-aab3-96675bc1f01f",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "unknown-repeat",
+      "status": 403,
+      "operation": "644d0ade-4c42-47a6-a648-c864ecca06e5",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "unknown-fresh-one-write",
+      "version": 1,
+      "item": "205ae8cc-6100-4e08-b9cd-f46d4125ac57"
+    },
+    {
+      "label": "unknown-repeat-write",
+      "status": 403,
+      "reason": "boot-mfa-required",
+      "receiptVersion": null
+    },
+    {
+      "label": "unknown-write-cannot-read",
+      "status": 403,
+      "operation": "35aad131-593a-451b-9a09-deb9abbbf197",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "controlled-same-boot-first",
+      "status": 200,
+      "operation": "86907eb0-b4a7-45bf-a7a9-6466ee3ad796",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "controlled-same-boot-second",
+      "status": 200,
+      "operation": "39a5e98c-bfe4-4743-ace7-864c10a55cb6",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "background-witness-policy",
+      "status": 200,
+      "operation": "e1f7de6a-7ba5-435d-9bed-e7acab4074cf",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "controlled-new-boot-old-session",
+      "status": 403,
+      "operation": "d548a9fa-4fe2-4fa3-8062-02b5ec5850ae",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "controlled-new-boot-fresh",
+      "status": 200,
+      "operation": "9b505a47-3a8c-4552-a14c-4dc1f3e9e074",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-boot-requests-new-mfa",
+      "status": 403,
+      "operation": "2344f04e-be54-4a1e-9f88-edbef5a28831",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "boot-mfa-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "reopened-fresh-mfa-and-original-unlock",
+      "status": 200,
+      "operation": "650182ef-6741-4da0-8bd9-c91f526abeae",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "24h-86399",
+      "status": 200,
+      "operation": "14c44e29-7917-4093-801b-4dfcc2cd80fa",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-86400",
+      "status": 403,
+      "operation": "e3298788-4128-4ffc-ad10-cc561ef93a54",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "daily-mfa-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-86401",
+      "status": 403,
+      "operation": "ed48fe86-c245-4b5e-96d2-298506d5cf10",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "daily-mfa-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86399",
+      "status": 200,
+      "operation": "668c1131-4257-4661-9136-d46caa524bf9",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86400",
+      "status": 403,
+      "operation": "e8eb3fe3-e2f1-4afd-84a2-4ea2bd83ee4f",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "login-session-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-86401",
+      "status": 403,
+      "operation": "6aa0f315-7d2e-4515-bec4-f633686b9684",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "login-session-expired",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-authorized-renew-check",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "24h-other-purpose-interactive-mfa",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "24h-local-wrapper-reopened",
+      "type": "secret",
+      "extractable": false
+    },
+    {
+      "label": "24h-loopback-gateway-offline",
+      "connectionFailed": true
+    },
+    {
+      "label": "24h-same-deadline-after-extra-events",
+      "status": 403,
+      "operation": "b5c9b4cc-e1bf-4c0b-80f5-6dcb8e4adcf8",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "24h-expiry-renew-check",
+      "status": 403,
+      "result": {
+        "error": "session-or-mfa-required"
+      }
+    },
+    {
+      "label": "24h-new-session-after-expiry",
+      "status": 200,
+      "operation": "d41d4d16-ec96-40c4-b621-9e75a8565d98",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "per-use-authorized-renew-check",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "per-use-other-purpose-interactive-mfa",
+      "status": 200,
+      "result": {
+        "authorized": true
+      }
+    },
+    {
+      "label": "per-use-local-wrapper-reopened",
+      "type": "secret",
+      "extractable": false
+    },
+    {
+      "label": "per-use-loopback-gateway-offline",
+      "connectionFailed": true
+    },
+    {
+      "label": "per-use-same-deadline-after-extra-events",
+      "status": 403,
+      "operation": "a29672fd-d6bd-4b78-a469-708e1b5d586e",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": true
+    },
+    {
+      "label": "per-use-expiry-renew-check",
+      "status": 403,
+      "result": {
+        "error": "session-or-mfa-required"
+      }
+    },
+    {
+      "label": "per-use-new-session-after-expiry",
+      "status": 200,
+      "operation": "1987159e-19cd-4f8a-966a-e306a207996b",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-authority-time",
+      "status": 403,
+      "operation": "c1be3300-bb3d-4269-8b52-07269a5f5530",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "authoritative-time-unknown",
+      "clientHintsSent": false
+    },
+    {
+      "label": "missing-time-old-session-retired",
+      "status": 403,
+      "operation": "7e36bb5e-ea8e-42a6-a65c-33af16a94680",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "time-restored-fresh-login",
+      "status": 200,
+      "operation": "21aff44b-86c9-49b9-938a-2ede8bc0fe50",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    },
+    {
+      "label": "authority-clock-rollback",
+      "status": 403,
+      "operation": "5f98c156-222d-4401-b8db-db91158dddee",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "authoritative-time-unknown",
+      "clientHintsSent": false
+    },
+    {
+      "label": "early-logout",
+      "status": 200,
+      "result": {
+        "closed": true
+      }
+    },
+    {
+      "label": "old-session-after-early-logout",
+      "status": 403,
+      "operation": "ba2d85d3-1fd0-44d0-bf7c-617885bb4c3d",
+      "version": null,
+      "ciphertexts": 0,
+      "reason": "new-login-required",
+      "clientHintsSent": false
+    },
+    {
+      "label": "after-early-new-login",
+      "status": 200,
+      "operation": "bf067317-aa45-4d64-a4ef-b9e9e1789a64",
+      "version": 1,
+      "ciphertexts": 1,
+      "reason": null,
+      "clientHintsSent": false
+    }
+  ],
+  "controls": [
+    {
+      "mode": "boot",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "mode": "boot",
+      "clock": 2000000000,
+      "bootEvidence": "controlled-cycle-A"
+    },
+    {
+      "bootEvidence": "controlled-cycle-B"
+    },
+    {
+      "bootEvidence": null
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086399
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086401
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086399
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000,
+      "bootEvidence": null
+    },
+    {
+      "clock": 2000086401
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000
+    },
+    {
+      "clock": 2000086390
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000000
+    },
+    {
+      "clock": 2000086390
+    },
+    {
+      "clock": 2000086400
+    },
+    {
+      "mode": "24h",
+      "clock": 2000000000
+    },
+    {
+      "clock": null
+    },
+    {
+      "clock": 2000000001
+    },
+    {
+      "clock": 2000000000
+    },
+    {
+      "mode": "per-use",
+      "clock": 2000000060
+    }
+  ],
+  "mfa": [
+    {
+      "label": "initial-known-item",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "unknown-bound-get",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "unknown-bound-put",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "PUT"
+    },
+    {
+      "label": "controlled-boot-A",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "controlled-boot-B",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "reopened-without-mfa",
+      "verified": false,
+      "deviceMatched": false,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "reopened-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86399",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86400",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-login-86401",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86399",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86400",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-login-86401",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-before-extra-events",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "24h-genuinely-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-before-extra-events",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "per-use-genuinely-new-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "missing-time-before",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "time-restored",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "early-logout-before",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "immediate-new-login-without-mfa",
+      "verified": false,
+      "deviceMatched": false,
+      "intentMethod": "GET"
+    },
+    {
+      "label": "immediate-new-login-fresh-mfa",
+      "verified": true,
+      "deviceMatched": true,
+      "intentMethod": "GET"
+    }
+  ],
+  "source": {
+    "core/auth/daily-policy/service.py": "306af20eff7e80b12d6d87a2d883c911db6dc71807ed70e4099c44e1f37403b7",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "core/auth/daily-policy/compose.yaml": "200dc7b89eafa64a6bedc535b058a2075e300b5fd784c3be314153b95369d8fe",
+    "tools/daily-policy/build.py": "4d20ade68b7116e112a1d176de19074a274128da19dc038946c2098f45b8ef94",
+    "tools/daily-policy/stack.py": "ddb53f47e29afc561e00954c7855554a0a035bd8381342f049d29eb4ffbbc533",
+    "tools/daily-policy/verify.mjs": "46f9d81e861623ac2f51fe148ccf4ef64563b85c59e056def3044f6153b107e1"
+  },
+  "environment": {
+    "deployment": "local-3df5e1b23b5b8035537645cb",
+    "docker": "29.1.3",
+    "topology": {
+      "gateway": {
+        "container": "29003de42b74f50e7571db0b5dae4c1e7b48fe6c33d63b52a0972079e389444b",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "kg-daily-9476117eb80885ff_default",
+        "bindings": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "19867"
+            }
+          ]
+        },
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-daily-9476117eb80885ff_edge",
+            "path": "/edge",
+            "writable": false
+          }
+        ]
+      },
+      "backend": {
+        "container": "cc897640c366f5ae2c00dab05f93cd1bebcec6631bcf55b34dbca0d1063e3056",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "none",
+        "bindings": {},
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-daily-9476117eb80885ff_edge",
+            "path": "/edge",
+            "writable": true
+          },
+          {
+            "name": "kg-daily-9476117eb80885ff_vault",
+            "path": "/data",
+            "writable": true
+          }
+        ]
+      }
+    },
+    "os": "Windows 11 Pro",
+    "testClock": "private Rancher management socket, seconds",
+    "bootProvider": "no OS attestation in extension",
+    "hostBootUtc": "2026-12-06T10:25:15.5000000Z"
+  },
+  "item": "64601706-0ca4-4f2e-beee-62a35cb0d15c",
+  "background": {
+    "first": "a301aead-8f6c-4862-baa1-9da27bd76e13",
+    "second": "8db0b9b6-5ccc-4d16-95dc-01f1911ce751",
+    "recreated": true,
+    "method": "runtime challenge before and after 75s idle"
+  },
+  "exit": {
+    "at": "2026-12-06T13:55:24.665Z",
+    "pid": 32340,
+    "code": 0,
+    "signal": null
+  },
+  "authority": [
+    {
+      "sequence": 1,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 1796565215,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 2,
+      "event": "session-opened",
+      "session": "b8e53b698656abbf3b2b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 1796565223,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 3,
+      "event": "protected-operation",
+      "session": "b8e53b698656abbf3b2b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 1796565223,
+      "result": "allow",
+      "operation": "b5f8a011-5486-44d9-a30c-afac54fdbba9"
+    },
+    {
+      "sequence": 4,
+      "event": "protected-operation",
+      "session": "b8e53b698656abbf3b2b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 1796565223,
+      "result": "allow",
+      "operation": "47d33d52-16ba-4614-a9c3-65812b0b06d2"
+    },
+    {
+      "sequence": 5,
+      "event": "protected-operation",
+      "session": "b8e53b698656abbf3b2b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 1796565223,
+      "result": "allow",
+      "operation": "0d4f5f2e-5b86-40da-a872-7acf2bb06d12"
+    },
+    {
+      "sequence": 6,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 7,
+      "event": "session-opened",
+      "session": "622a60049b5b50fafe3f",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 8,
+      "event": "protected-operation",
+      "session": "622a60049b5b50fafe3f",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "9b1c134e-96dc-4b06-9808-586a6734e567"
+    },
+    {
+      "sequence": 9,
+      "event": "protected-operation",
+      "session": "622a60049b5b50fafe3f",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "1d90a8b1-6800-4fae-8858-505152dbf321"
+    },
+    {
+      "sequence": 10,
+      "event": "protected-operation",
+      "session": "622a60049b5b50fafe3f",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once",
+      "operation": "7ad989aa-3146-432d-aab3-96675bc1f01f"
+    },
+    {
+      "sequence": 11,
+      "event": "protected-operation",
+      "session": "622a60049b5b50fafe3f",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "644d0ade-4c42-47a6-a648-c864ecca06e5"
+    },
+    {
+      "sequence": 12,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 13,
+      "event": "session-opened",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 14,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "1dbbb4d2-da33-4f00-99cb-2cb80b4b4f8c"
+    },
+    {
+      "sequence": 15,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once",
+      "operation": "755e64d7-1269-4870-a2c4-7e97bdc2e3f6"
+    },
+    {
+      "sequence": 16,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "2d11eb94-c89e-457c-9c9b-567f73e19af6"
+    },
+    {
+      "sequence": 17,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "f523f9ba-2e99-44cf-bae4-343e682a8d0b"
+    },
+    {
+      "sequence": 18,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "9c866ae9-d152-43de-aab6-efaee5bf3b10"
+    },
+    {
+      "sequence": 19,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "1e17d384-e2be-4c61-80b6-ebfa7042fb99"
+    },
+    {
+      "sequence": 20,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "bd88d012-3ff8-422f-b4db-4afc44e734fb"
+    },
+    {
+      "sequence": 21,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "35aad131-593a-451b-9a09-deb9abbbf197"
+    },
+    {
+      "sequence": 22,
+      "event": "protected-operation",
+      "session": "e5c355d07cfad9f33ed6",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "208435da-e491-42d6-9a13-8e222fc08a13"
+    },
+    {
+      "sequence": 23,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 24,
+      "event": "session-opened",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 25,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3e932ace-971d-4cf0-a27d-57d0d4695043"
+    },
+    {
+      "sequence": 26,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "86907eb0-b4a7-45bf-a7a9-6466ee3ad796"
+    },
+    {
+      "sequence": 27,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "39a5e98c-bfe4-4743-ace7-864c10a55cb6"
+    },
+    {
+      "sequence": 28,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "be84e441-48a4-4caa-9aa0-01b73f46e959"
+    },
+    {
+      "sequence": 29,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "f8ec737b-1793-401b-8152-402acde8fe95"
+    },
+    {
+      "sequence": 30,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "084ea96f-af44-4e00-86ef-7dfe6ad953e6"
+    },
+    {
+      "sequence": 31,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3278c978-0da4-4d5b-bd54-65bc2a5bea55"
+    },
+    {
+      "sequence": 32,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "6104e6e6-a7e0-4e96-99a0-9bef41430b08"
+    },
+    {
+      "sequence": 33,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "13b6c82c-b2d5-4b3b-bab5-41aa52988b10"
+    },
+    {
+      "sequence": 34,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "89547d61-1419-49e3-bc62-5bf8ccc5b53b"
+    },
+    {
+      "sequence": 35,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "d7d60fcc-6198-4d57-8b30-16eb4f420d40"
+    },
+    {
+      "sequence": 36,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "181075a0-ac17-41ad-bc5a-a68c0b8dcde4"
+    },
+    {
+      "sequence": 37,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "0ed15ae5-6903-4e8f-a3c8-2c45515f0fba"
+    },
+    {
+      "sequence": 38,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5e491551-9b64-404a-8d2b-d233fd6c8b54"
+    },
+    {
+      "sequence": 39,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "fbd6edd8-5a2f-493b-9afa-d070e76bdf95"
+    },
+    {
+      "sequence": 40,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3f314443-332f-4a32-9c78-64ad9a8cfc31"
+    },
+    {
+      "sequence": 41,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "b3b882b0-a454-414a-88b4-ad7d9af41c63"
+    },
+    {
+      "sequence": 42,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "33384c3c-8cdb-4e83-bc3e-10ccf72dbc0b"
+    },
+    {
+      "sequence": 43,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "93e7928e-1fce-4059-af5d-0de8eca67836"
+    },
+    {
+      "sequence": 44,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "b62e44aa-0a8b-43a1-bf03-5e49b4632eaf"
+    },
+    {
+      "sequence": 45,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3325d791-ceab-4602-a62c-67a60d3475f7"
+    },
+    {
+      "sequence": 46,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "26756fca-1b95-4660-a6ab-7a86dac39075"
+    },
+    {
+      "sequence": 47,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "f0de48d6-ea71-49c1-9b13-22dbafd3e8d4"
+    },
+    {
+      "sequence": 48,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "35f95c0a-e81d-4383-88c9-eed6484309ae"
+    },
+    {
+      "sequence": 49,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7a4a6cd5-ca5f-492b-ad0d-1653437ec482"
+    },
+    {
+      "sequence": 50,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "c55aed51-a582-476a-8207-b51385cbdbde"
+    },
+    {
+      "sequence": 51,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "0520b679-837c-4f6d-8593-dd3e9cdcf467"
+    },
+    {
+      "sequence": 52,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "98f0b4d9-61f3-4ae7-a751-eba0fd79e88f"
+    },
+    {
+      "sequence": 53,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "ddf24811-2ebb-4b5a-bbae-e0d67f2a2d6a"
+    },
+    {
+      "sequence": 54,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "015613b4-7a78-4c41-b80e-733fefaee66a"
+    },
+    {
+      "sequence": 55,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "1c8a7cb3-690a-4057-aacc-6bf6e486c7b3"
+    },
+    {
+      "sequence": 56,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3a3861e5-e72e-46ef-bbef-224006c7d54d"
+    },
+    {
+      "sequence": 57,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "0b05d287-b7a2-4a6b-bca0-207dbb3e3185"
+    },
+    {
+      "sequence": 58,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "f4f96dcd-3963-45cf-81cc-3dc8c8713d15"
+    },
+    {
+      "sequence": 59,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5d6e8187-2ed2-46cf-9219-bf7e6ef1c88c"
+    },
+    {
+      "sequence": 60,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5c3e66cf-5b14-4d0c-9300-1c978132776f"
+    },
+    {
+      "sequence": 61,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5e19b55d-9a5e-44dd-8eda-404cec5d8b03"
+    },
+    {
+      "sequence": 62,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "28e1e639-97d0-4c76-9347-31d29219212d"
+    },
+    {
+      "sequence": 63,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "e69d87d5-b95e-462d-b532-33757f462696"
+    },
+    {
+      "sequence": 64,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "6b6c1f42-70d8-419c-8c22-633c8ba5f806"
+    },
+    {
+      "sequence": 65,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "c328ae06-2c8e-4e30-9bb7-bfd4f2bd89d4"
+    },
+    {
+      "sequence": 66,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7aa5eeba-94e5-405d-a8e0-5ce42f6b458a"
+    },
+    {
+      "sequence": 67,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "acfbc0b5-2ff9-4c57-b17e-88ffab93e583"
+    },
+    {
+      "sequence": 68,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "fc2c0a69-ad37-4adf-bb11-63d91e72ee40"
+    },
+    {
+      "sequence": 69,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "9d92e316-b25b-470a-8bfe-82dd44bbfdbf"
+    },
+    {
+      "sequence": 70,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "cf149994-1452-472e-b652-2ec6554d3424"
+    },
+    {
+      "sequence": 71,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "b1ca8d96-dacc-4bf5-8d18-f3ab974d9aea"
+    },
+    {
+      "sequence": 72,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "cf368781-d4a3-4a28-949c-abd11a192840"
+    },
+    {
+      "sequence": 73,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "4e9793e7-35e9-4464-a6f7-83dff9723abf"
+    },
+    {
+      "sequence": 74,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "11c9af70-d83e-4796-843d-5720a271038a"
+    },
+    {
+      "sequence": 75,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "8ffc10f2-7cdd-4fcb-98d9-51ff5987515b"
+    },
+    {
+      "sequence": 76,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "ed411be8-2aef-4a23-b2b5-fefc3ac1824c"
+    },
+    {
+      "sequence": 77,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3f44cbbe-812b-45c5-8066-2dd5affe05fc"
+    },
+    {
+      "sequence": 78,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "fc48cb7a-903a-4725-9a32-6a6edf0a5bd9"
+    },
+    {
+      "sequence": 79,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3d0866c7-e518-4872-9ce0-497789f1d414"
+    },
+    {
+      "sequence": 80,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "e7def01d-9691-4760-9abf-fbaa944a4bce"
+    },
+    {
+      "sequence": 81,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7c765ef5-5c25-4225-9024-d050c9595e12"
+    },
+    {
+      "sequence": 82,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "b0add26f-4c33-4196-a453-016b81aba4d9"
+    },
+    {
+      "sequence": 83,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "1a4a6b39-92d5-42fc-ae46-cb1cfcc565e3"
+    },
+    {
+      "sequence": 84,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "3511a4e4-ba9f-4869-add7-ec1284066b9e"
+    },
+    {
+      "sequence": 85,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "a4e4531b-edb8-42cd-9aa3-d8b74bf01a74"
+    },
+    {
+      "sequence": 86,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5d252b10-8f63-4612-80d3-c9a0fc012d24"
+    },
+    {
+      "sequence": 87,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "1af262c7-db52-4a54-8daf-832d114c2aa2"
+    },
+    {
+      "sequence": 88,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "2d9cda9b-974a-4d78-a222-023bc4f1fe11"
+    },
+    {
+      "sequence": 89,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "0066964c-6fc9-4f8e-9cb0-0c99fb1a9224"
+    },
+    {
+      "sequence": 90,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "aad62ccf-0002-42a5-9bd6-d2473c4fb11f"
+    },
+    {
+      "sequence": 91,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "6331c883-ded4-4a10-88cb-1bf0b8c8519f"
+    },
+    {
+      "sequence": 92,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "00f6a903-c5e0-4bc5-b5c9-f1c0f5f539f7"
+    },
+    {
+      "sequence": 93,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "328d9289-74be-4cc7-8c46-eda2cfadbace"
+    },
+    {
+      "sequence": 94,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "010a3694-2491-4af2-a83f-3d53393597ad"
+    },
+    {
+      "sequence": 95,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "f9a9f68c-9c11-4e6c-bf1b-133c3bf86333"
+    },
+    {
+      "sequence": 96,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "5e507d95-7235-48dd-8ddd-da461e793a3d"
+    },
+    {
+      "sequence": 97,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "a9e4cefd-a908-4f64-9e5c-97c9e9d49669"
+    },
+    {
+      "sequence": 98,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "1ad173df-4f7f-43e7-bf49-8d59ea7ca2d9"
+    },
+    {
+      "sequence": 99,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "bb4340ef-8a7a-4f74-92f5-3d5c8be1b0d4"
+    },
+    {
+      "sequence": 100,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "82e1eb1f-5a8f-4d3a-9cf5-ca3314283767"
+    },
+    {
+      "sequence": 101,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "93813138-e15f-4df9-a419-60c70276eefe"
+    },
+    {
+      "sequence": 102,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "c48d7759-86d1-4cff-b813-75b897abf6e2"
+    },
+    {
+      "sequence": 103,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "e1f7de6a-7ba5-435d-9bed-e7acab4074cf"
+    },
+    {
+      "sequence": 104,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "f028b64c-2de1-4514-a18d-45c180260d04"
+    },
+    {
+      "sequence": 105,
+      "event": "protected-operation",
+      "session": "0c96bc89d9531d42f398",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "d548a9fa-4fe2-4fa3-8062-02b5ec5850ae"
+    },
+    {
+      "sequence": 106,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 107,
+      "event": "session-opened",
+      "session": "5da3e31461a09faf4eee",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 108,
+      "event": "protected-operation",
+      "session": "5da3e31461a09faf4eee",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "db529e5d-b1e1-4959-a87b-d1af0530fdc6"
+    },
+    {
+      "sequence": 109,
+      "event": "protected-operation",
+      "session": "5da3e31461a09faf4eee",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "9b505a47-3a8c-4552-a14c-4dc1f3e9e074"
+    },
+    {
+      "sequence": 110,
+      "event": "protected-operation",
+      "session": "5da3e31461a09faf4eee",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "2344f04e-be54-4a1e-9f88-edbef5a28831"
+    },
+    {
+      "sequence": 111,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 112,
+      "event": "session-opened",
+      "session": "b298bd0b78e61a47da5e",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 113,
+      "event": "protected-operation",
+      "session": "b298bd0b78e61a47da5e",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "boot-mfa-required",
+      "operation": "c503701d-49a2-429e-810d-08089c70bc3e"
+    },
+    {
+      "sequence": 114,
+      "event": "protected-operation",
+      "session": "b298bd0b78e61a47da5e",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "boot",
+      "authorityTime": 2000000000,
+      "result": "allow-once",
+      "operation": "650182ef-6741-4da0-8bd9-c91f526abeae"
+    },
+    {
+      "sequence": 115,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 116,
+      "event": "session-opened",
+      "session": "8a8df715e6302dd63814",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 117,
+      "event": "protected-operation",
+      "session": "8a8df715e6302dd63814",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "40b2ded4-c257-427f-9be3-e5be0587a1ff"
+    },
+    {
+      "sequence": 118,
+      "event": "protected-operation",
+      "session": "8a8df715e6302dd63814",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "14c44e29-7917-4093-801b-4dfcc2cd80fa"
+    },
+    {
+      "sequence": 119,
+      "event": "protected-operation",
+      "session": "8a8df715e6302dd63814",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "be8311d8-6373-4287-8373-03464fb632ac"
+    },
+    {
+      "sequence": 120,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 121,
+      "event": "session-opened",
+      "session": "772f7ccab3dc71158994",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 122,
+      "event": "protected-operation",
+      "session": "772f7ccab3dc71158994",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "86609f49-3e53-4085-9bfb-c1ca74a416dd"
+    },
+    {
+      "sequence": 123,
+      "event": "protected-operation",
+      "session": "772f7ccab3dc71158994",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "daily-mfa-expired",
+      "operation": "e3298788-4128-4ffc-ad10-cc561ef93a54"
+    },
+    {
+      "sequence": 124,
+      "event": "protected-operation",
+      "session": "772f7ccab3dc71158994",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "ccec6c80-d1ac-4c4c-ae2d-b119ce41c8ac"
+    },
+    {
+      "sequence": 125,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 126,
+      "event": "session-opened",
+      "session": "c8ce8cbc3e3702c94447",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 127,
+      "event": "protected-operation",
+      "session": "c8ce8cbc3e3702c94447",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7e14c92c-74ba-4acb-8972-085e689ac2f0"
+    },
+    {
+      "sequence": 128,
+      "event": "protected-operation",
+      "session": "c8ce8cbc3e3702c94447",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086401,
+      "result": "daily-mfa-expired",
+      "operation": "ed48fe86-c245-4b5e-96d2-298506d5cf10"
+    },
+    {
+      "sequence": 129,
+      "event": "protected-operation",
+      "session": "c8ce8cbc3e3702c94447",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086401,
+      "result": "new-login-required",
+      "operation": "3115162a-c3d0-4165-bf94-7365f2178b73"
+    },
+    {
+      "sequence": 130,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 131,
+      "event": "session-opened",
+      "session": "9d906932fef54d6bb890",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 132,
+      "event": "protected-operation",
+      "session": "9d906932fef54d6bb890",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "de3dfb6e-bdff-4757-80c7-a03fae391959"
+    },
+    {
+      "sequence": 133,
+      "event": "protected-operation",
+      "session": "9d906932fef54d6bb890",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "668c1131-4257-4661-9136-d46caa524bf9"
+    },
+    {
+      "sequence": 134,
+      "event": "protected-operation",
+      "session": "9d906932fef54d6bb890",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086399,
+      "result": "allow",
+      "operation": "3041b4b5-cb58-40a1-aaec-197148dca20d"
+    },
+    {
+      "sequence": 135,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 136,
+      "event": "session-opened",
+      "session": "c216523275e632259099",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 137,
+      "event": "protected-operation",
+      "session": "c216523275e632259099",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7597ce07-200e-4b97-a3c5-e833c6082e45"
+    },
+    {
+      "sequence": 138,
+      "event": "protected-operation",
+      "session": "c216523275e632259099",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "login-session-expired",
+      "operation": "e8eb3fe3-e2f1-4afd-84a2-4ea2bd83ee4f"
+    },
+    {
+      "sequence": 139,
+      "event": "protected-operation",
+      "session": "c216523275e632259099",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "610f6b70-517c-44ca-b8bc-6e7b9f625797"
+    },
+    {
+      "sequence": 140,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 141,
+      "event": "session-opened",
+      "session": "5803b4f9140c1dbcf4e4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 142,
+      "event": "protected-operation",
+      "session": "5803b4f9140c1dbcf4e4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "d570c432-f12f-4919-83bb-8763ea219eac"
+    },
+    {
+      "sequence": 143,
+      "event": "protected-operation",
+      "session": "5803b4f9140c1dbcf4e4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086401,
+      "result": "login-session-expired",
+      "operation": "6aa0f315-7d2e-4515-bec4-f633686b9684"
+    },
+    {
+      "sequence": 144,
+      "event": "protected-operation",
+      "session": "5803b4f9140c1dbcf4e4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086401,
+      "result": "new-login-required",
+      "operation": "0e0216b6-4df4-44bc-a419-73887d9c8df2"
+    },
+    {
+      "sequence": 145,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 146,
+      "event": "session-opened",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 147,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "b6183099-432c-43cb-9f5a-d19f7c87f4ac"
+    },
+    {
+      "sequence": 148,
+      "event": "/daily/renew-check",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": null
+    },
+    {
+      "sequence": 149,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "930306a1-376d-46fe-a285-647769e416c7"
+    },
+    {
+      "sequence": 150,
+      "event": "/daily/step-up",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": null
+    },
+    {
+      "sequence": 151,
+      "event": "other-purpose-mfa",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 152,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "e88a8e5b-b754-41c1-b91b-9d103931dd4a"
+    },
+    {
+      "sequence": 153,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "14ea5e79-1c49-4397-bc5c-92ab806e2224"
+    },
+    {
+      "sequence": 154,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "8273d61d-9864-4f4d-baee-fba2f33e276e"
+    },
+    {
+      "sequence": 155,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "b5f074f4-4a23-45e2-b806-5d2fbf08cff7"
+    },
+    {
+      "sequence": 156,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "683d79d9-4516-423a-93f1-85f9f70b1778"
+    },
+    {
+      "sequence": 157,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "6263e53c-6f58-4d0e-a54a-35e35ea1a1e2"
+    },
+    {
+      "sequence": 158,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "59a9c109-d582-4f2c-a2e9-1ed49e323a24"
+    },
+    {
+      "sequence": 159,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "7739e1ec-34cc-495f-9097-a8fed7407416"
+    },
+    {
+      "sequence": 160,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "a0560ed5-3a46-468c-813a-dc60a0e8257c"
+    },
+    {
+      "sequence": 161,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "d2b7a407-40ae-446d-ba70-d90ad27935a4"
+    },
+    {
+      "sequence": 162,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "c5fbcebc-b082-4d67-8260-fa0f42481a4e"
+    },
+    {
+      "sequence": 163,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "1be3a1f6-e42b-40c4-800a-046cf4a971bc"
+    },
+    {
+      "sequence": 164,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "47032570-2fb0-4b5f-8dae-76e524b9805f"
+    },
+    {
+      "sequence": 165,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "bff01bb6-7518-4202-a9f9-16fba58a9884"
+    },
+    {
+      "sequence": 166,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "daily-mfa-expired",
+      "operation": "d0fd2d86-3f9b-412b-8681-ca0fb95e62e4"
+    },
+    {
+      "sequence": 167,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "018c459e-551b-4ac9-b166-874b58e389d6"
+    },
+    {
+      "sequence": 168,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "a88b1860-2014-4b1a-8dc8-b8a8ebc46eff"
+    },
+    {
+      "sequence": 169,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "5d3ded2c-c96b-4d5e-a88a-ac75c87ff2b9"
+    },
+    {
+      "sequence": 170,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "f9130de0-821c-419c-bfcb-64934de13f93"
+    },
+    {
+      "sequence": 171,
+      "event": "protected-operation",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "b5c9b4cc-e1bf-4c0b-80f5-6dcb8e4adcf8"
+    },
+    {
+      "sequence": 172,
+      "event": "/daily/renew-check",
+      "session": "de91b3cc9ba1239ff4eb",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": null
+    },
+    {
+      "sequence": 173,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 174,
+      "event": "session-opened",
+      "session": "339706e35548ccf80a8d",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 175,
+      "event": "protected-operation",
+      "session": "339706e35548ccf80a8d",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "allow",
+      "operation": "aa8079ce-117c-4964-b8cd-f13bf73f7ce7"
+    },
+    {
+      "sequence": 176,
+      "event": "protected-operation",
+      "session": "339706e35548ccf80a8d",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000086400,
+      "result": "allow",
+      "operation": "d41d4d16-ec96-40c4-b621-9e75a8565d98"
+    },
+    {
+      "sequence": 177,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 178,
+      "event": "session-opened",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 179,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "7b0a650c-10a3-450c-843f-9d946fc1231f"
+    },
+    {
+      "sequence": 180,
+      "event": "/daily/renew-check",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": null
+    },
+    {
+      "sequence": 181,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "e34d7694-eebb-4f8b-b20a-0c5fc79883dd"
+    },
+    {
+      "sequence": 182,
+      "event": "/daily/step-up",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": null
+    },
+    {
+      "sequence": 183,
+      "event": "other-purpose-mfa",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 184,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "3d42146a-64ec-443b-b9f5-b9b79e73a72e"
+    },
+    {
+      "sequence": 185,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "77dcec13-7750-4722-a0ec-23e774597cdf"
+    },
+    {
+      "sequence": 186,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "0d746811-845d-44f3-89fe-06e1be6aad03"
+    },
+    {
+      "sequence": 187,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "addab2e7-0f97-41d2-b004-15ebdc6f4fde"
+    },
+    {
+      "sequence": 188,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "227a71fc-a17c-482d-84bb-093b7655789e"
+    },
+    {
+      "sequence": 189,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "50b8d948-bd84-4e97-a334-b90efb1163df"
+    },
+    {
+      "sequence": 190,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "92bb42f8-e3f7-49d1-bfe9-7552d8bdd7dc"
+    },
+    {
+      "sequence": 191,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "7959945a-5215-44be-a84d-45db590eac2c"
+    },
+    {
+      "sequence": 192,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "46b5c2f0-a913-44c5-b7ba-49b3357dbb06"
+    },
+    {
+      "sequence": 193,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "14472d1e-408c-49ec-9cd5-458179524bba"
+    },
+    {
+      "sequence": 194,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "6a2866f4-55b9-4539-8996-2143c37a8913"
+    },
+    {
+      "sequence": 195,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "31c2fe02-84d9-4c11-854f-290c0f5a278c"
+    },
+    {
+      "sequence": 196,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "88249b9c-6b5d-426a-bd10-870278878ab7"
+    },
+    {
+      "sequence": 197,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086390,
+      "result": "allow",
+      "operation": "aee002aa-493f-4a02-839a-4756f8764889"
+    },
+    {
+      "sequence": 198,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "login-session-expired",
+      "operation": "4d759136-6c35-4c4a-a8c8-61f99e48eb9c"
+    },
+    {
+      "sequence": 199,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "ad65bf7a-c1aa-44ef-9118-32ae065f4531"
+    },
+    {
+      "sequence": 200,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "ca25531b-30e2-4dda-b85e-33691aab8941"
+    },
+    {
+      "sequence": 201,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "a29672fd-d6bd-4b78-a469-708e1b5d586e"
+    },
+    {
+      "sequence": 202,
+      "event": "protected-operation",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": "bf72d4c0-2da7-4902-8b0c-c8821044cc0d"
+    },
+    {
+      "sequence": 203,
+      "event": "/daily/renew-check",
+      "session": "94fcc91e7cf15a2ea1d4",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "new-login-required",
+      "operation": null
+    },
+    {
+      "sequence": 204,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 205,
+      "event": "session-opened",
+      "session": "648f9bae370438de1f52",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 206,
+      "event": "protected-operation",
+      "session": "648f9bae370438de1f52",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "allow",
+      "operation": "45d34759-f5d1-44e2-b0cd-076d78af095b"
+    },
+    {
+      "sequence": 207,
+      "event": "protected-operation",
+      "session": "648f9bae370438de1f52",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000086400,
+      "result": "allow",
+      "operation": "1987159e-19cd-4f8a-966a-e306a207996b"
+    },
+    {
+      "sequence": 208,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 209,
+      "event": "session-opened",
+      "session": "17a5ae458530c0ce0397",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 210,
+      "event": "protected-operation",
+      "session": "17a5ae458530c0ce0397",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "allow",
+      "operation": "78be6908-89d2-4571-8315-78f4d88851fe"
+    },
+    {
+      "sequence": 211,
+      "event": "protected-operation",
+      "session": "17a5ae458530c0ce0397",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": null,
+      "result": "authoritative-time-unknown",
+      "operation": "c1be3300-bb3d-4269-8b52-07269a5f5530"
+    },
+    {
+      "sequence": 212,
+      "event": "protected-operation",
+      "session": "17a5ae458530c0ce0397",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": null,
+      "result": "new-login-required",
+      "operation": "57ed7bd0-4a39-4250-aa89-9e9e8826c8a8"
+    },
+    {
+      "sequence": 213,
+      "event": "protected-operation",
+      "session": "17a5ae458530c0ce0397",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "new-login-required",
+      "operation": "7e36bb5e-ea8e-42a6-a65c-33af16a94680"
+    },
+    {
+      "sequence": 214,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 215,
+      "event": "session-opened",
+      "session": "5a9efcbbdf8ca55727b7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 216,
+      "event": "protected-operation",
+      "session": "5a9efcbbdf8ca55727b7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "allow",
+      "operation": "0267bf3f-dd54-4758-a8f4-15d03ff46e8b"
+    },
+    {
+      "sequence": 217,
+      "event": "protected-operation",
+      "session": "5a9efcbbdf8ca55727b7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000001,
+      "result": "allow",
+      "operation": "21aff44b-86c9-49b9-938a-2ede8bc0fe50"
+    },
+    {
+      "sequence": 218,
+      "event": "protected-operation",
+      "session": "5a9efcbbdf8ca55727b7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "authoritative-time-unknown",
+      "operation": "5f98c156-222d-4401-b8db-db91158dddee"
+    },
+    {
+      "sequence": 219,
+      "event": "protected-operation",
+      "session": "5a9efcbbdf8ca55727b7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "24h",
+      "authorityTime": 2000000000,
+      "result": "new-login-required",
+      "operation": "6ecad042-2693-4817-b388-e04bce09ebf9"
+    },
+    {
+      "sequence": 220,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 221,
+      "event": "session-opened",
+      "session": "9c0784b6b0075904c4c7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 222,
+      "event": "protected-operation",
+      "session": "9c0784b6b0075904c4c7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow",
+      "operation": "c597a05c-2afa-476a-987b-bdb567427dca"
+    },
+    {
+      "sequence": 223,
+      "event": "logout",
+      "session": "9c0784b6b0075904c4c7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "closed",
+      "operation": null
+    },
+    {
+      "sequence": 224,
+      "event": "protected-operation",
+      "session": "9c0784b6b0075904c4c7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "new-login-required",
+      "operation": "ba2d85d3-1fd0-44d0-bf7c-617885bb4c3d"
+    },
+    {
+      "sequence": 225,
+      "event": "protected-operation",
+      "session": "9c0784b6b0075904c4c7",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "new-login-required",
+      "operation": "d1837844-e5dc-487d-88d2-87d0926c00cb"
+    },
+    {
+      "sequence": 226,
+      "event": "interactive-mfa",
+      "session": null,
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 227,
+      "event": "session-opened",
+      "session": "016219a0fa62c111a35b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "verified",
+      "operation": null
+    },
+    {
+      "sequence": 228,
+      "event": "protected-operation",
+      "session": "016219a0fa62c111a35b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow",
+      "operation": "00750ec3-a1a0-42a4-bdd0-8e242ae59785"
+    },
+    {
+      "sequence": 229,
+      "event": "protected-operation",
+      "session": "016219a0fa62c111a35b",
+      "device": "eU7_Mw8FdCLryUuz6cyzYeXyO_fyxjvzxgqhg4jlwxM",
+      "mode": "per-use",
+      "authorityTime": 2000000060,
+      "result": "allow",
+      "operation": "bf067317-aa45-4d64-a4ef-b9e9e1789a64"
+    }
+  ],
+  "factors": {
+    "successfulDaily": 20,
+    "rejectedDaily": 2,
+    "otherPurpose": 2,
+    "sessions": 20
+  },
+  "packageSha256": "63c3f7173a186a619a5d3a7e7ab143c1f16e52413be6a66ff8a2ec44d10e152a",
+  "limits": {
+    "physicalReboot": "not observed",
+    "sleepWake": "not observed",
+    "poweroffWallClock": "authority-gap simulation",
+    "background": "actual background instance changed",
+    "refresh": "policy eligibility only"
+  },
+  "cleanup": {
+    "removed": true
+  },
+  "finished": "2026-12-06T13:57:59.013Z"
+}

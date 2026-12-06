@@ -1,0 +1,3521 @@
+{
+  "story": "SP05-04",
+  "project": "kg-handoff-8b219b37ed66c3c7",
+  "image": "kagishiro-sp04-local:ef40a320eef61e95",
+  "origin": "https://127.0.0.1:19895",
+  "os": "Windows 11 Pro",
+  "started": "2026-12-06T14:41:51.779Z",
+  "dailyLogins": 6,
+  "cases": [
+    {
+      "case": "existing-device-upgrade",
+      "sameDevice": true,
+      "originalItem": "aab9b6a6-b42c-4fcc-8e50-5f1a65ea0cb5",
+      "revision": 1,
+      "cannotReleaseBeforeOwnerApproval": true,
+      "registeredPublicFingerprint": "4aPiUgov_2QyBMga49HbDFsZSLZyVCcdUBUtHku0Xjc"
+    },
+    {
+      "case": "reveal",
+      "pass": 1,
+      "operation": "7qZKwCPUhr-32obp-271T-eVtnM",
+      "recipientMatched": true,
+      "copy": 0,
+      "fill": 0,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "reveal",
+      "pass": 2,
+      "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4",
+      "recipientMatched": true,
+      "copy": 0,
+      "fill": 0,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "copy",
+      "pass": 1,
+      "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY",
+      "recipientMatched": true,
+      "copy": 1,
+      "fill": 0,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "copy",
+      "pass": 2,
+      "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q",
+      "recipientMatched": true,
+      "copy": 2,
+      "fill": 0,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "fill",
+      "pass": 1,
+      "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o",
+      "recipientMatched": true,
+      "copy": 2,
+      "fill": 1,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "fill",
+      "pass": 2,
+      "operation": "vZq1XnHmNa77Un0uxugnehfygF8",
+      "recipientMatched": true,
+      "copy": 2,
+      "fill": 2,
+      "editorPasswordEmpty": true
+    },
+    {
+      "case": "wrong-master",
+      "operation": "dYzxI7Xw0u9GiuBQyxJNfgVYndE",
+      "copy": 2,
+      "noneReleased": true
+    },
+    {
+      "case": "cancel",
+      "operation": "ej8jNZyqTGGrxGbHaNk_K2Cs0S8",
+      "copy": 2,
+      "noneReleased": true
+    },
+    {
+      "case": "switch-tab",
+      "operation": "DMzMq-i-17gXBuTc32yNwAXkaZA",
+      "copy": 2,
+      "noneReleased": true
+    },
+    {
+      "case": "change-origin",
+      "operation": "PX9U2rPkPbHr-uo2Ln2yzVjP0_A",
+      "copy": 0,
+      "noneReleased": true
+    },
+    {
+      "case": "expired",
+      "operation": "77zsnPqmWW4Je2SC2_jF914_0zQ",
+      "copy": 0,
+      "noneReleased": true
+    },
+    {
+      "case": "missing-master-then-missing-factor",
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "missingMaster": 403,
+      "missingFactor": 403
+    },
+    {
+      "case": "cancel-and-other-operation-factors",
+      "canceled": 403,
+      "otherOperation": 403,
+      "mode": "per-use"
+    },
+    {
+      "case": "expired-switch",
+      "mode": "per-use"
+    },
+    {
+      "case": "change",
+      "before": "per-use",
+      "target": "24h",
+      "peer": "24h",
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw"
+    },
+    {
+      "case": "retry-success",
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "duplicate": true
+    },
+    {
+      "case": "change",
+      "before": "24h",
+      "target": "boot",
+      "peer": "24h",
+      "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw"
+    },
+    {
+      "case": "change",
+      "before": "boot",
+      "target": "24h",
+      "peer": "24h",
+      "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA"
+    },
+    {
+      "case": "change",
+      "before": "24h",
+      "target": "boot",
+      "peer": "24h",
+      "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE"
+    },
+    {
+      "case": "change",
+      "before": "boot",
+      "target": "24h",
+      "peer": "24h",
+      "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg"
+    },
+    {
+      "case": "unknown-boot-fresh-login-switch",
+      "mode": "24h",
+      "osBootEvidence": null
+    },
+    {
+      "case": "change",
+      "before": "24h",
+      "target": "per-use",
+      "peer": "24h",
+      "operation": "KsqXo-AelfMbqBmBL70SUO4W4ek"
+    },
+    {
+      "case": "tighten-24h",
+      "previousRelease": 403,
+      "requiresMaster": true
+    },
+    {
+      "case": "change",
+      "before": "per-use",
+      "target": "boot",
+      "peer": "24h",
+      "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk"
+    },
+    {
+      "case": "change",
+      "before": "boot",
+      "target": "per-use",
+      "peer": "24h",
+      "operation": "0EVQdCiCcsib-l7FfAtylJs71rk"
+    },
+    {
+      "case": "tighten-boot",
+      "previousRelease": 403,
+      "requiresMaster": true
+    },
+    {
+      "case": "change",
+      "before": "per-use",
+      "target": "boot",
+      "peer": "24h",
+      "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE"
+    },
+    {
+      "case": "change",
+      "before": "boot",
+      "target": "per-use",
+      "peer": "24h",
+      "operation": "qTS51z2ydaDONA4NqL_4IAUf5tI"
+    },
+    {
+      "case": "after-tighten-missing-login-mfa",
+      "requiredNewLogin": true,
+      "deliveredAfterLogin": true
+    },
+    {
+      "case": "change",
+      "before": "per-use",
+      "target": "boot",
+      "peer": "24h",
+      "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo"
+    },
+    {
+      "case": "change",
+      "before": "boot",
+      "target": "per-use",
+      "peer": "24h",
+      "operation": "P7QCJdpdHbeFl0SwGkikamYX7hQ"
+    },
+    {
+      "case": "after-tighten-at-24h",
+      "requiredNewLogin": true,
+      "deliveredAfterLogin": true
+    },
+    {
+      "case": "revoked-before-commit",
+      "peerAfter": "24h"
+    }
+  ],
+  "source": {
+    "tools/daily-policy/handoff.mjs": "db0f61fc854d40398f5b5147218d4d3f9f31982e24d4fa2883ab544ce91d345f",
+    "tools/daily-policy/stack.py": "a98ad03841eed611b1cb31a8b79d33856a620dc4c2f71b080d7de8a0da1d185b",
+    "core/auth/daily-policy/controls.yaml": "309e6433681ab368dfe1ad1900b38cf0ca1643e4c2a2b14567cca20f7f2ac852",
+    "core/auth/daily-policy/controls_service.py": "381f585b78c7104c32dbc04bc35652a05386e9c95dceeb9d94f0c6b899be1a7f",
+    "core/auth/daily-policy/service.py": "306af20eff7e80b12d6d87a2d883c911db6dc71807ed70e4099c44e1f37403b7",
+    "core/auth/daily-policy/policy.py": "5f29a11d79100245e9317037df8c8413cd98788881bfcfc7b6f333a772b4e6c8",
+    "clients/shared/daily-controls/controls.js": "1e38f40e08c9c995b449a94bbcb27b4f66d386316fc20e145a31c11557301827",
+    "clients/shared/daily-controls/controls.html": "53aa6ffedec2550b674e7ea08db1e98d665b25610de575ab0ae83b9c797fe539",
+    "clients/shared/daily-controls/receiver.js": "a5cdd0f35294d49c7eb94a4505e01cb77f84216683e97b36613ffd51ace08ad3",
+    "clients/shared/daily-controls/receiver.html": "cb5a8dc24c23e7da189c091342d436054272d1e2d6e5f01ecee459aee18c3f4a",
+    "clients/shared/vault-editor/editor.js": "9d07fe76932045e30ad9f12b84184db26e0776091eda97fb0f99d7a8c7171d33",
+    "clients/shared/vault-editor/build.py": "beeff2ebd50f50b59f9e6e9ea09a7dd5fec120ec47f6d8695372a2fd8dbad4fe",
+    "clients/shared/vault-editor/connect.js": "f20abe09d865cd2631ad9006ed723fa35ce28e7f9136106be8bc77cdfaa9329d",
+    "clients/shared/vault-editor/keys.js": "6d7acef70daedcdaeb8fb4c5182dfbb961d916a154faaae13af9b10e5aebfa8e",
+    "clients/shared/vault-editor/profile.js": "a0de1a83157f06e2cf3bf436822aa130759d0cd0a774c54861fa673dd8ea9b75"
+  },
+  "environment": {
+    "engine": "29.1.3",
+    "deployment": "local-b847506f9163517c83bc99f7",
+    "topology": {
+      "gateway": {
+        "container": "2aab40f39cedb79d3ca4a121610df94344e31dee1d372b8906b0480903d1547e",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "kg-handoff-8b219b37ed66c3c7_default",
+        "bindings": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "19895"
+            }
+          ]
+        },
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-handoff-8b219b37ed66c3c7_edge",
+            "path": "/edge",
+            "writable": false
+          }
+        ]
+      },
+      "backend": {
+        "container": "72ed6dc87079d888e317929aaacb78d7905f10730e08822322adce8ccfa23634",
+        "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+        "mode": "none",
+        "bindings": {},
+        "health": "healthy",
+        "mounts": [
+          {
+            "name": "kg-handoff-8b219b37ed66c3c7_vault",
+            "path": "/data",
+            "writable": true
+          },
+          {
+            "name": "kg-handoff-8b219b37ed66c3c7_edge",
+            "path": "/edge",
+            "writable": true
+          }
+        ]
+      }
+    }
+  },
+  "browsers": {
+    "primary": [
+      "firefox",
+      "160.0",
+      "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ"
+    ],
+    "peer": [
+      "chrome",
+      "Chrome/158.0.8127.108",
+      "z-pwI5OEafc5v0rdMVG1K-Cd_1_2Jb4XUD5KXeu0Bvo"
+    ]
+  },
+  "item": "aab9b6a6-b42c-4fcc-8e50-5f1a65ea0cb5",
+  "authority": {
+    "modes": {
+      "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ": "per-use",
+      "z-pwI5OEafc5v0rdMVG1K-Cd_1_2Jb4XUD5KXeu0Bvo": "24h"
+    },
+    "changes": [
+      {
+        "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "2e1bf83361dcf8535d09",
+        "previous": "per-use",
+        "target": "24h"
+      },
+      {
+        "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "2e1bf83361dcf8535d09",
+        "previous": "24h",
+        "target": "boot"
+      },
+      {
+        "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "2e1bf83361dcf8535d09",
+        "previous": "boot",
+        "target": "24h"
+      },
+      {
+        "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "2e1bf83361dcf8535d09",
+        "previous": "24h",
+        "target": "boot"
+      },
+      {
+        "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "boot",
+        "target": "24h"
+      },
+      {
+        "operation": "KsqXo-AelfMbqBmBL70SUO4W4ek",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "24h",
+        "target": "per-use"
+      },
+      {
+        "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "per-use",
+        "target": "boot"
+      },
+      {
+        "operation": "0EVQdCiCcsib-l7FfAtylJs71rk",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "boot",
+        "target": "per-use"
+      },
+      {
+        "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "per-use",
+        "target": "boot"
+      },
+      {
+        "operation": "qTS51z2ydaDONA4NqL_4IAUf5tI",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "e2c5d4695910fbc82c9b",
+        "previous": "boot",
+        "target": "per-use"
+      },
+      {
+        "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "bfa12304a6593708391a",
+        "previous": "per-use",
+        "target": "boot"
+      },
+      {
+        "operation": "P7QCJdpdHbeFl0SwGkikamYX7hQ",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "session": "bfa12304a6593708391a",
+        "previous": "boot",
+        "target": "per-use"
+      }
+    ],
+    "events": [
+      {
+        "sequence": 1,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 2,
+        "event": "session-opened",
+        "session": "6072c9d01b7f816f0bd7",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 3,
+        "event": "protected-operation",
+        "session": "6072c9d01b7f816f0bd7",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "272c6c6a-a66e-46c4-8a4b-1704a977aa91"
+      },
+      {
+        "sequence": 4,
+        "event": "protected-operation",
+        "session": "6072c9d01b7f816f0bd7",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "7ece9b35-f42d-491c-a071-7f8b2a25aa73"
+      },
+      {
+        "sequence": 5,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 6,
+        "event": "session-opened",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 7,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "644395dc-de40-4d47-8594-0649c0f076d2"
+      },
+      {
+        "sequence": 8,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "9719795f-e948-43df-94e1-ed5d706c063a"
+      },
+      {
+        "sequence": 9,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "JyTmz92RF4YYfXc_4S3-WHmMmIc"
+      },
+      {
+        "sequence": 10,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "00061762-f62a-4010-9109-7c552b379351"
+      },
+      {
+        "sequence": 11,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "47ddd03d-40b2-43b8-bbf2-e6bb5fa0ce6f"
+      },
+      {
+        "sequence": 12,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "d4269ee3-cb0c-4ff3-aaf8-67f03ac988c4"
+      },
+      {
+        "sequence": 13,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "7ec9f36d-69e4-4081-9c0f-47a83241ee37"
+      },
+      {
+        "sequence": 14,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "9fafb972-6dad-4ae9-b164-45a2f5616c95"
+      },
+      {
+        "sequence": 15,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "cea6c1c4-663b-44a0-a45c-430cac2da6df"
+      },
+      {
+        "sequence": 16,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "f8b52ea7-17bc-42fa-aa32-0980e0723c84"
+      },
+      {
+        "sequence": 17,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "7qZKwCPUhr-32obp-271T-eVtnM"
+      },
+      {
+        "sequence": 18,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "82334728-08ff-4285-bbec-0d5730a71af9"
+      },
+      {
+        "sequence": 19,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "e68b760b-258b-487d-b54d-4225e31819fa"
+      },
+      {
+        "sequence": 20,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "7b9334af-58a9-46c4-8fd2-18c59f1ac19e"
+      },
+      {
+        "sequence": 21,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "e97f1b07-a34b-4dba-8c00-f7ff7dee4157"
+      },
+      {
+        "sequence": 22,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "fc0cefcd-e682-4eb3-b6ae-329ec3569e18"
+      },
+      {
+        "sequence": 23,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "7qZKwCPUhr-32obp-271T-eVtnM"
+      },
+      {
+        "sequence": 24,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "7qZKwCPUhr-32obp-271T-eVtnM"
+      },
+      {
+        "sequence": 25,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4"
+      },
+      {
+        "sequence": 26,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "c6f18d55-fdc0-45a0-9851-d1f1e126ece8"
+      },
+      {
+        "sequence": 27,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "dcc2f979-7529-4cad-8c4b-eb01e2a9cfb3"
+      },
+      {
+        "sequence": 28,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "725d18cc-03aa-47d0-b016-0a63bd7ed70a"
+      },
+      {
+        "sequence": 29,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "3e7997bd-d5b9-4f5d-97ab-1129c83ea3b8"
+      },
+      {
+        "sequence": 30,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4"
+      },
+      {
+        "sequence": 31,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "reveal",
+        "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4"
+      },
+      {
+        "sequence": 32,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY"
+      },
+      {
+        "sequence": 33,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "aecee5cf-0bc2-450a-8d61-7cce86cfce98"
+      },
+      {
+        "sequence": 34,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "4238a535-b501-41a7-b81b-df7cd3a95288"
+      },
+      {
+        "sequence": 35,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "680fd108-e4e3-4b19-97c6-9b09cd84c3dd"
+      },
+      {
+        "sequence": 36,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "dc17efa9-bc51-43ad-80aa-301d6f00179f"
+      },
+      {
+        "sequence": 37,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "00a05696-050c-4148-a721-6817b0e50f09"
+      },
+      {
+        "sequence": 38,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY"
+      },
+      {
+        "sequence": 39,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY"
+      },
+      {
+        "sequence": 40,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q"
+      },
+      {
+        "sequence": 41,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "bc256a17-6fab-4dfd-83e9-4490b7628d1d"
+      },
+      {
+        "sequence": 42,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "e8e21540-8dc5-495d-913e-bbf84b36cf35"
+      },
+      {
+        "sequence": 43,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "57ad145a-176f-48dc-b12e-48a5e35449e8"
+      },
+      {
+        "sequence": 44,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "2c30b972-1fa5-4993-98f0-e8fa24837aa4"
+      },
+      {
+        "sequence": 45,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "b9211571-e573-4305-9c21-1732b4e29754"
+      },
+      {
+        "sequence": 46,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q"
+      },
+      {
+        "sequence": 47,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q"
+      },
+      {
+        "sequence": 48,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o"
+      },
+      {
+        "sequence": 49,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "8c23cbd6-c727-4f94-967c-07b19650afa2"
+      },
+      {
+        "sequence": 50,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "4c885280-b654-41e9-80e4-036e88b3f3c3"
+      },
+      {
+        "sequence": 51,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "5e87a763-d63f-48aa-ad78-ed53d0088d52"
+      },
+      {
+        "sequence": 52,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "e5ed5b23-24c4-4454-9bdf-2f56a2ef0fe5"
+      },
+      {
+        "sequence": 53,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "88956a05-76ee-4a79-8cb3-86473e3529d3"
+      },
+      {
+        "sequence": 54,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o"
+      },
+      {
+        "sequence": 55,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o"
+      },
+      {
+        "sequence": 56,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "vZq1XnHmNa77Un0uxugnehfygF8"
+      },
+      {
+        "sequence": 57,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "c6fa25bb-37d6-4c03-b637-7e72e9d98e13"
+      },
+      {
+        "sequence": 58,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "ce1be3ca-eff2-4205-8f7d-ccd1371d5c14"
+      },
+      {
+        "sequence": 59,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "be5d6783-243c-4a86-9e00-a4ab390bd9f9"
+      },
+      {
+        "sequence": 60,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "1122f623-c780-489b-8c51-6664b611fd46"
+      },
+      {
+        "sequence": 61,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "bb720db6-5798-4fd9-902f-96cd7d2647aa"
+      },
+      {
+        "sequence": 62,
+        "event": "fresh-master-proof",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "vZq1XnHmNa77Un0uxugnehfygF8"
+      },
+      {
+        "sequence": 63,
+        "event": "handoff-authorized",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "fill",
+        "operation": "vZq1XnHmNa77Un0uxugnehfygF8"
+      },
+      {
+        "sequence": 64,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "dYzxI7Xw0u9GiuBQyxJNfgVYndE"
+      },
+      {
+        "sequence": 65,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "e9f46874-9315-42b7-9729-2671fc674417"
+      },
+      {
+        "sequence": 66,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "1ca73f49-7794-413a-9a75-47c26ca0e8c3"
+      },
+      {
+        "sequence": 67,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "5c7b6d31-440a-4334-9b13-1215ff71edb4"
+      },
+      {
+        "sequence": 68,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "75ab9350-0602-4073-9c74-0359589e257b"
+      },
+      {
+        "sequence": 69,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "ej8jNZyqTGGrxGbHaNk_K2Cs0S8"
+      },
+      {
+        "sequence": 70,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "DMzMq-i-17gXBuTc32yNwAXkaZA"
+      },
+      {
+        "sequence": 71,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "318955e4-1ebe-48d0-b2a0-37e857569186"
+      },
+      {
+        "sequence": 72,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "PX9U2rPkPbHr-uo2Ln2yzVjP0_A"
+      },
+      {
+        "sequence": 73,
+        "event": "policy-begin",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "copy",
+        "operation": "77zsnPqmWW4Je2SC2_jF914_0zQ"
+      },
+      {
+        "sequence": 74,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000000000,
+        "result": "allow",
+        "operation": "0986332e-3418-4326-bc6e-c73f0a9ecd4b"
+      },
+      {
+        "sequence": 75,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086400,
+        "result": "login-session-expired",
+        "operation": "59316b5e-ffac-4fe2-a150-2fb519d74f52"
+      },
+      {
+        "sequence": 76,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086400,
+        "result": "new-login-required",
+        "operation": "12795345-f517-4dee-a571-aebd65ed4689"
+      },
+      {
+        "sequence": 77,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086400,
+        "result": "new-login-required",
+        "operation": "ea57821b-9e9b-4148-a4dc-6eb6496a345f"
+      },
+      {
+        "sequence": 78,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086400,
+        "result": "new-login-required",
+        "operation": "4a61f1e6-d9dd-48e5-aff5-fe3916f98cdf"
+      },
+      {
+        "sequence": 79,
+        "event": "protected-operation",
+        "session": "b1db2d10271fb8eb6ae6",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086400,
+        "result": "new-login-required",
+        "operation": "240910ac-5d8f-4973-b2cc-4e88c3808762"
+      },
+      {
+        "sequence": 80,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 81,
+        "event": "session-opened",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 82,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "f633f779-9598-4971-82ff-335dad59a225"
+      },
+      {
+        "sequence": 83,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "7fd1ca7c-80fd-473e-86ba-ac075082a7c2"
+      },
+      {
+        "sequence": 84,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus"
+      },
+      {
+        "sequence": 85,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "1df475c5-b303-463d-bcd8-de6793338e6b"
+      },
+      {
+        "sequence": 86,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "c84ca31f-3628-4fca-bd83-a58f018b493e"
+      },
+      {
+        "sequence": 87,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "ccee52f0-0598-4399-acab-f5bb06bde43a"
+      },
+      {
+        "sequence": 88,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus"
+      },
+      {
+        "sequence": 89,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "da006afa-d8ff-4dbb-af65-c5891cb64d81"
+      },
+      {
+        "sequence": 90,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw"
+      },
+      {
+        "sequence": 91,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "8c52d565-5601-4ceb-a7ad-bd3d0dac6f01"
+      },
+      {
+        "sequence": 92,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "b8930544-4ae3-4572-b449-971157533bce"
+      },
+      {
+        "sequence": 93,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "5c77fb56-249a-4604-ac25-4a62d9e89ce7"
+      },
+      {
+        "sequence": 94,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw"
+      },
+      {
+        "sequence": 95,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "0d63488b-134e-4557-8289-c801a8470670"
+      },
+      {
+        "sequence": 96,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "UHqIe89irJLJqWtUeZv39iXNez4"
+      },
+      {
+        "sequence": 97,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "abe69719-b3ee-47df-82f8-f53fd09de5b6"
+      },
+      {
+        "sequence": 98,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "f4c1eb56-2bdd-4369-a3b0-72947af06249"
+      },
+      {
+        "sequence": 99,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "329feefe-a64f-4e05-9e5b-86951518ad84"
+      },
+      {
+        "sequence": 100,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "0e4cc981-6576-4889-8a45-143d1128570a"
+      },
+      {
+        "sequence": 101,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "UHqIe89irJLJqWtUeZv39iXNez4"
+      },
+      {
+        "sequence": 102,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w"
+      },
+      {
+        "sequence": 103,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "10a9b27c-77f1-4103-8545-da7c047d5841"
+      },
+      {
+        "sequence": 104,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "af1f9ca3-bcff-4fd6-94a5-1673af47a728"
+      },
+      {
+        "sequence": 105,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "c8af7747-c525-480d-bba4-f7d269b7c727"
+      },
+      {
+        "sequence": 106,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "be86b39e-df52-424e-97dd-9a160c9b6464"
+      },
+      {
+        "sequence": 107,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "switch",
+        "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w"
+      },
+      {
+        "sequence": 108,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086401,
+        "result": "allow",
+        "operation": "99cf042e-d1f6-48f0-a111-d4e68be9bc32"
+      },
+      {
+        "sequence": 109,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw"
+      },
+      {
+        "sequence": 110,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "80efef00-fd36-43ca-8d44-fc40048193d2"
+      },
+      {
+        "sequence": 111,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "ba3ecb91-7ed6-4b0e-873e-a74a6294e748"
+      },
+      {
+        "sequence": 112,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "57a23c1b-039d-47d4-8b52-f5fa61308ee6"
+      },
+      {
+        "sequence": 113,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "174f4e5a-f811-4c76-9199-77701e2ce184"
+      },
+      {
+        "sequence": 114,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw"
+      },
+      {
+        "sequence": 115,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "73b2d5ab-4df9-4de6-a997-1676bfa66c78"
+      },
+      {
+        "sequence": 116,
+        "event": "switch-mfa",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw"
+      },
+      {
+        "sequence": 117,
+        "event": "policy-changed",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "per-use->24h",
+        "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw"
+      },
+      {
+        "sequence": 118,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw"
+      },
+      {
+        "sequence": 119,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "63358639-940f-4ae6-9ec4-7c7a0361fd4d"
+      },
+      {
+        "sequence": 120,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "7ccc62db-568a-4a75-989c-1f45db7053fd"
+      },
+      {
+        "sequence": 121,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "6a515a48-fbbc-42b3-95a4-7695dd5598c3"
+      },
+      {
+        "sequence": 122,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "0e7dc384-da82-48a1-a981-d27fadc977aa"
+      },
+      {
+        "sequence": 123,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw"
+      },
+      {
+        "sequence": 124,
+        "event": "switch-mfa",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw"
+      },
+      {
+        "sequence": 125,
+        "event": "policy-changed",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "24h->boot",
+        "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw"
+      },
+      {
+        "sequence": 126,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA"
+      },
+      {
+        "sequence": 127,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "794f3a95-dbec-4c11-b33c-43b020f9b096"
+      },
+      {
+        "sequence": 128,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "e184c33b-b634-473e-9b82-285a0b3da2d9"
+      },
+      {
+        "sequence": 129,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "8f2def5e-16be-4c75-a9fe-e6105000f699"
+      },
+      {
+        "sequence": 130,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "ef8e98b2-ddc0-43f2-bce5-5edd1181f06c"
+      },
+      {
+        "sequence": 131,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA"
+      },
+      {
+        "sequence": 132,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "223d82fb-49c3-42e5-8e76-e948e8b5751c"
+      },
+      {
+        "sequence": 133,
+        "event": "switch-mfa",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA"
+      },
+      {
+        "sequence": 134,
+        "event": "policy-changed",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "boot->24h",
+        "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA"
+      },
+      {
+        "sequence": 135,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "0d9050e9-e721-485a-8d37-0bd2b27f9ab6"
+      },
+      {
+        "sequence": 136,
+        "event": "policy-begin",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE"
+      },
+      {
+        "sequence": 137,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "2df1466e-1a16-4909-89d6-70af880936f0"
+      },
+      {
+        "sequence": 138,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "1ec4032e-7b44-485b-9bae-f79062190e06"
+      },
+      {
+        "sequence": 139,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "75bbe859-5aae-412b-a993-9a746e8d9033"
+      },
+      {
+        "sequence": 140,
+        "event": "fresh-master-proof",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE"
+      },
+      {
+        "sequence": 141,
+        "event": "protected-operation",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "b0c62615-8962-41dc-9502-f9b28992f096"
+      },
+      {
+        "sequence": 142,
+        "event": "switch-mfa",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE"
+      },
+      {
+        "sequence": 143,
+        "event": "policy-changed",
+        "session": "2e1bf83361dcf8535d09",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "24h->boot",
+        "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE"
+      },
+      {
+        "sequence": 144,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 145,
+        "event": "session-opened",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 146,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "boot-mfa-required",
+        "operation": "1cab1201-a8f3-4a74-89a5-79f762ce4603"
+      },
+      {
+        "sequence": 147,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow-once",
+        "operation": "bca9b33c-79f9-4f75-8d21-12d549321fee"
+      },
+      {
+        "sequence": 148,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg"
+      },
+      {
+        "sequence": 149,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "boot-mfa-required",
+        "operation": "01fdbabf-ddc6-4271-87c2-ba2b7a1f4e9e"
+      },
+      {
+        "sequence": 150,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "boot-mfa-required",
+        "operation": "7e29a2bb-e075-4c25-b8bb-9fb06ce1669c"
+      },
+      {
+        "sequence": 151,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "boot-mfa-required",
+        "operation": "1a264bc5-cc2b-46c1-9741-d2abc77104ef"
+      },
+      {
+        "sequence": 152,
+        "event": "fresh-master-proof",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg"
+      },
+      {
+        "sequence": 153,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "boot-mfa-required",
+        "operation": "29213437-e5a9-4c38-85c5-de0ce0b3fb06"
+      },
+      {
+        "sequence": 154,
+        "event": "switch-mfa",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg"
+      },
+      {
+        "sequence": 155,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "boot->24h",
+        "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg"
+      },
+      {
+        "sequence": 156,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "a252a9ad-10fa-440c-b2db-a7030acec866"
+      },
+      {
+        "sequence": 157,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "24h",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "6twzMAv7xis2MdM8eYM5GqtlNg4"
+      },
+      {
+        "sequence": 158,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "24h->per-use",
+        "operation": "KsqXo-AelfMbqBmBL70SUO4W4ek"
+      },
+      {
+        "sequence": 159,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "qSnjCBqkZNuExTT-g8l__qINcak"
+      },
+      {
+        "sequence": 160,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc"
+      },
+      {
+        "sequence": 161,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "eaa8bce9-736b-4f82-bd32-6363997d008b"
+      },
+      {
+        "sequence": 162,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "2f7957c2-c1f2-44a9-b032-032e450bc58e"
+      },
+      {
+        "sequence": 163,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "234af973-4db6-4daf-a565-6374d8412cd0"
+      },
+      {
+        "sequence": 164,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "002d9d15-9b13-4bc2-8ed8-a4a4586a0927"
+      },
+      {
+        "sequence": 165,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "2e465bc3-b44f-4aaf-9bbd-8fb0885f76bf"
+      },
+      {
+        "sequence": 166,
+        "event": "fresh-master-proof",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc"
+      },
+      {
+        "sequence": 167,
+        "event": "handoff-authorized",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc"
+      },
+      {
+        "sequence": 168,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk"
+      },
+      {
+        "sequence": 169,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "888dfe4b-4a4c-4bad-8a30-2ec1a5cb5da9"
+      },
+      {
+        "sequence": 170,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "87b57925-010a-4cec-9d70-a107b25f2a2b"
+      },
+      {
+        "sequence": 171,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "48d161aa-c2d7-4440-8718-bda7b32c463a"
+      },
+      {
+        "sequence": 172,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "4fb85c69-a5f2-4200-85d1-3e5b70fb7b64"
+      },
+      {
+        "sequence": 173,
+        "event": "fresh-master-proof",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk"
+      },
+      {
+        "sequence": 174,
+        "event": "switch-mfa",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk"
+      },
+      {
+        "sequence": 175,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "per-use->boot",
+        "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk"
+      },
+      {
+        "sequence": 176,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "AkPZutZMgd23z62jOKicO3IR_Hg"
+      },
+      {
+        "sequence": 177,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "92902146-6ada-4e2f-a75a-a70abb9c25bb"
+      },
+      {
+        "sequence": 178,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "boot->per-use",
+        "operation": "0EVQdCiCcsib-l7FfAtylJs71rk"
+      },
+      {
+        "sequence": 179,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "xLbIYNtmvSSsUs3nbJcxwSBBA60"
+      },
+      {
+        "sequence": 180,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc"
+      },
+      {
+        "sequence": 181,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "0cb86534-7d9a-4721-b8b8-797d84735696"
+      },
+      {
+        "sequence": 182,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "e52f104c-7761-4830-ab59-d0a7c2333e52"
+      },
+      {
+        "sequence": 183,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "a9c272f2-323d-4b04-98db-953dd5636e44"
+      },
+      {
+        "sequence": 184,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "6c234c30-9ec9-4c97-9507-58384d4219de"
+      },
+      {
+        "sequence": 185,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "11418920-ed4d-4885-8988-adb1b3203277"
+      },
+      {
+        "sequence": 186,
+        "event": "fresh-master-proof",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc"
+      },
+      {
+        "sequence": 187,
+        "event": "handoff-authorized",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc"
+      },
+      {
+        "sequence": 188,
+        "event": "policy-begin",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE"
+      },
+      {
+        "sequence": 189,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "7bef1246-822e-4ace-87c2-ae934790db45"
+      },
+      {
+        "sequence": 190,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "acba4916-1dd6-4e57-9fb9-92e33da5fea6"
+      },
+      {
+        "sequence": 191,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "2069ed90-15d4-4238-8788-a9524c0157c2"
+      },
+      {
+        "sequence": 192,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "4f0db39d-f056-4ba8-9f34-cb9727096f9f"
+      },
+      {
+        "sequence": 193,
+        "event": "fresh-master-proof",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE"
+      },
+      {
+        "sequence": 194,
+        "event": "switch-mfa",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE"
+      },
+      {
+        "sequence": 195,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "per-use->boot",
+        "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE"
+      },
+      {
+        "sequence": 196,
+        "event": "protected-operation",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "35d581e0-fb7f-4283-8768-c3fbb0695515"
+      },
+      {
+        "sequence": 197,
+        "event": "policy-changed",
+        "session": "e2c5d4695910fbc82c9b",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "boot->per-use",
+        "operation": "qTS51z2ydaDONA4NqL_4IAUf5tI"
+      },
+      {
+        "sequence": 198,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 199,
+        "event": "session-opened",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 200,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "88643829-5754-44ba-b4fd-9fecf6c13f91"
+      },
+      {
+        "sequence": 201,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "3d2e5498-872a-4ee0-ad96-6103683f1a93"
+      },
+      {
+        "sequence": 202,
+        "event": "policy-begin",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc"
+      },
+      {
+        "sequence": 203,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "886d04a8-af8a-49e3-afd8-3d3fc96ded80"
+      },
+      {
+        "sequence": 204,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "646d1b5b-7e3e-4bd4-ad32-bd2b363a8b2b"
+      },
+      {
+        "sequence": 205,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "60f3c47c-301b-4cfc-b3e3-7ee7de21434f"
+      },
+      {
+        "sequence": 206,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "a9810658-66a0-4d9b-8292-fd59b3ab7a8e"
+      },
+      {
+        "sequence": 207,
+        "event": "fresh-master-proof",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc"
+      },
+      {
+        "sequence": 208,
+        "event": "handoff-authorized",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "reveal",
+        "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc"
+      },
+      {
+        "sequence": 209,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "b7034706-e205-4f78-bf3b-296ae8a32f50"
+      },
+      {
+        "sequence": 210,
+        "event": "policy-begin",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo"
+      },
+      {
+        "sequence": 211,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "b3c9cc1d-fd3c-49ad-80fe-2871d4c71bd3"
+      },
+      {
+        "sequence": 212,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "9994e00c-125f-41de-85f1-66f1485f0978"
+      },
+      {
+        "sequence": 213,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "0323e9f6-656b-4d8f-a64b-691f0392dfda"
+      },
+      {
+        "sequence": 214,
+        "event": "fresh-master-proof",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "switch",
+        "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo"
+      },
+      {
+        "sequence": 215,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "07db1719-1a9f-48a6-9585-ae9cfd3514c3"
+      },
+      {
+        "sequence": 216,
+        "event": "switch-mfa",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000086462,
+        "result": "verified",
+        "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo"
+      },
+      {
+        "sequence": 217,
+        "event": "policy-changed",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "per-use->boot",
+        "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo"
+      },
+      {
+        "sequence": 218,
+        "event": "protected-operation",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "boot",
+        "authorityTime": 2000086462,
+        "result": "allow",
+        "operation": "a84b76e0-ce39-4005-904e-7794c54f18f1"
+      },
+      {
+        "sequence": 219,
+        "event": "policy-changed",
+        "session": "bfa12304a6593708391a",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "boot->per-use",
+        "operation": "P7QCJdpdHbeFl0SwGkikamYX7hQ"
+      },
+      {
+        "sequence": 220,
+        "event": "interactive-mfa",
+        "session": null,
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 221,
+        "event": "session-opened",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "verified",
+        "operation": null
+      },
+      {
+        "sequence": 222,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "f072d179-1557-4f10-b1c2-db9c01efea6b"
+      },
+      {
+        "sequence": 223,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "82a79a8d-9661-4fec-a7e9-524e86499ad1"
+      },
+      {
+        "sequence": 224,
+        "event": "policy-begin",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "reveal",
+        "operation": "JyBN00pSzJOZKOYmajee_JRirYQ"
+      },
+      {
+        "sequence": 225,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "6e7ca207-9d08-4006-9e0a-6ea331ee3e7b"
+      },
+      {
+        "sequence": 226,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "74bfbd23-e1e5-4327-879b-f7ba6f9be6b3"
+      },
+      {
+        "sequence": 227,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "4cf0dd16-1d42-4ad0-adfe-8dd88ce4dcec"
+      },
+      {
+        "sequence": 228,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "2bb3903e-a59a-4cf8-9202-ffc1d2f4281b"
+      },
+      {
+        "sequence": 229,
+        "event": "fresh-master-proof",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "reveal",
+        "operation": "JyBN00pSzJOZKOYmajee_JRirYQ"
+      },
+      {
+        "sequence": 230,
+        "event": "handoff-authorized",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "reveal",
+        "operation": "JyBN00pSzJOZKOYmajee_JRirYQ"
+      },
+      {
+        "sequence": 231,
+        "event": "policy-begin",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "switch",
+        "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw"
+      },
+      {
+        "sequence": 232,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "81c9c51d-3600-45b9-88a3-3b950e7a7bd8"
+      },
+      {
+        "sequence": 233,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "f840434b-9dc1-4998-baab-a6431ec350b3"
+      },
+      {
+        "sequence": 234,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "d848f04c-1580-4506-9c24-9277957d677a"
+      },
+      {
+        "sequence": 235,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "d20a598b-587a-4eb5-8bb2-3263e309b36f"
+      },
+      {
+        "sequence": 236,
+        "event": "fresh-master-proof",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "switch",
+        "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw"
+      },
+      {
+        "sequence": 237,
+        "event": "protected-operation",
+        "session": "d69646c0f08be68ccbac",
+        "device": "KAggQvxA26Q4jMrCE1rJFP8cR_PGFErKnibclKiZ1NQ",
+        "mode": "per-use",
+        "authorityTime": 2000172862,
+        "result": "allow",
+        "operation": "71f9b868-6d0e-413d-a31e-c74382bf3593"
+      }
+    ]
+  },
+  "requests": [
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/register",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "JyTmz92RF4YYfXc_4S3-WHmMmIc",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 403,
+      "operation": "JyTmz92RF4YYfXc_4S3-WHmMmIc",
+      "reason": "policy-verifier-unavailable"
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "JyTmz92RF4YYfXc_4S3-WHmMmIc",
+      "reason": null
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "7qZKwCPUhr-32obp-271T-eVtnM",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "7qZKwCPUhr-32obp-271T-eVtnM",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "7qZKwCPUhr-32obp-271T-eVtnM",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "KmQhwdR-Ky0nuAPXfUWtD7Mi-x4",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "jvyvBv5cNGzQiUcjHAOjvsz7xJY",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "EGFhOUOCv6TNzhD-TY3SET7O46Q",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "u6Y23_lw-0_B78piz0HZ46Wh5_o",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "vZq1XnHmNa77Un0uxugnehfygF8",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "vZq1XnHmNa77Un0uxugnehfygF8",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "vZq1XnHmNa77Un0uxugnehfygF8",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "dYzxI7Xw0u9GiuBQyxJNfgVYndE",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "dYzxI7Xw0u9GiuBQyxJNfgVYndE",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "ej8jNZyqTGGrxGbHaNk_K2Cs0S8",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "ej8jNZyqTGGrxGbHaNk_K2Cs0S8",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "DMzMq-i-17gXBuTc32yNwAXkaZA",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "DMzMq-i-17gXBuTc32yNwAXkaZA",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "PX9U2rPkPbHr-uo2Ln2yzVjP0_A",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "PX9U2rPkPbHr-uo2Ln2yzVjP0_A",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "77zsnPqmWW4Je2SC2_jF914_0zQ",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "77zsnPqmWW4Je2SC2_jF914_0zQ",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "reason": "fresh-bound-mfa-required"
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "reason": "owner-or-mfa-refused"
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "v-Y86TWvo8Ti73i3GjB-owQEUus",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "W9cRE6E5ci2oTz91vu7tDmINKhw",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "UHqIe89irJLJqWtUeZv39iXNez4",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "UHqIe89irJLJqWtUeZv39iXNez4",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "UHqIe89irJLJqWtUeZv39iXNez4",
+      "reason": "owner-or-mfa-refused"
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "UHqIe89irJLJqWtUeZv39iXNez4",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "D2d1jy-7xTlz48Ake7XlS8Trx8w",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "4MfrAZTzlItCJj3GHetzFHKWmvw",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "dhLEt4b2P2ufKgm_V3Z6cWjndXw",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "sTYPCxJ5JIm70bm7DbXTWI6L0SA",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "luMeFpIjgoKjakfgpq8IB3WPzhE",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "T8YnVE9KW9GtFs_euayN8k9KiYg",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "6twzMAv7xis2MdM8eYM5GqtlNg4",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "KsqXo-AelfMbqBmBL70SUO4W4ek",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 403,
+      "operation": "6twzMAv7xis2MdM8eYM5GqtlNg4",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "qSnjCBqkZNuExTT-g8l__qINcak",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "qSnjCBqkZNuExTT-g8l__qINcak",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "6KQt4Uhx7GullQmJMgPm_14MdKc",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "CddOAtUB_7FtgVBBDKmzUqM1skk",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "AkPZutZMgd23z62jOKicO3IR_Hg",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "0EVQdCiCcsib-l7FfAtylJs71rk",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 403,
+      "operation": "AkPZutZMgd23z62jOKicO3IR_Hg",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "xLbIYNtmvSSsUs3nbJcxwSBBA60",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 200,
+      "operation": "xLbIYNtmvSSsUs3nbJcxwSBBA60",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "9jXgQyVc4ZSLdV3xTCKOWwYCDpc",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "1ZPiA01oQXfGUCA5i6w8NiEVqxE",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "qTS51z2ydaDONA4NqL_4IAUf5tI",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 403,
+      "operation": null,
+      "reason": "daily-login-required"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "Ktul5SM7Dq2TAXUKPZK_WzdzlGc",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 200,
+      "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "fqX1fkA5TkGWClWyoSIgbpKRMZo",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "P7QCJdpdHbeFl0SwGkikamYX7hQ",
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 403,
+      "operation": null,
+      "reason": "daily-login-required"
+    },
+    {
+      "route": "/policy/status",
+      "status": 200,
+      "operation": null,
+      "reason": null
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "JyBN00pSzJOZKOYmajee_JRirYQ",
+      "reason": null
+    },
+    {
+      "route": "/policy/release",
+      "status": 200,
+      "operation": "JyBN00pSzJOZKOYmajee_JRirYQ",
+      "reason": null
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "JyBN00pSzJOZKOYmajee_JRirYQ",
+      "reason": "operation-no-longer-valid"
+    },
+    {
+      "route": "/policy/begin",
+      "status": 200,
+      "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw",
+      "reason": null
+    },
+    {
+      "route": "/policy/step",
+      "status": 200,
+      "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw",
+      "reason": null
+    },
+    {
+      "route": "/policy/commit",
+      "status": 403,
+      "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw",
+      "reason": "inactive-device"
+    },
+    {
+      "route": "/policy/cancel",
+      "status": 403,
+      "operation": "9awRClQYOxAQCeVUn3hyfrrDVCw",
+      "reason": "inactive-device"
+    }
+  ],
+  "cleanup": {
+    "removed": true
+  },
+  "finished": "2026-12-06T14:45:07.763Z"
+}

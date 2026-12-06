@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3","-B","/inflight/service.py"]
+    volumes:
+      - ${INFLIGHT_SOURCE:?}:/inflight:ro

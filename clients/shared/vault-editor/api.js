@@ -4,7 +4,7 @@ import {b64, sha} from './base.js';
 
 export async function requestItem(device, token, id, body, signal, suffix = '') {
   if (!/^[A-Za-z0-9_-]{1,128}$/.test(id)) throw Error('invalid item ID');
-  if (suffix && !/^(?:backup|operations\/[A-Za-z0-9_-]{1,128})$/.test(suffix)) throw Error('invalid item route');
+  if (suffix && !/^(?:backup|membership|segments\/[1-9][0-9]{0,12}\/(?:0|[1-9][0-9]{0,8})|operations\/[A-Za-z0-9_-]{1,128})$/.test(suffix)) throw Error('invalid item route');
   const url = origin + '/items/' + id + (suffix ? '/' + suffix : '');
   const method = body ? 'PUT' : 'GET';
   const {jwk} = await publicIdentity(device);

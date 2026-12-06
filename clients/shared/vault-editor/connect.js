@@ -13,8 +13,8 @@ export async function portal(code,device,signal) {
     return r.json();
   }
   const {jwk,jkt} = await publicIdentity(device);
-  const {deployment,owner,vault,reservation} = await post('/connect/start',{key:jwk});
-  return {binding:{deployment,owner,vault},first:!!reservation,async exchange(profile,key) {
+  const {deployment,owner,vault,reservation,policyLoginChallenge} = await post('/connect/start',{key:jwk});
+  return {binding:{deployment,owner,vault},first:!!reservation,async exchange(profile,key,provePolicyLogin) {
     if (reservation) {
       const r = reservation, now = Math.floor(Date.now()/1000);
       if (r.key!==jkt || r.request.deployment!==deployment || r.request.owner!==owner) throw Error('reservation binding');
@@ -27,9 +27,20 @@ export async function portal(code,device,signal) {
           who.subject!==owner || c.payloadDigest!==hex(await sha(wire(envelope)))) throw Error('challenge binding');
       const signature = await deviceSignature(device,wire(['sp03-device-v1',who.issuer,owner,deployment,c.action,
         c.request,c.challenge,c.payloadDigest]));
-      await post('/connect/finish',{challenge:c.challenge,signature,envelope});
+      const finish = {challenge:c.challenge,signature,envelope};
+      if (profile.policyKey) {
+        finish.policyKey = profile.policyKey.publicKey;
+        finish.policyBinding = await deviceSignature(device,wire(['daily-policy-enroll',c.challenge,finish.policyKey]));
+      }
+      await post('/connect/finish',finish);
     }
-    const grant = await post('/connect/grant',{});
+    const body = {};
+    if (policyLoginChallenge && provePolicyLogin && profile.policyKey) {
+      if (policyLoginChallenge.length!==4 || policyLoginChallenge[0]!=='daily-policy-login-v1' ||
+          policyLoginChallenge[1]!==deployment || policyLoginChallenge[2]!==jkt) throw Error('wrong policy login binding');
+      body.policySessionProof = await provePolicyLogin(policyLoginChallenge);
+    }
+    const grant = await post('/connect/grant',body);
     return (await post('/token',grant,{DPoP:await dpopProof(device,'POST',origin+'/token')})).access_token;
   }};
 }

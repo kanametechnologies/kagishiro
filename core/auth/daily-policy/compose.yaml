@@ -1,0 +1,7 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/daily/service.py"]
+    environment:
+      KAGISHIRO_DAILY_ACCEPTANCE: ${KAGISHIRO_DAILY_ACCEPTANCE:-0}
+    volumes:
+      - ${KAGISHIRO_DAILY_SRC:?set local daily policy directory}:/daily:ro

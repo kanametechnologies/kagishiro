@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kagishiro 設備管理</title>
+<link rel="stylesheet" href="/portal.css">
+<main><h1>設備管理</h1>
+<form id="login"><label>測試 Owner 登入碼 <input id="owner" type="password" required></label>
+<label>本次 MFA 碼 <input id="mfa" type="password" required></label>
+<label>目前設備指紋 <input id="actor" required size="45"></label><button>登入</button></form>
+<p id="status" role="status"></p>
+<section id="desk" hidden>
+<button id="list">讀取設備與事件</button> <button id="lookup" disabled>查回上次操作</button>
+<div class="table-wrap"><table><caption>設備清單</caption><thead><tr><th>設備</th><th>類型</th><th>指紋</th><th>登錄時間 UTC</th><th>最後使用 UTC</th><th>狀態</th><th>操作</th></tr></thead><tbody id="devices"></tbody></table></div>
+<section id="choice" hidden><h2 id="choiceTitle"></h2><p id="target"></p>
+<label id="nameLabel">設備新名稱 <input id="newName" maxlength="80"></label>
+<button id="confirm">確認目標並要求設備證明</button> <button id="cancel">取消</button></section>
+<section id="pending" hidden><h2>確認本次設備操作</h2>
+<label>複製到設備簽署頁 <textarea id="challenge" readonly rows="3" cols="68"></textarea></label>
+<label>貼回本次設備證明 <textarea id="proof" rows="2" cols="68"></textarea></label>
+<button id="submit">送出已確認操作</button> <button id="discard">取消</button></section>
+<p id="receipt" role="status"></p>
+<div class="table-wrap"><table><caption>部署事件</caption><thead><tr><th>權威順序</th><th>事件與目標</th><th>提交時間 UTC</th><th>通知</th><th>各路徑確認</th></tr></thead><tbody id="events"></tbody></table></div>
+</section></main><script type="module" src="/portal.js"></script></html>

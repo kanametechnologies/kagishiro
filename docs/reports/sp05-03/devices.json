@@ -1,0 +1,88 @@
+{
+  "story": "SP05-03",
+  "scope": "authority-only, independent session bindings",
+  "environment": "local network-isolated Rancher container",
+  "cases": [
+    {
+      "label": "unrelated known boot first",
+      "session": "second",
+      "device": "device-B",
+      "mode": "boot",
+      "authorityTime": 2010000000,
+      "expected": "allow",
+      "actual": "allow"
+    },
+    {
+      "label": "device A before deadline",
+      "session": "first",
+      "device": "device-A",
+      "mode": "24h",
+      "authorityTime": 2010086399,
+      "expected": "allow",
+      "actual": "allow"
+    },
+    {
+      "label": "wrong device with A session",
+      "session": "first",
+      "device": "device-B",
+      "mode": "24h",
+      "authorityTime": 2010086399,
+      "expected": "new-login-required",
+      "actual": "new-login-required"
+    },
+    {
+      "label": "A reaches exact deadline",
+      "session": "first",
+      "device": "device-A",
+      "mode": "24h",
+      "authorityTime": 2010086400,
+      "expected": "daily-mfa-expired",
+      "actual": "daily-mfa-expired"
+    },
+    {
+      "label": "B still in same known boot",
+      "session": "second",
+      "device": "device-B",
+      "mode": "boot",
+      "authorityTime": 2010086400,
+      "expected": "allow",
+      "actual": "allow"
+    },
+    {
+      "label": "third session uses own T",
+      "session": "third",
+      "device": "device-A",
+      "mode": "per-use",
+      "authorityTime": 2010086400,
+      "expected": "allow",
+      "actual": "allow"
+    },
+    {
+      "label": "B boot proof unavailable",
+      "session": "second",
+      "device": "device-B",
+      "mode": "boot",
+      "authorityTime": 2010086401,
+      "expected": "boot-mfa-required",
+      "actual": "boot-mfa-required"
+    },
+    {
+      "label": "old B session cannot reopen",
+      "session": "second",
+      "device": "device-B",
+      "mode": "boot",
+      "authorityTime": 2010086402,
+      "expected": "new-login-required",
+      "actual": "new-login-required"
+    },
+    {
+      "label": "third exact deadline",
+      "session": "third",
+      "device": "device-A",
+      "mode": "per-use",
+      "authorityTime": 2010086410,
+      "expected": "login-session-expired",
+      "actual": "login-session-expired"
+    }
+  ]
+}

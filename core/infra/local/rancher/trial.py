@@ -42,10 +42,13 @@ class Trial(rt.PersistentStack):
         claims = self.portal.owner(self.manager.cookies[self.portal.cookie_name])
         self.observe(self.operation,"local-idp","verified signed Owner claims",claims)
         rows = self.state()["linked"]
-        check(not rows or rows[0]["publicKeyJkt"] == intended, "device-not-enrolled")
+        check(not rows or self.login_device_allowed(rows[0], intended), "device-not-enrolled")
         self.intended = intended
         self.connection_code = secrets.token_urlsafe(32)
         return {**result, "device":intended, "connectionCode":self.connection_code}
+
+    def login_device_allowed(self, first, intended):
+        return first["publicKeyJkt"] == intended
 
     def connect(self, route, code, body):
         self.assert_owner(self.ticket)

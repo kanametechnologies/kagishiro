@@ -1,0 +1,40 @@
+services:
+  backend:
+    command: ["/usr/bin/python3","-B","/pair/server.py"]
+    volumes:
+      - ${PAIR_SOURCE:?}:/pair:ro
+      - ../../../enrollment/device-admin:/app/core/enrollment/device-admin:ro
+      - ${PAIR_AUTHORITY:?}:/pairbin/authority:ro
+      - sms:/sms
+      - email:/email
+    depends_on:
+      sms:
+        condition: service_healthy
+      email:
+        condition: service_healthy
+  sms: &inbox
+    image: ${KAGISHIRO_LOCAL_IMAGE}
+    pull_policy: never
+    command: ["/usr/bin/python3","-B","/pair/inbox.py","sms"]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: [/tmp]
+    volumes:
+      - ${PAIR_SOURCE}:/pair:ro
+      - sms:/inbox
+    healthcheck:
+      test: ["CMD","/usr/bin/python3","-c","import os;assert os.path.exists('/inbox/send.sock')"]
+      interval: 1s
+      timeout: 3s
+      retries: 15
+  email:
+    <<: *inbox
+    command: ["/usr/bin/python3","-B","/pair/inbox.py","email"]
+    volumes:
+      - ${PAIR_SOURCE}:/pair:ro
+      - email:/inbox
+volumes:
+  sms: {}
+  email: {}

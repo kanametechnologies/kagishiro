@@ -1,0 +1,22 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/app/core/enrollment/device-admin/portal.py"]
+    volumes:
+      - ./runtime.py:/app/core/infra/local/rancher/runtime.py:ro
+      - ../../../enrollment/device-admin:/app/core/enrollment/device-admin:ro
+      - notifications:/notifications
+  receiver:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?local image required}
+    pull_policy: never
+    command: ["/usr/bin/python3","-B","/worker/receiver.py"]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ../../../enrollment/device-admin:/worker:ro
+      - notifications:/notifications
+      - inbox:/inbox
+volumes:
+  notifications: {}
+  inbox: {}

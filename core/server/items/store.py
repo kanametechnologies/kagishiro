@@ -14,6 +14,13 @@ IDENTIFIER = re.compile(r"[A-Za-z0-9_-]{1,128}")
 MAX_CIPHERTEXT = 256 * 1024
 BACKUP_PROGRESS = Path("/backup-progress/delivery.sqlite")
 DIGEST = re.compile(r"[0-9a-f]{64}")
+PAIRED_SCHEMA = """
+CREATE TABLE IF NOT EXISTS paired_devices (
+    signing TEXT PRIMARY KEY, public_key BLOB NOT NULL, recipient TEXT NOT NULL,
+    vault_result TEXT NOT NULL REFERENCES vaults(result), request TEXT NOT NULL UNIQUE,
+    active INTEGER NOT NULL CHECK(active IN (0,1))
+);
+"""
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS item_versions (
     vault_result TEXT NOT NULL REFERENCES vaults(result),
@@ -69,8 +76,9 @@ def receipt(item, version, operation, sha):
 
 
 class ItemStore:
-    def __init__(self, enrollment_db):
+    def __init__(self, enrollment_db, paired_registry=None):
         self.uri = Path(enrollment_db).resolve().as_uri() + "?mode=rw"
+        self.paired_registry = paired_registry
         with closing(self.connect()) as db:
             initialize_items(db)
 
@@ -78,6 +86,8 @@ class ItemStore:
         db = sqlite3.connect(self.uri, uri=True, isolation_level=None, timeout=8)
         db.execute("PRAGMA foreign_keys=ON")
         db.execute("PRAGMA synchronous=FULL")
+        if self.paired_registry is not None:
+            db.execute("ATTACH DATABASE ? AS registry", (str(self.paired_registry),))
         return db
 
     def apply(self, item, mutation, revalidate, *, operation=None, backup=False):
@@ -86,31 +96,45 @@ class ItemStore:
             raise ApiError(400, "invalid-item-id")
         with closing(self.connect()) as db, db:
             db.execute("BEGIN" if mutation is None else "BEGIN IMMEDIATE")
-            caller = revalidate()
-            row = db.execute("""SELECT v.result, d.public_key FROM owners o
-                                JOIN vaults v USING(result) JOIN devices d USING(result)
-                                WHERE o.issuer=? AND o.subject=? AND o.deployment=? AND v.vault=?""",
-                             (caller.issuer, caller.owner, caller.deployment, caller.vault)).fetchone()
-            if row is None:
-                raise ApiError(403, "no-enrolled-vault")
-            vault_result, committed_key = row
-            key = ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), committed_key)
-            if key.public_numbers() != caller.key.public_numbers():
+            return self.apply_in(db, item, mutation, revalidate(), operation=operation, backup=backup)
+
+    def vault_for(self, db, caller):
+        row = db.execute("""SELECT v.result, d.public_key FROM owners o
+                            JOIN vaults v USING(result) JOIN devices d USING(result)
+                            WHERE o.issuer=? AND o.subject=? AND o.deployment=? AND v.vault=?""",
+                         (caller.issuer, caller.owner, caller.deployment, caller.vault)).fetchone()
+        if row is None:
+            raise ApiError(403, "no-enrolled-vault")
+        vault_result, committed_key = row
+        key = ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), committed_key)
+        if key.public_numbers() != caller.key.public_numbers():
+            paired = self.paired_registry and db.execute("""SELECT p.public_key FROM paired_devices p
+                JOIN registry.devices d ON d.id=p.signing WHERE p.vault_result=? AND p.signing=?
+                AND p.active=1 AND d.state='active'""", (vault_result, caller.thumb)).fetchone()
+            if not paired or ec.EllipticCurvePublicKey.from_encoded_point(
+                    ec.SECP256R1(), paired[0]).public_numbers() != caller.key.public_numbers():
                 raise ApiError(403, "device-not-enrolled")
-            if backup:
-                return backup_status(db, vault_result, caller.vault, item)
-            if operation is not None:
-                return lookup_receipt(db, vault_result, caller.thumb, item, operation)
-            if mutation is None:
-                row = db.execute("""SELECT version, ciphertext, sha256 FROM item_versions
-                                    WHERE vault_result=? AND item_id=? ORDER BY version DESC LIMIT 1""",
-                                 (vault_result, item)).fetchone()
-                if row is None:
-                    raise ApiError(404, "item-not-found")
-                version, data, sha = row
-                return {"id": item, "version": version, "ciphertext": base64.b64encode(data).decode("ascii"),
-                        "ciphertextSha256": sha}
-            return self.write(db, vault_result, caller.thumb, item, mutation)
+        return vault_result
+
+    def apply_in(self, db, item, mutation, caller, *, operation=None, backup=False):
+        """Use the caller's open transaction when the live registry shares the commit."""
+        if not isinstance(item, str) or not IDENTIFIER.fullmatch(item):
+            raise ApiError(400, "invalid-item-id")
+        vault_result = self.vault_for(db, caller)
+        if backup:
+            return backup_status(db, vault_result, caller.vault, item)
+        if operation is not None:
+            return lookup_receipt(db, vault_result, caller.thumb, item, operation)
+        if mutation is None:
+            row = db.execute("""SELECT version, ciphertext, sha256 FROM item_versions
+                                WHERE vault_result=? AND item_id=? ORDER BY version DESC LIMIT 1""",
+                             (vault_result, item)).fetchone()
+            if row is None:
+                raise ApiError(404, "item-not-found")
+            version, data, sha = row
+            return {"id": item, "version": version, "ciphertext": base64.b64encode(data).decode("ascii"),
+                    "ciphertextSha256": sha}
+        return self.write(db, vault_result, caller.thumb, item, mutation)
 
     @staticmethod
     def write(db, vault, device, item, mutation):
@@ -194,6 +218,7 @@ def initialize_items(db):
     """Backfill and switch on incremental capture under one SQLite writer lock."""
     with db:
         db.execute("BEGIN IMMEDIATE")
+        db.execute(PAIRED_SCHEMA)
         db.execute(SCHEMA)
         db.execute("""CREATE TABLE IF NOT EXISTS item_backup_events (
             seq INTEGER PRIMARY KEY,

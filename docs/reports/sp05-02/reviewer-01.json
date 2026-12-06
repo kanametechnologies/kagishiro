@@ -1,0 +1,645 @@
+{
+  "story": "SP05-02",
+  "startUnix": 1796568107.2221954,
+  "project": "kg-approval-af68664347b8",
+  "host": "Windows-11-10.0.26100-SP0",
+  "head": "46b860e8ac54a8c74e64fd63e7794d740a34ef96",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "cases": {
+    "comparison": {
+      "B": {
+        "state": "pending",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "B703-83F7-0C4E-A500-859A-B8EB"
+      },
+      "C": {
+        "state": "pending",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+          "signing": "Le_UwYu71i-lkjCrkalYOTQ-YsOHck1bLJf_xbPbWe0",
+          "recipient": "1OwUx3RDWQ6KfzkpEdDlWmMUB8f1XRisrBR_5hFY1Qc"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "0DAF-7C77-3167-5993-14F3-75E5"
+      },
+      "A": {
+        "state": "pending",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "B703-83F7-0C4E-A500-859A-B8EB"
+      },
+      "wrongPasswordLocked": true,
+      "wrongCodeLocked": true,
+      "ownerScreen": {
+        "state": "待批准",
+        "details": "設備名稱　旅行筆電\nOwner　owner-fixture\n部署　local-695fb1367d78cdcf9abd4993\nVault　vault-fixture\n用途　add-device\n請求　Y3BEKVNZSNLSUC5F67Y3HNAXNX\n簽署公鑰指紋　1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ\n收件公鑰指紋　AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4\n核對碼　B703-83F7-0C4E-A500-859A-B8EB",
+        "approveDisabled": true,
+        "screenshot": "reviewer-01-owner.png"
+      },
+      "candidateScreen": {
+        "state": "待批准",
+        "details": "設備名稱　旅行筆電\nOwner　owner-fixture\n部署　local-695fb1367d78cdcf9abd4993\nVault　vault-fixture\n用途　add-device\n請求　Y3BEKVNZSNLSUC5F67Y3HNAXNX\n簽署公鑰指紋　1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ\n收件公鑰指紋　AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4\n核對碼　B703-83F7-0C4E-A500-859A-B8EB",
+        "approveDisabled": true,
+        "screenshot": "reviewer-01-candidate.png"
+      }
+    },
+    "beforeSubmit": {
+      "lockedAfterReload": {
+        "locked": true
+      },
+      "ownerReadback": {
+        "state": "pending",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "B703-83F7-0C4E-A500-859A-B8EB"
+      },
+      "counts": {
+        "approved": 0,
+        "rejected": 0,
+        "devices": 1
+      }
+    },
+    "changedInputs": {
+      "outcomes": {
+        "request": {
+          "error": "decision-binding"
+        },
+        "deployment": {
+          "error": "decision-binding"
+        },
+        "signing": {
+          "error": "decision-binding"
+        },
+        "recipient": {
+          "error": "decision-binding"
+        }
+      },
+      "connectionCodeOnly": {
+        "http": 403,
+        "decision": "owner-session-required"
+      },
+      "counts": {
+        "approved": 0,
+        "rejected": 0,
+        "devices": 1
+      },
+      "vaultRights": {
+        "read": {
+          "http": 403,
+          "received": false
+        },
+        "write": {
+          "http": 403,
+          "received": false
+        },
+        "material": false
+      }
+    },
+    "approvedWithLostReply": {
+      "replyLost": true,
+      "ownerReadback": {
+        "state": "approved",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "name": "旅行筆電",
+        "approval": "ef8d2cd5f1d4945281de5ff8d6ad5396",
+        "code": "B703-83F7-0C4E-A500-859A-B8EB"
+      },
+      "intentPersistedBeforeReply": true,
+      "intentAfterReloadAndReview": {
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "approval": "ef8d2cd5f1d4945281de5ff8d6ad5396"
+      },
+      "candidateConfirmed": true,
+      "otherDeviceOwnRequest": {
+        "state": "pending",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+          "signing": "Le_UwYu71i-lkjCrkalYOTQ-YsOHck1bLJf_xbPbWe0",
+          "recipient": "1OwUx3RDWQ6KfzkpEdDlWmMUB8f1XRisrBR_5hFY1Qc"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "0DAF-7C77-3167-5993-14F3-75E5"
+      },
+      "otherDeviceForB": {
+        "error": "candidate-binding"
+      },
+      "counts": {
+        "approved": 1,
+        "rejected": 0,
+        "devices": 1
+      },
+      "vaultRightsBeforeDelivery": {
+        "read": {
+          "http": 403,
+          "received": false
+        },
+        "write": {
+          "http": 403,
+          "received": false
+        },
+        "material": false
+      }
+    },
+    "rejected": {
+      "candidateScreen": {
+        "state": "已拒絕",
+        "details": "設備名稱　旅行筆電\nOwner　owner-fixture\n部署　local-695fb1367d78cdcf9abd4993\nVault　vault-fixture\n用途　add-device\n請求　Z5ZMI3Q7D3WWYIAFLXP74QEC4C\n簽署公鑰指紋　Le_UwYu71i-lkjCrkalYOTQ-YsOHck1bLJf_xbPbWe0\n收件公鑰指紋　1OwUx3RDWQ6KfzkpEdDlWmMUB8f1XRisrBR_5hFY1Qc\n核對碼　0DAF-7C77-3167-5993-14F3-75E5",
+        "approveDisabled": true
+      },
+      "state": {
+        "state": "rejected",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+          "signing": "Le_UwYu71i-lkjCrkalYOTQ-YsOHck1bLJf_xbPbWe0",
+          "recipient": "1OwUx3RDWQ6KfzkpEdDlWmMUB8f1XRisrBR_5hFY1Qc"
+        },
+        "name": "旅行筆電",
+        "approval": null,
+        "code": "0DAF-7C77-3167-5993-14F3-75E5"
+      },
+      "counts": {
+        "approved": 1,
+        "rejected": 1,
+        "devices": 1
+      },
+      "vaultRights": {
+        "read": {
+          "http": 403,
+          "received": false
+        },
+        "write": {
+          "http": 403,
+          "received": false
+        },
+        "material": false
+      }
+    },
+    "twoTabs": {
+      "responses": [
+        {
+          "state": "approved",
+          "binding": {
+            "owner": "owner-fixture",
+            "deployment": "local-695fb1367d78cdcf9abd4993",
+            "vault": "vault-fixture",
+            "purpose": "add-device",
+            "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+            "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+            "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+          },
+          "name": "旅行筆電",
+          "approval": "96d75ed879ba1bf6349d812917d47b14",
+          "code": "2C64-8BBE-39C2-1A0F-18C7-EBD5"
+        },
+        {
+          "state": "approved",
+          "binding": {
+            "owner": "owner-fixture",
+            "deployment": "local-695fb1367d78cdcf9abd4993",
+            "vault": "vault-fixture",
+            "purpose": "add-device",
+            "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+            "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+            "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+          },
+          "name": "旅行筆電",
+          "approval": "96d75ed879ba1bf6349d812917d47b14",
+          "code": "2C64-8BBE-39C2-1A0F-18C7-EBD5"
+        }
+      ],
+      "ownerReadback": {
+        "state": "approved",
+        "binding": {
+          "owner": "owner-fixture",
+          "deployment": "local-695fb1367d78cdcf9abd4993",
+          "vault": "vault-fixture",
+          "purpose": "add-device",
+          "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+          "signing": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ",
+          "recipient": "AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4"
+        },
+        "name": "旅行筆電",
+        "approval": "96d75ed879ba1bf6349d812917d47b14",
+        "code": "2C64-8BBE-39C2-1A0F-18C7-EBD5"
+      },
+      "counts": {
+        "approved": 2,
+        "rejected": 1,
+        "devices": 1
+      }
+    },
+    "expired": {
+      "decision": {
+        "error": "decision-closed"
+      },
+      "deadline": 1796568276,
+      "observedUnix": 1796568280.879681,
+      "ownerScreen": {
+        "state": "已過期",
+        "details": "設備名稱　旅行筆電\nOwner　owner-fixture\n部署　local-695fb1367d78cdcf9abd4993\nVault　vault-fixture\n用途　add-device\n請求　3RFHI4GOG356Q4VM7SQ4TH2Q53\n簽署公鑰指紋　1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ\n收件公鑰指紋　AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4\n核對碼　A2FE-DE79-6443-5222-693E-700F",
+        "approveDisabled": true
+      },
+      "candidateScreen": {
+        "state": "已過期",
+        "details": "設備名稱　旅行筆電\nOwner　owner-fixture\n部署　local-695fb1367d78cdcf9abd4993\nVault　vault-fixture\n用途　add-device\n請求　3RFHI4GOG356Q4VM7SQ4TH2Q53\n簽署公鑰指紋　1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ\n收件公鑰指紋　AMvtFN34H1IFfF0F5vpi7aJ8YpodhXryhje9TVjxgX4\n核對碼　A2FE-DE79-6443-5222-693E-700F",
+        "approveDisabled": true
+      },
+      "vaultRights": {
+        "read": {
+          "http": 403,
+          "received": false
+        },
+        "write": {
+          "http": 403,
+          "received": false
+        },
+        "material": false
+      },
+      "counts": {
+        "approved": 2,
+        "rejected": 1,
+        "devices": 1
+      }
+    },
+    "revokedOwner": {
+      "revocation": {
+        "op": "a86bc802-5b92-4c0a-afcd-b6be700bd417",
+        "actor": "C8UtxRkNFnek6QlEmeZF7amhgDUZjcNxTCs67vhbgDQ",
+        "action": "revoke",
+        "target": "C8UtxRkNFnek6QlEmeZF7amhgDUZjcNxTCs67vhbgDQ",
+        "name": "",
+        "event_id": "5d02eddf-7dbb-4758-b3ce-b33b16ec7f3c",
+        "sequence": 1
+      },
+      "decision": {
+        "error": "approver-inactive"
+      },
+      "counts": {
+        "approved": 2,
+        "rejected": 1,
+        "devices": 1
+      },
+      "previousApprovalState": "expired",
+      "vaultRights": {
+        "read": {
+          "http": 403,
+          "received": false
+        },
+        "write": {
+          "http": 403,
+          "received": false
+        },
+        "material": false
+      }
+    }
+  },
+  "topology": {
+    "gateway": {
+      "container": "ee081a20f2c0e38b96e12188f64a99173e57335f4d22644ef43b5b7f59662d84",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "kg-approval-af68664347b8_default",
+      "bindings": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "63204"
+          }
+        ]
+      },
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-approval-af68664347b8_edge",
+          "path": "/edge",
+          "writable": false
+        }
+      ]
+    },
+    "backend": {
+      "container": "e511d4a47ffa09e854fee8ba273fb37ec4edd196db6bc8921efda4db9639af9b",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "mode": "none",
+      "bindings": {},
+      "health": "healthy",
+      "mounts": [
+        {
+          "name": "kg-approval-af68664347b8_sms",
+          "path": "/sms",
+          "writable": true
+        },
+        {
+          "name": "kg-approval-af68664347b8_email",
+          "path": "/email",
+          "writable": true
+        },
+        {
+          "name": "kg-approval-af68664347b8_vault",
+          "path": "/data",
+          "writable": true
+        },
+        {
+          "name": "kg-approval-af68664347b8_edge",
+          "path": "/edge",
+          "writable": true
+        }
+      ]
+    }
+  },
+  "scope": {
+    "owner": "owner-fixture",
+    "deployment": "local-695fb1367d78cdcf9abd4993",
+    "vault": "vault-fixture",
+    "purpose": "add-device",
+    "contactGeneration": 1,
+    "targetDeployment": "local-695fb1367d78cdcf9abd4993",
+    "snapshot": ""
+  },
+  "engine": "29.1.3",
+  "compose": "5.0.1",
+  "seed": {
+    "item": "2dd309a2-8537-497a-bb60-5909122ebade",
+    "version": 1,
+    "matched": 4
+  },
+  "profiles": {
+    "A": {
+      "browser": "Chrome/158.0.8127.108",
+      "device": "C8UtxRkNFnek6QlEmeZF7amhgDUZjcNxTCs67vhbgDQ"
+    },
+    "B": {
+      "browser": "Chrome/158.0.8127.108",
+      "device": "1G4lfXWLJfPz7bpFFUBULr_zKRzB1nnVhYCrle46sUQ"
+    },
+    "C": {
+      "browser": "Chrome/158.0.8127.108",
+      "device": "Le_UwYu71i-lkjCrkalYOTQ-YsOHck1bLJf_xbPbWe0"
+    }
+  },
+  "events": [
+    {
+      "seq": 1,
+      "at_ns": 1796568135910692864,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "proof-start"
+    },
+    {
+      "seq": 2,
+      "at_ns": 1796568136302779267,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "both-dispatched"
+    },
+    {
+      "seq": 3,
+      "at_ns": 1796568136757332846,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "sms-confirmed"
+    },
+    {
+      "seq": 4,
+      "at_ns": 1796568137202711318,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "email-confirmed"
+    },
+    {
+      "seq": 5,
+      "at_ns": 1796568137312863320,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "pending-created"
+    },
+    {
+      "seq": 6,
+      "at_ns": 1796568137576115715,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "proof-start"
+    },
+    {
+      "seq": 7,
+      "at_ns": 1796568137923375672,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "both-dispatched"
+    },
+    {
+      "seq": 8,
+      "at_ns": 1796568138349959282,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "sms-confirmed"
+    },
+    {
+      "seq": 9,
+      "at_ns": 1796568138875416791,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "email-confirmed"
+    },
+    {
+      "seq": 10,
+      "at_ns": 1796568138990092725,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "pending-created"
+    },
+    {
+      "seq": 11,
+      "at_ns": 1796568159620659509,
+      "request": "Y3BEKVNZSNLSUC5F67Y3HNAXNX",
+      "event": "owner-approved"
+    },
+    {
+      "seq": 12,
+      "at_ns": 1796568168382409771,
+      "request": "Z5ZMI3Q7D3WWYIAFLXP74QEC4C",
+      "event": "owner-rejected"
+    },
+    {
+      "seq": 13,
+      "at_ns": 1796568172639493849,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "proof-start"
+    },
+    {
+      "seq": 14,
+      "at_ns": 1796568173044459840,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "both-dispatched"
+    },
+    {
+      "seq": 15,
+      "at_ns": 1796568173442164437,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "sms-confirmed"
+    },
+    {
+      "seq": 16,
+      "at_ns": 1796568173871480430,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "email-confirmed"
+    },
+    {
+      "seq": 17,
+      "at_ns": 1796568173973484852,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "pending-created"
+    },
+    {
+      "seq": 18,
+      "at_ns": 1796568181679070819,
+      "request": "D52GVBJMHZIXOARUSFZJH6GGET",
+      "event": "owner-approved"
+    },
+    {
+      "seq": 19,
+      "at_ns": 1796568186192017662,
+      "request": "3RFHI4GOG356Q4VM7SQ4TH2Q53",
+      "event": "proof-start"
+    },
+    {
+      "seq": 20,
+      "at_ns": 1796568186605688878,
+      "request": "3RFHI4GOG356Q4VM7SQ4TH2Q53",
+      "event": "both-dispatched"
+    },
+    {
+      "seq": 21,
+      "at_ns": 1796568187009030544,
+      "request": "3RFHI4GOG356Q4VM7SQ4TH2Q53",
+      "event": "sms-confirmed"
+    },
+    {
+      "seq": 22,
+      "at_ns": 1796568187429037677,
+      "request": "3RFHI4GOG356Q4VM7SQ4TH2Q53",
+      "event": "email-confirmed"
+    },
+    {
+      "seq": 23,
+      "at_ns": 1796568187538890009,
+      "request": "3RFHI4GOG356Q4VM7SQ4TH2Q53",
+      "event": "pending-created"
+    },
+    {
+      "seq": 24,
+      "at_ns": 1796568281256043500,
+      "request": "2U6XPWPVYG3Y3LWHYRHR3T5VVX",
+      "event": "proof-start"
+    },
+    {
+      "seq": 25,
+      "at_ns": 1796568281685276991,
+      "request": "2U6XPWPVYG3Y3LWHYRHR3T5VVX",
+      "event": "both-dispatched"
+    },
+    {
+      "seq": 26,
+      "at_ns": 1796568282097993508,
+      "request": "2U6XPWPVYG3Y3LWHYRHR3T5VVX",
+      "event": "sms-confirmed"
+    },
+    {
+      "seq": 27,
+      "at_ns": 1796568282516384953,
+      "request": "2U6XPWPVYG3Y3LWHYRHR3T5VVX",
+      "event": "email-confirmed"
+    },
+    {
+      "seq": 28,
+      "at_ns": 1796568282632777417,
+      "request": "2U6XPWPVYG3Y3LWHYRHR3T5VVX",
+      "event": "pending-created"
+    }
+  ],
+  "sourceSha256LF": {
+    "core/enrollment/pair-request/acceptance.py": "39da16fe390fa7c84658a6cd041e11e57abedaf97d228f2b2f776372880d8b23",
+    "core/enrollment/pair-request/inbox.py": "57e2cb4707136cf144b316b231f35c025ffceace573d24e66615599e571c24c8",
+    "core/enrollment/pair-request/pair_approval.py": "4a88434b2417920b2885072935b5eb1cafbcee647cd81133a39d8e109fa6d706",
+    "core/enrollment/pair-request/scan.py": "6470c1db70190ac1e9de28cf0e03df3335cc23ea64dbca549d168e9bb0bb3077",
+    "core/enrollment/pair-request/server.py": "0a704c9b465efd76f53c8ee6f421f5d2db981504daa80ed7f8d754b88188fd91",
+    "core/enrollment/pair-request/acceptance.yaml": "39719c0761f00ee0964f8bf5cedf8bf19994ff6230990e9428c0830b7b2299c7",
+    "core/enrollment/pair-request/compose.yaml": "39fb9a0b1fc443ead54f45e0c845b8dbee3b0bd59fdc0fa88edaae3c53429c98",
+    "tools/pair-request/browser.mjs": "a7c06496ac38c611df80ef617173e4d1d36507b0647db3a5562e6a78ca2612d7",
+    "tools/pair-request/build.py": "359d84f99ca27b78177bcf9e4505d49c1e009869140d84c2f1eca57d90d5dd5b",
+    "tools/pair-request/verify.py": "e0b68f0e0178ec8e92f652f2b73198e3c17da782d149a271c4b78aeca6bd6efc",
+    "core/recovery/proof-lab/proof.go": "c1de866cced9b23030af9806d12dce5f00e6d467a119baec21e4c155f3a4c6ea",
+    "core/recovery/proof-lab/notifications.go": "a6a1d1b4f8cfd3513b7878f50db5cc74915b826f9c9561b89389ff1478eb7601",
+    "core/recovery/proof-lab/pair_client.go": "81c1f901732a6a43be298df5f6e022da27ad49e46ba07358a87a68f4fd1b116b",
+    "core/recovery/proof-lab/pair_authority.go": "0dceb36e9a1f6a936810384e3a70fb154d26697f4e5d550134f282bba820c34b",
+    "core/recovery/proof-lab/go.mod": "03d7f6c3a8fd7d3a001b1f88fa6812164d2081cb88586909c7b29c93ca33118f",
+    "core/recovery/proof-lab/go.sum": "4b5a5c59f406d61fd92e22a10fea9dadde6fce4f6a30fc4ac63ce3b7c453146e",
+    "core/recovery/proof-lab/cmd/pair-authority/main.go": "beb8b52d91d5afdee87f4405451d646fa4df15a9f65be3ddaf01303e825f5295",
+    "core/recovery/proof-lab/cmd/pair-browser/main_js.go": "8dbdb2101e7f43aa3573740032a4d613d252b0857386140c27283af507256ba9",
+    "clients/shared/pair-request/approval-intent.js": "f3fd86d7ecb9dee3cc00c812ddc5d833d57ed4cebf37aa9ecda4c6ca4f7b9e84",
+    "clients/shared/pair-request/pair.html": "cafddd82d3737bc86f344b527b5fceba6592083e49fb0159a24c3aeeeea640a0",
+    "clients/shared/pair-request/pair.js": "1e6ca8b163f468de5df246ce486b24cbee9a48a6f8f5ce4a0beb1bb632c2ee2d",
+    "core/infra/local/rancher/trial.py": "38cc4125b9f23e4ab7f0945bdc5b2108ce0e84b75d3306dbe18e4d7ed990bf34",
+    "core/infra/local/rancher/runtime.py": "69f50c4f68f7ee5d75d0524ae3f92c372bc50831361cfeea2f84869876c828b6",
+    "core/infra/local/rancher/compose.yaml": "c3db50ef549fd6fae2d8468e877cd2a3b632113b8ab817ae7a1f307dfcedc65f",
+    "core/infra/local/rancher/trial.yaml": "88c3a4a77ad5d36af432cc1574639794f5297bd4e61d467f81973630ea07521f",
+    "core/server/items/store.py": "06280c71859e057f8edd1a3dd9b2a6c8098f0d79776a31e570406e1cd0f0359e",
+    "core/server/items/entrypoint.py": "4194ef7df94309cf9f8073a6385ba6718b6db6f736e6a616f3d7554e2370a9be",
+    "core/auth/device-proof-lab/protocol.py": "af993d0d51afe8e7b1135e53ea7c46d7b2f59386348a77098a601d525dc8cf5f",
+    "tools/pair-approval/verify.py": "4d1e6e065d1314180c9ae810f074b9856ef14dbdc83dff6390c1e7e54ae85ceb",
+    "tools/pair-approval/browser.mjs": "69ed4a9d1dc83c32bafe59b1247129f3b13baa7f59d5909390e5f94996f731f1",
+    "core/enrollment/device-admin/directory.py": "f0ef1f58ecde278c46d470e83eb1a1b5bbd79bfc69f1f6d65a90a94a34ca3704"
+  },
+  "artifacts": {
+    "authority": "207544e75084e37b5046bef1cbb298a9d6a1ee056892026003b4146fe95ac763",
+    "pair.wasm": "183f5c0587287fc424f70896e7abdca5ac6928fac8d4944a19541fe6bb2ea09a"
+  },
+  "endUnix": 1796568288.337059,
+  "cleaned": true
+}
