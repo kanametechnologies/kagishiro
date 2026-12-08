@@ -12,7 +12,18 @@ def install(directory, config):
     directory.mkdir(exist_ok=True, parents=True)
     if not config['authority'].startswith('http://127.0.0.1:') or not config['authority'].split(':')[-1].isdigit():
         raise ValueError('Expected a local verification endpoint')
-    for name in ('archive.js','restore.js','restore.html'):
+    if config['format']=='web-device':
+        from urllib.parse import urlsplit
+        if not config.get('source') or not config.get('vault') or not isinstance(config.get('deviceAuthorities'),dict):
+            raise ValueError('Missing pinned scope or device authorities')
+        for url in config['deviceAuthorities'].values():
+            loc=urlsplit(url)
+            if loc.scheme!='http' or loc.hostname!='127.0.0.1' or not loc.port or url!=f'http://127.0.0.1:{loc.port}':
+                raise ValueError('Expected a pinned loopback device authority')
+        for name in ('prepare-device.html','prepare-device.js'):
+            shutil.copyfile(HERE/name,directory/name)
+        shutil.copyfile(SHARED/'vault-editor/profile.js',directory/'profile.js')
+    for name in ('archive.js','read-grant.js','restore.js','restore.html'):
         shutil.copyfile(HERE/name,directory/name)
     shutil.copyfile(CLIENTS/'local-web/login.js',directory/'login.js')
     if config['format']=='extension':

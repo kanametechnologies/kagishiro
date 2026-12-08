@@ -1,0 +1,506 @@
+{
+  "story": "SP06-03B",
+  "case": "gap",
+  "rancher": "Rancher Desktop WSL Distribution / 29.1.3",
+  "digest": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "project": "kg-sp0603b-26641a6f95",
+  "original": "kg-sp0603b-26641a6f95_vault",
+  "replacement": "kg-sp0603b-26641a6f95_recovered",
+  "initialDeployment": "local-f2a521e7d681d1f8a52c1ceb",
+  "scope": {
+    "source": "3c53ba8d99b5dbc339054f75ffb472af",
+    "vault": "vault-0fe0163bb30853c86c683742"
+  },
+  "inputInventory": {
+    "versions": {
+      "1": {
+        "sha256": "f4078b1d1f9503cde74859056ac59be87e57f9f0039e970b8245754b90601a0d",
+        "operation": "d4bbabee-25bb-4496-8b15-ad285b9ca02b",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 1,
+            "sha256": "42188da670627ce94d642bf71d5b730b4e4cd4bdf6391d86cdc30acde0c52337",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-1",
+            "revision": 1,
+            "sha256": "4ee108f1b1dafbecab36a13b2b6a6c255ce1ec384fe3bbead3e42a01ae823a45",
+            "size": 285
+          }
+        ]
+      },
+      "2": {
+        "sha256": "4abae7ff0b7a86b74f056abf141f48a48be667615afc36afe9b3fd9f081b0727",
+        "operation": "8530cc6a-e75f-478e-a4a0-2e7a137269e0",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 2,
+            "sha256": "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-2",
+            "revision": 2,
+            "sha256": "c1a25168d31762637f0307924a5e43f6fb8da5b9cf1718b8e89c951bf6c63c50",
+            "size": 542
+          }
+        ]
+      }
+    },
+    "baselines": {
+      "0": {
+        "sha256": "66923d497d7e83e49f324d6884c0e5b6c4adde2206641e3e7e5fb86b204cf246",
+        "versions": []
+      },
+      "2": {
+        "sha256": "2cb68c7df806a96cb116857c379d25cc672b62c4bae05fba1ca089f08bfb60af",
+        "versions": [
+          "f4078b1d1f9503cde74859056ac59be87e57f9f0039e970b8245754b90601a0d",
+          "4abae7ff0b7a86b74f056abf141f48a48be667615afc36afe9b3fd9f081b0727"
+        ]
+      }
+    },
+    "signer": "4d84ba6d7d0677e2fefe24d38d0931e5c8660ec98628150d15cd1742e7f99136"
+  },
+  "prepared": {
+    "prepared": true,
+    "source": "3c53ba8d99b5dbc339054f75ffb472af",
+    "retainedTables": [
+      "configuration",
+      "grants",
+      "owners",
+      "vaults",
+      "devices",
+      "consumptions",
+      "paired_devices"
+    ],
+    "itemRowsInCapsule": 0
+  },
+  "pinnedReaderBeforeLoss": {
+    "authority": "http://127.0.0.1:32780",
+    "origin": "http://127.0.0.1",
+    "verifierPublic": "kzN+Q18t3Hr8xaKJEhyHGdJSFOfqYLcnCKecFNwPQBA=",
+    "archivePublic": "nP0OLmYMP9LZTXvcXer6XQ3JHqyfmMeneCjYbYOxH5Y=",
+    "source": "3c53ba8d99b5dbc339054f75ffb472af",
+    "vault": "vault-0fe0163bb30853c86c683742",
+    "cut": 2,
+    "baseline": "2cb68c7df806a96cb116857c379d25cc672b62c4bae05fba1ca089f08bfb60af"
+  },
+  "precutReceipts": [
+    {
+      "id": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+      "version": 1,
+      "operationId": "d4bbabee-25bb-4496-8b15-ad285b9ca02b",
+      "ciphertextSha256": "42188da670627ce94d642bf71d5b730b4e4cd4bdf6391d86cdc30acde0c52337"
+    },
+    {
+      "id": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+      "version": 2,
+      "operationId": "8530cc6a-e75f-478e-a4a0-2e7a137269e0",
+      "ciphertextSha256": "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02"
+    },
+    {
+      "id": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+      "version": 3,
+      "operationId": "53598d5f-1e8c-4ebe-ac10-d03e252a1ac0",
+      "ciphertextSha256": "0475b3d71afa21fa7d109781f3e79df9293f3261909c008b651069e9088ce4bd"
+    }
+  ],
+  "revocation": {
+    "op": "c1641e93-4939-4714-b27f-52cd191319bc",
+    "actor": "QPuzFx-Ej1m0rFu6w_4a7ttq5nbbnUFCWHwLZTKRa-o",
+    "action": "revoke",
+    "target": "LzKsrJZDJFCLiTPQDvGAHuDyKho_VhmK1u9S6dVqSCw",
+    "name": "",
+    "event_id": "999631c9-ac50-400f-8ac1-5284c4dbb795",
+    "sequence": 1
+  },
+  "owner": "QPuzFx-Ej1m0rFu6w_4a7ttq5nbbnUFCWHwLZTKRa-o",
+  "timeline": [
+    [
+      "2026-12-08T13:09:33.006+00:00",
+      "trusted-verifier-and-destination-pinned-before-cutover"
+    ],
+    [
+      "2026-12-08T13:10:06.821+00:00",
+      "original-gateway-stopped-and-source-unmounted"
+    ],
+    [
+      "2026-12-08T13:10:18.713+00:00",
+      "confirmed-preview-ae2c52c102bde850de331674e01fd32233c6f1afc2e8e7ced01fc3f8b98a4702"
+    ],
+    [
+      "2026-12-08T13:10:24.771+00:00",
+      "interrupted-process-no-gateway-one-durable-staging-row"
+    ],
+    [
+      "2026-12-08T13:10:27.768+00:00",
+      "durable-volume-switch-before-updating-host-config"
+    ],
+    [
+      "2026-12-08T13:10:46.164+00:00",
+      "replacement-only-activated"
+    ],
+    [
+      "2026-12-08T13:10:52.549+00:00",
+      "original-audited-read-only-original-mount-count-zero"
+    ]
+  ],
+  "originalFence": {
+    "active": null,
+    "previous": "kg-sp0603b-26641a6f95_vault"
+  },
+  "negative": [
+    {
+      "case": "wrong-vault",
+      "reason": "ValueError: restore scope mismatch",
+      "gatewayClosed": true
+    },
+    {
+      "case": "signed-manifest-missing-object",
+      "reason": "ValueError: missing or corrupt attachment",
+      "gatewayClosed": true
+    },
+    {
+      "case": "unavailable-current-authorization",
+      "reason": "ValueError: authority unavailable",
+      "gatewayClosed": true
+    },
+    {
+      "case": "wrong-confirmation",
+      "reason": "ValueError: confirmation differs from current preview",
+      "gatewayClosed": true
+    },
+    {
+      "case": "different-confirmation-after-commit",
+      "reason": "ValueError: another cut already committed",
+      "gatewayClosed": true
+    }
+  ],
+  "preview": {
+    "deployment": "local-f2a521e7d681d1f8a52c1ceb",
+    "source": "3c53ba8d99b5dbc339054f75ffb472af",
+    "vault": "vault-0fe0163bb30853c86c683742",
+    "replacement": "kg-sp0603b-26641a6f95_recovered",
+    "recoverableCut": 2,
+    "trustedSourceHead": 3,
+    "mode": "read-only",
+    "baselineSha256": "2cb68c7df806a96cb116857c379d25cc672b62c4bae05fba1ca089f08bfb60af",
+    "signerSha256": "4d84ba6d7d0677e2fefe24d38d0931e5c8660ec98628150d15cd1742e7f99136",
+    "authorityRevision": 1,
+    "items": {
+      "6d1ef13f-7058-43f4-bc55-3e81779b8a30": 2
+    },
+    "versions": [
+      {
+        "seq": 1,
+        "item": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+        "version": 1,
+        "operation": "d4bbabee-25bb-4496-8b15-ad285b9ca02b",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 1,
+            "sha256": "42188da670627ce94d642bf71d5b730b4e4cd4bdf6391d86cdc30acde0c52337",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-1",
+            "revision": 1,
+            "sha256": "4ee108f1b1dafbecab36a13b2b6a6c255ce1ec384fe3bbead3e42a01ae823a45",
+            "size": 285
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "item": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+        "version": 2,
+        "operation": "8530cc6a-e75f-478e-a4a0-2e7a137269e0",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 2,
+            "sha256": "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-2",
+            "revision": 2,
+            "sha256": "c1a25168d31762637f0307924a5e43f6fb8da5b9cf1718b8e89c951bf6c63c50",
+            "size": 542
+          }
+        ]
+      }
+    ],
+    "confirmSha256": "ae2c52c102bde850de331674e01fd32233c6f1afc2e8e7ced01fc3f8b98a4702"
+  },
+  "partial": {
+    "interruptedAfter": 1,
+    "exitCode": 75,
+    "durableRows": 1,
+    "gatewayClosed": true
+  },
+  "restored": {
+    "deployment": "local-f2a521e7d681d1f8a52c1ceb",
+    "source": "3c53ba8d99b5dbc339054f75ffb472af",
+    "vault": "vault-0fe0163bb30853c86c683742",
+    "replacement": "kg-sp0603b-26641a6f95_recovered",
+    "recoverableCut": 2,
+    "trustedSourceHead": 3,
+    "mode": "read-only",
+    "baselineSha256": "2cb68c7df806a96cb116857c379d25cc672b62c4bae05fba1ca089f08bfb60af",
+    "signerSha256": "4d84ba6d7d0677e2fefe24d38d0931e5c8660ec98628150d15cd1742e7f99136",
+    "authorityRevision": 1,
+    "items": {
+      "6d1ef13f-7058-43f4-bc55-3e81779b8a30": 2
+    },
+    "versions": [
+      {
+        "seq": 1,
+        "item": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+        "version": 1,
+        "operation": "d4bbabee-25bb-4496-8b15-ad285b9ca02b",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 1,
+            "sha256": "42188da670627ce94d642bf71d5b730b4e4cd4bdf6391d86cdc30acde0c52337",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-1",
+            "revision": 1,
+            "sha256": "4ee108f1b1dafbecab36a13b2b6a6c255ce1ec384fe3bbead3e42a01ae823a45",
+            "size": 285
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "item": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+        "version": 2,
+        "operation": "8530cc6a-e75f-478e-a4a0-2e7a137269e0",
+        "objects": [
+          {
+            "kind": "item",
+            "name": "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+            "revision": 2,
+            "sha256": "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02",
+            "size": 350
+          },
+          {
+            "kind": "keywrap",
+            "name": "owner-slot",
+            "revision": 1,
+            "sha256": "a366dcca376e44fec21ed5fe5d5b793674be1d974ccff2e239a5e24654b3ecfd",
+            "size": 820
+          },
+          {
+            "kind": "attachment",
+            "name": "file-2",
+            "revision": 2,
+            "sha256": "c1a25168d31762637f0307924a5e43f6fb8da5b9cf1718b8e89c951bf6c63c50",
+            "size": 542
+          }
+        ]
+      }
+    ],
+    "confirmed": "ae2c52c102bde850de331674e01fd32233c6f1afc2e8e7ced01fc3f8b98a4702",
+    "restoredEvents": 2,
+    "alreadyCommitted": true,
+    "activeVolume": "kg-sp0603b-26641a6f95_recovered",
+    "topology": [
+      {
+        "role": "backend",
+        "container": "1dbd6757e8c08f66a5217423bb14f0dfa278a74565a5b4f21b9bfc358cfa8376",
+        "health": "healthy",
+        "started": "2026-12-08T13:10:36.141237573Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0603b-26641a6f95_notifications",
+          "/data": "kg-sp0603b-26641a6f95_recovered",
+          "/edge": "kg-sp0603b-26641a6f95_edge",
+          "/continuity": "kg-sp0603b-26641a6f95_continuity",
+          "/registry": "kg-sp0603b-26641a6f95_registry"
+        }
+      },
+      {
+        "role": "gateway",
+        "container": "44196a1ed1766e505ac1aa7d4563a8a8e61b6fe740f33ad16806eb6a81f11b34",
+        "health": "healthy",
+        "started": "2026-12-08T13:10:41.241316825Z",
+        "restart": "unless-stopped",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "64324"
+            }
+          ]
+        },
+        "mounts": {
+          "/edge": "kg-sp0603b-26641a6f95_edge"
+        }
+      },
+      {
+        "role": "receiver",
+        "container": "9a36ea3dec8b7929f6b33a6e4c327fa050a7c1e0d2a07a50f8d5d8167125d95d",
+        "health": "healthy",
+        "started": "2026-12-08T13:10:36.127933116Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0603b-26641a6f95_notifications",
+          "/inbox": "kg-sp0603b-26641a6f95_inbox"
+        }
+      }
+    ]
+  },
+  "revokedSession": {
+    "status": 403,
+    "reason": "device-revoked",
+    "device": "LzKsrJZDJFCLiTPQDvGAHuDyKho_VhmK1u9S6dVqSCw"
+  },
+  "fieldsAndReadback": {
+    "readV2": {
+      "version": 2,
+      "ciphertext": "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02",
+      "fields": {
+        "title": "4739c7c2111151005fd540d5bc3dbb0ba3bc5489379348ff4f8fba10cc7866d2",
+        "username": "ba1ebe306f8fa5507babed06d6f66d681fe70d1a24230b18bb1f61c6eeca03cb",
+        "password": "c826592710a869cac01a3d2c546ee2edc8e76d14ee0aec395f3e0a6397f7c0bb",
+        "site": "54aa9cf369678dd36cb545f54cd1fe3beab0c1d4acfaaa4b2967ec63bd335f1b"
+      }
+    },
+    "writeDenied": {
+      "status": 409,
+      "reason": "recovery-history-gap-read-only",
+      "expectedVersion": 2,
+      "attemptedVersion": 3,
+      "operation": "1e38e6db-50c9-47dd-8757-e65676a82400",
+      "ciphertextSha256": "c26f031978ba7871f48108cb6808ba054cb64e453ce21135e4e7127d2cde13c2",
+      "versionAfterDenial": 2
+    }
+  },
+  "originalHashBefore": {
+    "files": 8,
+    "digest": "3be3b56fc7a730c00aa3dbe70987ae47a328d1412e3997b6088ee735eb39d3fd"
+  },
+  "originalHashAfter": {
+    "files": 8,
+    "digest": "3be3b56fc7a730c00aa3dbe70987ae47a328d1412e3997b6088ee735eb39d3fd"
+  },
+  "originalMountsAfter": [],
+  "staleConfig": "source fencing mismatch",
+  "singlePublishedGateway": {
+    "role": "gateway",
+    "container": "44196a1ed1766e505ac1aa7d4563a8a8e61b6fe740f33ad16806eb6a81f11b34",
+    "health": "healthy",
+    "started": "2026-12-08T13:10:41.241316825Z",
+    "restart": "unless-stopped",
+    "ports": {
+      "8443/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "64324"
+        }
+      ]
+    },
+    "mounts": {
+      "/edge": "kg-sp0603b-26641a6f95_edge"
+    }
+  },
+  "expectedFieldDigests": {
+    "1": {
+      "title": "4ac495e10ec3efb1933876fb77e9b73bcbaa43f8ac28a8c21ed7ef891965b9b6",
+      "username": "4ea8b0541e0c95474f692125499b67383bd86485cfd61e2c47a5b5469f63eb7e",
+      "password": "884c4b12f978a8479e8f6a375c845d2735e04a79059373cce8e0d3f9bea5e74c",
+      "site": "df6fccfdce807234f24db6887de2a00850164e9c8458d5f59cfd1935e70cfeaa"
+    },
+    "2": {
+      "title": "4739c7c2111151005fd540d5bc3dbb0ba3bc5489379348ff4f8fba10cc7866d2",
+      "username": "ba1ebe306f8fa5507babed06d6f66d681fe70d1a24230b18bb1f61c6eeca03cb",
+      "password": "c826592710a869cac01a3d2c546ee2edc8e76d14ee0aec395f3e0a6397f7c0bb",
+      "site": "54aa9cf369678dd36cb545f54cd1fe3beab0c1d4acfaaa4b2967ec63bd335f1b"
+    }
+  },
+  "expectedAttachments": {
+    "1": {
+      "name": "file-1",
+      "length": 257,
+      "sha256": "54bad17ca269f5bfa5898549b565362832a3aa0517118946a2e4f81143f3a0b7"
+    },
+    "2": {
+      "name": "file-2",
+      "length": 514,
+      "sha256": "1b7a9528ccd2bc61a09c8074e5d2a317cfce49c11253e9dc226c7c3c1e7e76ef"
+    }
+  },
+  "databaseRows": [
+    [
+      1,
+      "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+      1,
+      "d4bbabee-25bb-4496-8b15-ad285b9ca02b",
+      "42188da670627ce94d642bf71d5b730b4e4cd4bdf6391d86cdc30acde0c52337"
+    ],
+    [
+      2,
+      "6d1ef13f-7058-43f4-bc55-3e81779b8a30",
+      2,
+      "8530cc6a-e75f-478e-a4a0-2e7a137269e0",
+      "2df11442b0e6d6a2b227c22303eb1b7368283ebaa2693ab57c1fd57786121f02"
+    ]
+  ],
+  "independentReads": []
+}

@@ -1,0 +1,641 @@
+{
+  "story": "SP06-07",
+  "project": "kg-sp0607-3ac0b1dc31",
+  "startedUTC": "2026-12-08T15:26:49.788+00:00",
+  "runtime": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "scope": {
+    "source": "bfb84ba9008b3e243ccab8764b0620e5",
+    "vault": "vault-5ab635155727f32318f73414"
+  },
+  "deployment": "local-3e102bee913826b251a4f2f4",
+  "device": "zhhp6khtvCfe1BcI8am2zarduAwE5flLM5t8IP_BfHI",
+  "confirmationPublicKeySha256": "7bf03cd9d59b2f093141b74ab07a7719013ac8b13de023dcaccc729affaa96e1",
+  "expectedV1": {
+    "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+    "version": 1,
+    "seq": 1,
+    "fields": {
+      "title": "eeb139842e215e23ec12260a9cf62effa5750308454ea746f3a5daec2a1164cc",
+      "username": "73feecd9f7c7830471549a691be825adad26d1e50c5a34e92f063b9d9e8d9f42",
+      "password": "2803ba05c199d15f27b5f645031e8f6845c3b55dd5e3743a4d0075d82c3772a1",
+      "site": "39e2e7634f2f6eefe7ce69e5204da1148890deecb7b16b2aae916e6f0145c9fe"
+    },
+    "attachments": [
+      {
+        "name": "file",
+        "length": 1048576,
+        "sha256": "a2d13c69d30058ccf564b6fafda30384621a3230cd760479f2aa841ab5aed069"
+      }
+    ]
+  },
+  "AC01": {
+    "alreadyUnlockedReadVersion": 1,
+    "before": {
+      "jobs": 0,
+      "snapshots": []
+    },
+    "after": {
+      "jobs": 1,
+      "snapshots": [
+        "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+      ]
+    },
+    "droppedReply": true,
+    "sameAfterProcessRecreate": [
+      {
+        "ok": true,
+        "result": {
+          "baselineSha256": "46b87b365efc134f3f82284ce4dce2dc5c939e21506cf7f69bd6f41fa0c81184",
+          "cut": 1,
+          "objects": 3,
+          "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+          "versions": 1
+        }
+      },
+      {
+        "ok": true,
+        "result": {
+          "baselineSha256": "46b87b365efc134f3f82284ce4dce2dc5c939e21506cf7f69bd6f41fa0c81184",
+          "cut": 1,
+          "objects": 3,
+          "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+          "versions": 1
+        }
+      }
+    ],
+    "beforeCatalog": {
+      "baselines": [
+        0
+      ],
+      "versions": [
+        1
+      ]
+    },
+    "snapshotBytes": 1051476,
+    "objectsByKind": [
+      "item",
+      "keywrap",
+      "attachment"
+    ],
+    "independentRead": {
+      "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+      "seq": 1,
+      "version": 1,
+      "manifest": "bcbf681bedfa22bb404682cc0d0fe0c06f97dc7a5fd422590233d72aa6790a99",
+      "fieldHashes": {
+        "title": "eeb139842e215e23ec12260a9cf62effa5750308454ea746f3a5daec2a1164cc",
+        "username": "73feecd9f7c7830471549a691be825adad26d1e50c5a34e92f063b9d9e8d9f42",
+        "password": "2803ba05c199d15f27b5f645031e8f6845c3b55dd5e3743a4d0075d82c3772a1",
+        "site": "39e2e7634f2f6eefe7ce69e5204da1148890deecb7b16b2aae916e6f0145c9fe"
+      },
+      "attachments": [
+        {
+          "name": "file",
+          "length": 1048576,
+          "sha256": "a2d13c69d30058ccf564b6fafda30384621a3230cd760479f2aa841ab5aed069"
+        }
+      ],
+      "authority": [
+        {
+          "action": "restore-challenge",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 1,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 1
+          }
+        },
+        {
+          "action": "allowed",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 1,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 1
+          },
+          "manifest": "bcbf681bedfa22bb404682cc0d0fe0c06f97dc7a5fd422590233d72aa6790a99"
+        },
+        {
+          "action": "read-complete",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 1,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 1
+          },
+          "manifest": "bcbf681bedfa22bb404682cc0d0fe0c06f97dc7a5fd422590233d72aa6790a99"
+        }
+      ],
+      "elapsedNs": 359000000
+    }
+  },
+  "AC02": {
+    "cases": [
+      {
+        "case": "consumed confirmation reused",
+        "reason": "confirmation-consumed",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "active device without live MFA session",
+        "reason": "live-session-required",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "wrong Master Password locally",
+        "reason": "local-password-confirmation",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "no proof after failed unlock",
+        "reason": "confirmation-signature",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "cancelled",
+        "reason": "confirmation-cancelled",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "different action",
+        "reason": "intent-mismatch",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "different target",
+        "reason": "intent-mismatch",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "different version",
+        "reason": "intent-mismatch",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      },
+      {
+        "case": "expired",
+        "reason": "confirmation-expired",
+        "before": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "after": {
+          "jobs": 1,
+          "snapshots": [
+            "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+          ]
+        },
+        "addedManualJobs": 0
+      }
+    ],
+    "actualTtlSeconds": 7,
+    "finalInventory": {
+      "jobs": 1,
+      "snapshots": [
+        "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+      ]
+    },
+    "secretScan": {
+      "needleCount": 52,
+      "logsAndLedgerBytes": 32278,
+      "matches": 0,
+      "sources": [
+        "source Compose logs",
+        "backup Compose logs",
+        "manual service before/after recreation",
+        "manual.sqlite"
+      ],
+      "classes": [
+        "Master Password",
+        "raw nonces",
+        "daily signatures",
+        "confirmation signatures",
+        "OIDC access token",
+        "DPoP proofs"
+      ]
+    }
+  },
+  "AC03": {
+    "clientClosedUTC": "2026-12-08T15:28:03.966+00:00",
+    "currentGatewayContainers": 0,
+    "currentOwnerTransportContainers": 0,
+    "beforeRestartDestinationHead": 1,
+    "sourceHeadAtClientExit": 2,
+    "scheduledEvent": {
+      "scheduledCut": 2,
+      "utcEpoch": 1796743687
+    },
+    "schedulePolicy": [
+      {
+        "cut": 2,
+        "digest": "08564c3a95a584b02f387f35e7bcbb72d2f3591dc9b5e4ce511674554b20286d",
+        "completed": 1796743687,
+        "retain_until": 1796830087,
+        "trigger": "scheduled"
+      }
+    ],
+    "schedulerContainer": "4111b7787066fe93a1db542abf6ca71314c0d372b0e50b9cb6f9dd1c580c3b96",
+    "schedulerMounts": [
+      {
+        "path": "/retention",
+        "writable": true
+      },
+      {
+        "path": "/manual",
+        "writable": false
+      },
+      {
+        "path": "/channel",
+        "writable": false
+      },
+      {
+        "path": "/app",
+        "writable": false
+      },
+      {
+        "path": "/destination",
+        "writable": false
+      },
+      {
+        "path": "/source",
+        "writable": false
+      },
+      {
+        "path": "/role",
+        "writable": false
+      }
+    ],
+    "denials": [
+      {
+        "kind": "permanent-delete",
+        "ok": false,
+        "reason": "scheduler-role-denied"
+      },
+      {
+        "kind": "vault-export",
+        "ok": false,
+        "reason": "scheduler-role-denied"
+      }
+    ],
+    "sourceMountsDuringReads": 0,
+    "scheduledRead": {
+      "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+      "seq": 2,
+      "version": 2,
+      "manifest": "a3e68842931a9e5e8f01989592d9b7d3583ac7e295aab6abdfb6b7097694206d",
+      "fieldHashes": {
+        "title": "db8e11b31d32f7b9a3ae9d43c57c82e765ebefb5963ea844a511fbcce6c54c8b",
+        "username": "2d4db9ad36c8e949cb3ce563da6e540b61958134fb50d12378bf5bc5c665edf6",
+        "password": "4ceb7304c70371e080244a7ef1fc01deedb97adca08df8d71c4a0f5641d97cdb",
+        "site": "c3eb64dcc1e841da6423cc03b28b8504b24d33ef6e5b033b731bca73a1477c5d"
+      },
+      "attachments": [],
+      "authority": [
+        {
+          "action": "restore-challenge",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 2,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 2
+          }
+        },
+        {
+          "action": "allowed",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 2,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 2
+          },
+          "manifest": "a3e68842931a9e5e8f01989592d9b7d3583ac7e295aab6abdfb6b7097694206d"
+        },
+        {
+          "action": "read-complete",
+          "target": {
+            "item": "ecf70ea6-c36f-4edb-b4cc-df2902c33d39",
+            "seq": 2,
+            "source": "bfb84ba9008b3e243ccab8764b0620e5",
+            "vault": "vault-5ab635155727f32318f73414",
+            "version": 2
+          },
+          "manifest": "a3e68842931a9e5e8f01989592d9b7d3583ac7e295aab6abdfb6b7097694206d"
+        }
+      ],
+      "elapsedNs": 407000000
+    },
+    "expectedScheduledFields": {
+      "title": "db8e11b31d32f7b9a3ae9d43c57c82e765ebefb5963ea844a511fbcce6c54c8b",
+      "username": "2d4db9ad36c8e949cb3ce563da6e540b61958134fb50d12378bf5bc5c665edf6",
+      "password": "4ceb7304c70371e080244a7ef1fc01deedb97adca08df8d71c4a0f5641d97cdb",
+      "site": "c3eb64dcc1e841da6423cc03b28b8504b24d33ef6e5b033b731bca73a1477c5d"
+    },
+    "finalManualInventory": {
+      "jobs": 1,
+      "snapshots": [
+        "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+      ]
+    }
+  },
+  "audit": [
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "ok",
+      "utcEpoch": 1796743644
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "ok",
+      "utcEpoch": 1796743644
+    },
+    {
+      "actor": "owner",
+      "verb": "status",
+      "kind": "manual-backup",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "ok",
+      "utcEpoch": 1796743658
+    },
+    {
+      "actor": "owner",
+      "verb": "status",
+      "kind": "manual-backup",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "ok",
+      "utcEpoch": 1796743659
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "confirmation-consumed",
+      "utcEpoch": 1796743660
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "55a81dfd-909f-4e76-a907-f7ddf99f9b65",
+      "result": "live-session-required",
+      "utcEpoch": 1796743661
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "58d9f2f3-2c7f-4205-9dbe-ac8e34eca653",
+      "result": "ok",
+      "utcEpoch": 1796743661
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "58d9f2f3-2c7f-4205-9dbe-ac8e34eca653",
+      "result": "confirmation-signature",
+      "utcEpoch": 1796743662
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "54f7de74-0448-4462-99ac-f91c4bfb1383",
+      "result": "ok",
+      "utcEpoch": 1796743663
+    },
+    {
+      "actor": "owner",
+      "verb": "cancel",
+      "kind": "manual-backup",
+      "operation": "54f7de74-0448-4462-99ac-f91c4bfb1383",
+      "result": "ok",
+      "utcEpoch": 1796743664
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "54f7de74-0448-4462-99ac-f91c4bfb1383",
+      "result": "confirmation-cancelled",
+      "utcEpoch": 1796743664
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "1bdfd7fb-c7d9-4298-b0e0-e18e98dea92c",
+      "result": "ok",
+      "utcEpoch": 1796743665
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "vault-export",
+      "operation": "1bdfd7fb-c7d9-4298-b0e0-e18e98dea92c",
+      "result": "intent-mismatch",
+      "utcEpoch": 1796743665
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "a7048ee0-27ca-4646-9a3f-ed76db6f72a1",
+      "result": "ok",
+      "utcEpoch": 1796743666
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "a7048ee0-27ca-4646-9a3f-ed76db6f72a1",
+      "result": "intent-mismatch",
+      "utcEpoch": 1796743667
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "50f98901-1037-493b-83d2-738b8b386050",
+      "result": "ok",
+      "utcEpoch": 1796743667
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "50f98901-1037-493b-83d2-738b8b386050",
+      "result": "intent-mismatch",
+      "utcEpoch": 1796743668
+    },
+    {
+      "actor": "owner",
+      "verb": "begin",
+      "kind": "manual-backup",
+      "operation": "cbc5cd87-7abc-4aee-aa1a-2d963d294f32",
+      "result": "ok",
+      "utcEpoch": 1796743669
+    },
+    {
+      "actor": "owner",
+      "verb": "submit",
+      "kind": "manual-backup",
+      "operation": "cbc5cd87-7abc-4aee-aa1a-2d963d294f32",
+      "result": "confirmation-expired",
+      "utcEpoch": 1796743676
+    },
+    {
+      "actor": "schedule",
+      "verb": "begin",
+      "kind": "permanent-delete",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "scheduler-role-denied",
+      "utcEpoch": 1796743688
+    },
+    {
+      "actor": "schedule",
+      "verb": "begin",
+      "kind": "vault-export",
+      "operation": "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0",
+      "result": "scheduler-role-denied",
+      "utcEpoch": 1796743688
+    }
+  ],
+  "publicConfiguration": {
+    "restoredServices": true,
+    "currentCut": 2,
+    "project": "kg-sp0607-3ac0b1dc31-backup",
+    "retainedManualInventory": {
+      "jobs": 1,
+      "snapshots": [
+        "8f5f1f00-fc9c-4242-b8c2-922ed160c2b0"
+      ]
+    },
+    "samePolicyKey": true
+  },
+  "filesSha256LF": {
+    "acceptance.py": "71c127fdcee44665e6f6c640cbf1a806dc050c86c83ef3039bb93867569aaed5",
+    "archive_cut.py": "a3b06a42c66d2ed1dea43cac84faaf16aab7c1938e8162408af02ee8ff26565c",
+    "compose.yaml": "6bbdb997f012d888d291d790149faa2f2ac03120dbd332b9ae54cb1e8d5591d7",
+    "configure.py": "b027ba224dd2e4e0f707b2608f155f0fb6667f5f76d8967c47ae36f3bee1088f",
+    "owner.py": "c7f6d48482bf314b1b906712d89cdac4b4f1c44a1a24ff1e7a1e9b988975cd31",
+    "policy.mjs": "23e0fb1f9414497b874778f2e5de0209fe34d7b5750b18b935f8c58eaf4d9b32",
+    "service.py": "fa0bae613a8cdb082d05684d25aaf8b0b02dd3ad2110b2b0f269e4cffa200092",
+    "transport.py": "73d60e87b9d6cff8fcbb48ca963d02adc35f0bd6d3f441f079986393763f9047"
+  },
+  "endedUTC": "2026-12-08T15:29:30.911+00:00",
+  "verdicts": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

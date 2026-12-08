@@ -1,0 +1,394 @@
+{
+  "story": "SP06-08",
+  "startUTC": "2026-12-08T16:06:30.163+00:00",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "project": "kg-sp0608-59f41ac33e",
+  "source": "7393a7311697e395ead401a931b30015",
+  "vault": "vault-700b6254500c716a1ac8d3ad",
+  "fixture": {
+    "item": "31768810-b5f1-4f79-8180-198435bb01df",
+    "attachmentItem": "9da2fc4d-cc96-4114-8e33-d072c57474c3",
+    "control": "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9",
+    "version2Receipt": {
+      "id": "31768810-b5f1-4f79-8180-198435bb01df",
+      "version": 2,
+      "operationId": "65c03d38-667d-4092-a00f-03a0789d1e4a",
+      "ciphertextSha256": "1b721539d567d7cab091bbed4605e5ae5bd5cedd1c9517e2eefe324a85572496"
+    },
+    "original": {
+      "cut": 4,
+      "current": {
+        "31768810-b5f1-4f79-8180-198435bb01df": {
+          "version": 2,
+          "state": "active",
+          "manifest": "563ad3be6235d8a0ee840f01cc00f0b9b9fe3a087451c9b878818bfc5b754a9e",
+          "fields": "caf724acad594445a3633c64fbfc0071e386a1e8f57af14fe8cae24002b54c1f",
+          "seq": 2
+        },
+        "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9": {
+          "version": 1,
+          "state": "active",
+          "manifest": "28d35eba69d85621fe64262efcc8237aa0f9fe78728346ddac6f26cd3acd3069",
+          "fields": "3ede47aee2c367958b03111f4ed59b0c0c9ee4015fd5873e6d5662dd5afea72b",
+          "seq": 3
+        },
+        "9da2fc4d-cc96-4114-8e33-d072c57474c3": {
+          "version": 1,
+          "state": "active",
+          "manifest": "f5332f53e4a17a1b8d99c05a2c50504e23bf815cf6d430e89d365bfcc89bd667",
+          "fields": "65ce0f2a71eef808f4c404cf1d4ee01869f9af5223665ff2eac42b88bfbf24f6",
+          "seq": 4
+        }
+      },
+      "history": [
+        {
+          "item": "31768810-b5f1-4f79-8180-198435bb01df",
+          "version": 1,
+          "state": "active",
+          "manifest": "51c27892273ba374e96ae92db21d8a7d90aec346b9cc42ca68bd570ad6b285c1",
+          "fields": "886b3d47b3b4a9980c6dacd96172d90928ff5e610a759d9407bba65aa9653d8d",
+          "seq": 1
+        },
+        {
+          "item": "31768810-b5f1-4f79-8180-198435bb01df",
+          "version": 2,
+          "state": "active",
+          "manifest": "563ad3be6235d8a0ee840f01cc00f0b9b9fe3a087451c9b878818bfc5b754a9e",
+          "fields": "caf724acad594445a3633c64fbfc0071e386a1e8f57af14fe8cae24002b54c1f",
+          "seq": 2
+        },
+        {
+          "item": "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9",
+          "version": 1,
+          "state": "active",
+          "manifest": "28d35eba69d85621fe64262efcc8237aa0f9fe78728346ddac6f26cd3acd3069",
+          "fields": "3ede47aee2c367958b03111f4ed59b0c0c9ee4015fd5873e6d5662dd5afea72b",
+          "seq": 3
+        },
+        {
+          "item": "9da2fc4d-cc96-4114-8e33-d072c57474c3",
+          "version": 1,
+          "state": "active",
+          "manifest": "f5332f53e4a17a1b8d99c05a2c50504e23bf815cf6d430e89d365bfcc89bd667",
+          "fields": "65ce0f2a71eef808f4c404cf1d4ee01869f9af5223665ff2eac42b88bfbf24f6",
+          "seq": 4
+        }
+      ],
+      "active": [
+        "31768810-b5f1-4f79-8180-198435bb01df",
+        "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9",
+        "9da2fc4d-cc96-4114-8e33-d072c57474c3"
+      ]
+    },
+    "deviceA": "t7kLSie_d198FqCKp2tOphqSPjX9xv9qCpXmI2_SvRg",
+    "deviceB": "0qTtuhmGEVrHa_5LgSghzV2UC0w2oJDCb0ztygaMNCc",
+    "retentionSeconds": 12,
+    "confirmSeconds": 15,
+    "initialFileSha256": "8d06eb68a7935ac3874333e70dd680960cb4e2091281c8cb51f5c4af950a43af",
+    "copyA": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+    "copyB": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6"
+  },
+  "emptyVault": {
+    "priorItemJobs": [
+      {
+        "operation": "2b2666ca-ac6b-4c60-8d83-9432a87f7c7b",
+        "state": "completed",
+        "steps": [
+          {
+            "kind": "source-item",
+            "target": "31768810-b5f1-4f79-8180-198435bb01df",
+            "eligibleAt": 0,
+            "processed": 1
+          }
+        ],
+        "pending": [],
+        "processed": 1,
+        "selection": {
+          "kind": "item",
+          "target": "31768810-b5f1-4f79-8180-198435bb01df",
+          "tombstoneSha256": {
+            "31768810-b5f1-4f79-8180-198435bb01df": "00998b675f5e03582b50ec5795dc8552f9ce07cf4577d1a41237b83a96388a85"
+          },
+          "version": 2
+        },
+        "dailyEffect": "item-absent",
+        "managedCopies": [
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+            "retainUntil": 1796746068,
+            "retainUntilUTC": "2026-12-08T16:07:48+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          },
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+            "retainUntil": 1796746069,
+            "retainUntilUTC": "2026-12-08T16:07:49+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          }
+        ],
+        "incrementalArchive": {
+          "mode": "append-only",
+          "physicalExpiry": null,
+          "readable": "until separate destination retirement",
+          "scope": "all published versions",
+          "selected": false
+        },
+        "externalCopies": {
+          "inventory": "unknown",
+          "remoteDeletion": false
+        }
+      },
+      {
+        "operation": "9c344208-054e-4d69-b313-99357d448f82",
+        "state": "completed",
+        "steps": [
+          {
+            "kind": "source-item",
+            "target": "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9",
+            "eligibleAt": 0,
+            "processed": 1
+          }
+        ],
+        "pending": [],
+        "processed": 1,
+        "selection": {
+          "kind": "item",
+          "target": "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9",
+          "tombstoneSha256": {
+            "41bc6bca-ae9b-4ea6-85d8-cf496f20bfd9": "852819aa1ba588499fda2630ec81758355ec02ce28cf569c13990235bf0f4715"
+          },
+          "version": 1
+        },
+        "dailyEffect": "item-absent",
+        "managedCopies": [
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+            "retainUntil": 1796746068,
+            "retainUntilUTC": "2026-12-08T16:07:48+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          },
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+            "retainUntil": 1796746069,
+            "retainUntilUTC": "2026-12-08T16:07:49+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          }
+        ],
+        "incrementalArchive": {
+          "mode": "append-only",
+          "physicalExpiry": null,
+          "readable": "until separate destination retirement",
+          "scope": "all published versions",
+          "selected": false
+        },
+        "externalCopies": {
+          "inventory": "unknown",
+          "remoteDeletion": false
+        }
+      },
+      {
+        "operation": "aecf7180-bc7a-4533-9b8e-4934d505c739",
+        "state": "completed",
+        "steps": [
+          {
+            "kind": "source-item",
+            "target": "9da2fc4d-cc96-4114-8e33-d072c57474c3",
+            "eligibleAt": 0,
+            "processed": 1
+          },
+          {
+            "kind": "source-object",
+            "target": "f0560f063d90ae14560d28afd22ee763698088707972538d5d45eac30c63c28c",
+            "eligibleAt": 0,
+            "processed": 1
+          }
+        ],
+        "pending": [],
+        "processed": 2,
+        "selection": {
+          "kind": "item",
+          "target": "9da2fc4d-cc96-4114-8e33-d072c57474c3",
+          "tombstoneSha256": {
+            "9da2fc4d-cc96-4114-8e33-d072c57474c3": "d91748884ba9b2d86fb0551ec7a80cdac68fadcda78f26240881ace73e021d44"
+          },
+          "version": 1
+        },
+        "dailyEffect": "item-absent",
+        "managedCopies": [
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+            "retainUntil": 1796746068,
+            "retainUntilUTC": "2026-12-08T16:07:48+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          },
+          {
+            "cut": 4,
+            "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+            "id": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+            "retainUntil": 1796746069,
+            "retainUntilUTC": "2026-12-08T16:07:49+00:00",
+            "scopeCovered": true,
+            "selected": false,
+            "available": true,
+            "currentState": "readable-eligible"
+          }
+        ],
+        "incrementalArchive": {
+          "mode": "append-only",
+          "physicalExpiry": null,
+          "readable": "until separate destination retirement",
+          "scope": "all published versions",
+          "selected": false
+        },
+        "externalCopies": {
+          "inventory": "unknown",
+          "remoteDeletion": false
+        }
+      }
+    ],
+    "preview": {
+      "selection": {
+        "kind": "vault",
+        "target": "vault-700b6254500c716a1ac8d3ad",
+        "version": 7,
+        "tombstoneSha256": {}
+      },
+      "source": "7393a7311697e395ead401a931b30015",
+      "vault": "vault-700b6254500c716a1ac8d3ad",
+      "versions": [],
+      "head": {},
+      "managedCopies": [
+        {
+          "id": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+          "cut": 4,
+          "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+          "retainUntil": 1796746068,
+          "retainUntilUTC": "2026-12-08T16:07:48+00:00",
+          "selected": true,
+          "scopeCovered": true
+        },
+        {
+          "id": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+          "cut": 4,
+          "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+          "retainUntil": 1796746069,
+          "retainUntilUTC": "2026-12-08T16:07:49+00:00",
+          "selected": true,
+          "scopeCovered": true
+        }
+      ],
+      "incrementalArchive": {
+        "selected": false,
+        "mode": "append-only",
+        "physicalExpiry": null,
+        "scope": "all published versions",
+        "readable": "until separate destination retirement"
+      },
+      "externalCopies": {
+        "inventory": "unknown",
+        "remoteDeletion": false
+      },
+      "cut": 7
+    },
+    "final": {
+      "operation": "43e4d0c1-e3a4-4c85-8e3e-8b6dd0d97a6f",
+      "state": "completed",
+      "steps": [
+        {
+          "kind": "managed-snapshot",
+          "target": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+          "eligibleAt": 1796746068,
+          "processed": 1
+        },
+        {
+          "kind": "managed-snapshot",
+          "target": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+          "eligibleAt": 1796746069,
+          "processed": 1
+        }
+      ],
+      "pending": [],
+      "processed": 2,
+      "selection": {
+        "kind": "vault",
+        "target": "vault-700b6254500c716a1ac8d3ad",
+        "tombstoneSha256": {},
+        "version": 7
+      },
+      "dailyEffect": "vault-retired",
+      "managedCopies": [
+        {
+          "cut": 4,
+          "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+          "id": "4a2de54a-debb-40e3-8506-964ff7caf6ba",
+          "retainUntil": 1796746068,
+          "retainUntilUTC": "2026-12-08T16:07:48+00:00",
+          "scopeCovered": true,
+          "selected": true,
+          "available": false,
+          "currentState": "cleared"
+        },
+        {
+          "cut": 4,
+          "digest": "83efcdb452388b4471b5781f387ccb8c07cb4b1c46ae4eba1e014439ba71ad0d",
+          "id": "9f7f1cef-215c-4e3d-b13e-5d7bae98bfd6",
+          "retainUntil": 1796746069,
+          "retainUntilUTC": "2026-12-08T16:07:49+00:00",
+          "scopeCovered": true,
+          "selected": true,
+          "available": false,
+          "currentState": "cleared"
+        }
+      ],
+      "incrementalArchive": {
+        "mode": "append-only",
+        "physicalExpiry": null,
+        "readable": "until separate destination retirement",
+        "scope": "all published versions",
+        "selected": false
+      },
+      "externalCopies": {
+        "inventory": "unknown",
+        "remoteDeletion": false
+      }
+    },
+    "secondRetirement": [
+      410,
+      {
+        "error": "vault-retired"
+      }
+    ],
+    "dailyItemsAfter": [],
+    "bothManualCopiesRemoved": true
+  },
+  "finishUTC": "2026-12-08T16:08:48.478+00:00",
+  "verdicts": {
+    "empty-heads": "pass"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "story": "SP06-01",
+  "started": "2026-12-08T12:47:07.600+00:00",
+  "host": "Windows-11-10.0.26100-SP0",
+  "engine": "Rancher Desktop WSL Distribution / 29.1.3 / d6f02876-2807-4e2f-b444-3ce7a6c6b836",
+  "compose": "5.0.1",
+  "initial": {
+    "format": "kagishiro-persistent-v1",
+    "installation": "da9357fa3d6e42cccf773a01eaccefde",
+    "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+    "deployment": "local-411bde740307a02d801c7d15",
+    "url": "https://127.0.0.1:25463",
+    "caSha256": "45955a6ce2a602dd518db90897aec71b4a919d25100b7617f73b2effe67977f6",
+    "source": "54c5607659dd28ac61a0e82914a2e768",
+    "project": "kg-sp0601-2dfc6d8ad7",
+    "volume": "kg-sp0601-2dfc6d8ad7_vault",
+    "database": "enrollment.sqlite",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "packageSha256": "747f5fd6a2723aa332c6c6bb806b6998e4f365dd12e882be871c7a248107eebe",
+    "topology": [
+      {
+        "role": "backend",
+        "container": "35c50ec602ee59a65263416b96ad4c58d1f71153faf3dff0cd6c98b55098cfc4",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:12.262915403Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/data": "kg-sp0601-2dfc6d8ad7_vault",
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge",
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications"
+        }
+      },
+      {
+        "role": "gateway",
+        "container": "af2ebc3d7b523f8b18349714462304aef2dfcc1e982fda766a9ea3ccc478c227",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:17.467810636Z",
+        "restart": "unless-stopped",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "25463"
+            }
+          ]
+        },
+        "mounts": {
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge"
+        }
+      },
+      {
+        "role": "receiver",
+        "container": "abd893c04f84d515b1e971e8422a105b0a7857c025f79253f183225293f79656",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:12.269456957Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications",
+          "/inbox": "kg-sp0601-2dfc6d8ad7_inbox"
+        }
+      }
+    ]
+  },
+  "initialCounts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "owner": {
+    "enrolled": true,
+    "device": "-ASMY-OguW9SmI9FpJZXMHbpJG2HT-hBcQNjO33dbWU"
+  },
+  "expectedFieldsSha256": [
+    {
+      "title": "2347b6beee69d258bbfe1c09002d6d13a832130afdb765981dfd551e8ee32f21",
+      "username": "13f162e7eb6acc8601f4ff5cd1092b687ef4cf6aab2704f0def2bc069a418123",
+      "password": "aaf1a58a95d65206d104be74d348e25bb6ee9416ae20dd514348ad2ae435d952",
+      "site": "d83902af8ffb5925a66ebe4c32f3cb1febcbafc12f29e0b18799c931b308243a"
+    },
+    {
+      "title": "0e33c9c0a5839279e09941d7e6bcd3f258594feb2d83aac0e59a497236f98809",
+      "username": "86617f410cdc0d3c3bb668ee83b79eb31f110736bffa4722d1e66710020e76ff",
+      "password": "57a631aa7faa05bb1b96f86e713f1c93a240e8cef11f441576f34ff10685e30b",
+      "site": "9485841beaac19541bad614ff0ddfae0ede223f7fe1ef7c122926a0d2e622c1d"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "2174375d-8cf3-4c44-be4f-67b874febc84",
+      "version": 1,
+      "operationId": "321e65fb-9ff2-41a6-bbb8-02bdc41fd993",
+      "ciphertextSha256": "b6c9e61fdb058d65ad01009decf40dfa01cff496ff4bfcfb8cfe18eea6e3b4b2"
+    },
+    {
+      "id": "2174375d-8cf3-4c44-be4f-67b874febc84",
+      "version": 2,
+      "operationId": "e2c3357c-bb47-451e-822e-38f9c0bb70f8",
+      "ciphertextSha256": "eec32dc610073779948f341248711e2f160694321788b5bb3e5f8f370f832282"
+    }
+  ],
+  "independentClientRead": {
+    "id": "2174375d-8cf3-4c44-be4f-67b874febc84",
+    "version": 2,
+    "ciphertextSha256": "eec32dc610073779948f341248711e2f160694321788b5bb3e5f8f370f832282",
+    "fieldsSha256": {
+      "title": "0e33c9c0a5839279e09941d7e6bcd3f258594feb2d83aac0e59a497236f98809",
+      "username": "86617f410cdc0d3c3bb668ee83b79eb31f110736bffa4722d1e66710020e76ff",
+      "password": "57a631aa7faa05bb1b96f86e713f1c93a240e8cef11f441576f34ff10685e30b",
+      "site": "9485841beaac19541bad614ff0ddfae0ede223f7fe1ef7c122926a0d2e622c1d"
+    }
+  },
+  "noDeviceProof": {
+    "GET": {
+      "status": 403,
+      "error": "missing-device-proof"
+    },
+    "PUT": {
+      "status": 403,
+      "error": "missing-device-proof"
+    }
+  },
+  "revocation": {
+    "device": "1wyDXwhmwRghLV9hXx2H9Z_qeLkuH-Ua3dX4QPyVg2c",
+    "previouslyAuthorized": 200,
+    "receipt": {
+      "op": "e18c01fd-19cd-4098-bd39-26ec9e106760",
+      "actor": "-ASMY-OguW9SmI9FpJZXMHbpJG2HT-hBcQNjO33dbWU",
+      "action": "revoke",
+      "target": "1wyDXwhmwRghLV9hXx2H9Z_qeLkuH-Ua3dX4QPyVg2c",
+      "name": "",
+      "event_id": "59752097-e3df-4012-9af0-637f7a016aa3",
+      "sequence": 1
+    }
+  },
+  "beforeRestartDenials": {
+    "GET": {
+      "status": 403,
+      "error": "device-revoked"
+    },
+    "PUT": {
+      "status": 403,
+      "error": "device-revoked"
+    },
+    "freshSession": {
+      "status": 403,
+      "error": "device-revoked"
+    }
+  },
+  "registeredBefore": {
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "linked": [
+      {
+        "result": "5af77a4c32011005998c1ae9cb1baeb2",
+        "issuer": "https://idp.fixture.invalid",
+        "subject": "owner-fixture",
+        "deployment": "local-411bde740307a02d801c7d15",
+        "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+        "key_version": 1,
+        "request": "8b876140464b27763ca0168b",
+        "committed": 1796734044,
+        "state": "consumed",
+        "publicKeyJkt": "-ASMY-OguW9SmI9FpJZXMHbpJG2HT-hBcQNjO33dbWU",
+        "envelopeSha256": "9ae3b540fe98d79f28fa32419bbc10d756009d4a009e92956f2712d77cd97259"
+      }
+    ]
+  },
+  "preflightRejectedWhileStopped": {
+    "wrong-vault": "ValueError: installation or vault binding mismatch",
+    "wrong-volume": "ValueError: source volume role mismatch"
+  },
+  "resumed": {
+    "format": "kagishiro-persistent-v1",
+    "installation": "da9357fa3d6e42cccf773a01eaccefde",
+    "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+    "deployment": "local-411bde740307a02d801c7d15",
+    "url": "https://127.0.0.1:25463",
+    "caSha256": "45955a6ce2a602dd518db90897aec71b4a919d25100b7617f73b2effe67977f6",
+    "source": "54c5607659dd28ac61a0e82914a2e768",
+    "project": "kg-sp0601-2dfc6d8ad7",
+    "volume": "kg-sp0601-2dfc6d8ad7_vault",
+    "database": "enrollment.sqlite",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "packageSha256": "747f5fd6a2723aa332c6c6bb806b6998e4f365dd12e882be871c7a248107eebe",
+    "topology": [
+      {
+        "role": "backend",
+        "container": "35c50ec602ee59a65263416b96ad4c58d1f71153faf3dff0cd6c98b55098cfc4",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:59.006543259Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/data": "kg-sp0601-2dfc6d8ad7_vault",
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge",
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications"
+        }
+      },
+      {
+        "role": "gateway",
+        "container": "af2ebc3d7b523f8b18349714462304aef2dfcc1e982fda766a9ea3ccc478c227",
+        "health": "healthy",
+        "started": "2026-12-08T12:48:03.888978964Z",
+        "restart": "unless-stopped",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "25463"
+            }
+          ]
+        },
+        "mounts": {
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge"
+        }
+      },
+      {
+        "role": "receiver",
+        "container": "abd893c04f84d515b1e971e8422a105b0a7857c025f79253f183225293f79656",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:59.012967186Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications",
+          "/inbox": "kg-sp0601-2dfc6d8ad7_inbox"
+        }
+      }
+    ]
+  },
+  "repeatedUp": {
+    "format": "kagishiro-persistent-v1",
+    "installation": "da9357fa3d6e42cccf773a01eaccefde",
+    "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+    "deployment": "local-411bde740307a02d801c7d15",
+    "url": "https://127.0.0.1:25463",
+    "caSha256": "45955a6ce2a602dd518db90897aec71b4a919d25100b7617f73b2effe67977f6",
+    "source": "54c5607659dd28ac61a0e82914a2e768",
+    "project": "kg-sp0601-2dfc6d8ad7",
+    "volume": "kg-sp0601-2dfc6d8ad7_vault",
+    "database": "enrollment.sqlite",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "packageSha256": "747f5fd6a2723aa332c6c6bb806b6998e4f365dd12e882be871c7a248107eebe",
+    "topology": [
+      {
+        "role": "backend",
+        "container": "35c50ec602ee59a65263416b96ad4c58d1f71153faf3dff0cd6c98b55098cfc4",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:59.006543259Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge",
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications",
+          "/data": "kg-sp0601-2dfc6d8ad7_vault"
+        }
+      },
+      {
+        "role": "gateway",
+        "container": "af2ebc3d7b523f8b18349714462304aef2dfcc1e982fda766a9ea3ccc478c227",
+        "health": "healthy",
+        "started": "2026-12-08T12:48:03.888978964Z",
+        "restart": "unless-stopped",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "25463"
+            }
+          ]
+        },
+        "mounts": {
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge"
+        }
+      },
+      {
+        "role": "receiver",
+        "container": "abd893c04f84d515b1e971e8422a105b0a7857c025f79253f183225293f79656",
+        "health": "healthy",
+        "started": "2026-12-08T12:47:59.012967186Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications",
+          "/inbox": "kg-sp0601-2dfc6d8ad7_inbox"
+        }
+      }
+    ]
+  },
+  "recreated": {
+    "format": "kagishiro-persistent-v1",
+    "installation": "da9357fa3d6e42cccf773a01eaccefde",
+    "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+    "deployment": "local-411bde740307a02d801c7d15",
+    "url": "https://127.0.0.1:25463",
+    "caSha256": "45955a6ce2a602dd518db90897aec71b4a919d25100b7617f73b2effe67977f6",
+    "source": "54c5607659dd28ac61a0e82914a2e768",
+    "project": "kg-sp0601-2dfc6d8ad7",
+    "volume": "kg-sp0601-2dfc6d8ad7_vault",
+    "database": "enrollment.sqlite",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "packageSha256": "747f5fd6a2723aa332c6c6bb806b6998e4f365dd12e882be871c7a248107eebe",
+    "topology": [
+      {
+        "role": "backend",
+        "container": "ba1f3908756f70a096deb35a2f78caa28b568ed46c2144cdaf43f931b3082dc9",
+        "health": "healthy",
+        "started": "2026-12-08T12:48:29.972930638Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/data": "kg-sp0601-2dfc6d8ad7_vault",
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge",
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications"
+        }
+      },
+      {
+        "role": "gateway",
+        "container": "2312c9618b03834d55ce435b91bc3807861c48f7c3e4307a16251b0ea343d225",
+        "health": "healthy",
+        "started": "2026-12-08T12:48:45.506055636Z",
+        "restart": "unless-stopped",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "25463"
+            }
+          ]
+        },
+        "mounts": {
+          "/edge": "kg-sp0601-2dfc6d8ad7_edge"
+        }
+      },
+      {
+        "role": "receiver",
+        "container": "7066a30fd8f571e86eceedc0fd038284d59f1b492026655526cf0b816a46dfcc",
+        "health": "healthy",
+        "started": "2026-12-08T12:48:29.96658738Z",
+        "restart": "unless-stopped",
+        "ports": {},
+        "mounts": {
+          "/notifications": "kg-sp0601-2dfc6d8ad7_notifications",
+          "/inbox": "kg-sp0601-2dfc6d8ad7_inbox"
+        }
+      }
+    ]
+  },
+  "afterRecreateRead": {
+    "id": "2174375d-8cf3-4c44-be4f-67b874febc84",
+    "version": 2,
+    "ciphertextSha256": "eec32dc610073779948f341248711e2f160694321788b5bb3e5f8f370f832282",
+    "fieldsSha256": {
+      "title": "0e33c9c0a5839279e09941d7e6bcd3f258594feb2d83aac0e59a497236f98809",
+      "username": "86617f410cdc0d3c3bb668ee83b79eb31f110736bffa4722d1e66710020e76ff",
+      "password": "57a631aa7faa05bb1b96f86e713f1c93a240e8cef11f441576f34ff10685e30b",
+      "site": "9485841beaac19541bad614ff0ddfae0ede223f7fe1ef7c122926a0d2e622c1d"
+    }
+  },
+  "afterRecreateDenials": {
+    "GET": {
+      "status": 403,
+      "error": "invalid-signed-token"
+    },
+    "PUT": {
+      "status": 403,
+      "error": "invalid-signed-token"
+    },
+    "freshSession": {
+      "status": 403,
+      "error": "device-revoked"
+    }
+  },
+  "afterRecreateNoProof": {
+    "GET": {
+      "status": 403,
+      "error": "missing-device-proof"
+    },
+    "PUT": {
+      "status": 403,
+      "error": "missing-device-proof"
+    }
+  },
+  "registeredAfter": {
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "linked": [
+      {
+        "result": "5af77a4c32011005998c1ae9cb1baeb2",
+        "issuer": "https://idp.fixture.invalid",
+        "subject": "owner-fixture",
+        "deployment": "local-411bde740307a02d801c7d15",
+        "vault": "vault-6e4aa1faa999b1412d4b0b4f",
+        "key_version": 1,
+        "request": "8b876140464b27763ca0168b",
+        "committed": 1796734044,
+        "state": "consumed",
+        "publicKeyJkt": "-ASMY-OguW9SmI9FpJZXMHbpJG2HT-hBcQNjO33dbWU",
+        "envelopeSha256": "9ae3b540fe98d79f28fa32419bbc10d756009d4a009e92956f2712d77cd97259"
+      }
+    ]
+  },
+  "engineRestart": {
+    "verdict": "not-run",
+    "reason": "shared Rancher engine; no restart requested in this run"
+  },
+  "finished": "2026-12-08T12:48:53.065+00:00"
+}

@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-B", "/versioned-files/file_server.py"]
+    volumes:
+      - ../versioned-files:/versioned-files:ro

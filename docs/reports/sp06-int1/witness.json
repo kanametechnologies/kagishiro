@@ -1,0 +1,147 @@
+{
+  "story": "SP06-INT1",
+  "operator": "independent-int1",
+  "operatorRole": "Independent Codex acceptance operator, separate from kit implementers",
+  "startedUTC": "2026-12-08T13:40:28.913+00:00",
+  "runnerFinishedUTC": "2026-12-08T13:45:16.957+00:00",
+  "handoffVerifiedUTC": "2026-12-08T13:46:28.889051+00:00",
+  "deliveredArchive": "D:\\work\\kagishiro\\docs\\reports\\sp06-int1\\sp06-int1-local.zip",
+  "archiveSha256": "4ade9a0f2a84cd5d60a6c1e0b17edc8068517123aa9df01bd5e669b19b49f888",
+  "verifiedManifest": {
+    "version": "sp06-int1-local-v2",
+    "manifestSha256": "d7d32971473ea329a70ce9b4f8f92cc17024d5add4dbaad1a0fc40df8a423fe9",
+    "files": 109
+  },
+  "extractedKit": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-kit-02",
+  "retainedRun": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-run-02",
+  "evidence": {
+    "path": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-run-02\\evidence.json",
+    "sha256": "fd1ccad14bae27f4c86529caa4253c03e4b3081c7f4fc4cbd3cfc9b5e4fcd69a"
+  },
+  "handoffFile": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-run-02\\handoff.json",
+  "environment": {
+    "os": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "node": "22.6.0",
+    "shell": "PowerShell 7.6.9",
+    "docker": "29.1.3",
+    "compose": "5.0.1",
+    "engine": "Rancher Desktop WSL Distribution / Moby",
+    "context": "default",
+    "endpoint": "npipe:////./pipe/docker_engine",
+    "execution": "Local Windows shell and local Rancher, offline shipped image and CLI"
+  },
+  "inputs": {
+    "masterPassword": "Generated synthetic Owner password protected with Windows CurrentUser DPAPI; no manual password entry",
+    "itemData": "Generated synthetic credentials and attachments",
+    "secondDevice": "Seeded previously paired profile with its own signing key and access to the test Vault, verified positive read before signed revocation",
+    "login": "Local test receiver supplied codes to the CLI",
+    "interactions": "Operator launched commands from PowerShell; the acceptance runner performed item entry, disruptions, restoration and cutover"
+  },
+  "phases": [
+    "install",
+    "normal",
+    "outage",
+    "isolated reads",
+    "switch"
+  ],
+  "runnerExitCode": 0,
+  "verdicts": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass",
+    "AC04": "pass"
+  },
+  "AC01": {
+    "firstBackupReady": true,
+    "recreatedHealthyServices": 3,
+    "reopenedVersion": 2,
+    "matchedFields": 4
+  },
+  "AC02": {
+    "normalMatrixCounts": {
+      "pass": 12,
+      "fail": 0,
+      "insufficient": 0
+    },
+    "slowestUpperNs": 616887021,
+    "writesPerPoint": 2,
+    "attachmentMiB": [
+      null,
+      0,
+      1,
+      10,
+      25,
+      100
+    ]
+  },
+  "AC03": {
+    "outageTimingMisses": 2,
+    "pendingDuringOutage": 2,
+    "pendingAfterReconnect": 0,
+    "isolatedReadsAllVersions": 15,
+    "outageVersionsRecovered": [
+      1,
+      2,
+      3
+    ],
+    "activeSourceMountsDuringRead": 0,
+    "workerStopped": true,
+    "originalLoginStopped": true,
+    "wrongPassword": {
+      "reason": "local-unlock",
+      "fieldsDelivered": 0,
+      "attachmentsDelivered": 0
+    },
+    "revokedDevice": {
+      "reason": "device-revoked",
+      "fieldsDelivered": 0,
+      "attachmentsDelivered": 0
+    }
+  },
+  "AC04": {
+    "restoreCut": 15,
+    "restoredVersion": 2,
+    "isolatedBackupReads": [
+      2,
+      3
+    ],
+    "originalVolume": "kg-sp06int1-839ad7cece_vault",
+    "originalVolumeUnchanged": true,
+    "originalMountsAfter": 0,
+    "replacementMountsDuringFinalBackupRead": 0,
+    "revokedDeviceHttpStatus": 403
+  },
+  "freshShellHandoff": {
+    "ownerCommand": "owner.py get",
+    "currentWindowsAccount": true,
+    "project": "kg-sp06int1-839ad7cece",
+    "replacementVolume": "kg-sp06int1-839ad7cece_restored",
+    "continuedItem": "9cb1fc47-993a-4636-8598-d2fd387da3ea",
+    "observedVersion": 3,
+    "matchedV3FieldSha256": {
+      "title": "5f462f63d2b5665b552fa97284017ee6a860c2d754bb8735c1d3c8794a49295b",
+      "username": "b43dfa3516f59ca704de8b2f6ca8210a435c6b03080ea390fd70a998e5051d5d",
+      "password": "371e1b4ee41b9736aaf307ce85f8f12017d4642942ca9846ea170c53d30a21a5",
+      "site": "547c583791a479aeed3b50d14e13249ab7c8ef899f250bf0fdb8de83797e228c"
+    },
+    "ciphertextSha256Matches": true,
+    "healthyServices": {
+      "backend": "healthy",
+      "gateway": "healthy",
+      "receiver": "healthy"
+    },
+    "backupSourceAndVaultMatched": true,
+    "backupPending": 0,
+    "backupPrimaryVersion": 3,
+    "backupLastVerified": 3
+  },
+  "priorAttempt": {
+    "archiveSha256": "e49b2b0f030f78cf3ae0ababec649d8116b111927f552e59cc9071bf02fc504f",
+    "version": "sp06-int1-local-v1",
+    "extractedKit": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-kit-01",
+    "run": "D:\\work\\kagishiro\\.trial\\sp06-int1\\witness-run-01",
+    "manifestFilesVerified": 109,
+    "result": "Pre-install failure protecting the synthetic Owner credential (ValueError: original Windows account credentials unavailable). No acceptance phase started."
+  }
+}

@@ -1,0 +1,53 @@
+x-local: &local
+  image: ${KAGISHIRO_LOCAL_IMAGE:?}
+  pull_policy: never
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: [/tmp]
+services:
+  manual:
+    <<: *local
+    network_mode: ${SOURCE_PROJECT:?}_default
+    restart: unless-stopped
+    command: [/usr/bin/python3, -Bu, /manual/service.py]
+    environment:
+      SOURCE_ID: ${SOURCE_ID:?}
+      VAULT_ID: ${VAULT_ID:?}
+      SOURCE_DB: /source/${SOURCE_DB_FILE:?}
+      CONFIRM_TTL: ${CONFIRM_TTL:-60}
+      PYTHONPATH: /destination:/app
+      CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+    volumes:
+      - ../manual-backup:/manual:ro
+      - ../backup-destination:/destination:ro
+      - .:/app:ro
+      - ${MANUAL_TRUST_FILE:?}:/trust.json:ro
+      - source-data:/source:ro
+      - device-directory:/registry:ro
+      - reader:/role:ro
+      - writer:/writer:ro
+      - manual-state:/state
+      - owner-channel:/owner
+      - schedule-channel:/schedule
+    healthcheck:
+      test: [CMD, /usr/bin/python3, -Bc, "import socket; s=socket.socket(socket.AF_UNIX); s.connect('/owner/api.sock'); s.close()"]
+      interval: 1s
+      timeout: 3s
+      retries: 15
+  owner-channel:
+    <<: *local
+    command: [/usr/bin/python3, -Bc, "import signal; signal.pause()"]
+    volumes:
+      - ../manual-backup:/manual:ro
+      - owner-channel:/channel:ro
+  snapshot:
+    volumes:
+      - ../manual-backup:/manual:ro
+      - schedule-channel:/channel:ro
+volumes:
+  manual-state: {}
+  owner-channel: {}
+  schedule-channel: {}
+  device-directory: {external: true, name: "${REGISTRY_VOLUME:?}"}

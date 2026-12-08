@@ -7,3 +7,7 @@ docs/reports/sp04-0[4-9]/**/*.json -text whitespace=trailing-space,space-before-
 docs/reports/sp04-1[01]/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 docs/reports/sp04-int2/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 docs/reports/sp04-int2/*/versions.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/sp06-*/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# INT2 pins the upstream report bytes. Keep those files reproducible on Windows and macOS.
+docs/reports/sp06-*/README.md text eol=lf
+docs/reports/sp06-06/matrix.csv text eol=lf

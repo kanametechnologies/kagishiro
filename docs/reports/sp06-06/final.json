@@ -1,0 +1,1187 @@
+{
+  "story": "SP06-06",
+  "project": "kg-sp0606-1ce7187496",
+  "startedUTC": "2026-12-08T15:26:34.175+00:00",
+  "finishedUTC": "2026-12-08T15:28:49.410+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "compose": "5.0.1",
+  "deployment": "local-af8cd715f14afadafd58b8e6",
+  "scope": {
+    "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+    "vault": "vault-8a5cc40579d91a0882ef43e8"
+  },
+  "devices": [
+    "oG_kJqFNoVbuCU1cbJ7iTR3s6r_SXN_jKcHGLC4oN1E",
+    "YRWTurHFKjF3vURDPlIO2qP_BAQr30BJrQPLfPF-7sQ"
+  ],
+  "signerSha256": "71f3bd6c6a1fe09fb3fe93b936a1dcf96c833cb249de26a2bf3e41e93514833a",
+  "clockBoot": "e9672935-7639-4f8a-9779-0fe8da16ed5e",
+  "clockErrorAllowanceNs": 2,
+  "sourceVolume": "kg-sp0606-1ce7187496_vault",
+  "archiveVolume": "kg-sp0606-1ce7187496-archive",
+  "activeSourceMounts": 0,
+  "originalLoginStopped": true,
+  "workerStopped": true,
+  "versions": [
+    {
+      "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+      "seq": 1,
+      "version": 1,
+      "operation": "73d2056f-52dd-4d80-a590-faa3a2a97f8b",
+      "role": "document",
+      "bytes": 0,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "slot": "d25fc481413bbc103f843ec3b210d7d2",
+      "ciphertextSha256": "cc38a83e320ad52b6cd5fb636bd005bc9533335837aff877ea3a9e5704dabff2",
+      "itemCipherSha256": "c52cc06e403e7d6921becf3e6fae67c6c8c1bb5713deebf3ad097d158a7df703",
+      "timing": {
+        "encryptNs": 890600,
+        "uploadNs": 150514100,
+        "selectToReadyNs": 151407500,
+        "primaryOpenNs": 55777800,
+        "isolatedOpenNs": 266337600,
+        "sourceNs": [
+          10340169446207,
+          10340351653634
+        ],
+        "readyNs": [
+          10340486129266,
+          10340527777787
+        ],
+        "commitToBackupBoundsNs": [
+          134475630,
+          358331582
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "isolatedRead": {
+        "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+        "version": 1,
+        "seq": 1,
+        "manifest": "358a8b7a377428fbce3dccfbd31224ea9bdee49342f0047ae3509fa921d5dd35",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+      "seq": 2,
+      "version": 2,
+      "operation": "1fb66f4f-72ed-48f3-8b98-be2db6450f8e",
+      "role": "document",
+      "bytes": 0,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "slot": "fc4affd836c4528a48d44e6d60ba58c0",
+      "ciphertextSha256": "930fccde61c618d84c7d967cb6533e33cd5ecd48b6907be6464f2428bced8323",
+      "itemCipherSha256": "9d87ba884b862e6434b7e88d3c117da64be663d40c0230726ffac5f438e7b5ad",
+      "timing": {
+        "encryptNs": 1174000,
+        "uploadNs": 55728200,
+        "selectToReadyNs": 56907400,
+        "primaryOpenNs": 100432300,
+        "isolatedOpenNs": 252481500,
+        "sourceNs": [
+          10342395211255,
+          10342497368056
+        ],
+        "readyNs": [
+          10342609555027,
+          10342637526821
+        ],
+        "commitToBackupBoundsNs": [
+          112186969,
+          242315568
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "isolatedRead": {
+        "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+        "version": 2,
+        "seq": 2,
+        "manifest": "0dacd69e690ca0015faf4650bee07b7ed771ba922c459b858926b40e425e0b8a",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "18677b73-d919-4915-8872-f7cade3d883e",
+      "seq": 3,
+      "version": 1,
+      "operation": "5cb8ce83-fecc-433b-8503-0eeddfd2b405",
+      "role": "identity",
+      "bytes": 4096,
+      "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+      "plaintextSha256": "e524ce88aa822493a8a99f1778f819ace3b387980bbaebd35701af9e45076fe9",
+      "slot": "edd3d9a93092efca78757ab9cd74cb9e",
+      "ciphertextSha256": "f6af8ac9309690a3591466614d04558f21d33c32130419598913b73f4351d207",
+      "itemCipherSha256": "de5f622764b1350a7479dd241732efae7596c263be4f4e60027d358f5a85e25f",
+      "timing": {
+        "encryptNs": 1126400,
+        "uploadNs": 147859900,
+        "selectToReadyNs": 567567700,
+        "primaryOpenNs": 101590100,
+        "isolatedOpenNs": 306676500,
+        "sourceNs": [
+          10343959717587,
+          10344108695736
+        ],
+        "readyNs": [
+          10344235311929,
+          10344262723459
+        ],
+        "commitToBackupBoundsNs": [
+          126616191,
+          303005874
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 4096,
+        "sha256": "e524ce88aa822493a8a99f1778f819ace3b387980bbaebd35701af9e45076fe9"
+      },
+      "isolatedRead": {
+        "item": "18677b73-d919-4915-8872-f7cade3d883e",
+        "version": 1,
+        "seq": 3,
+        "manifest": "f0eeb76eb89e1d0b013ad809a584d749aac53d1f30d33ddb39f76e1c5bb80aee",
+        "type": "identity",
+        "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+        "length": 4096,
+        "sha256": "e524ce88aa822493a8a99f1778f819ace3b387980bbaebd35701af9e45076fe9",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "18677b73-d919-4915-8872-f7cade3d883e",
+      "seq": 4,
+      "version": 2,
+      "operation": "6a7666dc-b7ce-4d19-960c-ebee465f91f7",
+      "role": "identity",
+      "bytes": 4096,
+      "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+      "plaintextSha256": "4be82fd526d8e82183532157ab6df9791a612f954eba497a3558522ed193d558",
+      "slot": "6912890afab6a4243718a4d4fb96cab1",
+      "ciphertextSha256": "43a104bf34cefdcecf0e2205d19d1e14d4e0bb3fd951cd55310f27c183a855a1",
+      "itemCipherSha256": "95a6bb9497807c536d74a66d4b2c44381d225f4faac4358d4d2ef23c7e12bdbc",
+      "timing": {
+        "encryptNs": 771500,
+        "uploadNs": 79108000,
+        "selectToReadyNs": 79882500,
+        "primaryOpenNs": 86348300,
+        "isolatedOpenNs": 273607900,
+        "sourceNs": [
+          10345255538161,
+          10345312295539
+        ],
+        "readyNs": [
+          10345391175534,
+          10345418522705
+        ],
+        "commitToBackupBoundsNs": [
+          78879993,
+          162984546
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 4096,
+        "sha256": "4be82fd526d8e82183532157ab6df9791a612f954eba497a3558522ed193d558"
+      },
+      "isolatedRead": {
+        "item": "18677b73-d919-4915-8872-f7cade3d883e",
+        "version": 2,
+        "seq": 4,
+        "manifest": "676bc0410a652d0c3e3b10bb1d0a035545d2e49ac6be021e0c0e4081dbcba378",
+        "type": "identity",
+        "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+        "length": 4096,
+        "sha256": "4be82fd526d8e82183532157ab6df9791a612f954eba497a3558522ed193d558",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+      "seq": 5,
+      "version": 1,
+      "operation": "396619db-b0d0-4e78-a851-6d82510f2091",
+      "role": "document",
+      "bytes": 10485760,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "c671215f00386eff255eb4cb903b8999bd57567228cf654901514372ddb76364",
+      "slot": "c54e8734f3e395ad764c0951ade95e74",
+      "ciphertextSha256": "398a7b7e46f314a8bb3a98d16e5e3789601b46e00b16cb0b4d3858251fa9ca16",
+      "itemCipherSha256": "b899cf668dae342236f10f5298d9753a0c64eecddd9381d05c882ec1039b420a",
+      "timing": {
+        "encryptNs": 20978700,
+        "uploadNs": 630718300,
+        "selectToReadyNs": 651700700,
+        "primaryOpenNs": 337143000,
+        "isolatedOpenNs": 280466100,
+        "sourceNs": [
+          10346984225722,
+          10347133208948
+        ],
+        "readyNs": [
+          10347241333053,
+          10347294514132
+        ],
+        "commitToBackupBoundsNs": [
+          108124103,
+          310288412
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 10485760,
+        "sha256": "c671215f00386eff255eb4cb903b8999bd57567228cf654901514372ddb76364"
+      },
+      "isolatedRead": {
+        "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+        "version": 1,
+        "seq": 5,
+        "manifest": "f39d2f2cbd29468189f10a74329a7fb62b34575caf1d516ad05a748792c1bba1",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 10485760,
+        "sha256": "c671215f00386eff255eb4cb903b8999bd57567228cf654901514372ddb76364",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+      "seq": 6,
+      "version": 2,
+      "operation": "099ddff7-25f0-4791-8fbb-1d519697645d",
+      "role": "document",
+      "bytes": 10485760,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "e42a8cc71cc0544535e96a5f80239e81783c35ee86b745072ca43d4bab54c877",
+      "slot": "4bfd9bd9ed7ca34205555bbe60a6e152",
+      "ciphertextSha256": "3bad64f55acf2072353ca2bb2accf9392387bc374bce50e273c0b21a884f1e2e",
+      "itemCipherSha256": "df00c511e552f5d0b253ca82aa04619f2cb07e20c8d4e983988f6fd156c7da4a",
+      "timing": {
+        "encryptNs": 23497000,
+        "uploadNs": 736988900,
+        "selectToReadyNs": 760489100,
+        "primaryOpenNs": 311058200,
+        "isolatedOpenNs": 283393500,
+        "sourceNs": [
+          10348810984086,
+          10349010117567
+        ],
+        "readyNs": [
+          10349068185867,
+          10349109544644
+        ],
+        "commitToBackupBoundsNs": [
+          58068298,
+          298560560
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 10485760,
+        "sha256": "e42a8cc71cc0544535e96a5f80239e81783c35ee86b745072ca43d4bab54c877"
+      },
+      "isolatedRead": {
+        "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+        "version": 2,
+        "seq": 6,
+        "manifest": "635052914c2ef4ea354514f3b2dc54fa169d8d1fe794ea3bac37b75a08980419",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 10485760,
+        "sha256": "e42a8cc71cc0544535e96a5f80239e81783c35ee86b745072ca43d4bab54c877",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+      "seq": 7,
+      "version": 1,
+      "operation": "ef6f691b-e7b3-437f-b869-0d6f16e8b4cc",
+      "role": "identity",
+      "bytes": 26214400,
+      "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+      "plaintextSha256": "15705333ab058bbc3c98d2d8baeb4c710ebc928617b8e9b2c807b497d9bee5d5",
+      "slot": "e643dbd1d1b6bab93c42c53560c343ec",
+      "ciphertextSha256": "d0b3409af860229bb73055aa5738af63e99de6cef3f72069238a1e6ab8aad652",
+      "itemCipherSha256": "41f0a51108e5ce6427b79c7365b2ef7b58d68b6570764acefb33b1cec796acd7",
+      "timing": {
+        "encryptNs": 43496300,
+        "uploadNs": 1563778600,
+        "selectToReadyNs": 1607278100,
+        "primaryOpenNs": 648333100,
+        "isolatedOpenNs": 327301100,
+        "sourceNs": [
+          10351574373143,
+          10351692353788
+        ],
+        "readyNs": [
+          10351827941194,
+          10351884830368
+        ],
+        "commitToBackupBoundsNs": [
+          135587404,
+          310457227
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 26214400,
+        "sha256": "15705333ab058bbc3c98d2d8baeb4c710ebc928617b8e9b2c807b497d9bee5d5"
+      },
+      "isolatedRead": {
+        "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+        "version": 1,
+        "seq": 7,
+        "manifest": "f2c0ab3e1a8aa8c9abbb779a72fd201030daef066da50d6cb5b72398cdc747ec",
+        "type": "identity",
+        "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+        "length": 26214400,
+        "sha256": "15705333ab058bbc3c98d2d8baeb4c710ebc928617b8e9b2c807b497d9bee5d5",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+      "seq": 8,
+      "version": 2,
+      "operation": "a11fde0f-a06c-4277-bb9d-b7fc0b724048",
+      "role": "identity",
+      "bytes": 26214400,
+      "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+      "plaintextSha256": "6ab562294318d85b3aab3dc9131a620b0a713b0ad9f0faf99b9d1cc39962ea7d",
+      "slot": "f9b8414cc83fa8d70977afc4489979fc",
+      "ciphertextSha256": "19f881490a8730ad5b8c6e145385edb160ed4d7a3bf5f717e27bcc1108d90bcb",
+      "itemCipherSha256": "e6320ea698dda990065aacf489274560e305c88506635f99010acea41505322c",
+      "timing": {
+        "encryptNs": 49693500,
+        "uploadNs": 1813684800,
+        "selectToReadyNs": 1863382700,
+        "primaryOpenNs": 596209400,
+        "isolatedOpenNs": 339650200,
+        "sourceNs": [
+          10354594975848,
+          10354668668025
+        ],
+        "readyNs": [
+          10354812657212,
+          10354870902522
+        ],
+        "commitToBackupBoundsNs": [
+          143989185,
+          275926676
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 26214400,
+        "sha256": "6ab562294318d85b3aab3dc9131a620b0a713b0ad9f0faf99b9d1cc39962ea7d"
+      },
+      "isolatedRead": {
+        "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+        "version": 2,
+        "seq": 8,
+        "manifest": "1441f0b4ed431a6e502277f88bede4e345b5d2be178f4ad3a63bc07403ad92f5",
+        "type": "identity",
+        "filenameSha256": "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+        "length": 26214400,
+        "sha256": "6ab562294318d85b3aab3dc9131a620b0a713b0ad9f0faf99b9d1cc39962ea7d",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+      "seq": 9,
+      "version": 1,
+      "operation": "9081ec90-4136-4290-9dd1-8533cf29cd13",
+      "role": "document",
+      "bytes": 104857600,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "939f25db4b1d00acf75218b5807cf8ff83cbff4f4ce9996b94bf191d4c6b12a3",
+      "slot": "c5ecfb6d4a8fd582556c51fdfe1eceb7",
+      "ciphertextSha256": "fc749829a4a8ea75a6dfe0774a020ab98d4d7149d7105b3c5f9f3a171e605404",
+      "itemCipherSha256": "399afe5d9887628c1136bc98a79cad7aa6ce17f52fb455bd2422219505891af6",
+      "timing": {
+        "encryptNs": 188265300,
+        "uploadNs": 6760928000,
+        "selectToReadyNs": 6949199300,
+        "primaryOpenNs": 2102345400,
+        "isolatedOpenNs": 553918000,
+        "sourceNs": [
+          10362700463646,
+          10362792452846
+        ],
+        "readyNs": [
+          10363121123575,
+          10363278962724
+        ],
+        "commitToBackupBoundsNs": [
+          328670727,
+          578499080
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 104857600,
+        "sha256": "939f25db4b1d00acf75218b5807cf8ff83cbff4f4ce9996b94bf191d4c6b12a3"
+      },
+      "isolatedRead": {
+        "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+        "version": 1,
+        "seq": 9,
+        "manifest": "3b78f3d16597c0f8103bff8cca57a21fa241a258dacc34a0d3eb84c45aa8767e",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 104857600,
+        "sha256": "939f25db4b1d00acf75218b5807cf8ff83cbff4f4ce9996b94bf191d4c6b12a3",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    },
+    {
+      "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+      "seq": 10,
+      "version": 2,
+      "operation": "5ac308a6-8468-4b5f-bc39-eb43db44c437",
+      "role": "document",
+      "bytes": 104857600,
+      "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "plaintextSha256": "2413a53215a1d6e69f74ec1e798cd25202320b4cd92b8a4e897cd9629cd087d6",
+      "slot": "442b8d16fc8e2a9f23ae8f2b91a434d5",
+      "ciphertextSha256": "2a5d23686a0ec862b12802ff6e258baca1b11d8a1000c0923d4ff6367ef3b3c7",
+      "itemCipherSha256": "eeb963a57fcf5f6680ca305c30d7f4b307e06ee254ade4d849b93681256d9a1f",
+      "timing": {
+        "encryptNs": 232069000,
+        "uploadNs": 6799480900,
+        "selectToReadyNs": 7031553600,
+        "primaryOpenNs": 2150608700,
+        "isolatedOpenNs": 585629900,
+        "sourceNs": [
+          10371005968044,
+          10371138206387
+        ],
+        "readyNs": [
+          10371605749496,
+          10371771821711
+        ],
+        "commitToBackupBoundsNs": [
+          467543107,
+          765853669
+        ]
+      },
+      "primaryRead": {
+        "matchedAllPrivateFields": true,
+        "length": 104857600,
+        "sha256": "2413a53215a1d6e69f74ec1e798cd25202320b4cd92b8a4e897cd9629cd087d6"
+      },
+      "isolatedRead": {
+        "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+        "version": 2,
+        "seq": 10,
+        "manifest": "4c243d8847c4bab1e5dc6899e08f679aeba69c8e186766937e2d090b7c834df6",
+        "type": "document",
+        "filenameSha256": "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+        "length": 104857600,
+        "sha256": "2413a53215a1d6e69f74ec1e798cd25202320b4cd92b8a4e897cd9629cd087d6",
+        "authority": [
+          "restore-challenge",
+          "allowed",
+          "read-complete"
+        ]
+      },
+      "status": "pass"
+    }
+  ],
+  "interruption": {
+    "operation": "5cb8ce83-fecc-433b-8503-0eeddfd2b405",
+    "declared": 4124,
+    "sent": 37,
+    "commitHttp": 409,
+    "reason": "source-material-incomplete",
+    "recoverableSeqsBeforeRetry": [
+      1,
+      2
+    ],
+    "retryHttp": 200,
+    "receiptEqual": true,
+    "genericWriteWithoutFileReferenceHttp": 409,
+    "versionRowsForRetriedOperation": 1
+  },
+  "rejectedReads": {
+    "swapped-object": {
+      "error": "object-integrity",
+      "filesDelivered": 0
+    },
+    "corrupt-object": {
+      "error": "object-integrity",
+      "filesDelivered": 0
+    },
+    "missing-object": {
+      "error": "missing-attachment",
+      "filesDelivered": 0
+    },
+    "swapped-manifest": {
+      "error": "version-chain",
+      "filesDelivered": 0
+    }
+  },
+  "markerScan": {
+    "source": {
+      "files": 15,
+      "hits": 0
+    },
+    "archive": {
+      "files": 33,
+      "hits": 0
+    },
+    "logs": {
+      "bytes": 2668,
+      "hits": 0
+    },
+    "markerDigests": [
+      "f305d5ada0195beea97ff9975081b6b81bc1accbb99ebe54cdb011f8815f2630",
+      "4308d0fbdc59f97969b9b3574f9c16b808aa77f8e3cd78a1061297dce16954d5",
+      "1088d0868aae1af562193a54c98d28a2141673ba3ce04db8178dcfdd313efd75",
+      "4e89c8fd0775b7382e0b353b07cd9cef6cbffdef3f4fef92bd657204824d5f4f",
+      "6a431ab4cf9126ca9203f13f0712ba5e160f65c223cb9e638efb472cb43ea54a"
+    ],
+    "wire": {
+      "versions": 10,
+      "hits": 0
+    }
+  },
+  "observedClock": {
+    "source": [
+      {
+        "boot": "e9672935-7639-4f8a-9779-0fe8da16ed5e",
+        "ready": true
+      },
+      {
+        "bounds": [
+          10340169446207,
+          10340351653634
+        ],
+        "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+        "operation": "73d2056f-52dd-4d80-a590-faa3a2a97f8b",
+        "seq": 1,
+        "sha256": "c52cc06e403e7d6921becf3e6fae67c6c8c1bb5713deebf3ad097d158a7df703",
+        "version": 1
+      },
+      {
+        "bounds": [
+          10342395211255,
+          10342497368056
+        ],
+        "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+        "operation": "1fb66f4f-72ed-48f3-8b98-be2db6450f8e",
+        "seq": 2,
+        "sha256": "9d87ba884b862e6434b7e88d3c117da64be663d40c0230726ffac5f438e7b5ad",
+        "version": 2
+      },
+      {
+        "bounds": [
+          10343959717587,
+          10344108695736
+        ],
+        "item": "18677b73-d919-4915-8872-f7cade3d883e",
+        "operation": "5cb8ce83-fecc-433b-8503-0eeddfd2b405",
+        "seq": 3,
+        "sha256": "de5f622764b1350a7479dd241732efae7596c263be4f4e60027d358f5a85e25f",
+        "version": 1
+      },
+      {
+        "bounds": [
+          10345255538161,
+          10345312295539
+        ],
+        "item": "18677b73-d919-4915-8872-f7cade3d883e",
+        "operation": "6a7666dc-b7ce-4d19-960c-ebee465f91f7",
+        "seq": 4,
+        "sha256": "95a6bb9497807c536d74a66d4b2c44381d225f4faac4358d4d2ef23c7e12bdbc",
+        "version": 2
+      },
+      {
+        "bounds": [
+          10346984225722,
+          10347133208948
+        ],
+        "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+        "operation": "396619db-b0d0-4e78-a851-6d82510f2091",
+        "seq": 5,
+        "sha256": "b899cf668dae342236f10f5298d9753a0c64eecddd9381d05c882ec1039b420a",
+        "version": 1
+      },
+      {
+        "bounds": [
+          10348810984086,
+          10349010117567
+        ],
+        "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+        "operation": "099ddff7-25f0-4791-8fbb-1d519697645d",
+        "seq": 6,
+        "sha256": "df00c511e552f5d0b253ca82aa04619f2cb07e20c8d4e983988f6fd156c7da4a",
+        "version": 2
+      },
+      {
+        "bounds": [
+          10351574373143,
+          10351692353788
+        ],
+        "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+        "operation": "ef6f691b-e7b3-437f-b869-0d6f16e8b4cc",
+        "seq": 7,
+        "sha256": "41f0a51108e5ce6427b79c7365b2ef7b58d68b6570764acefb33b1cec796acd7",
+        "version": 1
+      },
+      {
+        "bounds": [
+          10354594975848,
+          10354668668025
+        ],
+        "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+        "operation": "a11fde0f-a06c-4277-bb9d-b7fc0b724048",
+        "seq": 8,
+        "sha256": "e6320ea698dda990065aacf489274560e305c88506635f99010acea41505322c",
+        "version": 2
+      },
+      {
+        "bounds": [
+          10362700463646,
+          10362792452846
+        ],
+        "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+        "operation": "9081ec90-4136-4290-9dd1-8533cf29cd13",
+        "seq": 9,
+        "sha256": "399afe5d9887628c1136bc98a79cad7aa6ce17f52fb455bd2422219505891af6",
+        "version": 1
+      },
+      {
+        "bounds": [
+          10371005968044,
+          10371138206387
+        ],
+        "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+        "operation": "5ac308a6-8468-4b5f-bc39-eb43db44c437",
+        "seq": 10,
+        "sha256": "eeb963a57fcf5f6680ca305c30d7f4b307e06ee254ade4d849b93681256d9a1f",
+        "version": 2
+      }
+    ],
+    "destination": [
+      {
+        "baseline": "af28b9f79e0c2cab83430ae2c163e34942d0c7573fa8fcaa82d559891b5186bf",
+        "boot": "e9672935-7639-4f8a-9779-0fe8da16ed5e",
+        "ready": true
+      },
+      {
+        "body": {
+          "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+              "revision": 1,
+              "sha256": "c52cc06e403e7d6921becf3e6fae67c6c8c1bb5713deebf3ad097d158a7df703",
+              "size": 657
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "d25fc481413bbc103f843ec3b210d7d2",
+              "revision": 1,
+              "sha256": "cc38a83e320ad52b6cd5fb636bd005bc9533335837aff877ea3a9e5704dabff2",
+              "size": 28
+            }
+          ],
+          "operation": "73d2056f-52dd-4d80-a590-faa3a2a97f8b",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 1,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 1
+        },
+        "bounds": [
+          10340486129266,
+          10340527777787
+        ],
+        "manifest": "358a8b7a377428fbce3dccfbd31224ea9bdee49342f0047ae3509fa921d5dd35",
+        "seq": 1
+      },
+      {
+        "body": {
+          "item": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "c31ed269-778b-4543-acd2-8ccf33ef9b9e",
+              "revision": 2,
+              "sha256": "9d87ba884b862e6434b7e88d3c117da64be663d40c0230726ffac5f438e7b5ad",
+              "size": 657
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "fc4affd836c4528a48d44e6d60ba58c0",
+              "revision": 2,
+              "sha256": "930fccde61c618d84c7d967cb6533e33cd5ecd48b6907be6464f2428bced8323",
+              "size": 28
+            }
+          ],
+          "operation": "1fb66f4f-72ed-48f3-8b98-be2db6450f8e",
+          "previous": "358a8b7a377428fbce3dccfbd31224ea9bdee49342f0047ae3509fa921d5dd35",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 2,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 2
+        },
+        "bounds": [
+          10342609555027,
+          10342637526821
+        ],
+        "manifest": "0dacd69e690ca0015faf4650bee07b7ed771ba922c459b858926b40e425e0b8a",
+        "seq": 2
+      },
+      {
+        "body": {
+          "item": "18677b73-d919-4915-8872-f7cade3d883e",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "18677b73-d919-4915-8872-f7cade3d883e",
+              "revision": 1,
+              "sha256": "de5f622764b1350a7479dd241732efae7596c263be4f4e60027d358f5a85e25f",
+              "size": 661
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "edd3d9a93092efca78757ab9cd74cb9e",
+              "revision": 1,
+              "sha256": "f6af8ac9309690a3591466614d04558f21d33c32130419598913b73f4351d207",
+              "size": 4124
+            }
+          ],
+          "operation": "5cb8ce83-fecc-433b-8503-0eeddfd2b405",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 3,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 1
+        },
+        "bounds": [
+          10344235311929,
+          10344262723459
+        ],
+        "manifest": "f0eeb76eb89e1d0b013ad809a584d749aac53d1f30d33ddb39f76e1c5bb80aee",
+        "seq": 3
+      },
+      {
+        "body": {
+          "item": "18677b73-d919-4915-8872-f7cade3d883e",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "18677b73-d919-4915-8872-f7cade3d883e",
+              "revision": 2,
+              "sha256": "95a6bb9497807c536d74a66d4b2c44381d225f4faac4358d4d2ef23c7e12bdbc",
+              "size": 661
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "6912890afab6a4243718a4d4fb96cab1",
+              "revision": 2,
+              "sha256": "43a104bf34cefdcecf0e2205d19d1e14d4e0bb3fd951cd55310f27c183a855a1",
+              "size": 4124
+            }
+          ],
+          "operation": "6a7666dc-b7ce-4d19-960c-ebee465f91f7",
+          "previous": "f0eeb76eb89e1d0b013ad809a584d749aac53d1f30d33ddb39f76e1c5bb80aee",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 4,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 2
+        },
+        "bounds": [
+          10345391175534,
+          10345418522705
+        ],
+        "manifest": "676bc0410a652d0c3e3b10bb1d0a035545d2e49ac6be021e0c0e4081dbcba378",
+        "seq": 4
+      },
+      {
+        "body": {
+          "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+              "revision": 1,
+              "sha256": "b899cf668dae342236f10f5298d9753a0c64eecddd9381d05c882ec1039b420a",
+              "size": 666
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "c54e8734f3e395ad764c0951ade95e74",
+              "revision": 1,
+              "sha256": "398a7b7e46f314a8bb3a98d16e5e3789601b46e00b16cb0b4d3858251fa9ca16",
+              "size": 10485788
+            }
+          ],
+          "operation": "396619db-b0d0-4e78-a851-6d82510f2091",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 5,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 1
+        },
+        "bounds": [
+          10347241333053,
+          10347294514132
+        ],
+        "manifest": "f39d2f2cbd29468189f10a74329a7fb62b34575caf1d516ad05a748792c1bba1",
+        "seq": 5
+      },
+      {
+        "body": {
+          "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+              "revision": 2,
+              "sha256": "df00c511e552f5d0b253ca82aa04619f2cb07e20c8d4e983988f6fd156c7da4a",
+              "size": 666
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "4bfd9bd9ed7ca34205555bbe60a6e152",
+              "revision": 2,
+              "sha256": "3bad64f55acf2072353ca2bb2accf9392387bc374bce50e273c0b21a884f1e2e",
+              "size": 10485788
+            }
+          ],
+          "operation": "099ddff7-25f0-4791-8fbb-1d519697645d",
+          "previous": "f39d2f2cbd29468189f10a74329a7fb62b34575caf1d516ad05a748792c1bba1",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 6,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 2
+        },
+        "bounds": [
+          10349068185867,
+          10349109544644
+        ],
+        "manifest": "635052914c2ef4ea354514f3b2dc54fa169d8d1fe794ea3bac37b75a08980419",
+        "seq": 6
+      },
+      {
+        "body": {
+          "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+              "revision": 1,
+              "sha256": "41f0a51108e5ce6427b79c7365b2ef7b58d68b6570764acefb33b1cec796acd7",
+              "size": 666
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "e643dbd1d1b6bab93c42c53560c343ec",
+              "revision": 1,
+              "sha256": "d0b3409af860229bb73055aa5738af63e99de6cef3f72069238a1e6ab8aad652",
+              "size": 26214428
+            }
+          ],
+          "operation": "ef6f691b-e7b3-437f-b869-0d6f16e8b4cc",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 7,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 1
+        },
+        "bounds": [
+          10351827941194,
+          10351884830368
+        ],
+        "manifest": "f2c0ab3e1a8aa8c9abbb779a72fd201030daef066da50d6cb5b72398cdc747ec",
+        "seq": 7
+      },
+      {
+        "body": {
+          "item": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "4d40297c-81b7-4b00-9e4a-3f2c5ef022ed",
+              "revision": 2,
+              "sha256": "e6320ea698dda990065aacf489274560e305c88506635f99010acea41505322c",
+              "size": 666
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "f9b8414cc83fa8d70977afc4489979fc",
+              "revision": 2,
+              "sha256": "19f881490a8730ad5b8c6e145385edb160ed4d7a3bf5f717e27bcc1108d90bcb",
+              "size": 26214428
+            }
+          ],
+          "operation": "a11fde0f-a06c-4277-bb9d-b7fc0b724048",
+          "previous": "f2c0ab3e1a8aa8c9abbb779a72fd201030daef066da50d6cb5b72398cdc747ec",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 8,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 2
+        },
+        "bounds": [
+          10354812657212,
+          10354870902522
+        ],
+        "manifest": "1441f0b4ed431a6e502277f88bede4e345b5d2be178f4ad3a63bc07403ad92f5",
+        "seq": 8
+      },
+      {
+        "body": {
+          "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+              "revision": 1,
+              "sha256": "399afe5d9887628c1136bc98a79cad7aa6ce17f52fb455bd2422219505891af6",
+              "size": 667
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "c5ecfb6d4a8fd582556c51fdfe1eceb7",
+              "revision": 1,
+              "sha256": "fc749829a4a8ea75a6dfe0774a020ab98d4d7149d7105b3c5f9f3a171e605404",
+              "size": 104857628
+            }
+          ],
+          "operation": "9081ec90-4136-4290-9dd1-8533cf29cd13",
+          "previous": null,
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 9,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 1
+        },
+        "bounds": [
+          10363121123575,
+          10363278962724
+        ],
+        "manifest": "3b78f3d16597c0f8103bff8cca57a21fa241a258dacc34a0d3eb84c45aa8767e",
+        "seq": 9
+      },
+      {
+        "body": {
+          "item": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+          "objects": [
+            {
+              "kind": "item",
+              "name": "9ed62af0-66ae-4673-988f-8ae3a33b9889",
+              "revision": 2,
+              "sha256": "eeb963a57fcf5f6680ca305c30d7f4b307e06ee254ade4d849b93681256d9a1f",
+              "size": 667
+            },
+            {
+              "kind": "keywrap",
+              "name": "owner-slot",
+              "revision": 1,
+              "sha256": "d9aaadf3d4a16e4842a1c1e55de9e199fc7ffa303673cbded13a675f8d5493da",
+              "size": 820
+            },
+            {
+              "kind": "attachment",
+              "name": "442b8d16fc8e2a9f23ae8f2b91a434d5",
+              "revision": 2,
+              "sha256": "2a5d23686a0ec862b12802ff6e258baca1b11d8a1000c0923d4ff6367ef3b3c7",
+              "size": 104857628
+            }
+          ],
+          "operation": "5ac308a6-8468-4b5f-bc39-eb43db44c437",
+          "previous": "3b78f3d16597c0f8103bff8cca57a21fa241a258dacc34a0d3eb84c45aa8767e",
+          "schema": "kagishiro-backup-version-v1",
+          "seq": 10,
+          "source": "50f3d8c1e768e1f2bfe3c28036c80bef",
+          "vault": "vault-8a5cc40579d91a0882ef43e8",
+          "version": 2
+        },
+        "bounds": [
+          10371605749496,
+          10371771821711
+        ],
+        "manifest": "4c243d8847c4bab1e5dc6899e08f679aeba69c8e186766937e2d090b7c834df6",
+        "seq": 10
+      }
+    ]
+  },
+  "legacyCompatibility": {
+    "item": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+    "legacyV3": {
+      "id": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+      "version": 3,
+      "operationId": "bfaa5e13-5364-4a46-90da-36b04e41a0ae",
+      "ciphertextSha256": "2767be8d0bab0eb9ad92b2bcd6d20f2b3bbd903ec8fc4181763ad82b94bf2dbc"
+    },
+    "newLoginV4": {
+      "id": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+      "version": 4,
+      "operationId": "e3ff4aba-5bef-47d1-8f48-d68327cf5a8c",
+      "ciphertextSha256": "c46ef4abaac005666098244ed7863271bf1fdec71139d490469ced4f72e69866"
+    },
+    "fileV5": {
+      "id": "184e8283-0d61-413a-9b42-5f4db1787c5a",
+      "version": 5,
+      "operationId": "7425dfeb-a725-4ee7-a295-120dd8b70cf9",
+      "ciphertextSha256": "ae50a8d6ffbe88e9eedfa6eac6cbcc290205178947cab415507ec2a7b6497833"
+    },
+    "replayHttp": 200,
+    "identicalReceipt": true,
+    "changedReplayHttp": 409,
+    "changedReplayReason": "operation-id-reused",
+    "omitCurrentFileRefHttp": 409,
+    "reason": "file-commit-required",
+    "finalVersion": 5
+  },
+  "codeSha256LF": {
+    "acceptance.py": "d1339a2e6b41eea1ff2c3c0813c8e69d6c28cc1effa00b22e48a4ce78cdd518d",
+    "compose.yaml": "e2b46a4fe3abb325bd86696af01e0845dbdac6e52984e8c35417e147873b2298",
+    "file_client.py": "8880e5f0134f5b14e4485d49e178cbb41f1638c3d712a5c9649be13142807b3e",
+    "file_server.py": "bd01e6498c06ab7991f78b61c04e869857f1b2086a51670773112592badf0e12",
+    "files.py": "8a0eebdefbce7edf4c293d6c6ffd755a35fe8319787cd74147ad5a020e6b7982",
+    "restore-file.mjs": "3ae7a698531b4fe55e4b522a468cbe3e00bf76413b7027f54596ab5a58b0d38f"
+  }
+}

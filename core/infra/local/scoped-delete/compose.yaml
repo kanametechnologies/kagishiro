@@ -1,0 +1,16 @@
+services:
+  backend:
+    command: [/usr/bin/python3, -Bu, /purge/backend.py]
+    environment:
+      COPY_RETENTION: ${PURGE_COPY_RETENTION:?}
+      PURGE_CONFIRM_TTL: ${PURGE_CONFIRM_TTL:-60}
+      PURGE_INTERVAL: ${PURGE_INTERVAL:-0.25}
+    volumes:
+      - ../scoped-delete:/purge:ro
+      - ../versioned-files:/versioned-files:ro
+      - ${PURGE_TRUST_FILE:?}:/purge-trust.json:ro
+      - purge-manual-state:/manual-state
+      - purge-progress:/progress:ro
+volumes:
+  purge-manual-state: {external: true, name: "${PURGE_BACKUP_PROJECT:?}_manual-state"}
+  purge-progress: {external: true, name: "${PURGE_BACKUP_PROJECT:?}_progress"}

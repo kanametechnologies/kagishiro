@@ -1,0 +1,531 @@
+{
+  "story": "SP06-10",
+  "project": "kg-sp0610-362e1e90b9",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "source": {
+    "source": "62eef59e45c477f2abff22cb165f7027",
+    "vault": "vault-3eba11406fca60f8af09dabe"
+  },
+  "startedUTC": "2026-12-08T16:39:25.120+00:00",
+  "finishedUTC": "2026-12-08T16:40:45.744+00:00",
+  "backupCut": 11,
+  "expectedActiveItems": 8,
+  "targets": {
+    "1password": {
+      "decisions": [
+        {
+          "fixture": "web",
+          "id": "7202cc6e-d3d5-4c28-a9b0-2422d485877c",
+          "version": 2,
+          "type": "login",
+          "csvRecord": 5,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "site": "URL",
+            "username": "Username",
+            "password": "Password",
+            "notes": "Notes"
+          },
+          "omittedFields": [],
+          "omittedCustom": [
+            "recovery hint"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "app-web",
+          "id": "0c45ad3e-ede9-4cb0-ac49-15d97255e3d2",
+          "version": 1,
+          "type": "login",
+          "csvRecord": 2,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "site": "URL",
+            "username": "Username",
+            "password": "Password",
+            "notes": "Notes"
+          },
+          "omittedFields": [],
+          "omittedCustom": [
+            "bundleID"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "app-only",
+          "id": "c8bc14f8-a066-4de4-8b47-ba28f9916370",
+          "version": 1,
+          "type": "login",
+          "csvRecord": null,
+          "skipReason": "no-associated-web-url",
+          "mapped": {},
+          "omittedFields": [
+            "password",
+            "site",
+            "title",
+            "username"
+          ],
+          "omittedCustom": [
+            "bundleID"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "card",
+          "id": "656f0576-ee18-4762-9e93-79c315ba31c7",
+          "version": 1,
+          "type": "payment-card",
+          "csvRecord": 4,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "number": "Card Number",
+            "expiry": "Expiry",
+            "holder": "Cardholder",
+            "securityCode": "Verification Number",
+            "notes": "Notes"
+          },
+          "omittedFields": [
+            "issuer"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "incomplete-card",
+          "id": "e8964a50-2618-4622-b29a-c145a684aab0",
+          "version": 1,
+          "type": "payment-card",
+          "csvRecord": null,
+          "skipReason": "missing-card-number-or-expiry",
+          "mapped": {},
+          "omittedFields": [
+            "number",
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "note",
+          "id": "41c88db5-06f5-42f1-be37-66ea980afac1",
+          "version": 1,
+          "type": "secure-note",
+          "csvRecord": 3,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "text": "Notes"
+          },
+          "omittedFields": [],
+          "omittedCustom": [
+            "folder"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "identity",
+          "id": "d8528884-3ed8-422a-861c-f31bb402e810",
+          "version": 1,
+          "type": "identity",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [
+            {
+              "name": "identity.bin",
+              "slot": "62c96826ebab92a9947312c2b00367c8",
+              "bytes": 548
+            }
+          ],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "document",
+          "id": "6e64a4d4-af2b-408f-850a-ff6253be73da",
+          "version": 1,
+          "type": "document",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [
+            {
+              "name": "document.bin",
+              "slot": "50a6dae17c6b878ad8d543ea9aac7945",
+              "bytes": 548
+            }
+          ],
+          "sourceValuesMatched": false
+        }
+      ],
+      "refused": {
+        "cancel": {
+          "reason": "cancelled",
+          "files": 0
+        },
+        "unconfirmed-differences": {
+          "reason": "cancelled",
+          "files": 0
+        },
+        "wrong-password": {
+          "reason": "original-master-password-required",
+          "files": 0
+        },
+        "expired": {
+          "reason": "expired-confirmation",
+          "files": 0
+        },
+        "expired-after-flush": {
+          "reason": "expired-confirmation",
+          "files": 0,
+          "authorizationChecks": 2
+        }
+      },
+      "interruption": {
+        "flushedBytes": 300,
+        "beforeKillReadDenied": {
+          "error": "PermissionError",
+          "errno": 13,
+          "winerror": null
+        },
+        "exitCode": 1,
+        "readableOutputAfterKill": false
+      },
+      "retry": {
+        "operation": "bab86c73ecc51a1f0385ae47b32966e4",
+        "target": "1password",
+        "format": "kagishiro-import-csv-v1",
+        "output": ".trial/sp06-10/kg-sp0610-362e1e90b9/Owner Selected/1password.csv",
+        "rows": 4,
+        "sha256": "3a4aaa6c94b820ab9875622e5aee46f29b79c5cab2e923db4ba5a68c5abc3574",
+        "previewSha256": "e521a7d30202d31ba0c2ecc3fc7f743c56f6a8b293baf6e0c6c3a9e070a7fec8"
+      },
+      "preexistingOutputPreserved": true,
+      "previewPathMatches": true
+    },
+    "apple-passwords": {
+      "decisions": [
+        {
+          "fixture": "web",
+          "id": "7202cc6e-d3d5-4c28-a9b0-2422d485877c",
+          "version": 2,
+          "type": "login",
+          "csvRecord": 3,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "site": "URL",
+            "username": "Username",
+            "password": "Password",
+            "notes": "Notes"
+          },
+          "omittedFields": [],
+          "omittedCustom": [
+            "recovery hint"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "app-web",
+          "id": "0c45ad3e-ede9-4cb0-ac49-15d97255e3d2",
+          "version": 1,
+          "type": "login",
+          "csvRecord": 2,
+          "skipReason": null,
+          "mapped": {
+            "title": "Title",
+            "site": "URL",
+            "username": "Username",
+            "password": "Password",
+            "notes": "Notes"
+          },
+          "omittedFields": [],
+          "omittedCustom": [
+            "bundleID"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": true
+        },
+        {
+          "fixture": "app-only",
+          "id": "c8bc14f8-a066-4de4-8b47-ba28f9916370",
+          "version": 1,
+          "type": "login",
+          "csvRecord": null,
+          "skipReason": "no-associated-web-url",
+          "mapped": {},
+          "omittedFields": [
+            "password",
+            "site",
+            "title",
+            "username"
+          ],
+          "omittedCustom": [
+            "bundleID"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "card",
+          "id": "656f0576-ee18-4762-9e93-79c315ba31c7",
+          "version": 1,
+          "type": "payment-card",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "expiry",
+            "holder",
+            "issuer",
+            "notes",
+            "number",
+            "securityCode",
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "incomplete-card",
+          "id": "e8964a50-2618-4622-b29a-c145a684aab0",
+          "version": 1,
+          "type": "payment-card",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "number",
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "note",
+          "id": "41c88db5-06f5-42f1-be37-66ea980afac1",
+          "version": 1,
+          "type": "secure-note",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "text",
+            "title"
+          ],
+          "omittedCustom": [
+            "folder"
+          ],
+          "omittedAttachments": [],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "identity",
+          "id": "d8528884-3ed8-422a-861c-f31bb402e810",
+          "version": 1,
+          "type": "identity",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [
+            {
+              "name": "identity.bin",
+              "slot": "62c96826ebab92a9947312c2b00367c8",
+              "bytes": 548
+            }
+          ],
+          "sourceValuesMatched": false
+        },
+        {
+          "fixture": "document",
+          "id": "6e64a4d4-af2b-408f-850a-ff6253be73da",
+          "version": 1,
+          "type": "document",
+          "csvRecord": null,
+          "skipReason": "unsupported-item-type",
+          "mapped": {},
+          "omittedFields": [
+            "title"
+          ],
+          "omittedCustom": [],
+          "omittedAttachments": [
+            {
+              "name": "document.bin",
+              "slot": "50a6dae17c6b878ad8d543ea9aac7945",
+              "bytes": 548
+            }
+          ],
+          "sourceValuesMatched": false
+        }
+      ],
+      "refused": {
+        "cancel": {
+          "reason": "cancelled",
+          "files": 0
+        },
+        "unconfirmed-differences": {
+          "reason": "cancelled",
+          "files": 0
+        },
+        "wrong-password": {
+          "reason": "original-master-password-required",
+          "files": 0
+        },
+        "expired": {
+          "reason": "expired-confirmation",
+          "files": 0
+        },
+        "expired-after-flush": {
+          "reason": "expired-confirmation",
+          "files": 0,
+          "authorizationChecks": 2
+        }
+      },
+      "interruption": {
+        "flushedBytes": 300,
+        "beforeKillReadDenied": {
+          "error": "PermissionError",
+          "errno": 13,
+          "winerror": null
+        },
+        "exitCode": 1,
+        "readableOutputAfterKill": false
+      },
+      "retry": {
+        "operation": "2bc9b35ab96a2e3ea855a1b1e811a063",
+        "target": "apple-passwords",
+        "format": "kagishiro-import-csv-v1",
+        "output": ".trial/sp06-10/kg-sp0610-362e1e90b9/Owner Selected/apple-passwords.csv",
+        "rows": 2,
+        "sha256": "d639132dd79516f8508d2d4f5a2a437a80c9e4530aa2c47328e115dd5bfa43c7",
+        "previewSha256": "8176206db389b1f409f0364ff1d7ae338c35f97ef6c20550ff3a550657c93def"
+      },
+      "preexistingOutputPreserved": true,
+      "previewPathMatches": true
+    }
+  },
+  "observations": {
+    "marker": {
+      "surfaces": {
+        "https": {
+          "requests": {
+            "bytes": 344815,
+            "chunks": 254,
+            "hits": 0
+          },
+          "responses": {
+            "bytes": 200879,
+            "chunks": 247,
+            "hits": 0
+          }
+        },
+        "portalDeviceList": {
+          "bytes": 240,
+          "hits": 0
+        },
+        "primary": {
+          "files": 7,
+          "bytes": 138412,
+          "hits": 0
+        },
+        "deviceRegistry": {
+          "files": 1,
+          "bytes": 98304,
+          "hits": 0
+        },
+        "backup": {
+          "files": 28,
+          "bytes": 18340,
+          "hits": 0
+        },
+        "sourceLogs": {
+          "bytes": 190,
+          "hits": 0
+        },
+        "backupLogs": {
+          "bytes": 423,
+          "hits": 0
+        }
+      },
+      "positiveControlHits": 13
+    },
+    "testCardNumber": {
+      "surfaces": {
+        "https": {
+          "requests": {
+            "bytes": 344815,
+            "chunks": 254,
+            "hits": 0
+          },
+          "responses": {
+            "bytes": 200879,
+            "chunks": 247,
+            "hits": 0
+          }
+        },
+        "portalDeviceList": {
+          "bytes": 240,
+          "hits": 0
+        },
+        "primary": {
+          "files": 7,
+          "bytes": 138412,
+          "hits": 0
+        },
+        "deviceRegistry": {
+          "files": 1,
+          "bytes": 98304,
+          "hits": 0
+        },
+        "backup": {
+          "files": 28,
+          "bytes": 18340,
+          "hits": 0
+        },
+        "sourceLogs": {
+          "bytes": 190,
+          "hits": 0
+        },
+        "backupLogs": {
+          "bytes": 423,
+          "hits": 0
+        }
+      },
+      "positiveControlHits": 1
+    }
+  },
+  "sourceSha256LF": {
+    "acceptance.py": "b85420a91c82a02fc80d0f1fdd3e1d0bd93093c2102615ceeb9deab4dba9610e",
+    "convert.py": "0fe304a4d0f400cd078429a728d19cfcbbe605d50e1b7300ac1558ecdb410ab4",
+    "local_output.py": "fbde915cf8442068512bee39b44b032f07dac1ee193f45f930bb3f9135fdc2e3"
+  },
+  "markerSha256": "cd39c07507ebb9522baccee6a661c561a16909dd221e42fa714b131ed5291c97",
+  "selectedDirectoryFiles": [
+    "1password.csv",
+    "apple-passwords.csv"
+  ]
+}

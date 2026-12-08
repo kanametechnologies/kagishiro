@@ -1,0 +1,78 @@
+x-local: &local
+  image: ${KAGISHIRO_LOCAL_IMAGE:?}
+  pull_policy: never
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: unless-stopped
+  tmpfs: [/tmp]
+x-scope: &scope
+  SOURCE_ID: ${SOURCE_ID:?}
+  VAULT_ID: ${VAULT_ID:?}
+  PYTHONPATH: /destination
+  CRYPTOGRAPHY_OPENSSL_NO_LEGACY: "1"
+services:
+  destination:
+    <<: *local
+    command: [/usr/bin/python3, -B, /destination/store.py]
+    environment: *scope
+    volumes:
+      - ../backup-destination:/destination:ro
+      - archive:/archive
+      - authority:/authority
+      - writer:/writer
+      - reader:/reader
+    healthcheck:
+      test: [CMD, /usr/bin/python3, -Bc, "import socket; s=socket.socket(socket.AF_UNIX); s.connect('/reader/api.sock'); s.close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+  worker:
+    <<: *local
+    command: [/usr/bin/python3, -Bu, /worker/worker.py]
+    depends_on:
+      destination: {condition: service_healthy}
+    environment:
+      <<: *scope
+      SOURCE_DB: /source/${SOURCE_DB_FILE:?}
+    volumes:
+      - ../backup-worker:/worker:ro
+      - ../backup-destination:/destination:ro
+      - source-data:/source:ro
+      - progress:/progress
+      - writer:/role:ro
+  snapshot:
+    <<: *local
+    command: [/usr/bin/python3, -Bu, /app/checkpoint.py, schedule]
+    depends_on:
+      destination: {condition: service_healthy}
+    environment:
+      <<: *scope
+      SOURCE_DB: /source/${SOURCE_DB_FILE:?}
+      BASELINE_SECONDS: ${BASELINE_SECONDS:?}
+      RETENTION_SECONDS: ${RETENTION_SECONDS:?}
+    volumes:
+      - .:/app:ro
+      - ../backup-destination:/destination:ro
+      - source-data:/source:ro
+      - writer:/role:ro
+      - retention:/retention
+  reader:
+    <<: *local
+    command: [/usr/bin/python3, -Bc, "import signal; signal.pause()"]
+    depends_on:
+      destination: {condition: service_healthy}
+    environment: *scope
+    volumes:
+      - .:/app:ro
+      - ../backup-destination:/destination:ro
+      - reader:/role:ro
+volumes:
+  source-data: {external: true, name: "${SOURCE_VOLUME:?}"}
+  archive: {name: "${ARCHIVE_VOLUME:?}"}
+  writer: {}
+  reader: {}
+  authority: {}
+  retention: {}
+  progress: {}

@@ -1,0 +1,41 @@
+x-local: &local
+  image: ${KAGISHIRO_LOCAL_IMAGE:?select the verified local image}
+  pull_policy: never
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  restart: unless-stopped
+
+services:
+  pages:
+    <<: *local
+    command: [/usr/bin/python3, -B, -m, http.server, "8047", --directory, /web]
+    ports: ["127.0.0.1:${RESTORE_PAGE_PORT:?}:8047"]
+    volumes:
+      - type: bind
+        source: ${RESTORE_PUBLIC_PAGES:?}
+        target: /web
+        read_only: true
+        bind: {create_host_path: false}
+  verifier:
+    <<: *local
+    command: [/usr/bin/python3, -Bu, /runtime/authority.py]
+    ports: ["127.0.0.1:${RESTORE_AUTH_PORT:?}:8046"]
+    volumes:
+      - ../disaster-reader:/base:ro
+      - ./authority.py:/runtime/authority.py:ro
+      - type: bind
+        source: ${RESTORE_IDENTITY_DIR:?}
+        target: /identity
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ${RESTORE_POLICY_DIR:?}
+        target: /authorization
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ${RESTORE_REGISTRY_DIR:?}
+        target: /freshness
+        read_only: true
+        bind: {create_host_path: false}

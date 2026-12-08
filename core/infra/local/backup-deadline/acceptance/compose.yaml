@@ -1,0 +1,44 @@
+x-probe: &probe
+  image: ${KAGISHIRO_LOCAL_IMAGE:?}
+  pull_policy: never
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  environment: &env
+    SOURCE_ID: ${SOURCE_ID:?}
+    VAULT_ID: ${VAULT_ID:?}
+    SOURCE_DB: /source/${SOURCE_DB_FILE:?}
+    PYTHONPATH: /destination
+  tmpfs: [/tmp]
+services:
+  source-clock:
+    <<: *probe
+    command: [/usr/bin/python3,-Bu,/probe/probe.py,source]
+    volumes:
+      - ../../../../tools/backup-integration:/probe:ro
+      - ../backup-destination:/destination:ro
+      - source-data:/source:ro
+  archive-clock:
+    <<: *probe
+    command: [/usr/bin/python3,-Bu,/probe/probe.py,destination]
+    volumes:
+      - ../../../../tools/backup-integration:/probe:ro
+      - ../backup-destination:/destination:ro
+      - reader:/role:ro
+  selection:
+    <<: *probe
+    profiles: [fixtures]
+    command: [/usr/bin/python3,-B,/probe/probe.py,setup]
+    volumes:
+      - ../../../../tools/backup-integration:/probe:ro
+      - ../backup-destination:/destination:ro
+      - source-data:/source
+      - ${STAGE_DIR:?}:/stage:ro
+  exporter:
+    <<: *probe
+    profiles: [fixtures]
+    volumes:
+      - ../backup-destination:/destination:ro
+      - reader:/role:ro
+      - ${EXPORT_DIR:?}:/exports

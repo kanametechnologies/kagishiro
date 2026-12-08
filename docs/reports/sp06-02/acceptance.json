@@ -1,0 +1,344 @@
+{
+  "beginUTC": "2026-12-08T12:41:49.401356+00:00",
+  "project": "kg-sp0602-dedf8d23543d",
+  "ac01": {
+    "sameVolumeRejected": {
+      "ready": false,
+      "check": "volume-isolation",
+      "reason": "source, archive and role volumes must be different"
+    },
+    "wrongVaultRejected": {
+      "ready": false,
+      "check": "source-binding",
+      "reason": "vault-id-mismatch"
+    },
+    "servicesWithoutVersion": {
+      "ready": false,
+      "check": "first-version",
+      "reason": "await first committed synthetic version"
+    },
+    "firstSource": {
+      "version": 1,
+      "operation": "544de4f8638085a66db5e8d2",
+      "ciphertextSha256": "74202b815457ba9ad33e24bd5b0496508c665ea312c21272187e717e6a8611f3",
+      "expectedRecordSha256": "3a49ed3df1784228b7e0f90270a3a7f352ddb5d21fa65f3ae755482886866bbd",
+      "expectedAttachmentSha256": "cad8fe4b1b9f014e2eab34356f51cc91c71d03571c10a2b56df333d2072a9439",
+      "deleted": false
+    },
+    "independentReadback": {
+      "ready": true,
+      "project": "kg-sp0602-dedf8d23543d",
+      "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+      "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+      "database": "web.sqlite",
+      "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+      "vaultId": "vault-27717eaf68",
+      "cut": 1,
+      "baselineSha256": "b97182229d3dc28474fd3c771ccd4e092312e4b0f1049950629f3777b44c3c04",
+      "objectsRead": {
+        "item": 1,
+        "keywrap": 1,
+        "attachment": 1
+      },
+      "signerSha256": "c5d29ff12c8bf8e3a68cbe067180f797d573ab0e7e00394fce353db4a5b264ca",
+      "baselineSeconds": 2,
+      "retentionSeconds": 18,
+      "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+    },
+    "signedManifestWithMissingKeywrap": {
+      "ready": false,
+      "check": "independent-readback",
+      "reason": "referenced object unavailable"
+    }
+  },
+  "ac02": {
+    "deleteVersion": {
+      "version": 2,
+      "operation": "b503ccae48f16d5c787b4952",
+      "ciphertextSha256": "6db5f22bd42ce07a8cae373573373fdf9a69b961815c71d02c6ffdd44d86977a",
+      "expectedRecordSha256": "8119313456f1b84ccdff197f6ede17e04f24fab65e2f738d5e30906b38c21523",
+      "expectedAttachmentSha256": "4767180843c368d1a88b4bba2ec414d0069ea2139f34daefce9128282d77fa7e",
+      "deleted": true
+    },
+    "clientExitedBeforeSchedulerUTC": "2026-12-08T12:42:08.923342+00:00",
+    "policyAfterScheduledCut": [
+      {
+        "cut": 0,
+        "digest": "b3c6c2dafe330e5ea2ee773ee0f0073489f81be5d13d32654ae4ea1297a1aa7a",
+        "completed": 1796733721,
+        "retain_until": 1796733739,
+        "trigger": "scheduled"
+      },
+      {
+        "cut": 1,
+        "digest": "b97182229d3dc28474fd3c771ccd4e092312e4b0f1049950629f3777b44c3c04",
+        "completed": 1796733725,
+        "retain_until": 1796733743,
+        "trigger": "install"
+      },
+      {
+        "cut": 2,
+        "digest": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+        "completed": 1796733732,
+        "retain_until": 1796733750,
+        "trigger": "scheduled"
+      }
+    ],
+    "readbackWithOfflineSource": [
+      {
+        "itemSha256": "3a49ed3df1784228b7e0f90270a3a7f352ddb5d21fa65f3ae755482886866bbd",
+        "attachmentSha256": "cad8fe4b1b9f014e2eab34356f51cc91c71d03571c10a2b56df333d2072a9439",
+        "seq": 1,
+        "deleted": false,
+        "operation": "544de4f8638085a66db5e8d2"
+      },
+      {
+        "itemSha256": "8119313456f1b84ccdff197f6ede17e04f24fab65e2f738d5e30906b38c21523",
+        "attachmentSha256": "4767180843c368d1a88b4bba2ec414d0069ea2139f34daefce9128282d77fa7e",
+        "seq": 2,
+        "deleted": true,
+        "operation": "b503ccae48f16d5c787b4952"
+      }
+    ],
+    "writerDelete": 403,
+    "readerWrite": 403,
+    "policyAfterExpiry": [
+      {
+        "cut": 2,
+        "digest": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+        "completed": 1796733762,
+        "retain_until": 1796733780,
+        "trigger": "scheduled"
+      }
+    ],
+    "expiryObservedUTC": "2026-12-08T12:42:43.294106+00:00",
+    "immutableCatalogAfterExpiry": {
+      "baselines": [
+        0,
+        1,
+        2
+      ],
+      "versions": [
+        1,
+        2
+      ]
+    }
+  },
+  "ac03": {
+    "reinstall": {
+      "before": {
+        "ready": true,
+        "project": "kg-sp0602-dedf8d23543d",
+        "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+        "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+        "database": "web.sqlite",
+        "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+        "vaultId": "vault-27717eaf68",
+        "cut": 2,
+        "baselineSha256": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+        "objectsRead": {
+          "item": 2,
+          "keywrap": 2,
+          "attachment": 2
+        },
+        "signerSha256": "c5d29ff12c8bf8e3a68cbe067180f797d573ab0e7e00394fce353db4a5b264ca",
+        "baselineSeconds": 2,
+        "retentionSeconds": 18,
+        "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+      },
+      "after": {
+        "ready": true,
+        "project": "kg-sp0602-dedf8d23543d",
+        "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+        "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+        "database": "web.sqlite",
+        "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+        "vaultId": "vault-27717eaf68",
+        "cut": 2,
+        "baselineSha256": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+        "objectsRead": {
+          "item": 2,
+          "keywrap": 2,
+          "attachment": 2
+        },
+        "signerSha256": "c5d29ff12c8bf8e3a68cbe067180f797d573ab0e7e00394fce353db4a5b264ca",
+        "baselineSeconds": 2,
+        "retentionSeconds": 18,
+        "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+      },
+      "catalogBefore": {
+        "baselines": [
+          0,
+          1,
+          2
+        ],
+        "versions": [
+          1,
+          2
+        ]
+      },
+      "catalogAfter": {
+        "baselines": [
+          0,
+          1,
+          2
+        ],
+        "versions": [
+          1,
+          2
+        ]
+      },
+      "workerStartedAt": [
+        "2026-12-08T12:41:58.741443981Z",
+        "2026-12-08T12:42:20.082065494Z"
+      ]
+    },
+    "writeFault": {
+      "ready": false,
+      "check": "write-baseline",
+      "reason": "PUT /baselines/2 HTTP 403: b'{\"error\":\"role-required\"}'"
+    },
+    "writeRecovered": {
+      "ready": true,
+      "project": "kg-sp0602-dedf8d23543d",
+      "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+      "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+      "database": "web.sqlite",
+      "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+      "vaultId": "vault-27717eaf68",
+      "cut": 2,
+      "baselineSha256": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+      "objectsRead": {
+        "item": 2,
+        "keywrap": 2,
+        "attachment": 2
+      },
+      "signerSha256": "c5d29ff12c8bf8e3a68cbe067180f797d573ab0e7e00394fce353db4a5b264ca",
+      "baselineSeconds": 2,
+      "retentionSeconds": 18,
+      "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+    },
+    "readFault": {
+      "ready": false,
+      "check": "independent-readback",
+      "reason": "referenced object unavailable"
+    },
+    "readRecovered": {
+      "ready": true,
+      "project": "kg-sp0602-dedf8d23543d",
+      "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+      "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+      "database": "web.sqlite",
+      "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+      "vaultId": "vault-27717eaf68",
+      "cut": 2,
+      "baselineSha256": "08a97b4f3e23ae6a4b2da93eaf5f051a1f23ee0c31776fddfabf3b1b4dbe6ab3",
+      "objectsRead": {
+        "item": 2,
+        "keywrap": 2,
+        "attachment": 2
+      },
+      "signerSha256": "c5d29ff12c8bf8e3a68cbe067180f797d573ab0e7e00394fce353db4a5b264ca",
+      "baselineSeconds": 2,
+      "retentionSeconds": 18,
+      "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+    }
+  },
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "compose": "5.0.1",
+  "imageId": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "configuration": {
+    "project": "kg-sp0602-dedf8d23543d",
+    "sourceVolume": "kg-sp0602-dedf8d23543d-source",
+    "archiveVolume": "kg-sp0602-dedf8d23543d-archive",
+    "sourceId": "fa98fe6d7087cd10bbf5dfab59400369",
+    "vaultId": "vault-27717eaf68",
+    "database": "web.sqlite",
+    "baselineSeconds": 2,
+    "retentionSeconds": 18
+  },
+  "topology": {
+    "destination": {
+      "id": "0f511c6edf67e8396f8f2331ed3f88ec8b051a3f6f3f83a43cc193bed4caf584",
+      "network": "none",
+      "volumes": {
+        "/writer": {
+          "volume": "kg-sp0602-dedf8d23543d_writer",
+          "writable": true
+        },
+        "/reader": {
+          "volume": "kg-sp0602-dedf8d23543d_reader",
+          "writable": true
+        },
+        "/archive": {
+          "volume": "kg-sp0602-dedf8d23543d-archive",
+          "writable": true
+        },
+        "/authority": {
+          "volume": "kg-sp0602-dedf8d23543d_authority",
+          "writable": true
+        }
+      }
+    },
+    "worker": {
+      "id": "3cecdb65cd4449aa24e641b13eb705249c99c8f6e6950dd2b76d89bce8b30027",
+      "network": "none",
+      "volumes": {
+        "/source": {
+          "volume": "kg-sp0602-dedf8d23543d-source",
+          "writable": false
+        },
+        "/progress": {
+          "volume": "kg-sp0602-dedf8d23543d_progress",
+          "writable": true
+        },
+        "/role": {
+          "volume": "kg-sp0602-dedf8d23543d_writer",
+          "writable": false
+        }
+      }
+    },
+    "snapshot": {
+      "id": "9b5c005371ee6c99beba7f2b4f336f3dc5fd233124919c96e94d6d1a07b8f5c2",
+      "network": "none",
+      "volumes": {
+        "/source": {
+          "volume": "kg-sp0602-dedf8d23543d-source",
+          "writable": false
+        },
+        "/role": {
+          "volume": "kg-sp0602-dedf8d23543d_writer",
+          "writable": false
+        },
+        "/retention": {
+          "volume": "kg-sp0602-dedf8d23543d_retention",
+          "writable": true
+        }
+      }
+    },
+    "reader": {
+      "id": "49906a53adfd498c9eb5e62051f4777fc720897729bc5481605adf9b66be6920",
+      "network": "none",
+      "volumes": {
+        "/role": {
+          "volume": "kg-sp0602-dedf8d23543d_reader",
+          "writable": false
+        }
+      }
+    }
+  },
+  "passed": true,
+  "cleaned": true,
+  "endUTC": "2026-12-08T12:42:47.594571+00:00",
+  "sourceSha256": {
+    "core/infra/local/persistent-backup/checkpoint.py": "916b3552da501b79161be98d5463c6df316f9204ec96edf39f03fbfc89eb177c",
+    "core/infra/local/persistent-backup/install.py": "bf8fece918948dbabde0c22017636eb15903260746291f12331ff78826ea981c",
+    "core/infra/local/persistent-backup/compose.yaml": "c2bc559e09a95ad43bcabea8c8b2aae6fdf8a2ac1fbcdeec1e709342b1678070",
+    "core/infra/local/persistent-backup/acceptance/verify.py": "4515a06055e1017fc366307678577f17b6d32cb43938dbc8c42c5a3a23aec931",
+    "core/infra/local/persistent-backup/acceptance/fixture.py": "c23302c563b9cdea7949722b5abfb01572dab12f8062b767e25360cbb53b2537",
+    "core/infra/local/backup-worker/worker.py": "c2fbd57db485a622001c9e06bea344e6d591d77a895579899c6c7f7d58f5fc1a",
+    "core/infra/local/backup-destination/store.py": "dd6b3ee4dd28d386afa2ec591704a35dde1741610d1e779b1517498a0007dfc7",
+    "core/infra/local/backup-destination/reader.py": "b0b0c985036443f21bace3f54d75a5348986942d87202fc6a850c29da569baa1",
+    "core/infra/local/backup-destination/api.py": "e94a43e24c4d2720a85c2fd909da8c8bfd82c1351992b7c4e2cf11c71d9bec13"
+  }
+}

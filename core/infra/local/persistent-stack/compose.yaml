@@ -1,0 +1,44 @@
+services:
+  backend:
+    restart: unless-stopped
+    command: ["/usr/bin/python3","-B","/persistent/server.py","serve"]
+    environment:
+      KG_INSTALL: ${KG_INSTALL:?}
+      KG_VAULT: ${KG_VAULT:?}
+      KG_VOLUME: ${KG_DATA_VOLUME:?}
+    volumes:
+      - ../persistent-stack:/persistent:ro
+      - ../../../auth/live-session:/live:ro
+      - ../../../auth/daily-policy:/daily:ro
+      - ../../../enrollment/pair-request:/pair:ro
+      - ../../../enrollment/device-admin:/app/core/enrollment/device-admin:ro
+      - notifications:/notifications
+      - continuity:/continuity
+      - registry:/registry
+  gateway:
+    restart: unless-stopped
+  receiver:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?}
+    pull_policy: never
+    command: ["/usr/bin/python3","-B","/worker/receiver.py"]
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - ../../../enrollment/device-admin:/worker:ro
+      - notifications:/notifications
+      - inbox:/inbox
+    healthcheck:
+      test: ["CMD","/usr/bin/python3","-Bc","import os,socket; s=socket.socket(socket.AF_UNIX); s.connect('/notifications/receiver.sock')"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+volumes:
+  vault:
+    name: ${KG_DATA_VOLUME:?}
+  notifications: {}
+  inbox: {}
+  continuity: {}
+  registry: {}

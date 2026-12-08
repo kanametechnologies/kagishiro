@@ -1,4 +1,5 @@
-import {openArchive, attachmentCrypt, wire, base64, requireMatch, verifySignature} from './archive.js';
+import {openArchive, attachmentCrypt, base64, requireMatch} from './archive.js';
+import {readAuthority, challengeRead, approveRead, finishRead} from './read-grant.js';
 import {unlock as unlockWeb} from './login.js';
 import {decryptItem,unlockVault} from './keys.js';
 import {trust} from './restore-trust.js';
@@ -6,6 +7,13 @@ import {trust} from './restore-trust.js';
 const ids=['title','site','username','password'];
 const $=id=>document.getElementById(id);
 let objectUrls=[], generation=0, busy=false;
+if (trust.format === 'web-device') {
+  $('scope').hidden = false;
+  for (const name of ['source','vault']) {
+    $(name).add(new Option(trust[name],trust[name]));
+    $(name).required = true;
+  }
+}
 function clear() {
   generation++;
   for(const id of ids) $(id).textContent='';
@@ -17,25 +25,24 @@ function clear() {
 $('close').onclick=clear;
 addEventListener('pagehide',clear);
 
-async function authority(path,body) {
-  const response=await fetch(trust.authority+'/'+path,{method:'POST',credentials:'omit',cache:'no-store',
-    redirect:'error',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify(body),signal:AbortSignal.timeout(10000)});
-  const result=await response.json();
-  if (!response.ok) throw Error(result.error || 'authority-unavailable');
-  await verifySignature(trust.verifierPublic,result.signature,result.message);
-  requireMatch(result.message.expires>Date.now(),'authorization-expired');
-  return result.message;
-}
 async function recover(files, target, password) {
   const scope={source:trust.source,vault:trust.vault,...target};
-  const nonce=crypto.randomUUID();
-  const challenge=await authority('challenge',{target:scope,nonce});
-  requireMatch(challenge.action==='restore-challenge' && challenge.nonce===nonce &&
-    base64(wire(challenge.target))===base64(wire(scope)),'challenge-binding');
+  let endpoint=trust.authority, signer;
+  if (trust.format==='web-device') {
+    requireMatch($('source').value===scope.source && $('vault').value===scope.vault,'scope-selection');
+    const {pendingDevice}=await import('./profile.js');
+    const {publicIdentity}=await import('./identity.js');
+    const device=await pendingDevice(() => { throw Error('original-device-required'); });
+    requireMatch(device && !device.privateKey.extractable,'original-device-required');
+    const {jkt}=await publicIdentity(device);
+    endpoint=trust.deviceAuthorities[jkt];
+    requireMatch(typeof endpoint==='string','unbound-device');
+    signer=device.privateKey;
+  }
+  const authority=readAuthority(endpoint, trust.verifierPublic);
+  const challenge=await challengeRead(authority,scope);
   const archive=await openArchive(files,trust,target);
-  const signed={action:'read-fixed-version',challenge:challenge.id,nonce,target:scope,manifest:archive.manifest};
-  let key, profile, signer, diskProfile;
+  let key, profile, diskProfile;
   if (trust.format==='extension') {
     diskProfile=await (await import('./profile.js')).loadProfile();
     requireMatch(diskProfile && diskProfile.vault===scope.vault && !diskProfile.device.privateKey.extractable &&
@@ -43,12 +50,13 @@ async function recover(files, target, password) {
     signer=diskProfile.device.privateKey;
   } else {
     requireMatch(archive.wrap.vault===scope.vault && archive.wrap.publicKey===trust.ownerSpki,'web-vault-binding');
-    try { ({key, profile, signer}=await unlockWeb(archive.wrap,password)); } catch { throw Error('local-unlock'); }
+    try {
+      const opened=await unlockWeb(archive.wrap,password);
+      key=opened.key; profile=opened.profile;
+      if (trust.format!=='web-device') signer=opened.signer;
+    } catch { throw Error('local-unlock'); }
   }
-  const proof=base64(new Uint8Array(await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},signer,wire(signed))));
-  const grant=await authority('approve',{request:signed,signature:proof});
-  requireMatch(grant.action==='allowed' && grant.nonce===nonce && grant.manifest===archive.manifest &&
-    grant.challenge===challenge.id && base64(wire(grant.target))===base64(wire(scope)),'read-grant-binding');
+  const grant=await approveRead(authority,challenge,scope,archive.manifest,signer);
   if (diskProfile) {
     const wrap=archive.wrap;
     requireMatch(wrap.format==='kagishiro-envelope' && wrap.candidate==='A' && wrap.snapshot==='L' &&
@@ -68,9 +76,7 @@ async function recover(files, target, password) {
       const plain=await attachmentCrypt('decrypt',key,scope,ref,body);
       attachments.push({name:ref.name,bytes:plain});
     }
-    const confirmed=await authority('finish',{id:grant.confirmation,nonce});
-    requireMatch(confirmed.action==='read-complete' && confirmed.nonce===nonce && confirmed.manifest===archive.manifest &&
-      confirmed.challenge===challenge.id && base64(wire(confirmed.target))===base64(wire(scope)),'confirmation-binding');
+    await finishRead(authority,grant);
     return {fields,attachments,manifest:archive.manifest};
   } catch(e) { for(const a of attachments) a.bytes.fill(0); throw e; }
 }

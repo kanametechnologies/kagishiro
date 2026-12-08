@@ -1,6 +1,9 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>Kagishiro 災時唯讀還原</title></head>
 <body><main><h1>從備份讀取指定版本</h1>
 <form id="access" autocomplete="off">
+<fieldset id="scope" hidden><legend>選擇災前固定的備份來源</legend>
+<label>來源 <select id="source"><option value="">請選擇來源</option></select></label>
+<label>Vault <select id="vault"><option value="">請選擇 Vault</option></select></label></fieldset>
 <p><label>備份資料夾 <input type="file" id="archive" webkitdirectory required></label></p>
 <p><label>Item ID <input id="item" required></label></p>
 <p><label>Item 版本 <input id="version" type="number" min="1" required></label>

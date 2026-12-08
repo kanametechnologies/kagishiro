@@ -1,11 +1,17 @@
 # Kagishiro 規格與驗證計畫
 
-Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Owner 已接受 Sprint 01 的七份交付報告及 Sprint 02 計畫，Sprint 02 首批涵蓋可攜密文、發碼前密碼證明及 AWS 入口的本地驗收。
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Sprint 06 已結案。目前的交付里程碑是完成本機 stack，接著提供 macOS 一鍵安裝包供 Owner 實測。
 
 專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
 | 文件 | 閱讀重點 |
 | --- | --- |
+| [Sprint 06 結案看板與 Story Card](./sprint-06-stories.md) | Owner 已接受兩批本機交付，涵蓋 Rancher 常駐後端、備份與空白卷還原、完整項目、附件與資料攜出。[SP06-INT1 報告與離線試用包](./reports/sp06-int1/README.md) |
+| [SP06-05 完整項目](./reports/sp06-05/README.md) · [SP06-06 版本附件](./reports/sp06-06/README.md) · [SP06-07 手動加密備份](./reports/sp06-07/README.md) | Owner 已接受第二批首波的三份本機 Rancher 報告，採用本機單檔上限 100 MiB，含雙設備比對、逐版五秒清冊、敏感操作拒絕與排程備份證據。 |
+| [SP06-08 永久刪除與保留副本](./reports/sp06-08/README.md) · [SP06-09 整庫加密匯出與離線驗真](./reports/sp06-09/README.md) | Owner 已接受這兩份報告。08 逐份記錄刪除後誰還能讀哪一版。09 核對所有有效項目的最新版本與附件，列出來源停機、匯出中斷及驗真失敗的結果。 |
+| [本機 stack 里程碑與 Mac 一鍵交付](./memos/local-stack-macos-milestone.md) | 本機完成前的外圍服務限制、Mac 後端與 Chrome 插件、Master Password 管理登入、Owner 實機驗收。 |
+| [SP06-INT2 本機整合驗收報告](./reports/sp06-int2/README.md) | Owner 已接受。空白部署、兩台授權設備、24/24 版隔離還原、手動與排程快照、刪除後各副本及加密匯出驗真。1Password 與 macOS「密碼」的實際匯入持續待驗。 |
+| [SP06-10 目標匯入驗收](./reports/sp06-10/README.md) | 本機 Rancher 合成 Vault 的兩份 CSV、逐欄比對、明文清理與目標環境證據。Owner 已接受報告，1Password 與 macOS「密碼」的實際匯入分列待驗。 |
 | [設備管理 Portal 的平台 SSO 與重置備忘錄](./memos/device-management-portal-sso-and-reset.md) | 必要、非緊急。涵蓋 AWS、VPS、本地登入及兩種重置操作，待前後端可整合後實作。 |
 | [Sprint 05 結案看板與 Story Card](./sprint-05-stories.md) | Owner 已接受全部九份 Story 報告。[SP05-INT 整合驗收](./reports/sp05-int/README.md)兩輪均確認同一撤銷事件的五條路徑生效。[SP05-03 AC01](./reports/sp05-03/README.md) 的實體開機與休眠／喚醒證據繼續列待驗。 |
 | [Sprint 04 結案功能清單](./sprint-04-implementation-checklist.md) | 可在本機操作的功能、F01–F28 與 S01–S08 的實作證據，以及仍缺的產品流程與驗收環境 |

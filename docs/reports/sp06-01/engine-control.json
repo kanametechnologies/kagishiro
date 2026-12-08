@@ -1,0 +1,19 @@
+{
+  "story": "SP06-01",
+  "project": "kg-sp0601-a21bc53e8f",
+  "distro": "Kagishiro-SP06-QA-20261208",
+  "localDistroImage": "Rancher Desktop bundled distro-0.94.tar",
+  "isolatedEngineId": "a6cb00f6-d9fb-4bf5-875f-9451d7b2012c",
+  "separateSharedEngineIdObservedOnline": "d6f02876-2807-4e2f-b444-3ce7a6c6b836",
+  "dockerRoot": "/var/lib/kg-qa-containerd",
+  "transport": "Windows loopback TLS pass-through to dedicated Rancher WSL network namespace",
+  "beforePid": 807,
+  "beforeNamespace": "net:[4026532218]",
+  "afterPid": 9781,
+  "afterNamespace": "net:[4026532218]",
+  "ready": "2026-12-08T20:54:10.95+08:00",
+  "observedOffline": "2026-12-08T20:54:12.473+08:00",
+  "observedOnline": "2026-12-08T12:55:08.7774594Z",
+  "stopAction": "SIGTERM sent only to the named socket-owning dockerd after verifying all 3 containers belonged to the expected test project",
+  "startAction": "Started a new bundled dockerd with the original data root and socket. No Compose up, start or restart was issued during recovery."
+}

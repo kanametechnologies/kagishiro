@@ -1,0 +1,25 @@
+services:
+  monitor:
+    image: ${KAGISHIRO_LOCAL_IMAGE:?}
+    pull_policy: never
+    network_mode: none
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    labels:
+      kagishiro.backup.archive: ${ARCHIVE_VOLUME:?}
+    environment:
+      PYTHONPATH: /items
+      SOURCE_DB: /source/${SOURCE_DB_FILE:?}
+      SOURCE_ID: ${SOURCE_ID:?}
+      VAULT_ID: ${VAULT_ID:?}
+    command: [/usr/bin/python3, -Bu, /deadline/monitor.py, serve]
+    volumes:
+      - ../backup-deadline:/deadline:ro
+      - ../../../server/items:/items:ro
+      - source-data:/source:ro
+      - progress:/progress:ro
+      - monitoring:/monitor
+volumes:
+  monitoring: {}
