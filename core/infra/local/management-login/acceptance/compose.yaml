@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/mgmt-acceptance/clock.py"]
+    volumes:
+      - ../management-login/acceptance:/mgmt-acceptance:ro

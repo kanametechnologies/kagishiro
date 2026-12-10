@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/chrome-stack/serve.py"]
+    volumes:
+      - ../chrome-stack:/chrome-stack:ro

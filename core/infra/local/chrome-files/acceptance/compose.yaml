@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/chrome-files/acceptance/wire_probe.py"]
+    environment:
+      KG_FILE_MARKERS: ${KG_FILE_MARKERS:?supply the synthetic marker list for acceptance}

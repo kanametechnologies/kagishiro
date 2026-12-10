@@ -1,0 +1,7 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/devices/service.py"]
+    volumes:
+      - ../chrome-devices:/devices:ro
+      - ../../../enrollment/inflight:/inflight:ro
+      - ../../../enrollment/pair-delivery:/delivery:ro

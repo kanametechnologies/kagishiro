@@ -1,0 +1,35 @@
+{
+  "markerSha256": [
+    "d32c42a357f1f4f4e061e0b7b6878716051013afe5dfa3f7d7d7cd0787b4784d",
+    "b2330c31dfcb33bc9da192ebd68f625f8d066f16a20e4b7223a860aaa1f96a5d",
+    "7401827a68cc4eb879d69f081983265d2c3fb71d4345033a27fab71c86f15beb"
+  ],
+  "units": "HTTP request/response bytes including headers at the application handler",
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/positive",
+      "status": 200,
+      "inBytes": 218,
+      "outBytes": 134,
+      "inHits": 2,
+      "outHits": 1,
+      "hits": 3
+    },
+    {
+      "method": "POST",
+      "path": "/large",
+      "status": 200,
+      "inBytes": 104857701,
+      "outBytes": 104857719,
+      "inHits": 0,
+      "outHits": 0,
+      "hits": 0
+    }
+  ],
+  "scope": "Observer control only; isolated Rancher loopback",
+  "measuredAt": "2026-12-10T12:35:20.633449+00:00",
+  "observerSha256LF": "dac5d60b68c47ec7d5f6d00a39dafa05eb86ee7b3dccfea90aab7320243efce0",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b"
+}

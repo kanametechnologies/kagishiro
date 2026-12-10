@@ -1,0 +1,8 @@
+services:
+  backend:
+    command: ["/usr/bin/python3","-Bu","/chrome-files/routes.py"]
+    environment:
+      KG_FILE_EXTENSION: ${KG_FILE_EXTENSION:?}
+    volumes:
+      - ../chrome-files:/chrome-files:ro
+      - ../versioned-files:/versioned-files:ro

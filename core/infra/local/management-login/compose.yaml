@@ -1,0 +1,6 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/mgmt/service.py"]
+    volumes:
+      - ../management-login:/mgmt:ro
+      - ${KG_MANAGEMENT_BINDING:?}:/management-public.json:ro

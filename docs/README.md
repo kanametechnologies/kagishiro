@@ -1,11 +1,16 @@
 # Kagishiro 規格與驗證計畫
 
-Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Sprint 06 已結案。目前的交付里程碑是完成本機 stack，接著提供 macOS 一鍵安裝包供 Owner 實測。
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Sprint 07 已結案。Owner 已接受本機 Rancher 與 Chrome 整合驗收報告。macOS 一鍵安裝包為後續交付，macOS 實機與 Chrome BFCache 實際命中仍待驗。
 
 專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
 | 文件 | 閱讀重點 |
 | --- | --- |
+| [SP07-INT 本機 Rancher 與 Chrome 整合驗收](./reports/sp07-int/README.md) | 從空白 Vault 追到雙設備讀寫、保留卷重建與隔離主庫後的四次授權還原。附操作指引、原始回執與離線複核工具。 |
+| [Sprint 07 結案與八張 Story Card](./sprint-07-stories.md) | Owner 已接受八份驗收報告。本輪驗收 Master Password 管理登入與 Chrome 在同一個 Vault 新增、修改、讀回 item，並列出 macOS 安裝包可沿用的交付。 |
+| [SP07-01 管理登入](./reports/sp07-01/README.md) · [SP07-02 Chrome 部署綁定](./reports/sp07-02/README.md) · [SP07-03 item 格式互通](./reports/sp07-03/README.md) | Owner 已接受首波三份報告，放行 SP07-04。各含 AC 原文、實測結果與獨立重跑證據；02 另列 Chrome 158 原廠預設與啟用憑證資訊後的結果。 |
+| [SP07-04 Chrome 首機與加入既有 Vault](./reports/sp07-04/README.md) | 空白部署註冊與中斷續辦、SP06 原 v1 配對讀回、Chrome 重開與設定檔隔離。Owner 已接受三條 AC 的本機驗收報告，macOS 實機待驗。 |
+| [SP07-05 管理後臺登入](./reports/sp07-05/README.md) · [SP07-06 登入項目與安全筆記](./reports/sp07-06/README.md) · [SP07-07 文件與版本化附件](./reports/sp07-07/README.md) | 本機 Rancher 與 Chrome 的三份單卡報告。Owner 已接受三份報告並放行整合。macOS 實機與 Chrome BFCache 命中繼續列待驗。 |
 | [Sprint 06 結案看板與 Story Card](./sprint-06-stories.md) | Owner 已接受兩批本機交付，涵蓋 Rancher 常駐後端、備份與空白卷還原、完整項目、附件與資料攜出。[SP06-INT1 報告與離線試用包](./reports/sp06-int1/README.md) |
 | [SP06-05 完整項目](./reports/sp06-05/README.md) · [SP06-06 版本附件](./reports/sp06-06/README.md) · [SP06-07 手動加密備份](./reports/sp06-07/README.md) | Owner 已接受第二批首波的三份本機 Rancher 報告，採用本機單檔上限 100 MiB，含雙設備比對、逐版五秒清冊、敏感操作拒絕與排程備份證據。 |
 | [SP06-08 永久刪除與保留副本](./reports/sp06-08/README.md) · [SP06-09 整庫加密匯出與離線驗真](./reports/sp06-09/README.md) | Owner 已接受這兩份報告。08 逐份記錄刪除後誰還能讀哪一版。09 核對所有有效項目的最新版本與附件，列出來源停機、匯出中斷及驗真失敗的結果。 |

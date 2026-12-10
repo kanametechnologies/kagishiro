@@ -5,7 +5,15 @@ export const wire = value => utf8.encode(JSON.stringify(value));
 const random = size => crypto.getRandomValues(new Uint8Array(size));
 export const hex = bytes => Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
 export const sha = async bytes => new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
-export const b64 = bytes => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_');
+export function base64(bytes) {
+  const view = new Uint8Array(bytes);
+  let binary = '';
+  for (let start = 0; start < view.length; start += 0x4000) {
+    binary += String.fromCharCode(...view.subarray(start, start + 0x4000));
+  }
+  return btoa(binary);
+}
+export const b64 = bytes => base64(bytes).replace(/=/g,'').replace(/\+/g,'-').replace(/\//g,'_');
 const unpack = value => Uint8Array.from(atob(value.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
 const suite = 'scrypt-hkdf-sha256-aes256gcm-v1';
 const info = (purpose,id,revision) => ({purpose,id,revision});
@@ -51,6 +59,8 @@ async function passwordMaterial(salt) {
     return await globalThis.scrypt.scrypt(bytes,salt,32768,8,1,32);
   } finally { bytes.fill(0); }
 }
+
+export {header as checkedEnvelopeHeader, packet as cryptPacket};
 
 export function localVault(material, expected) {
   let active = null, generation = 0, count = 0;

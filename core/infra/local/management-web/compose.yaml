@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3","-Bu","/management-ui/server_ui.py"]
+    volumes:
+      - ../management-web:/management-ui:ro

@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vault 文件與附件</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="devices.css">
+<main><a href="devices.html">設備管理</a><h1>文件與附件</h1>
+<details><summary>本次安裝的公開資料</summary><dl id="fields"></dl></details>
+<button id="check" disabled>核對本機部署</button><p id="status" role="status"></p>
+<label>Master Password <input type="password" id="master" autocomplete="off"></label>
+<label>本機 Owner 登入碼 <input type="password" id="connection" autocomplete="off"></label>
+<label>本機日常 MFA 碼 <input type="password" id="daily-mfa" autocomplete="off"></label>
+<label>文件 ID（建立時留空） <input id="item"></label><button id="read">拉取當前版本並下載</button>
+<label>文件標題 <input id="title" maxlength="512"></label>
+<label>選擇附件（每版一個，最多 100 MiB） <input id="selected" type="file"></label>
+<button id="save">儲存新版本</button><button id="cancel">取消選檔</button><button id="lock">鎖定</button>
+<h2>災備讀取</h2><p>使用上方的項目 ID 選取版本。登入項目與安全筆記會下載為明文 JSON，附件會下載為原檔。</p><button id="pin">從原部署核對並保留災備信任資料</button>
+<label>可攜備份目錄 <input type="file" id="archive" webkitdirectory multiple></label>
+<label>固定版本 <input type="number" id="version" min="1"></label><label>備份事件序號 <input type="number" id="seq" min="1"></label>
+<button id="restore">授權災備讀取並下載</button><pre id="result" role="status"></pre></main>
+<script src="scrypt.js"></script><script type="module" src="binding.js"></script><script type="module" src="documents.js"></script></html>

@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本機 Vault 項目</title><link rel="stylesheet" href="devices.css"><main>
+<h1>登入項目與安全筆記</h1><p><a href="devices.html">設備管理</a></p>
+<details><summary>本機部署</summary><dl id="fields"></dl></details><button id="check" disabled>核對部署</button><p id="status" role="status"></p>
+<section id="login" hidden><h2>解鎖</h2>
+<label>Master Password <input id="master" type="password" autocomplete="off"></label>
+<label>本機 Owner 登入碼 <input id="owner" type="password" autocomplete="off"></label>
+<label>本機 MFA 碼 <input id="daily-mfa" type="password" autocomplete="off"></label>
+<button id="unlock">登入並解鎖</button></section>
+<section id="work" hidden><button id="lock">鎖定</button><button id="refresh">重新拉取清單</button>
+<button id="new-login">新增登入項目</button><button id="new-note">新增安全筆記</button>
+<ul id="list"></ul><section id="document" hidden><h2 id="heading"></h2>
+<p id="metadata"></p><div id="standard"></div><fieldset><legend>自訂欄位</legend><div id="custom"></div>
+<button id="add-field">新增欄位</button></fieldset>
+<label>本次操作的 Master Password <input id="confirm" type="password" autocomplete="off"></label>
+<button id="show-pass" hidden>揭示密碼</button><button id="save">儲存</button>
+<button id="pull">從 Gateway 重新拉取</button><button id="close">關閉詳情</button></section>
+<button id="retry" hidden>核對或重試原操作</button><p id="receipt"></p><p id="backup" role="status"></p>
+</section><p id="message" role="status"></p></main>
+<script src="scrypt.js"></script><script type="module" src="binding.js"></script><script type="module" src="items.js"></script></html>

@@ -10,4 +10,6 @@
 
 **本機管理登入。** Master Password 在可信客戶端輸入；本機後端須驗證 Owner 的授權證明、簽發管理會話並保護管理 API。驗收需包含錯誤密碼及未登入直接存取管理 API 的拒絕結果。本機實作不得依賴雲端 SSO；如使用自架身分元件，必須隨本機 stack 提供。管理登入與重置密碼／MFA 是不同操作，既有敏感操作的再次確認仍適用。[平台 SSO 與重置備忘錄](./device-management-portal-sso-and-reset.md)
 
-**目前狀態。** SP06-INT2 驗收本機資料路徑。macOS 安裝包、Chrome 插件整合、本機 Master Password 管理登入及 Owner 實機見證都要各自交證。Mac 型號、支援架構、安裝包形式及 Chrome 在該機允許的安裝方式，於打包前定案。[Sprint 06 看板](../sprint-06-stories.md)
+**目前狀態。** Sprint 06 已驗收本機資料路徑。Sprint 07 已從空白部署實測 Master Password 管理登入、兩個 Chrome 設定檔的同庫讀寫、保留卷重建及四版隔離還原，四條 AC 通過。Owner 已接受整合報告，Sprint 07 結案。macOS 實機及 Chrome BFCache 實際命中繼續待驗。macOS 安裝包及 Owner 實機見證各自交證。[本機整合報告](../reports/sp07-int/README.md) Mac 型號、支援架構、安裝包形式及 Chrome 在該機允許的安裝方式，於打包前定案。[Sprint 06 結案](../sprint-06-stories.md) · [Sprint 07 缺口盤點與驗收卡](../sprint-07-stories.md)
+
+**Chrome 設定檔與 Mac 待驗。** 2026-12-10 Owner 已接受 SP07-01 至 SP07-07 的本機報告。本機受測 Chrome 158 使用獨立使用者資料目錄、信任該部署的 CA 並啟用 `WebRequestSecurityInfo`。Mac 實機須驗證該版 Chrome 的憑證讀取能力、CA 信任、插件載入與設定檔重開後的設備身分。此項列待驗。[Chrome 綁定證據](../reports/sp07-02/README.md)

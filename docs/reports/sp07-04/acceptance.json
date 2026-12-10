@@ -1,0 +1,421 @@
+{
+  "AC01": {
+    "after": {
+      "devices": [
+        [
+          "XxIv1eBNMULx_eVMstq13hBm3tDLSXnyexAEAeXWHA0",
+          "active"
+        ]
+      ],
+      "events": [],
+      "paired": [],
+      "source": "2afd82d93b5e8004c0f87c9196fb356c",
+      "vaults": [
+        [
+          "vault-84bef39e6e3998bbc7a78f06",
+          "fc0444dc60d3520ab84080468101e0a8"
+        ]
+      ],
+      "versions": []
+    },
+    "before": {
+      "devices": [],
+      "events": [],
+      "paired": [],
+      "source": "2afd82d93b5e8004c0f87c9196fb356c",
+      "vaults": [],
+      "versions": []
+    },
+    "candidate": {
+      "key": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "s7ROJD_UgZ8S72mCZ8vsNhJhBwr6keDKZcorcw2_ytI",
+        "y": "xbyveP0OKgnbetT0kT4QnzqL4toFC3eZ6Yr87vFEY1I"
+      },
+      "profileExists": false,
+      "receiveExtractable": false,
+      "recipient": "dH5ZRC0XEOwrLdb2G20D2v6IN5MuGKd7ELbBSb36yAg",
+      "signExtractable": false,
+      "signing": "XxIv1eBNMULx_eVMstq13hBm3tDLSXnyexAEAeXWHA0"
+    },
+    "committed": {
+      "committed": true,
+      "device": "XxIv1eBNMULx_eVMstq13hBm3tDLSXnyexAEAeXWHA0",
+      "request": "26540902fc83607bdbf21405",
+      "vault": "vault-84bef39e6e3998bbc7a78f06"
+    },
+    "installerRejected": [
+      "wrong-owner",
+      "wrong-fingerprint"
+    ],
+    "interruptedBeforeCommit": {
+      "database": {
+        "devices": [],
+        "events": [],
+        "paired": [],
+        "source": "2afd82d93b5e8004c0f87c9196fb356c",
+        "vaults": [],
+        "versions": []
+      },
+      "result": {
+        "error": "Failed to fetch"
+      }
+    },
+    "ledger": {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "linked": [
+        {
+          "committed": 1796905186,
+          "deployment": "local-b2021587c015a1c191ebc526",
+          "envelopeSha256": "d480ac7bd1736bcf48a4ea830d2037f5194c0ebb7a64af9a138ba000e10a420d",
+          "issuer": "https://idp.fixture.invalid",
+          "key_version": 1,
+          "publicKeyJkt": "XxIv1eBNMULx_eVMstq13hBm3tDLSXnyexAEAeXWHA0",
+          "request": "26540902fc83607bdbf21405",
+          "result": "fc0444dc60d3520ab84080468101e0a8",
+          "state": "consumed",
+          "subject": "owner-fixture",
+          "vault": "vault-84bef39e6e3998bbc7a78f06"
+        }
+      ]
+    },
+    "publicRejected": {
+      "/bootstrap/login": 403,
+      "/first-authorize": 403,
+      "/first/authorize": 403
+    },
+    "replay": {
+      "error": "/first/start 403"
+    }
+  },
+  "AC02": {
+    "after": {
+      "devices": [
+        [
+          "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+          "active"
+        ],
+        [
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+          "active"
+        ]
+      ],
+      "events": [
+        [
+          "f89f29156426beacab80c947201e02bc",
+          "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g"
+        ]
+      ],
+      "paired": [
+        [
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+          "da-2IkGX7ANOyX6n8w-j7wYT-Z9HZp2JLx37Cg5zyOw",
+          "XNMF24PAGA53CGCD2OBIFCO3A6"
+        ]
+      ],
+      "source": "32d38bde50de704cc21cb95f8ba5c0e4",
+      "vaults": [
+        [
+          "vault-636d3fab41cbfe234bc7a0da",
+          "d4a4fcf92706b3b41d48a8411367de5b"
+        ]
+      ],
+      "versions": [
+        [
+          "old-6a28e9a3d8e6",
+          1,
+          "217cbf46-b149-4220-8f54-a1c922c9f5b3"
+        ]
+      ]
+    },
+    "approval": {
+      "approval": "2024665f43887c8a0756c9c5dbcb65d5",
+      "binding": {
+        "deployment": "local-950d0e4347d60ea708dccc56",
+        "owner": "owner-fixture",
+        "purpose": "add-device",
+        "recipient": "da-2IkGX7ANOyX6n8w-j7wYT-Z9HZp2JLx37Cg5zyOw",
+        "request": "XNMF24PAGA53CGCD2OBIFCO3A6",
+        "signing": "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+        "vault": "vault-636d3fab41cbfe234bc7a0da"
+      },
+      "name": "Chrome",
+      "state": "approved"
+    },
+    "awaitingApproval": {
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "read": "/items/old-6a28e9a3d8e6 403",
+      "ui": {
+        "error": "device-operation-refused"
+      }
+    },
+    "beforeApproval": {
+      "devices": [
+        [
+          "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+          "active"
+        ]
+      ],
+      "events": [],
+      "paired": [],
+      "source": "32d38bde50de704cc21cb95f8ba5c0e4",
+      "vaults": [
+        [
+          "vault-636d3fab41cbfe234bc7a0da",
+          "d4a4fcf92706b3b41d48a8411367de5b"
+        ]
+      ],
+      "versions": [
+        [
+          "old-6a28e9a3d8e6",
+          1,
+          "217cbf46-b149-4220-8f54-a1c922c9f5b3"
+        ]
+      ]
+    },
+    "candidate": {
+      "key": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "c6zri-Nut1JGlGOBF_T6SlrEo8-QrAb6ZYf81LqI-nc",
+        "y": "PmYWvxhKNg1Rig5cU1Y-mf4LhGR6p2zDMjt0RNlKyAU"
+      },
+      "profileExists": false,
+      "receiveExtractable": false,
+      "recipient": "da-2IkGX7ANOyX6n8w-j7wYT-Z9HZp2JLx37Cg5zyOw",
+      "signExtractable": false,
+      "signing": "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g"
+    },
+    "claim": {
+      "event": "f89f29156426beacab80c947201e02bc",
+      "state": "completed"
+    },
+    "only-email": {
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "read": "/items/old-6a28e9a3d8e6 403",
+      "request": "N2Z4CNPFJ4YJQHRTZCZFRL7HEQ",
+      "ui": {
+        "error": "device-operation-refused"
+      }
+    },
+    "only-sms": {
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "read": "/items/old-6a28e9a3d8e6 403",
+      "request": "XNMF24PAGA53CGCD2OBIFCO3A6",
+      "ui": {
+        "error": "device-operation-refused"
+      }
+    },
+    "originalSP06": {
+      "database": {
+        "devices": [
+          [
+            "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+            "active"
+          ]
+        ],
+        "events": [],
+        "paired": [],
+        "source": "32d38bde50de704cc21cb95f8ba5c0e4",
+        "vaults": [
+          [
+            "vault-636d3fab41cbfe234bc7a0da",
+            "d4a4fcf92706b3b41d48a8411367de5b"
+          ]
+        ],
+        "versions": [
+          [
+            "old-6a28e9a3d8e6",
+            1,
+            "217cbf46-b149-4220-8f54-a1c922c9f5b3"
+          ]
+        ]
+      },
+      "fieldsSha256": "b87b91e99e81523106be73ef4789b336fdff94c571340a2dac350ca0c906a616",
+      "fingerprint": "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+      "receipt": {
+        "ciphertextSha256": "9f306d0fffa39e950e46340f9115a7d33a64d2fd3d39be7ff78d0547bf1e4274",
+        "id": "old-6a28e9a3d8e6",
+        "operationId": "217cbf46-b149-4220-8f54-a1c922c9f5b3",
+        "version": 1
+      }
+    },
+    "read": {
+      "ciphertextSha256": "9f306d0fffa39e950e46340f9115a7d33a64d2fd3d39be7ff78d0547bf1e4274",
+      "device": "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+      "fieldsSha256": "b87b91e99e81523106be73ef4789b336fdff94c571340a2dac350ca0c906a616",
+      "id": "old-6a28e9a3d8e6",
+      "version": 1
+    },
+    "wrongFingerprint": {
+      "backendDecision": 403,
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "ownerLocal": "refused",
+      "read": "/items/old-6a28e9a3d8e6 403"
+    },
+    "wrongPassword": {
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "read": "/items/old-6a28e9a3d8e6 403",
+      "ui": {
+        "error": "password-or-binding-refused"
+      }
+    }
+  },
+  "AC03": {
+    "cleanProfile": {
+      "key": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "l0-lf-X7kiA_LWCq8Jw0fUIWD1DCNScYJHIRP2idkJk",
+        "y": "sVOPE2TeNCsbv_9MvxhSpksiswZZUKFlEXQcuAr4r2M"
+      },
+      "profileExists": false,
+      "receiveExtractable": false,
+      "recipient": "-Gwgqk_KO9guyXkQ6TAxIR5JVqnch7kj_MjKeC9-bqI",
+      "signExtractable": false,
+      "signing": "gDwOaAfBh0ymqsST4NmqPHG8E9cy3Ww4Bd_f8T0bmYc"
+    },
+    "finalDatabase": {
+      "devices": [
+        [
+          "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+          "active"
+        ],
+        [
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+          "active"
+        ]
+      ],
+      "events": [
+        [
+          "f89f29156426beacab80c947201e02bc",
+          "Qnwz5MKbMfd---wqKfwzBi__2knhC9RVIVD7dKoHLG8",
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g"
+        ]
+      ],
+      "paired": [
+        [
+          "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+          "da-2IkGX7ANOyX6n8w-j7wYT-Z9HZp2JLx37Cg5zyOw",
+          "XNMF24PAGA53CGCD2OBIFCO3A6"
+        ]
+      ],
+      "source": "32d38bde50de704cc21cb95f8ba5c0e4",
+      "vaults": [
+        [
+          "vault-636d3fab41cbfe234bc7a0da",
+          "d4a4fcf92706b3b41d48a8411367de5b"
+        ]
+      ],
+      "versions": [
+        [
+          "old-6a28e9a3d8e6",
+          1,
+          "217cbf46-b149-4220-8f54-a1c922c9f5b3"
+        ]
+      ]
+    },
+    "firstReopen": {
+      "device": "XxIv1eBNMULx_eVMstq13hBm3tDLSXnyexAEAeXWHA0",
+      "items": 0,
+      "vault": "vault-84bef39e6e3998bbc7a78f06"
+    },
+    "originalB": {
+      "key": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "c6zri-Nut1JGlGOBF_T6SlrEo8-QrAb6ZYf81LqI-nc",
+        "y": "PmYWvxhKNg1Rig5cU1Y-mf4LhGR6p2zDMjt0RNlKyAU"
+      },
+      "profileExists": true,
+      "receiveExtractable": false,
+      "recipient": "da-2IkGX7ANOyX6n8w-j7wYT-Z9HZp2JLx37Cg5zyOw",
+      "signExtractable": false,
+      "signing": "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g"
+    },
+    "readAfterNewLogin": {
+      "ciphertextSha256": "9f306d0fffa39e950e46340f9115a7d33a64d2fd3d39be7ff78d0547bf1e4274",
+      "device": "u8ewzGqYKlmV7cnXBSEACHeK34Fs_HaTqamRXP1Z20g",
+      "fieldsSha256": "b87b91e99e81523106be73ef4789b336fdff94c571340a2dac350ca0c906a616",
+      "id": "old-6a28e9a3d8e6",
+      "version": 1
+    },
+    "sameBuildUnregistered": {
+      "contentItems": 0,
+      "open": "/session/open 403",
+      "read": "/items/old-6a28e9a3d8e6 403"
+    },
+    "wrongMasterAfterRestart": {
+      "error": ""
+    }
+  },
+  "browser": "Chrome/158.0.8127.108",
+  "builds": {
+    "a": "d7741c88f7c0869d4d12ae0983626567293a46090f4a66d3ede2d65fcf3eeb2d",
+    "b": "188785fe1b4ff2dce5f96664ab64c56b6422b83052c26c1eaf68bec60df8d67a"
+  },
+  "deployments": {
+    "a": {
+      "caSha256": "2e07736a03e5058b7aefcf0f7771b3a7a0f4437ed58b7458ad0466817505c07d",
+      "deployment": "local-b2021587c015a1c191ebc526",
+      "installation": "c399a4f60fd8f2fa9ba47427ed82d0ea",
+      "project": "kg-sp0704-6a28e9a3d8e6-a",
+      "source": "2afd82d93b5e8004c0f87c9196fb356c",
+      "vault": "vault-84bef39e6e3998bbc7a78f06",
+      "volume": "kg-sp0704-6a28e9a3d8e6-a_vault"
+    },
+    "b": {
+      "caSha256": "13318d8b91ff426198041f86818bb40d7ce810dc72edd9be2684305421dec546",
+      "deployment": "local-950d0e4347d60ea708dccc56",
+      "installation": "f77a2c3ad2b272958d38d0c268e6086d",
+      "project": "kg-sp0704-6a28e9a3d8e6-b",
+      "source": "32d38bde50de704cc21cb95f8ba5c0e4",
+      "vault": "vault-636d3fab41cbfe234bc7a0da",
+      "volume": "kg-sp0704-6a28e9a3d8e6-b_vault"
+    }
+  },
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "environment": {
+    "channels": [
+      "Rancher sms Unix socket",
+      "Rancher email Unix socket"
+    ],
+    "chromeFlag": "WebRequestSecurityInfo",
+    "dailyMode": "per-use",
+    "tls": "per-profile installation CA and SP07-02 leaf pin; native validation enabled"
+  },
+  "finished": "2026-12-10T12:21:10.369766+00:00",
+  "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+  "remainingTestProjects": 0,
+  "run": "6a28e9a3d8e6",
+  "sourceSha256LF": {
+    "clients/chrome-plugin/devices/connect.js": "3555a354c34a3382f7f564165a67168c799f354a9905cccbeeb38bcb7d06b795",
+    "clients/chrome-plugin/devices/device-start.js": "4542c2fa249e4290ad4fe52be3a8d32fd0930e769a11d808a5afb0c6b3eef872",
+    "clients/chrome-plugin/devices/device.js": "4baac22c3cd393c2c301937049eb6c04afe749d663620fdb0d82a90c47b72c37",
+    "clients/chrome-plugin/devices/devices.css": "23d95432805c68848d16eccc70bfd4563b81ad338d7f5e632c2aa23577de75eb",
+    "clients/chrome-plugin/devices/devices.html": "33f91eca3ba0ea09ac046194ba3e821fd09de4a6511cea37f00039453ec437e8",
+    "clients/chrome-plugin/devices/open-devices.js": "bc5e6ba16fcf899408869a26ae651beca79cc734a53c1fb008deec9812b97c9b",
+    "clients/chrome-plugin/tests/devices.py": "cacbf7b86596ec3cf2f2151a1ebe4627b56ff40068e70c97ccd920df9e79bab9",
+    "core/infra/local/chrome-devices/compose.yaml": "cac38642491c0fe76cd3f0f5174921309d4f84eaffe628a2511a3da1ecdd7f50",
+    "core/infra/local/chrome-devices/control.py": "9510443f64f78aa47cb5cff66c47b72648706a39c331c7126459418861f4b5c8",
+    "core/infra/local/chrome-devices/pake.cjs": "cc4d10e8919647a7a1961585dcea0a3c0d84c1cbbb98caa9bc6abec0132b8148",
+    "core/infra/local/chrome-devices/recipient.py": "afa093dbaa9e9dc35ca4e2d4fc781cb5cb018309344b76a28d3c719102c53440",
+    "core/infra/local/chrome-devices/service.py": "179bded6f6336251ec8604e1530ba09759346675846e975b857133fe301f8abc",
+    "core/infra/local/chrome-devices/socket_client.py": "cbb576e2a8f5895f8909481bd833220459abfe37cdbc6e0a190245371b9ad845",
+    "core/infra/local/chrome-devices/sponsor.py": "3f699fffb82df6c3177ae961b814105f6d433a9bd6901fb7a9129c8f0b658aea"
+  },
+  "started": "2026-12-10T12:18:28.580915+00:00",
+  "story": "SP07-04"
+}

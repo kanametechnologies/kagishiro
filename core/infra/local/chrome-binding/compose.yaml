@@ -1,0 +1,5 @@
+services:
+  backend:
+    command: ["/usr/bin/python3","-B","/chrome-binding/handler.py"]
+    volumes:
+      - ../chrome-binding:/chrome-binding:ro

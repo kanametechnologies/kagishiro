@@ -24,8 +24,7 @@ const trust=await (await fetch('pair-trust.json')).json();
 const go=new Go();
 const wasm=await WebAssembly.instantiate(await (await fetch('pair.wasm')).arrayBuffer(),go.importObject);
 void go.run(wasm.instance);
-const profile=await loadProfile();
-const device=profile?.device ?? await pendingDevice(generateDevice);
+const device=(await loadProfile())?.device ?? await pendingDevice(generateDevice);
 const recipient=await recipientKey();
 const signing=await publicIdentity(device),receiving=await publicIdentity(recipient);
 const keyDigest=hex(await sha(wire([signing.jkt,receiving.jkt])));
@@ -53,11 +52,12 @@ export async function post(op,body={},sign=true,access=null) {
 
 async function checkedConfig(){
  const cfg=await post('config',{},false);
- if(cfg.public!==trust.public || JSON.stringify(cfg.scope)!==JSON.stringify(trust.scope))throw Error('wrong-deployment');
+ if(cfg.public!==trust.public || !cfg.scope || Object.keys(cfg.scope).length!==Object.keys(trust.scope).length ||
+    Object.entries(trust.scope).some(([key,value])=>cfg.scope[key]!==value))throw Error('wrong-deployment');
  return cfg;
 }
 export async function ownerSession(password,code){
- const cfg=await checkedConfig();if(!profile)throw Error('first-device-required');
+ const cfg=await checkedConfig(),profile=await loadProfile();if(!profile)throw Error('first-device-required');
  if(profile.deployment!==cfg.scope.deployment || profile.owner!==cfg.scope.owner || profile.vault!==cfg.scope.vault)throw Error('wrong-deployment');
  const key=await unlockVault(password,profile);
  const session=await portal(code,device);

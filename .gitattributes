@@ -11,3 +11,6 @@ docs/reports/sp06-*/*.json -text whitespace=trailing-space,space-before-tab,cr-a
 # INT2 pins the upstream report bytes. Keep those files reproducible on Windows and macOS.
 docs/reports/sp06-*/README.md text eol=lf
 docs/reports/sp06-06/matrix.csv text eol=lf
+# Keep the exact Sprint 07 evidence bytes when checking out on Windows or macOS.
+docs/reports/sp07-*/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/sp07-*/**/*.ndjson -text whitespace=trailing-space,space-before-tab,cr-at-eol

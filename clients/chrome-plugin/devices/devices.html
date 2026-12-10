@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Kagishiro 設備</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="devices.css"><main><h1>本機 Vault 設備</h1>
+<details><summary>本次安裝的公開資料</summary><dl id="fields"></dl></details>
+<button id="check" disabled>核對部署並開啟設備操作</button><p id="status" role="status"></p>
+<section id="actions" hidden>
+<h2>目前設備</h2><p id="deployment"></p><p>設備指紋 <span id="identity"></span></p>
+<details><summary>給本機安裝端核對的公開金鑰</summary><pre id="public-key"></pre></details>
+<label>Master Password <input id="master" type="password" autocomplete="off"></label>
+<label>本機 Owner 登入碼 <input id="connection" type="password" autocomplete="off"></label>
+<label>本機日常 MFA 碼 <input id="daily-mfa" type="password" autocomplete="off"></label>
+<h2>空白部署的首台設備</h2>
+<label>安裝端授予的單次授權 <input id="first-code" type="password" autocomplete="off"></label>
+<button id="first">設定或續辦首機</button>
+<button id="register">用目前首機啟用原密碼的加機驗證</button>
+<h2>加入已有 Vault</h2>
+<label>新設備名稱 <input id="pair-name" value="Chrome" maxlength="64"></label>
+<button id="start">驗證主密碼並寄出兩個驗證碼</button>
+<label>請求編號 <input id="request"></label>
+<label>簡訊 <input type="password" id="sms"></label><button id="check-sms">確認簡訊</button>
+<label>Email <input type="password" id="email"></label><button id="check-email">確認 Email</button>
+<button id="complete">送交舊設備批准</button><button id="status-request">更新請求狀態</button>
+<button id="cancel">取消請求</button><button id="candidate-details">顯示新設備核對碼</button>
+<h2>舊設備核對與交付</h2>
+<button id="list">查看待批准清單</button><button id="owner-review">核對指定請求</button>
+<p id="pair-state"></p><pre id="pair-details"></pre>
+<label>新設備顯示的核對碼 <input id="observed-code"></label>
+<button id="owner-approve" disabled>批准</button><button id="owner-reject" disabled>拒絕</button>
+<button id="offer-key">將原 Vault 金鑰加密交付</button>
+<label>批准編號 <input id="delivery-approval"></label><button data-staged="true" id="receive-key">在新設備領取或續辦</button>
+<p id="delivery-out" role="status"></p>
+<h2>重新驗證設備</h2>
+<button id="reopen">重新登入並核對成員資格</button>
+<label>要核對的既有 item ID <input id="item"></label><button id="read">驗證密碼並讀回指定版本</button>
+<pre id="device-result" role="status"></pre><pre id="out" role="status"></pre></section></main>
+<script src="scrypt.js"></script><script src="wasm_exec.js"></script>
+<script type="module" src="binding.js"></script><script type="module" src="device-start.js"></script></html>

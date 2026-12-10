@@ -69,7 +69,8 @@ def read_version(archive, pins, target, deployment, profile_path, password):
 class LocalVerifier:
     """Serve the existing 03A verifier on a random loopback port against an independent live directory."""
 
-    def __init__(self, workdir, project, registry_volume, device_spki_b64, source, vault, revision, valid_seconds=600):
+    def __init__(self, workdir, project, registry_volume, device_spki_b64, source, vault, revision, valid_seconds=600,
+                 *, extension_origin=None):
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,60}", project):
             raise ValueError("invalid project label")
         if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", registry_volume):
@@ -78,6 +79,9 @@ class LocalVerifier:
         self.project, self.volume = project, registry_volume
         self.device_spki, self.scope = device_spki_b64, {"source": source, "vault": vault}
         self.revision, self.valid_seconds = revision, valid_seconds
+        if extension_origin is not None and not re.fullmatch(r"chrome-extension://[a-p]{32}", extension_origin):
+            raise ValueError("expected a single Chrome extension origin")
+        self.origin = extension_origin or "http://127.0.0.1"
         self.cleanup = ExitStack()
 
     def __enter__(self):
@@ -86,6 +90,10 @@ class LocalVerifier:
         except BaseException:
             self.cleanup.close()
             raise
+
+    def verifier_runtime(self):
+        """Additional Docker options and the HTTP entry point for this verifier."""
+        return [], "/runtime/authority.py"
 
     def start(self):
         endpoint, = json.loads(docker("context", "inspect", "default"))
@@ -114,7 +122,7 @@ class LocalVerifier:
             os.chmod(keyfile.name, 0o600)
             keyfile.write(signer.private_bytes(serialization.Encoding.Raw, serialization.PrivateFormat.Raw,
                                                serialization.NoEncryption()))
-        origin = "http://127.0.0.1"
+        origin = self.origin
         config = {**self.scope, "directoryDevice":device, "ownerSpki":self.device_spki, "origin":origin}
         (identity/"scope.json").write_text(json.dumps(config), encoding="utf8")
         (policy/"current.json").write_text(json.dumps({**self.scope, "key":self.device_spki, "status":"active",
@@ -125,8 +133,9 @@ class LocalVerifier:
         for src, dst in [(LOCAL/"disaster-reader","/base"),(HERE/"authority.py","/runtime/authority.py"),
                          (identity,"/identity"),(policy,"/authorization")]:
             options.extend(["--mount", f"type=bind,source={src},target={dst},readonly"])
-        cid = docker(*options, "--mount", f"type=volume,source={self.volume},target=/freshness,readonly",
-                     IMAGE, "/usr/bin/python3", "-Bu", "/runtime/authority.py")
+        extra, entrypoint = self.verifier_runtime()
+        cid = docker(*options, *extra, "--mount", f"type=volume,source={self.volume},target=/freshness,readonly",
+                     IMAGE, "/usr/bin/python3", "-Bu", entrypoint)
         self.cleanup.callback(docker, "rm", "-f", cid)
         self.container, self.policy_path, self.device = cid, policy/"current.json", device
         host, port = docker("port", cid, "8046/tcp").rsplit(":", 1)

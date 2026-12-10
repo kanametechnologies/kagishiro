@@ -1,0 +1,461 @@
+{
+  "story": "SP07-01",
+  "started": "2026-12-10T10:57:39.087678+00:00",
+  "denials": {
+    "challenge-replay-before-claim": {
+      "before": {
+        "sessions": 0,
+        "listResponses": 0
+      },
+      "after": {
+        "sessions": 0,
+        "listResponses": 0
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "other-page-claim": {
+      "before": {
+        "sessions": 0,
+        "listResponses": 0
+      },
+      "after": {
+        "sessions": 0,
+        "listResponses": 0
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "repeated-claim": {
+      "before": {
+        "sessions": 1,
+        "listResponses": 0
+      },
+      "after": {
+        "sessions": 1,
+        "listResponses": 0
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "cookie-without-origin-bound-tab": {
+      "before": {
+        "sessions": 1,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 1,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "authorized-unbound-device": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "daily-token-only": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "missing-session-and-proof": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "legacy-portal-login-only": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "missing-identity-mfa": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "owner-or-mfa-refused",
+      "devicesDelivered": 0
+    },
+    "wrong-password-no-proof": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "other-purpose": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "foreign-deployment": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "mfa-expired-after-confirm-before-claim": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "different-oidc-session": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "challenge-at-60": {
+      "before": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "after": {
+        "sessions": 2,
+        "listResponses": 1
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "revoked-device": {
+      "before": {
+        "sessions": 4,
+        "listResponses": 2
+      },
+      "after": {
+        "sessions": 4,
+        "listResponses": 2
+      },
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    }
+  },
+  "sourcesSha256LF": {
+    "compose.yaml": "aeeb34487e1b5424b6db91502cc062acfba76a7e58dec1719262b49f88e5225e",
+    "enable.py": "fad4351ce8f78ad8d26156bcce6a308b6ec0aec52860e5c98e25d89133d2d98f",
+    "owner_client.py": "24293a02217d65595b524f738177d8dde4e0bbb13f8424bf1edaa4ae835f813d",
+    "service.py": "0b37f1a935f87d4400c857a2528f205158975bdee6b00a8ce43f74c3e11ef369",
+    "acceptance/clock.py": "4b5e841dc0e5623a16a3d6698208bda3d3c1e1aba732f57fe8fa7bf06c255927",
+    "acceptance/compose.yaml": "6889adcc763fe66f198bee7905d44da150e52ea3761139d9fa4bb6d378012aaf",
+    "acceptance/run.py": "7f1f6dd3cc2a3148eaaddee48b9d628224eae72e79422662a78db2663044016c"
+  },
+  "environment": [
+    {
+      "project": "kg-sp0701-b7359308bce7",
+      "scope": {
+        "installation": "4940de23ea4d498ecbe28874dbfffc54",
+        "deployment": "local-0b4d4f0b631d2c30a94a0f95",
+        "caSha256": "b5049d5ace2fb9ae464ca5064d0b1c36f9b937fe217284d4c1212767a2f0fc73",
+        "vault": "vault-f47b7125b14c3d2a8e059b31",
+        "source": "0358d114f8ab8e22e652c7381051aa03"
+      },
+      "engine": "Rancher Desktop WSL Distribution 29.1.3",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "gatewayPorts": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "59626"
+          }
+        ]
+      }
+    },
+    {
+      "project": "kg-sp0701-6ed047cf0013",
+      "scope": {
+        "installation": "b39abba4666e66ce5f529e574f665690",
+        "deployment": "local-0380df15a71b8485e315290c",
+        "caSha256": "edb6060da5abe5c14b0e50038e255acfef4e1f28d486a27808ba215f6673d3d7",
+        "vault": "vault-19e7fb8327f1195de50dd9a8",
+        "source": "02aa6b62c6df09d9119927d66a9e7292"
+      },
+      "engine": "Rancher Desktop WSL Distribution 29.1.3",
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "gatewayPorts": {
+        "8443/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "59839"
+          }
+        ]
+      }
+    }
+  ],
+  "positive": {
+    "issuedAt59": {
+      "expires": 1796901237,
+      "issued": 1796900337,
+      "request": "iFbAsJq5QTrLNRj-pJr6k9761fet2tEAGj1ykR_icXI"
+    },
+    "challengePublic": [
+      "kg-management-login-v1",
+      "local-0b4d4f0b631d2c30a94a0f95",
+      "0358d114f8ab8e22e652c7381051aa03",
+      "vault-f47b7125b14c3d2a8e059b31",
+      "owner-fixture",
+      "L8clqBCBoixpuzzegh6ZwfXRLe6VQLCjaB1-li4fFoA",
+      "management-login",
+      "iFbAsJq5QTrLNRj-pJr6k9761fet2tEAGj1ykR_icXI"
+    ],
+    "pageDigest": "a4bd9395609b472e10dfa7a21201cc4d24ae7150ec176c3f77bc52957702966f",
+    "oidcSessionDigest": "9000ecab7ebf8a9cc9cca51521a0270cb5def9fa0dc3980298a04fdd261509be",
+    "challengeExpires": 1796900338,
+    "nonceSha256": "bd3733d76dc35bbc7e10a19c9c64ff40788320a61685f8fb87a181fd13616c8e",
+    "deviceList": {
+      "deployment": "local-0b4d4f0b631d2c30a94a0f95",
+      "source": "0358d114f8ab8e22e652c7381051aa03",
+      "owner": "owner-fixture",
+      "vault": "vault-f47b7125b14c3d2a8e059b31",
+      "devices": [
+        {
+          "id": "L8clqBCBoixpuzzegh6ZwfXRLe6VQLCjaB1-li4fFoA",
+          "name": "Owner",
+          "kind": "local-test",
+          "registered": "2026-12-10T10:57:54.910604+00:00",
+          "last_used": "2026-12-10T10:57:54.910618+00:00",
+          "state": "active",
+          "current": true
+        },
+        {
+          "id": "TeKcZntbuRRNFn9eUkSwVBHqf2ZC3fTP5QG6tqRuQdY",
+          "name": "Synthetic B",
+          "kind": "fixture",
+          "registered": "2026-12-10 10:58:48",
+          "last_used": null,
+          "state": "active",
+          "current": false
+        }
+      ]
+    },
+    "before": {
+      "sessions": 0,
+      "listResponses": 0
+    },
+    "after": {
+      "sessions": 1,
+      "listResponses": 1
+    }
+  },
+  "logout": {
+    "response": {
+      "loggedOut": true
+    },
+    "oldSession": {
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "fresh": {
+      "expires": 1796901237,
+      "issued": 1796900337,
+      "request": "Bsz5JLbMEhr4NuzRDCsvRBwQbvouwf7LlMER6uYFU30"
+    }
+  },
+  "challengeBoundary": {
+    "issued": 1796900337,
+    "deadline": 1796900397,
+    "checked": 1796900397,
+    "seconds": 60
+  },
+  "expiry": {
+    "receipt": {
+      "expires": 1796901297,
+      "issued": 1796900397,
+      "request": "uTmfohkQ5n0j7_YxrYb3xqDEAsBIrKvvEzOGNF-8ODo"
+    },
+    "at899": 200,
+    "at900": {
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    },
+    "newReceipt": {
+      "expires": 1796902197,
+      "issued": 1796901297,
+      "request": "BXMgBRvMD7RF5mjh-IIs2Z3OiABcmxrsAZCEIz6d4wk"
+    }
+  },
+  "revocation": {
+    "receipt": {
+      "op": "60387f88-f090-4335-b37e-66fda3a04cd5",
+      "actor": "L8clqBCBoixpuzzegh6ZwfXRLe6VQLCjaB1-li4fFoA",
+      "action": "revoke",
+      "target": "L8clqBCBoixpuzzegh6ZwfXRLe6VQLCjaB1-li4fFoA",
+      "name": "",
+      "event_id": "2a161b93-4f94-47d9-b256-7b7d27ee8ed3",
+      "sequence": 1
+    },
+    "oldSession": {
+      "http": 403,
+      "reason": "management-refused",
+      "devicesDelivered": 0
+    }
+  },
+  "scan": {
+    "requests": {
+      "samples": 69,
+      "bytes": 46063,
+      "markers": 26,
+      "matches": 0
+    },
+    "database": {
+      "samples": 4,
+      "bytes": 344064,
+      "markers": 26,
+      "matches": 0
+    },
+    "logs": {
+      "samples": 2,
+      "bytes": 380,
+      "markers": 26,
+      "matches": 0
+    },
+    "logSessionCredentials": {
+      "samples": 2,
+      "bytes": 380,
+      "markers": 29,
+      "matches": 0
+    },
+    "bindings": [
+      {
+        "project": "kg-sp0701-b7359308bce7",
+        "publicBindingSha256": "3b8847af0244dd18d7495fc5582a0fccee2b4d8c60ee4f0af521efd3be467c16",
+        "fields": [
+          "deployment",
+          "device",
+          "deviceKey",
+          "owner",
+          "policyKey",
+          "schema",
+          "source",
+          "vault"
+        ],
+        "databaseFiles": [
+          "/data/enrollment.sqlite",
+          "/registry/devices.sqlite"
+        ]
+      },
+      {
+        "project": "kg-sp0701-6ed047cf0013",
+        "publicBindingSha256": "54b9a9bff295d10a8279faa770132a8e739e29736d777651264e56d6bb255cb0",
+        "fields": [
+          "deployment",
+          "device",
+          "deviceKey",
+          "owner",
+          "policyKey",
+          "schema",
+          "source",
+          "vault"
+        ],
+        "databaseFiles": [
+          "/data/enrollment.sqlite",
+          "/registry/devices.sqlite"
+        ]
+      }
+    ]
+  },
+  "counts": {
+    "sessions": 4,
+    "listResponses": 2
+  },
+  "finished": "2026-12-10T10:59:17.170014+00:00",
+  "remaining": {
+    "kg-sp0701-b7359308bce7": {
+      "ps": "",
+      "volume": "",
+      "network": ""
+    },
+    "kg-sp0701-6ed047cf0013": {
+      "ps": "",
+      "volume": "",
+      "network": ""
+    }
+  },
+  "verdicts": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

@@ -1,0 +1,8 @@
+services:
+  backend:
+    command: ["/usr/bin/python3", "-Bu", "/chrome-items/server.py"]
+    volumes:
+      - ../chrome-items:/chrome-items:ro
+      - item-backup-progress:/backup-progress:ro
+volumes:
+  item-backup-progress: {external: true, name: "${KG_ITEM_PROGRESS:?}"}

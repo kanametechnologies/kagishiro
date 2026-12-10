@@ -67,7 +67,8 @@ export async function openArchive(files, trust, target) {
     requireMatch(data.length===ref.size && await digest(data)===ref.sha256,'object-integrity');
     return data;
   }
-  return {manifest:selected.sha256,item:items[0],attachments,wrap:JSON.parse(decode.decode(await object(wraps[0]))),object};
+  return {manifest:selected.sha256,operation:selected.manifest.operation,item:items[0],attachments,
+    wrap:JSON.parse(decode.decode(await object(wraps[0]))),object};
 }
 
 export async function attachmentCrypt(mode,key,scope,ref,input) {

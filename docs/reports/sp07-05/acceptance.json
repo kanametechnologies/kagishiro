@@ -1,0 +1,1571 @@
+{
+  "story": "SP07-05",
+  "run": "5d71dec6a2db",
+  "start": "2026-12-10T12:53:15.007724+00:00",
+  "screens": [
+    {
+      "state": "01-signed-out",
+      "file": "01-signed-out.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "02-trusted-confirmation",
+      "file": "02-trusted-confirmation.png",
+      "sha256": "814d47ddfd8026190eb9e51c16d3377183fef982d193bbb39e67621bde4be9ef"
+    },
+    {
+      "state": "03-device-directory",
+      "file": "03-device-directory.png",
+      "sha256": "18b3b84d937db1fe815d8c7d44f2a9bbd1ab2aa13525091cc2ff4c560a9e1586"
+    },
+    {
+      "state": "04-logged-out",
+      "file": "04-logged-out.png",
+      "sha256": "7b14433390c03eae00f6c0adce6d71b07bfe0fcb3cf4ed5092a3167b9c971ada"
+    },
+    {
+      "state": "05-logout-back",
+      "file": "05-logout-back.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "05-logout-reload",
+      "file": "05-logout-reload.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "06-wrong-password",
+      "file": "06-wrong-password.png",
+      "sha256": "ebcaa6bd452db0a2d53a994e67befd95f5c6f29a8e14c7c284a155e6000b624d"
+    },
+    {
+      "state": "07-cancelled",
+      "file": "07-cancelled.png",
+      "sha256": "33be668fbfaf4ac6f8d6bfe9262d4997bc69c5145863ab194e9421eb22fbc874"
+    },
+    {
+      "state": "08-expired-challenge",
+      "file": "08-expired-challenge.png",
+      "sha256": "ebcaa6bd452db0a2d53a994e67befd95f5c6f29a8e14c7c284a155e6000b624d"
+    },
+    {
+      "state": "09-other-profile",
+      "file": "09-other-profile.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "10-protected-deep-link",
+      "file": "10-protected-deep-link.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "11-session-expired",
+      "file": "11-session-expired.png",
+      "sha256": "352d0eea43fd0bfef71c32a78ec060b3f17f56c8793e80d03a1a28a2f09f29e9"
+    },
+    {
+      "state": "12-expiry-back",
+      "file": "12-expiry-back.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    },
+    {
+      "state": "12-expiry-reload",
+      "file": "12-expiry-reload.png",
+      "sha256": "a58b0bf082c88a36c372d89ae4f04ee0f9a65c7cc0c289e357f6f1e313305550"
+    }
+  ],
+  "AC01": {
+    "before": {
+      "title": "管理登入",
+      "status": "使用已授權的 Chrome 設備確認身分。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "visible": {
+      "title": "設備管理",
+      "status": "已登入",
+      "detail": true,
+      "scope": {
+        "owner": "owner-fixture",
+        "deployment": "local-17def78cd65836826a99538c",
+        "vault": "vault-3a65f6b11d35ed0f260201d3"
+      },
+      "rows": [
+        {
+          "id": "zRX4JryZumyPgmuNYpJJqDgNlwtGnW8ZzJQCojx3Yhc",
+          "state": "active",
+          "current": "true",
+          "name": "Owner · 目前設備"
+        }
+      ],
+      "passwordInputs": 0
+    },
+    "directory": [
+      [
+        "zRX4JryZumyPgmuNYpJJqDgNlwtGnW8ZzJQCojx3Yhc",
+        "active"
+      ]
+    ],
+    "publicDirectory": [
+      [
+        "zRX4JryZumyPgmuNYpJJqDgNlwtGnW8ZzJQCojx3Yhc",
+        "Owner",
+        "local-test",
+        "active"
+      ]
+    ],
+    "displayed": [
+      [
+        "zRX4JryZumyPgmuNYpJJqDgNlwtGnW8ZzJQCojx3Yhc",
+        "Owner · 目前設備",
+        "local-test · active"
+      ]
+    ],
+    "trustedOrigin": "chrome-extension://mjpkgcnanhfmfbojaelmoknalkeghidb",
+    "method": "per-use",
+    "requestSha256": "08a3d0cbb3148caacf61c3624340368badd6b38a17f852fe6525f4cfb59ebfaf"
+  },
+  "AC02": {
+    "wrongPassword": {
+      "title": "管理登入",
+      "status": "未能確認身分，請重新登入。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "cancel": {
+      "title": "管理登入",
+      "status": "已取消這次登入。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "expiredChallenge": {
+      "title": "管理登入",
+      "status": "未能確認身分，請重新登入。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "foreignClaim": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "foreignList": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "foreignScreen": {
+      "title": "管理登入",
+      "status": "使用已授權的 Chrome 設備確認身分。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "directPage": {
+      "title": "管理登入",
+      "status": "使用已授權的 Chrome 設備確認身分。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "directAPI": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    }
+  },
+  "AC03": {
+    "itemExists": {
+      "id": "mgmt-5d71dec6a2db",
+      "version": 1,
+      "sha": "cb149a334078c5c8b8f6b3d5f2a29d134205dd482021773011dd690b5a526b77",
+      "matches": true
+    },
+    "itemWithManagementOnly": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "revokeWithManagementOnly": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "revokeConfirmation": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "revokeEffects": 0,
+    "logout": {
+      "title": "管理登入",
+      "status": "已登出。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "logoutStale": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "logoutNavigation": {
+      "back": {
+        "title": "管理登入",
+        "status": "使用已授權的 Chrome 設備確認身分。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      },
+      "reload": {
+        "title": "管理登入",
+        "status": "使用已授權的 Chrome 設備確認身分。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      }
+    },
+    "crossDocumentBack": {
+      "screen": {
+        "title": "管理登入",
+        "status": "使用已授權的 Chrome 設備確認身分。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      },
+      "restoredFromBFCache": false
+    },
+    "expiry": {
+      "title": "管理登入",
+      "status": "管理會話已結束，請重新登入。",
+      "detail": false,
+      "scope": {},
+      "rows": [],
+      "passwordInputs": 0
+    },
+    "expiredStale": {
+      "http": 403,
+      "devices": 0,
+      "ciphertext": false,
+      "receipt": false
+    },
+    "expiryNavigation": {
+      "back": {
+        "title": "管理登入",
+        "status": "使用已授權的 Chrome 設備確認身分。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      },
+      "reload": {
+        "title": "管理登入",
+        "status": "使用已授權的 Chrome 設備確認身分。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      }
+    },
+    "acceptedAt899": true,
+    "refusedAt900": true
+  },
+  "installation": {
+    "installation": "30ade56e178b9d3793b2a1cd60755539",
+    "deployment": "local-17def78cd65836826a99538c",
+    "caSha256": "5b71d9d4a651be1843ad46298b7fba9a181e917868eb642ce75eb76ce707638d",
+    "vault": "vault-3a65f6b11d35ed0f260201d3",
+    "source": "1eb1a76752dbf38699f626c9c0bf13a2",
+    "project": "kg-sp0705-5d71dec6a2db",
+    "url": "https://127.0.0.1:58162/manage/",
+    "engine": "Rancher Desktop WSL Distribution 29.1.3",
+    "chrome": "Chrome/158.0.8127.108",
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "zipSha256": "448cdedd2e0d77ead1ae71580aa535073b92c7751453e299f13d246adb588231",
+    "first": "zRX4JryZumyPgmuNYpJJqDgNlwtGnW8ZzJQCojx3Yhc",
+    "extractable": false,
+    "publicBindingSha256": "a38fc47ca458db686b20ff83c466cdddda7c39684f41da9a3ea1380e429e034c"
+  },
+  "wire": {
+    "markerSha256": [
+      "4d040b40226481f5d9a109cf42c2c18b58fd304a6ca1cbfedc92c3300884fe9a",
+      "df43283a9789b5ca3cb35269a419608d1c7abd9a6248178ac727f5694e836a09"
+    ],
+    "units": "HTTP request/response bytes including headers at the application handler",
+    "requests": [
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 702,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 537,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 551,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 702,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 537,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 551,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 712,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/challenge",
+        "status": 200,
+        "inBytes": 2032,
+        "outBytes": 735,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/confirm",
+        "status": 200,
+        "inBytes": 2126,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/claim",
+        "status": 200,
+        "inBytes": 841,
+        "outBytes": 397,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 792,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "PUT",
+        "path": "/items/mgmt-5d71dec6a2db",
+        "status": 200,
+        "inBytes": 2390,
+        "outBytes": 453,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/items/mgmt-5d71dec6a2db",
+        "status": 200,
+        "inBytes": 1824,
+        "outBytes": 732,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 792,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/items/mgmt-5d71dec6a2db",
+        "status": 403,
+        "inBytes": 797,
+        "outBytes": 316,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/prepare",
+        "status": 403,
+        "inBytes": 964,
+        "outBytes": 301,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/login",
+        "status": 200,
+        "inBytes": 968,
+        "outBytes": 436,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/prepare",
+        "status": 200,
+        "inBytes": 1026,
+        "outBytes": 628,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/apply",
+        "status": 403,
+        "inBytes": 993,
+        "outBytes": 301,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/logout",
+        "status": 200,
+        "inBytes": 908,
+        "outBytes": 272,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 403,
+        "inBytes": 217,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 880,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 715,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 729,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 847,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/cancel",
+        "status": 200,
+        "inBytes": 904,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 847,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/cancel",
+        "status": 200,
+        "inBytes": 904,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 847,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/challenge",
+        "status": 200,
+        "inBytes": 2032,
+        "outBytes": 735,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/confirm",
+        "status": 403,
+        "inBytes": 2126,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/cancel",
+        "status": 403,
+        "inBytes": 904,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 847,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/challenge",
+        "status": 200,
+        "inBytes": 2032,
+        "outBytes": 735,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/confirm",
+        "status": 200,
+        "inBytes": 2126,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 712,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/claim",
+        "status": 403,
+        "inBytes": 841,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 403,
+        "inBytes": 732,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/devices",
+        "status": 303,
+        "inBytes": 782,
+        "outBytes": 165,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 775,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 610,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 624,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 403,
+        "inBytes": 732,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 847,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/challenge",
+        "status": 200,
+        "inBytes": 2032,
+        "outBytes": 735,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/confirm",
+        "status": 200,
+        "inBytes": 2126,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/claim",
+        "status": 200,
+        "inBytes": 903,
+        "outBytes": 397,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 854,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 906,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/devices",
+        "status": 303,
+        "inBytes": 891,
+        "outBytes": 165,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 884,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 732,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 897,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 746,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 732,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 746,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/start",
+        "status": 200,
+        "inBytes": 907,
+        "outBytes": 361,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/.well-known/kagishiro-binding",
+        "status": 200,
+        "inBytes": 611,
+        "outBytes": 394,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/identity/login",
+        "status": 200,
+        "inBytes": 783,
+        "outBytes": 845,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/session/open",
+        "status": 200,
+        "inBytes": 2433,
+        "outBytes": 1025,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/challenge",
+        "status": 200,
+        "inBytes": 2032,
+        "outBytes": 735,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/confirm",
+        "status": 200,
+        "inBytes": 2126,
+        "outBytes": 293,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "POST",
+        "path": "/management/claim",
+        "status": 200,
+        "inBytes": 963,
+        "outBytes": 397,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 854,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 854,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 200,
+        "inBytes": 854,
+        "outBytes": 659,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 403,
+        "inBytes": 854,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "status": 200,
+        "inBytes": 73,
+        "outBytes": 289,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/management/devices",
+        "status": 403,
+        "inBytes": 217,
+        "outBytes": 312,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/",
+        "status": 200,
+        "inBytes": 940,
+        "outBytes": 1220,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/style.css",
+        "status": 200,
+        "inBytes": 775,
+        "outBytes": 1353,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      },
+      {
+        "method": "GET",
+        "path": "/manage/page.js",
+        "status": 200,
+        "inBytes": 789,
+        "outBytes": 5099,
+        "inHits": 0,
+        "outHits": 0,
+        "hits": 0
+      }
+    ]
+  },
+  "logs": {
+    "bytes": 511,
+    "masterHits": 0,
+    "services": [
+      "backend",
+      "gateway",
+      "receiver",
+      "sms",
+      "email"
+    ]
+  },
+  "timing": {
+    "challenge": 60,
+    "session": 900
+  },
+  "end": "2026-12-10T12:57:05.086681+00:00",
+  "remainingProjectResources": 0,
+  "verdicts": {
+    "AC01": "pass",
+    "AC02": "pass",
+    "AC03": "pass"
+  }
+}

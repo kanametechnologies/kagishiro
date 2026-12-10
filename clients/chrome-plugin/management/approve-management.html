@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kagishiro · 可信設備確認</title><link rel="stylesheet" href="management.css">
+<main><header><strong>Kagishiro</strong><span>Chrome 可信設備</span></header>
+<h1 id="purpose">確認管理登入</h1><p id="status" role="status">正在核對本機部署…</p>
+<details><summary>安裝資料與憑證</summary><dl id="fields"></dl></details><button id="check" disabled>核對部署</button>
+<section id="approval" hidden>
+<dl><dt>部署</dt><dd id="deployment"></dd><dt>Vault</dt><dd id="vault"></dd><dt>用途</dt><dd id="action"></dd></dl>
+<label>Master Password <input type="password" id="master" autocomplete="off"></label>
+<div id="factors"><label>本機 Owner 登入碼 <input type="password" id="owner-code" autocomplete="off"></label>
+<label>本機日常 MFA 碼 <input type="password" id="daily-mfa" autocomplete="off"></label></div>
+<button type="button" id="approve">確認登入</button><button type="button" id="cancel">取消</button>
+</section><p role="status" id="out"></p><a id="download" hidden download="kagishiro-management-public.json">下載已簽署的公開資料</a></main>
+<script src="scrypt.js"></script><script type="module" src="approval.js"></script></html>

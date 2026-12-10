@@ -13,8 +13,8 @@ import tempfile
 import time
 from file_limits import ENVELOPE_OVERHEAD_BYTES, MAX_OBJECT_BYTES
 
-sys.path.insert(0, "/persistent")
-import server as persistent
+sys.path[:0] = ["/", "/persistent"]
+from persistent import server as persistent
 from session import ApiError, Directory, Denial, Mutation, Refused, check, jwt, rt
 
 OBJECTS = Path("/data/objects")
@@ -111,7 +111,7 @@ class FileItems(persistent.RetainedItems):
         return super().apply_in(db,item,mutation,caller,**options)
 
 
-class FileApplication(persistent.Application):
+class FileApplicationMixin:
     def __enter__(self):
         super().__enter__()
         self.items=FileItems(self.db,self.directory.path)
@@ -124,7 +124,10 @@ class FileApplication(persistent.Application):
         return self
 
 
-class FileHandler(persistent.Handler):
+class FileRoute:
+    def allowed_file_origin(self, origin):
+        return origin in (None, rt.ORIGIN)
+
     def dispatch(self):
         if self.server.control or not self.path.startswith("/files/"):
             return super().dispatch()
@@ -136,7 +139,7 @@ class FileHandler(persistent.Handler):
         try:
             with app.tx_lock:
                 check(app.gateway.admit("127.0.0.1"), "network-admission")
-                check(self.headers.get("Origin") in (None, rt.ORIGIN), "origin")
+                check(self.allowed_file_origin(self.headers.get("Origin")), "origin")
                 auth = app.authority.authorize(self.command, rt.ORIGIN+self.path, self.headers)
                 sid = jwt.decode(self.headers["Authorization"].split()[1], options={"verify_signature":False})["sid"]
             @contextmanager
@@ -186,6 +189,14 @@ class FileHandler(persistent.Handler):
             return self.send(code, {"error":exc.code if isinstance(exc, ApiError) else "file-request-refused"})
 
     do_GET = do_PUT = do_POST = dispatch
+
+
+class FileApplication(FileApplicationMixin,persistent.Application):
+    pass
+
+
+class FileHandler(FileRoute,persistent.Handler):
+    pass
 
 
 if __name__ == "__main__":
