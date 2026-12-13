@@ -1,0 +1,370 @@
+{
+  "bindingFileUnchanged": "3dc5ddcc6177c631703e44ce1c4e67306bc58a697bcf4fb19b75906084c90e01",
+  "checks": {
+    "a-corrected-same-location": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "leafSha256": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "origin": "https://127.0.0.1:60813",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6"
+      },
+      "displayed": "\u90e8\u7f72\u8207\u6191\u8b49\u5747\u5df2\u6838\u5c0d",
+      "extensionId": "bhnndficjkijjkhpnplklgdjpkekpbnc",
+      "failures": [],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60813/.well-known/kagishiro-binding?check=83399644-1c9e-4d35-8a0a-9f11e23dc60b"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "chainLength": "1",
+        "commitment": "2d30773a1ce1e925dff713d8fa2f1dc8c8429e044409b12c88aa0ba1153d45f2",
+        "leaf": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "state": "verified"
+      }
+    },
+    "a-without-certificate-info": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "leafSha256": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "origin": "https://127.0.0.1:60813",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6"
+      },
+      "displayed": "Chrome \u672a\u63d0\u4f9b\u9023\u7dda\u6191\u8b49\u3002\u8acb\u5728\u5c08\u7528\u8a2d\u5b9a\u6a94\u555f\u7528 WebRequestSecurityInfo \u5f8c\u91cd\u958b\u3002",
+      "extensionId": "bhnndficjkijjkhpnplklgdjpkekpbnc",
+      "failures": [
+        "net::ERR_ABORTED"
+      ],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60813/.well-known/kagishiro-binding?check=c9c80e50-b90d-4420-a616-b398d1a36cab"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "reason": "certificate-info-unavailable",
+        "state": "error"
+      }
+    },
+    "b-trust-restored": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "leafSha256": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "origin": "https://127.0.0.1:60814",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00"
+      },
+      "displayed": "\u90e8\u7f72\u8207\u6191\u8b49\u5747\u5df2\u6838\u5c0d",
+      "extensionId": "mkgkpdkmhiacclofbgapiolklmfnafib",
+      "failures": [],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60814/.well-known/kagishiro-binding?check=8b931784-5555-4913-8390-1f87b5f458f6"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "chainLength": "1",
+        "commitment": "0ce4291832792ac6b18fa2b4125632ea40b87f5a9e25d02df1df7be9b1876cbc",
+        "leaf": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "state": "verified"
+      }
+    },
+    "b-withdrawn-trust": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "leafSha256": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "origin": "https://127.0.0.1:60814",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00"
+      },
+      "displayed": "\u7121\u6cd5\u9a57\u8b49 HTTPS \u9023\u7dda\u6216\u8b80\u53d6\u90e8\u7f72\u8cc7\u6599\u3002",
+      "extensionId": "mkgkpdkmhiacclofbgapiolklmfnafib",
+      "failures": [
+        "net::ERR_CERT_AUTHORITY_INVALID"
+      ],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60814/.well-known/kagishiro-binding?check=3a088ffe-6e68-47f8-80d6-f6f7e6b2e82f"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "reason": "network",
+        "state": "error"
+      }
+    },
+    "bound-a": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "leafSha256": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "origin": "https://127.0.0.1:60813",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6"
+      },
+      "displayed": "\u90e8\u7f72\u8207\u6191\u8b49\u5747\u5df2\u6838\u5c0d",
+      "extensionId": "bhnndficjkijjkhpnplklgdjpkekpbnc",
+      "failures": [],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60813/.well-known/kagishiro-binding?check=ef4e0d53-7470-4083-9470-fce60277855e"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "chainLength": "1",
+        "commitment": "2d30773a1ce1e925dff713d8fa2f1dc8c8429e044409b12c88aa0ba1153d45f2",
+        "leaf": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "state": "verified"
+      }
+    },
+    "bound-b": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "leafSha256": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "origin": "https://127.0.0.1:60814",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00"
+      },
+      "displayed": "\u90e8\u7f72\u8207\u6191\u8b49\u5747\u5df2\u6838\u5c0d",
+      "extensionId": "mkgkpdkmhiacclofbgapiolklmfnafib",
+      "failures": [],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60814/.well-known/kagishiro-binding?check=f3f14abc-ad45-474f-8ad3-c32444099439"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "chainLength": "1",
+        "commitment": "0ce4291832792ac6b18fa2b4125632ea40b87f5a9e25d02df1df7be9b1876cbc",
+        "leaf": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "state": "verified"
+      }
+    },
+    "reopened-after-removing-zip": {
+      "alreadyEnabledOnLaunch": [],
+      "binding": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "leafSha256": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "origin": "https://127.0.0.1:60813",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6"
+      },
+      "displayed": "\u90e8\u7f72\u8207\u6191\u8b49\u5747\u5df2\u6838\u5c0d",
+      "extensionId": "bhnndficjkijjkhpnplklgdjpkekpbnc",
+      "failures": [],
+      "http": [
+        {
+          "hasBody": false,
+          "method": "GET",
+          "sensitiveHeaders": [],
+          "url": "https://127.0.0.1:60813/.well-known/kagishiro-binding?check=2c2696bc-8722-4775-adc7-19e74adcd456"
+        }
+      ],
+      "permissions": [
+        "storage",
+        "webRequest"
+      ],
+      "product": "Chrome/158.0.8127.108",
+      "profileTestDriverLoaded": true,
+      "result": {
+        "chainLength": "1",
+        "commitment": "2d30773a1ce1e925dff713d8fa2f1dc8c8429e044409b12c88aa0ba1153d45f2",
+        "leaf": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "state": "verified"
+      }
+    }
+  },
+  "driver": "real local Chrome with private test pipe; protocol loads unpacked when absent and only test profiles receive trust",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "finished": "2026-12-11T10:49:13.604956+00:00",
+  "foreignDeploymentAtSamePath": "\u9019\u500b\u56fa\u5b9a\u8def\u5f91\u5df2\u6709\u4e0d\u540c\u63d2\u4ef6\u6216\u90e8\u7f72\uff0c\u8acb\u6838\u5c0d\u539f\u59cb\u5b89\u88dd\uff1b\u73fe\u6709\u8cc7\u6599\u5df2\u4fdd\u7559\u3002",
+  "incompatibleZip": "\u63d2\u4ef6\u7248\u672c\u6216\u5354\u8b70\u4e0d\u76f8\u5bb9\u3002\u8acb\u9078\u53d6\u8207\u5f8c\u7aef\u76f8\u540c\u7248\u672c\u7684 ZIP\u3002",
+  "missingZip": "\u627e\u4e0d\u5230 Chrome \u96e2\u7dda ZIP\u3002\u8acb\u5f9e\u540c\u4e00\u4efd\u767c\u5e03\u8cc7\u6599\u593e\u91cd\u65b0\u9078\u53d6\u3002",
+  "offline": "browser proxy denies non-loopback, DNS disabled except loopback; backend and ZIP offline",
+  "packageSha256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "profiles": {
+    "a": {
+      "after": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "containers": {
+          "backend": "34a6e9bca6eba35ec20e30f245abeb99c6a3a1e3436218525a4e6cd703ec7cf1",
+          "gateway": "0e9dc4dd16c8cbc21d1f0766d46451ec7a1f1d545100c24fc264af8820d469c1",
+          "receiver": "a07ff832145b604fac9c77e1f3f2b8b0ef4c1d3f19bd662223ac0158dee71017"
+        },
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "linkedDevices": 0,
+        "project": "kg-wrel02-b31af826e5-a",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6",
+        "volume": "kg-wrel02-b31af826e5-a_vault"
+      },
+      "before": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "containers": {
+          "backend": "34a6e9bca6eba35ec20e30f245abeb99c6a3a1e3436218525a4e6cd703ec7cf1",
+          "gateway": "0e9dc4dd16c8cbc21d1f0766d46451ec7a1f1d545100c24fc264af8820d469c1",
+          "receiver": "a07ff832145b604fac9c77e1f3f2b8b0ef4c1d3f19bd662223ac0158dee71017"
+        },
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "linkedDevices": 0,
+        "project": "kg-wrel02-b31af826e5-a",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6",
+        "volume": "kg-wrel02-b31af826e5-a_vault"
+      },
+      "pins": {
+        "caSha256": "600db5d10393c08f63dfb1b442769424797ea9b1f096de67147cbb18cec1672a",
+        "deployment": "local-79941f3b353a1ce1640b1ac4",
+        "leafSha256": "761bdae83905337bcc59aafad7dc5b8812a47652d12cde20929ecf047b132a0a",
+        "origin": "https://127.0.0.1:60813",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "d987d674caf64c1566c8743f76f7475c",
+        "vault": "vault-8e91184b4e7a60bfc53b68a6"
+      },
+      "project": "kg-wrel02-b31af826e5-a"
+    },
+    "b": {
+      "after": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "containers": {
+          "backend": "63076f7abf2ecb5a1f79ac2d437c462e8ec4d6f95d8d216a2b5eb836d82e2673",
+          "gateway": "7c3dab92d5caaedceddff9f16453a3188106b73c8ddd71af4ff96a263ef99409",
+          "receiver": "f55bd70a76dd67d7456fdc56d46dfc00670db6b26a3c2ed336822bbe915546cb"
+        },
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "linkedDevices": 0,
+        "project": "kg-wrel02-b31af826e5-b",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00",
+        "volume": "kg-wrel02-b31af826e5-b_vault"
+      },
+      "before": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "containers": {
+          "backend": "63076f7abf2ecb5a1f79ac2d437c462e8ec4d6f95d8d216a2b5eb836d82e2673",
+          "gateway": "7c3dab92d5caaedceddff9f16453a3188106b73c8ddd71af4ff96a263ef99409",
+          "receiver": "f55bd70a76dd67d7456fdc56d46dfc00670db6b26a3c2ed336822bbe915546cb"
+        },
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "linkedDevices": 0,
+        "project": "kg-wrel02-b31af826e5-b",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00",
+        "volume": "kg-wrel02-b31af826e5-b_vault"
+      },
+      "pins": {
+        "caSha256": "f46a440173ae14d10bb1d379e88113b317003a0e7e3f3ad3b921239c740d7d39",
+        "deployment": "local-647f90ed7fd7d1298bfb124a",
+        "leafSha256": "6a3358fb894c7497c63914d144e6d53d914232b0071c25c950599bc0772b95ed",
+        "origin": "https://127.0.0.1:60814",
+        "protocol": "kagishiro-persistent-v1",
+        "source": "6fc0e92fea95abb6fd0e64c5d828f5e0",
+        "vault": "vault-a7484ad5de627185f106ff00"
+      },
+      "project": "kg-wrel02-b31af826e5-b"
+    }
+  },
+  "release": "0.1.0-preview.1",
+  "run": "b31af826e5",
+  "started": "2026-12-11T10:47:04.193735+00:00",
+  "story": "WREL-02",
+  "trustScope": "fresh Default/ServerCertificate in each trial user-data directory"
+}

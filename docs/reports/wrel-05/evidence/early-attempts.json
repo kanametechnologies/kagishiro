@@ -1,0 +1,23 @@
+{
+  "candidate": "0.1.0-preview.2 r2",
+  "exeSha256": "18058843ce57a4a2ef7a2f674b728953b580ff61be2afaf3f52eb027d2a4c60b",
+  "attempts": [
+    {
+      "project": "kg-win-e691558b75ef",
+      "extensionLoad": "DevTools temporary load",
+      "enrollment": "succeeded",
+      "afterChromeRestart": "no installed extension in chrome://extensions",
+      "outcome": "excluded from persistence acceptance",
+      "followup": "tested the installed EXE uninstall handoff on this disposable installation"
+    },
+    {
+      "project": "kg-win-fb44438b601d",
+      "extensionLoad": "native Chrome folder picker",
+      "operation": "headed Chrome first-enrollment form",
+      "lastObservedLocalPaths": ["/.well-known/kagishiro-binding", "/first/start"],
+      "deadlineSeconds": 90,
+      "outcome": "DOM receipt not observed before deadline",
+      "cause": "unconfirmed"
+    }
+  ]
+}

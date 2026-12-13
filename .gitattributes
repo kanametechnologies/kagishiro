@@ -14,3 +14,9 @@ docs/reports/sp06-06/matrix.csv text eol=lf
 # Keep the exact Sprint 07 evidence bytes when checking out on Windows or macOS.
 docs/reports/sp07-*/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 docs/reports/sp07-*/**/*.ndjson -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# WREL signs and hashes these exact bytes, including the offline notices in both installers.
+docs/reports/wrel-*/**/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/reports/wrel-*/**/*.sig binary
+docs/reports/wrel-*/**/*.cer binary
+docs/reports/wrel-int/owner-guide.html -text
+docs/third-party/windows-preview/* -text

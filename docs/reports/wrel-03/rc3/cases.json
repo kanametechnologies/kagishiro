@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "case": "valid",
+      "copiedZipCount": 1,
+      "formsClickResult": "GUI_ACCEPTED",
+      "manifestSHA256": "b92c1f0971f21af280e8732c6156d7c9ff3cdb784c52c07ca2acde8f4dce739b",
+      "pluginSHA256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b",
+      "result": "ACCEPTED",
+      "setupSHA256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584",
+      "signatureSHA256": "7c4cf1b324a96f9ddd67c6b17af60ffb8c7aa421708853d5b7911e7415fbaef6",
+      "stageResult": "ACCEPTED"
+    },
+    {
+      "case": "altered-exe",
+      "copiedZipCount": 0,
+      "formsClickResult": "SETUP_DIGEST_MISMATCH",
+      "manifestSHA256": "b92c1f0971f21af280e8732c6156d7c9ff3cdb784c52c07ca2acde8f4dce739b",
+      "pluginSHA256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b",
+      "result": "SETUP_DIGEST_MISMATCH",
+      "setupSHA256": "468867043b582e61404672c70030d18188119ded1d917eb6664758025dd834cf",
+      "signatureSHA256": "7c4cf1b324a96f9ddd67c6b17af60ffb8c7aa421708853d5b7911e7415fbaef6",
+      "stageResult": "SETUP_DIGEST_MISMATCH"
+    },
+    {
+      "case": "altered-plugin",
+      "copiedZipCount": 0,
+      "installer": {
+        "exit": 1,
+        "filesInNewHome": [
+          "last-operation.json"
+        ],
+        "receiptReason": "PLUGIN_DIGEST_MISMATCH"
+      },
+      "manifestSHA256": "b92c1f0971f21af280e8732c6156d7c9ff3cdb784c52c07ca2acde8f4dce739b",
+      "pluginSHA256": "d1782bb1a1b85c9d2c236cfddd33b532004ab59244869dc418acaaddaff92bd9",
+      "result": "PLUGIN_DIGEST_MISMATCH",
+      "setupSHA256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584",
+      "signatureSHA256": "7c4cf1b324a96f9ddd67c6b17af60ffb8c7aa421708853d5b7911e7415fbaef6",
+      "stageResult": "PLUGIN_DIGEST_MISMATCH"
+    },
+    {
+      "case": "invalid-signature",
+      "copiedZipCount": 0,
+      "installer": {
+        "exit": 1,
+        "filesInNewHome": [
+          "last-operation.json"
+        ],
+        "receiptReason": "MANIFEST_SIGNATURE_INVALID"
+      },
+      "manifestSHA256": "b92c1f0971f21af280e8732c6156d7c9ff3cdb784c52c07ca2acde8f4dce739b",
+      "pluginSHA256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b",
+      "result": "MANIFEST_SIGNATURE_INVALID",
+      "setupSHA256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584",
+      "signatureSHA256": "2cc384b191a039d9929cb3f473b841771f4d2302ca5ab84fd4ffb179bfc26952",
+      "stageResult": "MANIFEST_SIGNATURE_INVALID"
+    },
+    {
+      "case": "signed-incompatible-plugin",
+      "copiedZipCount": 0,
+      "installer": {
+        "exit": 1,
+        "filesInNewHome": [
+          "last-operation.json"
+        ],
+        "receiptReason": "PLUGIN_INCOMPATIBLE"
+      },
+      "manifestSHA256": "cf0e5a53f4da9a7d3ce5892dbfcae5a0a3f5c4a9eebc7f31c4c71379c9509bf1",
+      "pluginSHA256": "330fa3d90497f008ce22771d8e5b20d4193be85ec24659a7f165c776bde4e0e5",
+      "result": "PLUGIN_INCOMPATIBLE",
+      "setupSHA256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584",
+      "signatureSHA256": "85c81b64fc723d6e3ddcaa28f6abf5b94b756bbb60caed0a13be4f3e4464f0c9",
+      "stageResult": "PLUGIN_INCOMPATIBLE"
+    },
+    {
+      "case": "unapproved-signer",
+      "copiedZipCount": 0,
+      "manifestSHA256": "b92c1f0971f21af280e8732c6156d7c9ff3cdb784c52c07ca2acde8f4dce739b",
+      "pluginSHA256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b",
+      "result": "SIGNER_PIN_MISMATCH",
+      "setupSHA256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584",
+      "signatureSHA256": "7c4cf1b324a96f9ddd67c6b17af60ffb8c7aa421708853d5b7911e7415fbaef6",
+      "stageResult": "SIGNER_PIN_MISMATCH"
+    }
+  ],
+  "manifest": {
+    "commit": "f5c0ddfb969b7ad4d1f64526f758b1298dcf57be",
+    "format": "kagishiro.windows-local-preview.v1",
+    "platform": "windows-x64",
+    "plugin": {
+      "bytes": 1751300,
+      "name": "Kagishiro-0.1.0-preview.1-chrome-offline.zip",
+      "sha256": "538f4fddee206d6b915565d64b3c3462bde0313de4b557cb80786e84614ee84b"
+    },
+    "project": "kagishiro",
+    "protocol": "kagishiro-persistent-v1",
+    "setup": {
+      "bytes": 32709632,
+      "name": "Kagishiro-0.1.0-preview.1-windows-x64-setup.exe",
+      "sha256": "877698e34b21fef5f5b0800e06f1bc38ebf6d3859824a46307bc6f7bf2abf584"
+    },
+    "sourceTree": "36b226569ca1df799dd28e6e7370a45f5d38daf2876bad09b4faf0da96d2787a",
+    "version": "0.1.0-preview.1"
+  },
+  "scope": "packaged preview pair",
+  "trustedPin": "9935453a176b3954e4a2717045e85fe7abb23a071e2091af32b0dd1fb929a1e0",
+  "verifierSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e"
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Kagishiro Windows 本機試用與見證</title>
+<style>
+body{max-width:52rem;margin:2rem auto;padding:0 1.25rem 3rem;color:#1b3141;font:17px/1.7 "Microsoft JhengHei UI",sans-serif}
+h1,h2{line-height:1.35}h2{margin-top:2rem;padding-top:1rem;border-top:1px solid #b7c9cf;color:#125953}
+li{margin:.7rem 0}code{font-size:.94em;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #a9bbc3;text-align:left;padding:.4rem .7rem}th{background:#ebf4f4}
+img{max-width:100%;height:auto;border:1px solid #c1cdd1}details{margin:.8rem 0}summary{cursor:pointer;color:#125953}
+@media print{body{font-size:11pt}details{display:none}h2{break-after:avoid}tr{break-inside:avoid}}
+</style>
+<main>
+<h1>Kagishiro Windows 本機試用與見證</h1>
+<p><strong>0.1.0-preview.3 · Windows 11 x64 工程審閱版</strong>。限空白測試部署及合成資料。請準備 .NET Framework 4.8、已初始化的 Rancher Desktop（WSL 2、Moby、Compose）和桌面 Chrome。試用流程只需檔案總管、圖形驗證器、安裝器與 Chrome。</p>
+<p>本次在 Windows 11 組建 26100、Rancher 的 Moby 29.1.3、Compose 5.0.1、Chrome 159.0.8154.58 驗證。此版新增安裝器內的災備準備及隔離匯出。乾淨主機、整機斷網和全人工流程仍待見證。安裝包不包含 Rancher 及 Chrome。請先解壓縮外層 Owner ZIP，保留內層插件 ZIP 原樣。示範圖只用於辨識畫面，不可依圖取得可信指紋。</p>
+<p>若要補乾淨機見證，請用全新 PC 或支援上述環境的乾淨 Windows VM。在安裝前記下 Windows、WSL、Rancher 及 Chrome 版本，確認起點沒有 Kagishiro 映像、卷、設定檔或安裝目錄。備妥檔案後切斷外網，保留 loopback 與本機 WSL 連線。記錄斷網狀態、任何連外提示及系統攔截畫面。</p>
+
+<h2>核對檔案並建立獨立部署</h2>
+<ol>
+<li>從已信任的獨立來源取得 <code>Kagishiro-Verify.exe</code> 和本次工程發布者憑證 SHA-256。將兩個發布檔、<code>publisher.cer</code>、<code>release-manifest.json</code> 與 <code>release-manifest.sig</code> 放在同一目錄，保持檔名。圖形驗證器中填入指紋、選取清單並按「核對兩個發布檔案」。核對版本與兩個檔案摘要，只有通過才能往下。安裝器採工程清單簽章，Windows Authenticode 狀態為 <code>NotSigned</code>。若系統阻擋，記錄當下提示並停在此步。</li>
+<li>雙擊 <code>Kagishiro-0.1.0-preview.3-windows-x64-setup.exe</code>，保留預設埠或選一個空閒埠，按「安裝 / 重試」。記下 project、部署、Vault 與管理網址。預設資料位於 <code>%LOCALAPPDATA%\Kagishiro\WindowsPreview</code>。首次驗收請使用空白 Windows 使用者環境。</li>
+<li>按「準備 Chrome 插件」，選同目錄的 <code>Kagishiro-0.1.0-preview.3-chrome-offline.zip</code>，再填入已核對的指紋。使用自動開啟的專用 Chrome，依本機指引核對 <code>chrome://version</code> 中的設定檔路徑。</li>
+<li>在專用 Chrome 的 <code>chrome://certificate-manager/localcerts</code> 匯入引導頁指定的公開 CA 至使用者信任區，確認 SHA-256 一致。保持 Windows 系統信任庫與日常 Chrome 設定檔隔離。依版本在 <code>chrome://flags/#web-request-security-info</code> 啟用憑證資訊並重啟專用 Chrome。核對失敗時停止授權。</li>
+<li>在 <code>chrome://extensions</code> 開啟開發人員模式，按「載入未封裝項目」，選引導頁指定的 <code>Chrome\extension</code>。確認 Kagishiro Local Vault 權限為儲存、網路請求及本機回環位址，記下插件 ID。退出專用 Chrome，在安裝器再按「準備 Chrome 插件」，選取相同 ZIP 並重新驗簽，核對同一設定檔及已啟用的原插件。毋須再次載入未封裝項目。</li>
+</ol>
+<details><summary>檢視本次工程驗簽畫面</summary><img src="evidence/01-verify.png" alt="本機工程驗證器的檔案核對結果"></details>
+
+<h2>授權首機與管理登入</h2>
+<ol>
+<li>點 Chrome 工具列的 Kagishiro 圖示，按「核對部署並開啟設備操作」。在 Windows 安裝器選「首機授權與本機驗證碼」。比對部署、Vault、插件網址與設備指紋，將插件展開顯示的公開 JWK 和指紋填入安裝器，勾選已核對。</li>
+<li>按「顯示本機測試碼」，將兩碼填入相應欄位，按「授予這台設備一次首機註冊」。在 90 秒內將單次授權填入插件，在插件設定測試 Master Password，按「設定或續辦首機」。本機碼由此測試部署提供。</li>
+<li>在設備頁按「設定本機管理登入」，在插件輸入原密碼，按「產生公開授權檔」及「下載已簽署的公開資料」。回首機視窗，核對插件來源後按「驗證公開授權檔並啟用管理後臺」，選這個 JSON，待驗證成功後關閉首機視窗。</li>
+<li>按「管理後臺」，再從安裝器的「首機授權與本機驗證碼」取得兩個本機測試碼。在管理頁按「用 Master Password 登入」。在專用插件確認用途與部署，填入原密碼及兩碼，按「確認登入」。原管理頁應顯示同一 Vault 和一台有效設備。挑戰有效 60 秒，管理會話最長 15 分鐘。逾期時重新發起登入。只有可信插件需要 Master Password，請勿填入管理網頁。</li>
+</ol>
+<details><summary>檢視首機核對與管理登入範例</summary><p>每台測試機有自己的識別，請比對當次安裝畫面。</p><img src="evidence/02-authorization.png" alt="首機引導"><img src="evidence/03-management.png" alt="管理登入後的有效設備"></details>
+
+<h2>寫入兩個版本，再保留資料重建</h2>
+<p>先記下這兩份測試答案。測試密碼只用於合成 item，另選自己的測試 Master Password。</p>
+<table><tr><th>欄位</th><th>v1</th><th>v2</th></tr>
+<tr><td>標題</td><td>旅行測試 A</td><td>旅行測試 B</td></tr>
+<tr><td>帳戶</td><td>owner-a</td><td>owner-b</td></tr>
+<tr><td>密碼</td><td>demo-only-A1</td><td>demo-only-B2</td></tr>
+<tr><td>網站</td><td>https://a.invalid/</td><td>https://b.invalid/</td></tr>
+<tr><td>備註</td><td>第一次</td><td>第二次</td></tr>
+<tr><td>自訂欄位「地點」</td><td>台北</td><td>東京</td></tr></table>
+<ol>
+<li>回插件設備頁核對部署，按「登入項目與安全筆記」，核對後填入 Master Password 與本機兩碼並解鎖。按「新增登入項目」，輸入 v1，在「本次操作的 Master Password」確認後按「儲存」。記下 item ID、v1 和提交識別。</li>
+<li>在同一筆詳情改為 v2，原密碼欄位若已隱藏，請明確填入表中的 v2 密碼。再次確認並儲存。按「關閉詳情」與「重新拉取清單」，清單應只有一筆。開啟原 ID，核對 v2 的全部欄位，重新輸入 Master Password 後按「揭示密碼」比對。等待備份完成。</li>
+<li>完整退出專用 Chrome。關閉首機視窗，再從安裝器按「保留資料重建」，等來源 5 個及備份 4 個服務就緒。按「管理後臺」，用原設定檔與原密碼重新登入，核對部署、Vault、設備指紋。回插件再次拉取清單，核對原 ID 和 v2 各欄。</li>
+</ol>
+
+<h2>在獨立測試部署演練主庫隔離</h2>
+<ol>
+<li>僅在這次空白測試部署有兩次提交時照以下序號操作。關閉首機視窗，按安裝器「準備災備讀取」。確認事件數為 2，記下讀者到期時間。讀者有效 30 分鐘，需在主庫在線時建立信任。請在本次視窗內完成演練，期間維持 Rancher、獨立設備目錄和災備讀者運行。</li>
+<li>從插件設備頁重新開啟「文件與附件」，按「核對本機部署」。填入同一個 item ID、原 Master Password、兩個本機碼，按「從原部署核對並保留災備信任資料」。確認設備指紋與 <code>cut</code> 為預期值並保留頁面。若核對失敗，回到上一步重新準備。</li>
+<li>關閉首機視窗，在安裝器按「隔離主庫並匯出備份」並確認。這會暫停來源服務和備份寫入。複製完成畫面中的 <code>portable</code> 目錄路徑，回插件選取整個目錄。主庫已停用，此時直接使用「災備讀取」。</li>
+<li>確認原 ID，輸入原 Master Password，固定版本填 1、事件序號填 1，按「授權災備讀取並下載」。再填密碼，版本和序號都改為 2，再下載。對比兩份明文 JSON 的五個標準欄位和自訂欄位，確認各自對應上表。測畢自行清理合成明文。這個步驟把版本取回給 Owner，主庫仍保留原資料。</li>
+<li>回安裝器按「啟動」恢復來源及備份。遇讀者過期或隔離後中斷時也先按「啟動」，重新準備及核對信任。結束後按「停止」。若選「解除安裝（保留資料）」，請先看清資料卷、專用設定檔、CA 和安裝材料的保留範圍。</li>
+</ol>
+<h2>Owner 見證表</h2>
+<p>可列印或另存結果。只記錄識別與結果，不附密碼、一次性授權、驗證碼、會話或下載的明文。</p>
+<table><tr><th>項目</th><th>紀錄</th></tr>
+<tr><td>日期、Windows／WSL／Rancher／Chrome 版本</td><td>　　　　　　　　　</td></tr>
+<tr><td>零快取、斷網、驗簽、Windows 提示、CA 信任與原生載入</td><td>待見證</td></tr>
+<tr><td>首機、管理登入、v1／v2、重建後原設備讀回</td><td>待見證</td></tr>
+<tr><td>隔離主庫、兩份 JSON 比對、重新啟動</td><td>待見證</td></tr>
+<tr><td>Owner 決定及需修正步驟</td><td>□ 待見證　□ 接受　□ rework</td></tr></table>
+</main></html>

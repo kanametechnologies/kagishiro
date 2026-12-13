@@ -1,0 +1,113 @@
+{
+  "button": "安裝 / 重試",
+  "window": "Kagishiro Windows Preview",
+  "displayed": "完成：install\r\nproject    kg-win-feed2df62581\r\nmanage    https://127.0.0.1:18443/manage/\r\nsourceVolume    kg-win-feed2df62581_vault\r\nbackupVolume    kg-win-feed2df62581-archive\r\ndeployment    local-de9e0f49caa328452a27a063\r\nvault    vault-60ff8739be4c5e1f21c2a308\r\nbackend    healthy\r\nemail    healthy\r\nsms    healthy\r\ngateway    healthy\r\nreceiver    healthy\r\nsnapshot    running\r\nworker    running\r\nreader    running\r\ndestination    healthy\r\n管理登入須先完成這次部署的首台設備授權。",
+  "result": {
+    "project": "kg-win-feed2df62581",
+    "deployment": "local-de9e0f49caa328452a27a063",
+    "vault": "vault-60ff8739be4c5e1f21c2a308",
+    "manage": "https://127.0.0.1:18443/manage/",
+    "backupVolume": "kg-win-feed2df62581-archive",
+    "sourceVolume": "kg-win-feed2df62581_vault",
+    "source": {
+      "backend": {
+        "id": "404194a2b2b6fd17bab18386f2ec0ac4312b386d650497df9d0430c686b4bf46",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581_continuity",
+          "kg-win-feed2df62581_edge",
+          "kg-win-feed2df62581_email",
+          "kg-win-feed2df62581_notifications",
+          "kg-win-feed2df62581_registry",
+          "kg-win-feed2df62581_sms",
+          "kg-win-feed2df62581_vault"
+        ]
+      },
+      "email": {
+        "id": "c1038d96a2e4ddc306f87ec39463aa08dfb55b641f29eab00704c4a048ef8e52",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581_email"
+        ]
+      },
+      "sms": {
+        "id": "a3dd8732fe0f0f82c3cce1c107951baed24711e9e0a50de4852713910769d508",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581_sms"
+        ]
+      },
+      "gateway": {
+        "id": "7b75b8ccff58421c98ed94465f66f231cfa7dfcf4d54d58957b9485f3288a602",
+        "health": "healthy",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18443"
+            }
+          ]
+        },
+        "volumes": [
+          "kg-win-feed2df62581_edge"
+        ]
+      },
+      "receiver": {
+        "id": "d5eed863fae7728360ad0f4d40615b5bbff2943c8f361bfbfc01c4a56b7f83f1",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581_inbox",
+          "kg-win-feed2df62581_notifications"
+        ]
+      }
+    },
+    "backup": {
+      "snapshot": {
+        "id": "5a5b71bb3dd4632e1e50f2a67b6cae442ea8dfcf0e898a3190b356caddd7cd46",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581-backup_retention",
+          "kg-win-feed2df62581-backup_writer",
+          "kg-win-feed2df62581_vault"
+        ]
+      },
+      "worker": {
+        "id": "8201f5fe843339cc3128003407a2a47650355b23ed36bdd5b5cd6be8bbb47e85",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581-backup_progress",
+          "kg-win-feed2df62581-backup_writer",
+          "kg-win-feed2df62581_vault"
+        ]
+      },
+      "reader": {
+        "id": "61a6005c0f3a09cbce0e226259be4239acda45a41535c63f690e6d89c7af6e65",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581-backup_reader"
+        ]
+      },
+      "destination": {
+        "id": "790d89bb6e0fa3f6b30fee5a31a4c9874625b21797e1c8357f620fe897acd074",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-feed2df62581-archive",
+          "kg-win-feed2df62581-backup_authority",
+          "kg-win-feed2df62581-backup_reader",
+          "kg-win-feed2df62581-backup_writer"
+        ]
+      }
+    },
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "ok": true,
+    "action": "install"
+  }
+}

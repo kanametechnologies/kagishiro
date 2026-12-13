@@ -1,0 +1,190 @@
+{
+  "setup": {
+    "project": "kg-win-e6d2c833bb34",
+    "deployment": "local-17044c398bf3d2f6df38ea68",
+    "vault": "vault-c0ca2db96ab88539ffe4e7bf",
+    "manage": "https://127.0.0.1:61487/manage/",
+    "backupVolume": "kg-win-e6d2c833bb34-archive",
+    "sourceVolume": "kg-win-e6d2c833bb34_vault",
+    "source": {
+      "backend": {
+        "id": "6307ca33980279517987d2124192e1b9bffaca02858c5825d26dc8d1d0ddf9a3",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34_continuity",
+          "kg-win-e6d2c833bb34_edge",
+          "kg-win-e6d2c833bb34_email",
+          "kg-win-e6d2c833bb34_notifications",
+          "kg-win-e6d2c833bb34_registry",
+          "kg-win-e6d2c833bb34_sms",
+          "kg-win-e6d2c833bb34_vault"
+        ]
+      },
+      "email": {
+        "id": "533c59c1358943072e141b91cacbef9a5ff762e0bbfbff8c700ea4452df422f7",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34_email"
+        ]
+      },
+      "sms": {
+        "id": "950f0053de4a4cd861dd3e3d41705828f20181f7c559c6c8919df07a6f793673",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34_sms"
+        ]
+      },
+      "gateway": {
+        "id": "3e0be38b02955d53346798c5cd00b3c490ab5da7baeed8f6ef5c554a12f124e3",
+        "health": "healthy",
+        "ports": {
+          "8443/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "61487"
+            }
+          ]
+        },
+        "volumes": [
+          "kg-win-e6d2c833bb34_edge"
+        ]
+      },
+      "receiver": {
+        "id": "06da5cc99c0718da7d8bf5dc8374cd778d4f65a2cefbadf199650171685af805",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34_inbox",
+          "kg-win-e6d2c833bb34_notifications"
+        ]
+      }
+    },
+    "backup": {
+      "reader": {
+        "id": "b5c8d24175c81c719281e94e41ee6ae8d8dbca559221bba1cbe9474df85bd463",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34-backup_reader"
+        ]
+      },
+      "worker": {
+        "id": "1ba45e862cfa65cf78c604de18781d7bbdc1c4cad209a7d0ff235a2d3826ed82",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34-backup_progress",
+          "kg-win-e6d2c833bb34-backup_writer",
+          "kg-win-e6d2c833bb34_vault"
+        ]
+      },
+      "snapshot": {
+        "id": "28dc185e0943e3389b90bf7794b227ea045cb62ce2eec8a910cccaf442d4201f",
+        "health": "running",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34-backup_retention",
+          "kg-win-e6d2c833bb34-backup_writer",
+          "kg-win-e6d2c833bb34_vault"
+        ]
+      },
+      "destination": {
+        "id": "cd9fa464d9fe1627a4e5992aeb0ea76f8db071986fbaa44ba4a006cf1e1c9f8a",
+        "health": "healthy",
+        "ports": {},
+        "volumes": [
+          "kg-win-e6d2c833bb34-archive",
+          "kg-win-e6d2c833bb34-backup_authority",
+          "kg-win-e6d2c833bb34-backup_reader",
+          "kg-win-e6d2c833bb34-backup_writer"
+        ]
+      }
+    },
+    "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+    "ok": true,
+    "action": "install"
+  },
+  "resources": {
+    "kg-win-e6d2c833bb34": {
+      "containers": {
+        "backend": "6307ca33980279517987d2124192e1b9bffaca02858c5825d26dc8d1d0ddf9a3",
+        "email": "533c59c1358943072e141b91cacbef9a5ff762e0bbfbff8c700ea4452df422f7",
+        "sms": "950f0053de4a4cd861dd3e3d41705828f20181f7c559c6c8919df07a6f793673",
+        "gateway": "3e0be38b02955d53346798c5cd00b3c490ab5da7baeed8f6ef5c554a12f124e3",
+        "receiver": "06da5cc99c0718da7d8bf5dc8374cd778d4f65a2cefbadf199650171685af805"
+      },
+      "volumes": {
+        "kg-win-e6d2c833bb34_continuity": [
+          "continuity",
+          "2026-12-13T16:39:17+08:00"
+        ],
+        "kg-win-e6d2c833bb34_edge": [
+          "edge",
+          "2026-12-13T16:39:17+08:00"
+        ],
+        "kg-win-e6d2c833bb34_email": [
+          "email",
+          "2026-12-13T16:39:39+08:00"
+        ],
+        "kg-win-e6d2c833bb34_inbox": [
+          "inbox",
+          "2026-12-13T16:39:19+08:00"
+        ],
+        "kg-win-e6d2c833bb34_notifications": [
+          "notifications",
+          "2026-12-13T16:39:17+08:00"
+        ],
+        "kg-win-e6d2c833bb34_registry": [
+          "registry",
+          "2026-12-13T16:39:17+08:00"
+        ],
+        "kg-win-e6d2c833bb34_sms": [
+          "sms",
+          "2026-12-13T16:39:39+08:00"
+        ],
+        "kg-win-e6d2c833bb34_vault": [
+          "vault",
+          "2026-12-13T16:39:17+08:00"
+        ]
+      }
+    },
+    "kg-win-e6d2c833bb34-backup": {
+      "containers": {
+        "reader": "b5c8d24175c81c719281e94e41ee6ae8d8dbca559221bba1cbe9474df85bd463",
+        "worker": "1ba45e862cfa65cf78c604de18781d7bbdc1c4cad209a7d0ff235a2d3826ed82",
+        "snapshot": "28dc185e0943e3389b90bf7794b227ea045cb62ce2eec8a910cccaf442d4201f",
+        "destination": "cd9fa464d9fe1627a4e5992aeb0ea76f8db071986fbaa44ba4a006cf1e1c9f8a"
+      },
+      "volumes": {
+        "kg-win-e6d2c833bb34-archive": [
+          "archive",
+          "2026-12-13T16:39:34+08:00"
+        ],
+        "kg-win-e6d2c833bb34-backup_authority": [
+          "authority",
+          "2026-12-13T16:39:34+08:00"
+        ],
+        "kg-win-e6d2c833bb34-backup_progress": [
+          "progress",
+          "2026-12-13T16:39:34+08:00"
+        ],
+        "kg-win-e6d2c833bb34-backup_reader": [
+          "reader",
+          "2026-12-13T16:39:34+08:00"
+        ],
+        "kg-win-e6d2c833bb34-backup_retention": [
+          "retention",
+          "2026-12-13T16:39:34+08:00"
+        ],
+        "kg-win-e6d2c833bb34-backup_writer": [
+          "writer",
+          "2026-12-13T16:39:34+08:00"
+        ]
+      }
+    }
+  },
+  "previousVolumesReused": 0
+}

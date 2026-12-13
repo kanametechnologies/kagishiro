@@ -1,0 +1,145 @@
+{
+  "stop": {
+    "button": "停止",
+    "window": "Kagishiro Windows Preview",
+    "displayed": "完成：stop\r\nproject    kg-win-b73ad9e6bb60\r\nmanage    https://127.0.0.1:48428/manage/\r\nbackupVolume    kg-win-b73ad9e6bb60-archive\r\n管理登入須先完成這次部署的首台設備授權。",
+    "result": {
+      "project": "kg-win-b73ad9e6bb60",
+      "stopped": true,
+      "backupVolume": "kg-win-b73ad9e6bb60-archive",
+      "manage": "https://127.0.0.1:48428/manage/",
+      "ok": true,
+      "action": "stop"
+    }
+  },
+  "restart": {
+    "button": "啟動",
+    "window": "Kagishiro Windows Preview",
+    "displayed": "完成：start\r\nproject    kg-win-b73ad9e6bb60\r\nmanage    https://127.0.0.1:48428/manage/\r\nsourceVolume    kg-win-b73ad9e6bb60_vault\r\nbackupVolume    kg-win-b73ad9e6bb60-archive\r\ndeployment    local-2ddb94bb100ca0c259a08eeb\r\nvault    vault-c8f68245391d850b1c41d1f8\r\nbackend    healthy\r\nsms    healthy\r\nemail    healthy\r\ngateway    healthy\r\nreceiver    healthy\r\nreader    running\r\nsnapshot    running\r\nworker    running\r\ndestination    healthy\r\n管理登入須先完成這次部署的首台設備授權。",
+    "result": {
+      "project": "kg-win-b73ad9e6bb60",
+      "deployment": "local-2ddb94bb100ca0c259a08eeb",
+      "vault": "vault-c8f68245391d850b1c41d1f8",
+      "manage": "https://127.0.0.1:48428/manage/",
+      "backupVolume": "kg-win-b73ad9e6bb60-archive",
+      "sourceVolume": "kg-win-b73ad9e6bb60_vault",
+      "source": {
+        "backend": {
+          "id": "799c91dd0e9f0141a4b122512065fec10e5c45ac9f1d1e3a4e011bae41e403d5",
+          "health": "healthy",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60_continuity",
+            "kg-win-b73ad9e6bb60_edge",
+            "kg-win-b73ad9e6bb60_email",
+            "kg-win-b73ad9e6bb60_notifications",
+            "kg-win-b73ad9e6bb60_registry",
+            "kg-win-b73ad9e6bb60_sms",
+            "kg-win-b73ad9e6bb60_vault"
+          ]
+        },
+        "sms": {
+          "id": "f55106a18ed5fe1b4404c1fe98ffbdca4f97ee114bb6253fb1141787e57fcb6e",
+          "health": "healthy",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60_sms"
+          ]
+        },
+        "email": {
+          "id": "713ee5f0648360c2586baa2f1c0c5bec510aac267cca0ba3f38783f9bbb79dee",
+          "health": "healthy",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60_email"
+          ]
+        },
+        "gateway": {
+          "id": "a3d0986957dfb8a81d942a238994b4f0729e07bd1267e751871ee775de273846",
+          "health": "healthy",
+          "ports": {
+            "8443/tcp": [
+              {
+                "HostIp": "127.0.0.1",
+                "HostPort": "48428"
+              }
+            ]
+          },
+          "volumes": [
+            "kg-win-b73ad9e6bb60_edge"
+          ]
+        },
+        "receiver": {
+          "id": "3107e4ecfee020b8e778de3193c7cf3ea7f43c290033439e8a7055fa0efb2eec",
+          "health": "healthy",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60_inbox",
+            "kg-win-b73ad9e6bb60_notifications"
+          ]
+        }
+      },
+      "backup": {
+        "reader": {
+          "id": "cb73e01373827f318851ed99e51ef2e3cf6f40d57ec8c85c0db7e776595e647c",
+          "health": "running",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60-backup_reader"
+          ]
+        },
+        "snapshot": {
+          "id": "0a92483679d089b961cc3ff5df46833de70bc0ff6b6353eaeb9cabadb6273cf9",
+          "health": "running",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60-backup_retention",
+            "kg-win-b73ad9e6bb60-backup_writer",
+            "kg-win-b73ad9e6bb60_vault"
+          ]
+        },
+        "worker": {
+          "id": "1d6f210f6c33332dbcab12fa489b6ccd240e631235698ab9cee73762c33bc829",
+          "health": "running",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60-backup_progress",
+            "kg-win-b73ad9e6bb60-backup_writer",
+            "kg-win-b73ad9e6bb60_vault"
+          ]
+        },
+        "destination": {
+          "id": "df14d9931da40f8ba2dda37f1866e7b80ea0c784418db078c75818add1b7bfda",
+          "health": "healthy",
+          "ports": {},
+          "volumes": [
+            "kg-win-b73ad9e6bb60-archive",
+            "kg-win-b73ad9e6bb60-backup_authority",
+            "kg-win-b73ad9e6bb60-backup_reader",
+            "kg-win-b73ad9e6bb60-backup_writer"
+          ]
+        }
+      },
+      "image": "sha256:ef40a320eef61e95796a92d90d285003e19c53d81ac7dff1276a2fdbb5a19d1b",
+      "ok": true,
+      "action": "start"
+    }
+  },
+  "stableFields": [
+    "project",
+    "sourceVolume",
+    "backupVolume",
+    "manage",
+    "deployment",
+    "vault"
+  ],
+  "controlBefore": "8f31dc54a8addf32b6e57458af16394ee46249115e435fdd17e5bcb4bae131f2 running healthy 2026-12-11T10:47:25.606439398Z",
+  "controlDuringStop": "8f31dc54a8addf32b6e57458af16394ee46249115e435fdd17e5bcb4bae131f2 running healthy 2026-12-11T10:47:25.606439398Z",
+  "controlAfter": "8f31dc54a8addf32b6e57458af16394ee46249115e435fdd17e5bcb4bae131f2 running healthy 2026-12-11T10:47:25.606439398Z",
+  "sourceWhileStopped": [],
+  "archiveWhileStopped": [],
+  "tcpClosedWhileStopped": true,
+  "resumedLeaf": "94ee08d22d595c4f848aca664ea085ab3e0ac54c60f9735a29ab5c0be6f6d0a4",
+  "initialManagementStatus": 403,
+  "installedEntry": "Kagishiro-0.1.0-preview.1-windows-x64-setup.exe"
+}

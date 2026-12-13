@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "case": "valid",
+      "copiedZipCount": 1,
+      "manifestSHA256": "dd9b203385df465dc7579e20e5b4b8f153b443d8401733fbd89945da740f5f8b",
+      "pluginSHA256": "c5afbf7fd0712f9d8dc35ef8cf29751e726dada58fb4f4e3893c90f215b676d0",
+      "result": "ACCEPTED",
+      "setupSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e",
+      "signatureSHA256": "d0e85e3888aee8f9f0d162d0f0300d8459f7600b70a95539079b78e7f98de93d",
+      "stageResult": "ACCEPTED"
+    },
+    {
+      "case": "altered-exe",
+      "copiedZipCount": 0,
+      "manifestSHA256": "dd9b203385df465dc7579e20e5b4b8f153b443d8401733fbd89945da740f5f8b",
+      "pluginSHA256": "c5afbf7fd0712f9d8dc35ef8cf29751e726dada58fb4f4e3893c90f215b676d0",
+      "result": "SETUP_DIGEST_MISMATCH",
+      "setupSHA256": "32097f975f2af68bae30c1badc5edfd7f86813d0c377fe470a2ec533b6d2da82",
+      "signatureSHA256": "d0e85e3888aee8f9f0d162d0f0300d8459f7600b70a95539079b78e7f98de93d",
+      "stageResult": "SETUP_DIGEST_MISMATCH"
+    },
+    {
+      "case": "altered-plugin",
+      "copiedZipCount": 0,
+      "manifestSHA256": "dd9b203385df465dc7579e20e5b4b8f153b443d8401733fbd89945da740f5f8b",
+      "pluginSHA256": "d965c718718a2bdcf5f11b8152e5b08ab7877376bd815090d33cdb4ba247b2df",
+      "result": "PLUGIN_DIGEST_MISMATCH",
+      "setupSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e",
+      "signatureSHA256": "d0e85e3888aee8f9f0d162d0f0300d8459f7600b70a95539079b78e7f98de93d",
+      "stageResult": "PLUGIN_DIGEST_MISMATCH"
+    },
+    {
+      "case": "invalid-signature",
+      "copiedZipCount": 0,
+      "manifestSHA256": "dd9b203385df465dc7579e20e5b4b8f153b443d8401733fbd89945da740f5f8b",
+      "pluginSHA256": "c5afbf7fd0712f9d8dc35ef8cf29751e726dada58fb4f4e3893c90f215b676d0",
+      "result": "MANIFEST_SIGNATURE_INVALID",
+      "setupSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e",
+      "signatureSHA256": "8e3ef9b9faf91b2b3cb04b15e5198b2c24e82476eb624ba3ad9f5c17611a70c8",
+      "stageResult": "MANIFEST_SIGNATURE_INVALID"
+    },
+    {
+      "case": "signed-incompatible-plugin",
+      "copiedZipCount": 0,
+      "manifestSHA256": "766d2f7ff3c22dce0f867fad169a0e7c229953a7c3d38583747f7440cae468c3",
+      "pluginSHA256": "765deccbc89d2780273369e1c85abd1ff13af15062bcb73aa9f4d2d3a1e315e5",
+      "result": "PLUGIN_INCOMPATIBLE",
+      "setupSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e",
+      "signatureSHA256": "e9e314ec1268ee80cb24b5770788369af25d413599f9c364056380001877d123",
+      "stageResult": "PLUGIN_INCOMPATIBLE"
+    },
+    {
+      "case": "unapproved-signer",
+      "copiedZipCount": 0,
+      "manifestSHA256": "dd9b203385df465dc7579e20e5b4b8f153b443d8401733fbd89945da740f5f8b",
+      "pluginSHA256": "c5afbf7fd0712f9d8dc35ef8cf29751e726dada58fb4f4e3893c90f215b676d0",
+      "result": "SIGNER_PIN_MISMATCH",
+      "setupSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e",
+      "signatureSHA256": "d0e85e3888aee8f9f0d162d0f0300d8459f7600b70a95539079b78e7f98de93d",
+      "stageResult": "SIGNER_PIN_MISMATCH"
+    }
+  ],
+  "manifest": {
+    "commit": "f5c0ddfb969b7ad4d1f64526f758b1298dcf57be",
+    "format": "kagishiro.windows-local-preview.v1",
+    "platform": "windows-x64",
+    "plugin": {
+      "bytes": 318,
+      "name": "Kagishiro-0.1.0-preview.1-chrome-offline.zip",
+      "sha256": "c5afbf7fd0712f9d8dc35ef8cf29751e726dada58fb4f4e3893c90f215b676d0"
+    },
+    "project": "kagishiro",
+    "protocol": "kagishiro-persistent-v1",
+    "setup": {
+      "bytes": 15872,
+      "name": "Kagishiro-0.1.0-preview.1-windows-x64-setup.exe",
+      "sha256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e"
+    },
+    "sourceTree": "9ddf78be5066dd9d1eddbf0db41e9739b450f5b5602614daf28367d27a374316",
+    "version": "0.1.0-preview.1"
+  },
+  "scope": "synthetic PE/ZIP",
+  "trustedPin": "9935453a176b3954e4a2717045e85fe7abb23a071e2091af32b0dd1fb929a1e0",
+  "verifierSHA256": "e10d8029b3e15266fb75aa34a9a9b2297c0691b3cad20f66493334132f4b9b9e"
+}

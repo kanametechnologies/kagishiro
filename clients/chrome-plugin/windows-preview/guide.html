@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>連接 Kagishiro 測試插件</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;color:#17233a;background:#f4f6fa;margin:2em auto;max-width:47em;padding:0 1em}main{background:white;padding:1.5em;border:1px solid #c6cedc;border-radius:10px}code{font:0.92em monospace;overflow-wrap:anywhere}li{margin-bottom:1em}</style>
+<main><h1>連接本機 Vault</h1>
+<p>部署 <code>{{deployment}}</code><br>Vault <code>{{vault}}</code></p>
+<ol>
+<li>只在安裝器開啟的專用 Chrome 視窗操作。可在 <code>chrome://version</code> 核對設定檔位於 <code>{{profile}}</code> 下。</li>
+<li>在 <code>chrome://certificate-manager/localcerts</code> 的使用者信任憑證區匯入 <code>{{caFile}}</code>。比對公開憑證 SHA-256 <code>{{caSha256}}</code>。請勿將憑證匯入 Windows 系統信任庫。</li>
+<li>本次測試版需要 Chrome 的憑證資訊。在專用視窗開啟 <code>chrome://flags/#web-request-security-info</code>，視版本啟用後重新開啟專用 Chrome。找不到或無法使用時，回到安裝器核對支援版本。</li>
+<li>在 <code>chrome://extensions</code> 開啟開發人員模式，按「載入未封裝項目」，選擇 <code>{{directory}}</code>。請保留此固定目錄，可移走原始 ZIP。</li>
+<li>開啟插件的設備頁，按「核對部署」。只有畫面確認本次部署與憑證後才繼續首機授權。憑證不符時回到安裝器核對本次部署與 CA。</li>
+<li>第一次使用時，在安裝器選「首機授權與本機驗證碼」，將插件顯示的公開金鑰與指紋帶回安裝器核對。取得一次性授權後回到插件設定 Master Password，依提示輸入本機測試碼。若已完成註冊，請使用原專用設定檔續辦。</li>
+<li>在插件設備頁選「設定本機管理登入」，用原密碼匯出公開綁定檔。在安裝器的首機視窗驗證這個檔案，然後按「管理後臺」。往後每次管理登入都從管理頁發起，再到可信插件輸入 Master Password。</li>
+</ol></main></html>

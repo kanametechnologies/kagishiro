@@ -1,6 +1,6 @@
 # Kagishiro MVP 敏捷實作計畫
 
-**目前里程碑為完成本機 stack。** 外圍服務整合延後。本機完成後交付含 macOS 後端與 Chrome 插件的一鍵安裝包，供 Owner 在 Mac 驗證以 Master Password 登入管理後臺。[里程碑範圍、順序與證據](./memos/local-stack-macos-milestone.md)
+**目前優先交付 Windows 本機試用版。** Sprint 07 已完成本機 Rancher 與 Chrome 的工程驗收。Owner 已接受 WREL-01 至 05 及 [WREL-INT 報告](./reports/wrel-int/README.md)。乾淨 Windows 斷外網安裝與人工見證待驗，尚未放行 RC 或發布。macOS Sprint 08 暫緩，外圍服務整合延後。[Windows Release 計畫](./windows-local-preview-release-plan.md) · [里程碑範圍、順序與證據](./memos/local-stack-macos-milestone.md)
 
 **Sprint 03 於 2026-12-03 結案。** Owner 已接受五張卡共 19 SP，十條 AC 均通過本地驗收與獨立重跑。SP02-07 與 SP02-INT 的程式、報告及獨立證據隨本輪提交，兩張卡的審閱狀態記在 Sprint 02 看板。D01–D11 的技術候選依各自的證據另行決定。[Sprint 03 Stories](./sprint-03-stories.md) · [Sprint 02 審閱表](./sprint-02-stories.md) · [驗證總計畫](./mvp-validation-master-plan.md) · [決策登錄表](./architecture-decision-register.md)
 

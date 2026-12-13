@@ -1,11 +1,15 @@
 # Kagishiro 規格與驗證計畫
 
-Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Sprint 07 已結案。Owner 已接受本機 Rancher 與 Chrome 整合驗收報告。macOS 一鍵安裝包為後續交付，macOS 實機與 Chrome BFCache 實際命中仍待驗。
+Kagishiro 是由單一 Owner 在自己的雲端或設備上運行的開源密碼管理器。Kaname 不提供代管、技術支援或人工恢復。Sprint 07 已結案。Owner 已接受本機 Rancher 與 Chrome 整合驗收報告。Owner 已接受 Windows 本機 Rancher 安裝器與 Chrome 測試插件離線包的計畫。macOS Sprint 08 暫緩。macOS 實機與 Chrome BFCache 實際命中仍待驗。
 
 專案原創程式、規格文件及 IaC 採用 **Apache License 2.0**（SPDX 識別碼 `Apache-2.0`）。第三方材料依各自授權及聲明散布。[專案 LICENSE](../LICENSE) · [Apache 官方原文](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
 | 文件 | 閱讀重點 |
 | --- | --- |
+| [Windows 本機試用版里程碑 Release 計畫](./windows-local-preview-release-plan.md) | Owner 已接受 WREL-01 至 05 與 WREL-INT 共六份報告。乾淨 Windows PC 安裝、整機斷網與 Owner 見證仍待驗。 |
+| [WREL-INT Windows 整合驗收](./reports/wrel-int/README.md) · [離線操作與見證表](./reports/wrel-int/owner-guide.html) | 同一對 preview.3 工程包從空白部署完成首機、管理登入、插件讀寫、保留卷重建和主庫隔離後逐版還原。AC02／03 本機通過，AC01 部分待驗，尚未放行 RC。 |
+| [WREL-01 Windows 安裝器](./reports/wrel-01/README.md) · [WREL-02 Chrome 離線插件](./reports/wrel-02/README.md) · [WREL-03 發布檔驗簽](./reports/wrel-03/README.md) | Owner 已接受第一批三份報告，原有實機與人工見證繼續列待驗。各卡列出 AC 原文、最終受測檔案、觀測證據與仍缺的實機條件。 |
+| [WREL-04 首機授權與管理登入](./reports/wrel-04/README.md) · [WREL-05 中斷續裝與資料保留](./reports/wrel-05/README.md) | Owner 已接受第二批兩份報告。可逐條審閱首機續辦、管理登入時限，以及原設備在容器重建與解除安裝再裝回後讀取同一筆 v2 的證據。 |
 | [SP07-INT 本機 Rancher 與 Chrome 整合驗收](./reports/sp07-int/README.md) | 從空白 Vault 追到雙設備讀寫、保留卷重建與隔離主庫後的四次授權還原。附操作指引、原始回執與離線複核工具。 |
 | [Sprint 07 結案與八張 Story Card](./sprint-07-stories.md) | Owner 已接受八份驗收報告。本輪驗收 Master Password 管理登入與 Chrome 在同一個 Vault 新增、修改、讀回 item，並列出 macOS 安裝包可沿用的交付。 |
 | [SP07-01 管理登入](./reports/sp07-01/README.md) · [SP07-02 Chrome 部署綁定](./reports/sp07-02/README.md) · [SP07-03 item 格式互通](./reports/sp07-03/README.md) | Owner 已接受首波三份報告，放行 SP07-04。各含 AC 原文、實測結果與獨立重跑證據；02 另列 Chrome 158 原廠預設與啟用憑證資訊後的結果。 |

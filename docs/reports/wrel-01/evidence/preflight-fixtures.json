@@ -1,0 +1,111 @@
+{
+  "cases": {
+    "unavailable": {
+      "method": "real installer GUI with isolated read-only Docker response fixture",
+      "observation": {
+        "button": "安裝 / 重試",
+        "window": "Kagishiro Windows Preview",
+        "displayed": "無法完成：本機 Rancher 的 Docker API 未就緒。請啟動 Rancher Desktop，確認 Moby 引擎就緒，再按重試。",
+        "result": {
+          "ok": false,
+          "reason": "本機 Rancher 的 Docker API 未就緒。請啟動 Rancher Desktop，確認 Moby 引擎就緒，再按重試。",
+          "action": "install"
+        }
+      }
+    },
+    "wrongEngine": {
+      "method": "real installer GUI with isolated read-only Docker response fixture",
+      "observation": {
+        "button": "安裝 / 重試",
+        "window": "Kagishiro Windows Preview",
+        "displayed": "無法完成：需要本機 Rancher Desktop 的 Linux x64 Moby 引擎。請檢查引擎設定，再按重試。",
+        "result": {
+          "ok": false,
+          "reason": "需要本機 Rancher Desktop 的 Linux x64 Moby 引擎。請檢查引擎設定，再按重試。",
+          "action": "install"
+        }
+      }
+    },
+    "lowDisk": {
+      "method": "production Python space check with injected free bytes",
+      "available": 268435455,
+      "threshold": 268435456,
+      "message": "可用空間不足 256 MiB。請釋放本機空間，再按重試。",
+      "realDiskFilled": false
+    }
+  },
+  "before": {
+    "kg-win-cb3c06dd42d3/running": [
+      "fa4126c4c53b",
+      "cb7bc3a819ad",
+      "9a857e1830a4",
+      "8f31dc54a8ad",
+      "535263156ccb"
+    ],
+    "kg-win-cb3c06dd42d3/volumes": [
+      "kg-win-cb3c06dd42d3_continuity",
+      "kg-win-cb3c06dd42d3_edge",
+      "kg-win-cb3c06dd42d3_email",
+      "kg-win-cb3c06dd42d3_inbox",
+      "kg-win-cb3c06dd42d3_notifications",
+      "kg-win-cb3c06dd42d3_registry",
+      "kg-win-cb3c06dd42d3_sms",
+      "kg-win-cb3c06dd42d3_vault"
+    ],
+    "kg-win-cb3c06dd42d3/networks": [
+      "c0d0488ee870"
+    ],
+    "kg-win-cb3c06dd42d3-backup/running": [
+      "f740f50149d0",
+      "45d9a3afda54",
+      "9061940486df",
+      "e035f3279eaf"
+    ],
+    "kg-win-cb3c06dd42d3-backup/volumes": [
+      "kg-win-cb3c06dd42d3-archive",
+      "kg-win-cb3c06dd42d3-backup_authority",
+      "kg-win-cb3c06dd42d3-backup_progress",
+      "kg-win-cb3c06dd42d3-backup_reader",
+      "kg-win-cb3c06dd42d3-backup_retention",
+      "kg-win-cb3c06dd42d3-backup_writer"
+    ],
+    "kg-win-cb3c06dd42d3-backup/networks": []
+  },
+  "after": {
+    "kg-win-cb3c06dd42d3/running": [
+      "fa4126c4c53b",
+      "cb7bc3a819ad",
+      "9a857e1830a4",
+      "8f31dc54a8ad",
+      "535263156ccb"
+    ],
+    "kg-win-cb3c06dd42d3/volumes": [
+      "kg-win-cb3c06dd42d3_continuity",
+      "kg-win-cb3c06dd42d3_edge",
+      "kg-win-cb3c06dd42d3_email",
+      "kg-win-cb3c06dd42d3_inbox",
+      "kg-win-cb3c06dd42d3_notifications",
+      "kg-win-cb3c06dd42d3_registry",
+      "kg-win-cb3c06dd42d3_sms",
+      "kg-win-cb3c06dd42d3_vault"
+    ],
+    "kg-win-cb3c06dd42d3/networks": [
+      "c0d0488ee870"
+    ],
+    "kg-win-cb3c06dd42d3-backup/running": [
+      "f740f50149d0",
+      "45d9a3afda54",
+      "9061940486df",
+      "e035f3279eaf"
+    ],
+    "kg-win-cb3c06dd42d3-backup/volumes": [
+      "kg-win-cb3c06dd42d3-archive",
+      "kg-win-cb3c06dd42d3-backup_authority",
+      "kg-win-cb3c06dd42d3-backup_progress",
+      "kg-win-cb3c06dd42d3-backup_reader",
+      "kg-win-cb3c06dd42d3-backup_retention",
+      "kg-win-cb3c06dd42d3-backup_writer"
+    ],
+    "kg-win-cb3c06dd42d3-backup/networks": []
+  }
+}

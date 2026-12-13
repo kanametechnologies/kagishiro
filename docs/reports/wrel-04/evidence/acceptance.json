@@ -1,0 +1,250 @@
+{
+  "story": "WREL-04",
+  "timestampUtc": "2026-12-11T11:27:19.419308+00:00",
+  "artifacts": {
+    "Kagishiro-0.1.0-preview.2-windows-x64-setup.exe": "18058843ce57a4a2ef7a2f674b728953b580ff61be2afaf3f52eb027d2a4c60b",
+    "Kagishiro-0.1.0-preview.2-chrome-offline.zip": "61aac94e39e23f85e3572bd8e004211b7910722d5139582ec6c7d120dd2986f4"
+  },
+  "windows": "Windows-11-10.0.26100-SP0",
+  "engine": "Rancher Desktop WSL Distribution 29.1.3",
+  "project": "kg-win-aa496c5ef202",
+  "AC01": {
+    "blank": {
+      "source": "dc79e259330c43db2204277ad4cfbfa4",
+      "vaults": [],
+      "versions": [],
+      "devices": [],
+      "paired": [],
+      "events": []
+    },
+    "wizardInstallation": "部署  local-61d2978574f33dfdecfb6c43\r\nVault  vault-7ea5fc72f02b26741b291726\r\n本機入口  https://127.0.0.1:60808     已連結設備  0",
+    "device": "Q3AKBcDQk5-Tdr3uWJX4w9OPagqAYD8KeHfF0cPcfCc",
+    "extensionOrigin": "chrome-extension://labfpebkclekomeebpllfgmgffhindpj",
+    "beforeRetry": {
+      "source": "dc79e259330c43db2204277ad4cfbfa4",
+      "vaults": [],
+      "versions": [],
+      "devices": [],
+      "paired": [],
+      "events": []
+    },
+    "receipt": {
+      "committed": true,
+      "device": "Q3AKBcDQk5-Tdr3uWJX4w9OPagqAYD8KeHfF0cPcfCc",
+      "vault": "vault-7ea5fc72f02b26741b291726",
+      "request": "323d6d0e0ed8a3c6cd984a90"
+    },
+    "usedGrantRetry": "/first/start 403",
+    "after": {
+      "source": "dc79e259330c43db2204277ad4cfbfa4",
+      "vaults": [
+        [
+          "vault-7ea5fc72f02b26741b291726",
+          "49693dc358a61b600385587ce2bd3d48"
+        ]
+      ],
+      "versions": [],
+      "devices": [
+        [
+          "Q3AKBcDQk5-Tdr3uWJX4w9OPagqAYD8KeHfF0cPcfCc",
+          "active"
+        ]
+      ],
+      "paired": [],
+      "events": []
+    },
+    "publicBindingSha256": "404830d4c6b3f799bed4a01700e5a81810a64154fd975e8baee4a59bd77d9e79",
+    "pinMatches": true
+  },
+  "AC02": {
+    "positive": {
+      "title": "設備管理",
+      "status": "已登入",
+      "detail": true,
+      "scope": {
+        "owner": "owner-fixture",
+        "deployment": "local-61d2978574f33dfdecfb6c43",
+        "vault": "vault-7ea5fc72f02b26741b291726"
+      },
+      "rows": [
+        {
+          "id": "Q3AKBcDQk5-Tdr3uWJX4w9OPagqAYD8KeHfF0cPcfCc",
+          "state": "active",
+          "current": "true",
+          "name": "Owner · 目前設備"
+        }
+      ],
+      "passwordInputs": 0
+    },
+    "serverSession": {
+      "issued": 1796988468,
+      "expires": 1796989368,
+      "lastAcceptedDate": "Fri, 11 Dec 2026 11:42:46 GMT"
+    },
+    "wrongPassword": {
+      "page": {
+        "title": "管理登入",
+        "status": "未能確認身分，請重新登入。",
+        "detail": false,
+        "scope": {},
+        "rows": [],
+        "passwordInputs": 0
+      }
+    },
+    "noSession": {
+      "status": 403,
+      "protectedRows": 0,
+      "error": "management-refused"
+    },
+    "challengeAtDeadline": {
+      "issued": 1796988496,
+      "expires": 1796988556,
+      "actualResponseDate": "Fri, 11 Dec 2026 11:29:16 GMT",
+      "serverHttp": 403,
+      "protectedRows": 0
+    },
+    "expiredSession": {
+      "status": 403,
+      "protectedRows": 0,
+      "error": "management-refused",
+      "date": "Fri, 11 Dec 2026 11:42:48 GMT"
+    }
+  },
+  "AC03": {
+    "management": {
+      "deployment": "local-61d2978574f33dfdecfb6c43",
+      "vault": "vault-7ea5fc72f02b26741b291726"
+    },
+    "plugin": {
+      "vault": "vault-7ea5fc72f02b26741b291726",
+      "deployment": "local-61d2978574f33dfdecfb6c43"
+    },
+    "durableDatabase": {
+      "vault": "vault-7ea5fc72f02b26741b291726",
+      "deployment": "local-61d2978574f33dfdecfb6c43"
+    },
+    "requestScan": {
+      "events": 32,
+      "routes": {
+        "/manage/": 4,
+        "/manage/style.css": 4,
+        "/manage/page.js": 4,
+        "/management/devices": 4,
+        "/management/start": 3,
+        "/identity/login": 2,
+        "/session/open": 2,
+        "/management/challenge": 2,
+        "/management/confirm": 2,
+        "/management/claim": 1,
+        "/.well-known/kagishiro-binding": 2,
+        "/management/cancel": 2
+      },
+      "methodsAndRoutes": {
+        "GET /manage/": 4,
+        "GET /manage/style.css": 4,
+        "GET /manage/page.js": 4,
+        "GET /management/devices": 4,
+        "POST /management/start": 3,
+        "POST /identity/login": 2,
+        "POST /session/open": 2,
+        "POST /management/challenge": 2,
+        "POST /management/confirm": 2,
+        "POST /management/claim": 1,
+        "GET /.well-known/kagishiro-binding": 2,
+        "POST /management/cancel": 2
+      },
+      "managementBodiesUnavailable": 0,
+      "scannedBytes": 22791,
+      "hits": 0
+    },
+    "installRecords": {
+      "last-operation.json": {
+        "bytes": 644,
+        "hits": 0
+      },
+      "preview.json": {
+        "bytes": 49,
+        "hits": 0
+      },
+      "archive.json": {
+        "bytes": 312,
+        "hits": 0
+      },
+      "retained-volumes.json": {
+        "bytes": 1380,
+        "hits": 0
+      },
+      "Chrome/chrome-files.json": {
+        "bytes": 4358,
+        "hits": 0
+      },
+      "state/deployment.json": {
+        "bytes": 1160,
+        "hits": 0
+      },
+      "state/management-public.json": {
+        "bytes": 779,
+        "hits": 0
+      },
+      "state/wrel-extension.json": {
+        "bytes": 70,
+        "hits": 0
+      }
+    },
+    "containerLogs": {
+      "backend": {
+        "bytes": 178,
+        "hits": 0
+      },
+      "sms": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "email": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "gateway": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "receiver": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "reader": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "snapshot": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "worker": {
+        "bytes": 0,
+        "hits": 0
+      },
+      "destination": {
+        "bytes": 0,
+        "hits": 0
+      }
+    },
+    "positiveControl": [
+      {
+        "sha256": "19f9822c30c0d64e2ca3192f3fcee2af45b9ab74fa88149ead7ca78785f26554",
+        "matches": 1
+      },
+      {
+        "sha256": "89eb1f1f3b9a51fa75c5907e2cc40855a3aa70e6437cdbda2026b3b36c09d448",
+        "matches": 1
+      }
+    ],
+    "publicDetectorExample": {
+      "sample": "{\"demo\":\"WREL04-PUBLIC-SCAN-CONTROL\"}",
+      "needle": "WREL04-PUBLIC-SCAN-CONTROL",
+      "matches": 1
+    }
+  },
+  "chrome": "Chrome/158.0.8127.108",
+  "completedUtc": "2026-12-11T11:42:49.529652+00:00"
+}

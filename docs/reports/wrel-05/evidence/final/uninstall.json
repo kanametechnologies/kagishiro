@@ -1,0 +1,209 @@
+{
+  "dialog": {
+    "window": "Kagishiro Windows Preview",
+    "button": "解除安裝（保留資料）",
+    "defaultChoice": "取消（No）",
+    "beforeConfirm": "將停止並移除此部署的來源與備份服務容器、專屬網路、本版程式、安裝捷徑。\n保留所有資料卷，包括 Vault、異構備份、簽署與進度資料。\n保留本機私有部署材料、身分與公開指紋，根目錄為 <owner-home>。\n保留 Chrome\\extension、Chrome\\profile、CA 憑證與既有信任、已驗證的離線插件快取及 Rancher 共用映像。\n只操作這個部署。可用原 Windows 使用者及同一版安裝包重新安裝。\n\n確定解除安裝並保留上述資料？",
+    "receipt": {
+      "project": "kg-win-e004809c4ecf",
+      "vault": "vault-4549469ec1f467540e8d69de",
+      "deployment": "local-3e8cc71665731b2eae473a65",
+      "removedRuntime": true,
+      "removedEntry": true,
+      "removedShortcut": true
+    }
+  },
+  "before": {
+    "kg-win-e004809c4ecf": {
+      "containers": {
+        "gateway": "07a25d90abea9f83d2be061037a10ab8e51a0cfc052a9f19082b7a48dc9480b8",
+        "backend": "0beb91d5b3f583f232569f939dfeb90448fe2a666a7801d63fe5ff7c0e903ef7",
+        "receiver": "1f00a28ee0e4d29344040a383b2302aa498eeb57949f526886d9510b24c2a48f",
+        "email": "8b0b348163ac77fea29b14145fa3d7f4af4f1bb84af6e7772c11da2049f320b0",
+        "sms": "ba739726b8f7b93c22e926a258754b634764166ae251be48383c21e491f1ed94"
+      },
+      "volumes": {
+        "kg-win-e004809c4ecf_continuity": [
+          "continuity",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_edge": [
+          "edge",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_email": [
+          "email",
+          "2026-12-11T19:18:58+08:00"
+        ],
+        "kg-win-e004809c4ecf_inbox": [
+          "inbox",
+          "2026-12-11T19:18:38+08:00"
+        ],
+        "kg-win-e004809c4ecf_notifications": [
+          "notifications",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_registry": [
+          "registry",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_sms": [
+          "sms",
+          "2026-12-11T19:18:58+08:00"
+        ],
+        "kg-win-e004809c4ecf_vault": [
+          "vault",
+          "2026-12-11T19:18:35+08:00"
+        ]
+      }
+    },
+    "kg-win-e004809c4ecf-backup": {
+      "containers": {
+        "snapshot": "e414a634f7449495b3076565140b0c7cf0518b58f3ba7c56132d667e56710177",
+        "worker": "b23576f6a6602d8f5c421f06958cfa6ea38981a9fdd2ce7208c069877e4b0592",
+        "reader": "d984bffea11ae1e979e110b8f9a04b7c8e0d72d251d12a8c224eb8c420532f59",
+        "destination": "d7115273e69526c42f72c4875c0ddb5f71d4ca916d006aa249570c73a18a2ee0"
+      },
+      "volumes": {
+        "kg-win-e004809c4ecf-archive": [
+          "archive",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_authority": [
+          "authority",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_progress": [
+          "progress",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_reader": [
+          "reader",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_retention": [
+          "retention",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_writer": [
+          "writer",
+          "2026-12-11T19:18:53+08:00"
+        ]
+      }
+    }
+  },
+  "after": {
+    "kg-win-e004809c4ecf": {
+      "containers": {},
+      "volumes": {
+        "kg-win-e004809c4ecf_continuity": [
+          "continuity",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_edge": [
+          "edge",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_email": [
+          "email",
+          "2026-12-11T19:18:58+08:00"
+        ],
+        "kg-win-e004809c4ecf_inbox": [
+          "inbox",
+          "2026-12-11T19:18:38+08:00"
+        ],
+        "kg-win-e004809c4ecf_notifications": [
+          "notifications",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_registry": [
+          "registry",
+          "2026-12-11T19:18:35+08:00"
+        ],
+        "kg-win-e004809c4ecf_sms": [
+          "sms",
+          "2026-12-11T19:18:58+08:00"
+        ],
+        "kg-win-e004809c4ecf_vault": [
+          "vault",
+          "2026-12-11T19:18:35+08:00"
+        ]
+      }
+    },
+    "kg-win-e004809c4ecf-backup": {
+      "containers": {},
+      "volumes": {
+        "kg-win-e004809c4ecf-archive": [
+          "archive",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_authority": [
+          "authority",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_progress": [
+          "progress",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_reader": [
+          "reader",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_retention": [
+          "retention",
+          "2026-12-11T19:18:53+08:00"
+        ],
+        "kg-win-e004809c4ecf-backup_writer": [
+          "writer",
+          "2026-12-11T19:18:53+08:00"
+        ]
+      }
+    }
+  },
+  "retainedBefore": {
+    "preview.json": "2fb73a3e861c1814be86427992b8d405fdfa5a15051b2d7ed5eca26eeaa2f5ef",
+    "archive.json": "2154ac68d79f3317127de37026a020414bff0d6c6b8d66670c6fe94b5f77a44a",
+    "state/deployment.json": "6becd6fe8b0f8c39bde0279a10ca4d136aa160ee3736ffcab948942be234f8b1",
+    "state/management-public.json": "1d5b3aaa62116399def2724ea6d212eec316708a091f3cc830a3b12a6f8241c3",
+    "state/wrel-extension.json": "b6d9fd939e2a89bfedac2d72056ed90f10e83d544339c3601aa9f0e68c3684fa",
+    "retained-volumes.json": "b9508fbc9f4e59b472199922983a3e5a775e1ae3d956d856dc411a9e1d007ae1",
+    "Chrome/extension/deployment.json": "ef4f2b4d3f4c992421e6b5ab84107741061b94ea6860fe4bca92e15ebdbed6b3",
+    "Chrome/chrome-files.json": "6301149d56d06253e58eeb79052e9e85916ab06fd5eb2824fcbe47d38591db9b"
+  },
+  "retainedAfter": {
+    "preview.json": "2fb73a3e861c1814be86427992b8d405fdfa5a15051b2d7ed5eca26eeaa2f5ef",
+    "archive.json": "2154ac68d79f3317127de37026a020414bff0d6c6b8d66670c6fe94b5f77a44a",
+    "state/deployment.json": "6becd6fe8b0f8c39bde0279a10ca4d136aa160ee3736ffcab948942be234f8b1",
+    "state/management-public.json": "1d5b3aaa62116399def2724ea6d212eec316708a091f3cc830a3b12a6f8241c3",
+    "state/wrel-extension.json": "b6d9fd939e2a89bfedac2d72056ed90f10e83d544339c3601aa9f0e68c3684fa",
+    "retained-volumes.json": "b9508fbc9f4e59b472199922983a3e5a775e1ae3d956d856dc411a9e1d007ae1",
+    "Chrome/extension/deployment.json": "ef4f2b4d3f4c992421e6b5ab84107741061b94ea6860fe4bca92e15ebdbed6b3",
+    "Chrome/chrome-files.json": "6301149d56d06253e58eeb79052e9e85916ab06fd5eb2824fcbe47d38591db9b"
+  },
+  "beforeControls": {
+    "otherProject": {
+      "container": "8c490795f5e5c0534cb00818c331ee2c44987eb1eb4d47921bf82f99873f2b4e",
+      "started": "2026-12-11T11:19:29.38318713Z",
+      "response": "witness-ok"
+    },
+    "otherChromeProfile": {
+      "profile": "separate synthetic personal profile",
+      "localStorageSha256": "ae67e036c5d08a3a0ed9012a2ae027de571976d9d49269442b8dc685060d0157",
+      "kagishiroExtensions": 0,
+      "chrome": "Chrome/158.0.8127.108"
+    }
+  },
+  "afterControls": {
+    "otherProject": {
+      "container": "8c490795f5e5c0534cb00818c331ee2c44987eb1eb4d47921bf82f99873f2b4e",
+      "started": "2026-12-11T11:19:29.38318713Z",
+      "response": "witness-ok"
+    },
+    "otherChromeProfile": {
+      "profile": "separate synthetic personal profile",
+      "localStorageSha256": "ae67e036c5d08a3a0ed9012a2ae027de571976d9d49269442b8dc685060d0157",
+      "kagishiroExtensions": 0,
+      "chrome": "Chrome/158.0.8127.108"
+    }
+  }
+}

@@ -2,6 +2,11 @@
 import {spawn} from 'node:child_process';
 import {createInterface} from 'node:readline';
 const [binary,...flags]=process.argv.slice(2);
+const observedEvents=new Set(['Network.requestWillBeSent','Network.loadingFailed']);
+if (process.env.KG_WREL04_TIMING==='1') {
+  observedEvents.add('Network.responseReceived');
+  observedEvents.add('Fetch.requestPaused');
+}
 const chrome=spawn(binary,flags,{stdio:['ignore','ignore','ignore','pipe','pipe'],windowsHide:true});
 chrome.on('exit',code=>process.exit(code??1));
 chrome.on('error',error=>{process.stderr.write(error.message+'\n');process.exit(1);});
@@ -17,7 +22,7 @@ chrome.stdio[4].on('data',chunk=>{
     if (!line) continue;
     const packet=JSON.parse(line);
     if (packet.id) clearTimeout(deadline);
-    if (packet.id || ['Network.requestWillBeSent','Network.loadingFailed'].includes(packet.method)) {
+    if (packet.id || observedEvents.has(packet.method)) {
       process.stdout.write(line+'\n');
     }
   }
